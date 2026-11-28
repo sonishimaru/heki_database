@@ -22,7 +22,16 @@ OUT = ROOT / "docs" / "data" / "db.json"
 
 ID_RE = re.compile(r"^[a-z0-9]+(-[a-z0-9]+)*$")
 WEIGHTS = ("core", "sub", "spice")
-ANALYSIS_KEYS = ("method", "model", "frames", "cuts", "date")
+# analysis に許す項目。ここに無いキーは検証で弾かれ、ビルドが落ちる。
+# 74巡目に「作例」（Danbooru の母数）を書き出せるようにしたが、ここへ
+# 足すのを忘れて日次が 2 日分（11/27・11/28）落ちた。取り込みは成功して
+# いたのに、ビルドが弾くのでコミットされず、12 件 × 2 日が捨てられた。
+# 手元の確認では検証用の記録を書き戻した後に build.py を走らせたので、
+# 「作例」を含むファイルを一度も検証に通していなかった。端から端まで
+# 通したつもりで、肝心の最後の関門を素通りさせていた。
+# 項目を増やすときは 3 箇所すべて（merge.py で入れる・common.py で書く・
+# ここで許す）を直し、その項目が入ったファイルで build.py を走らせる。
+ANALYSIS_KEYS = ("method", "model", "frames", "cuts", "date", "作例")
 FORMULA_KEYS = ("subject", "delta", "trigger", "condition", "observer")
 
 
