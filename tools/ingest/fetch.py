@@ -328,9 +328,14 @@ def cmd_danbooru(args) -> int:
     except SystemExit:
         pass  # wiki が無いタグもある
 
+    # related_tags 以外の top-level をそのまま控える。75巡目に、人物の作例数を
+    # related_tags から取ろうとして 1girl の件数を拾う失敗をした。応答のどこに
+    # 何があるのかを想像で決めたせい。次からは実物を見て決められるようにする。
+    raw_meta = {k: v for k, v in raw.items() if k != "related_tags"}
     out = {
         "source": "danbooru",
         "tag": tag,
+        "raw_meta": raw_meta,
         "url": f"https://danbooru.donmai.us/posts?tags={urllib.parse.quote(tag)}",
         "fetched_at": time.strftime("%Y-%m-%d"),
         "wiki": wiki,
