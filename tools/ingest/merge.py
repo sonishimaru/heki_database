@@ -286,20 +286,29 @@ GENERIC_TAGS = {
 }
 
 
-# 母数（その人物の作例数）を記録に残す試みは 75巡目にいったん取り下げた。
-# 73巡目に書いた関数は related_tags の中から人物自身のタグを探して
-# post_count を取る——つもりだった。合成した payload では動いたが、本物の
-# 応答には人物自身のタグが related_tags に入っていない。フォールバックの
-# max(post_count) が効いて、拾っていたのは 1girl と 1boy の件数だった。
-# 女性キャラは一律 8,721,45x、煉獄杏寿郎だけ 7,311,983。12 件の記録に
-# 意味のない数字を書いてから気付いた。
-#
-# 合成した payload で試したのが間違いだった。自分が想像した形に対して
-# 動くことを確かめても、本物の形が違えば何の保証にもならない。
-# 人物の作例数がどこから取れるのかは、fetch.py が捨てている応答の部分に
-# あるかもしれないが、このセッションから Danbooru は引けないので確かめ
-# られない。先に fetch.py へ応答の top-level を保存させ、次の巡回で中身を
-# 見てから作り直す。推測で作り直さない。
+def danbooru_sample_size(path: Path) -> int | None:
+    """頻度の母数（その人物の solo 投稿数）。
+
+    78 巡目に、実物の応答を見てから書き直した。related_tag の応答は
+    top-level に query と post_count を持っている。煉獄杏寿郎の実物はこう。
+      {"query": "rengoku_kyoujurou solo", "post_count": 770,
+       "tag": null, "wiki_page_tags": []}
+    tag が null なので、73 巡目に書いた「related_tags から人物自身のタグを
+    探す」は原理的に当たらない。フォールバックの max(post_count) が効いて
+    1girl と 1boy の件数を拾っていた（女性キャラ一律 8,721,45x、煉獄
+    杏寿郎だけ 7,311,983）。合成した payload で動いても、本物の形が違えば
+    何の保証にもならないという失敗だった。
+
+    query に solo が入っているので、母数は「その人物が一人で写っている
+    投稿の数」である。頻度もその母数に対する割合なので、表示もそう読む。
+
+    raw_meta は 76 巡目から保存している。それより前に保存された
+    danbooru.json には無いので、無ければ None を返す。
+    """
+    payload = json.loads(path.read_text(encoding="utf-8"))
+    meta = payload.get("raw_meta") or {}
+    count = meta.get("post_count")
+    return count if isinstance(count, int) else None
 
 
 def from_danbooru(path: Path) -> list[dict]:
@@ -308,7 +317,7 @@ def from_danbooru(path: Path) -> list[dict]:
     frequency は「そのキャラのタグが付いた投稿のうち、このタグも付いている割合」なので、
     そのまま出現率として扱える。人力タグの合意であり、少数フレームの機械タグより強い。
     ただし母数は人物によって大きく違う。数千枚ある人物もいれば 15 枚の人物もいて、
-    後者では基本の語すら閾値に届かない。母数を残す試みは 75巡目に取り下げた（上の註）。
+    後者では基本の語すら閾値に届かない。母数は danbooru_sample_size で記録に残す。
     """
     payload = json.loads(path.read_text(encoding="utf-8"))
     freq = {row["name"]: row["frequency"] for row in payload["related_tags"] if row.get("name")}
@@ -518,6 +527,7 @@ def main() -> int:
             "frames": frames or None,
             "cuts": args.cuts,
             "date": args.date,
+            "作例": danbooru_sample_size(args.danbooru) if args.danbooru else None,
         },
         "elements": [
             {"id": i["id"], "weight": i["weight"], "note": i["note"]} for i in merged
