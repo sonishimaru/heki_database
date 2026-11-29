@@ -346,6 +346,10 @@ def cmd_danbooru(args) -> int:
     save(out_path, json.dumps(out, ensure_ascii=False, indent=2))
     top = ", ".join(f"{r['name']} {r['frequency']:.0%}" for r in related[:8])
     print(f"  上位: {top}")
+    # 応答の top-level をログに出す。work/ はコミットされないので、保存しただけでは
+    # 手元から中身が見られない。人物の作例数がここにあるのかを実物で確かめるため、
+    # 1 行だけ出す（76巡目。想像した形で作った母数が 1girl の件数だった反省）。
+    print(f"  応答の top-level: {json.dumps(raw_meta, ensure_ascii=False)[:300]}")
     print("  → merge.py に --danbooru で渡すと外見の見出し語に翻訳される")
     return 0
 
