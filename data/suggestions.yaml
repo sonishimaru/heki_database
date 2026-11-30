@@ -1492,7 +1492,7 @@
   new_tag_proposals: []
 - id: ayanami-rei
   name: 綾波レイ
-  date: '2026-11-29'
+  date: '2026-11-30'
   unmapped_danbooru: []
   near_miss:
   - id: kusekke
@@ -2898,7 +2898,7 @@
   new_tag_proposals: []
 - id: emilia
   name: エミリア
-  date: '2026-11-29'
+  date: '2026-11-30'
   unmapped_danbooru: []
   near_miss:
   - id: kyonyuu
@@ -3626,7 +3626,7 @@
   new_tag_proposals: []
 - id: gasai-yuno
   name: 我妻由乃
-  date: '2026-11-29'
+  date: '2026-11-30'
   unmapped_danbooru: []
   near_miss:
   - id: twintail
@@ -6778,7 +6778,7 @@
   new_tag_proposals: []
 - id: kagura
   name: 神楽
-  date: '2026-11-29'
+  date: '2026-11-30'
   unmapped_danbooru: []
   near_miss:
   - id: chouhatsu
@@ -7094,7 +7094,7 @@
   new_tag_proposals: []
 - id: kaname-madoka
   name: 鹿目まどか
-  date: '2026-11-29'
+  date: '2026-11-30'
   unmapped_danbooru: []
   near_miss:
   - id: furiru
@@ -7103,7 +7103,7 @@
     threshold: 0.35
   - id: chouhatsu
     tag: long_hair
-    frequency: 0.266
+    frequency: 0.2662
     threshold: 0.35
   new_tag_proposals: []
 - id: kanbaru-suruga
@@ -10979,7 +10979,7 @@
   new_tag_proposals: []
 - id: misaka-mikoto
   name: 御坂美琴
-  date: '2026-11-29'
+  date: '2026-11-30'
   unmapped_danbooru: []
   near_miss:
   - id: hinnyuu
@@ -11637,17 +11637,17 @@
   new_tag_proposals: []
 - id: nagato-yuki
   name: 長門有希
-  date: '2026-11-29'
+  date: '2026-11-30'
   unmapped_danbooru: []
   near_miss:
   - id: megane
     tag: glasses
-    frequency: 0.2652
+    frequency: 0.2654
     threshold: 0.35
   new_tag_proposals: []
 - id: nagatoro-hayase
   name: 長瀞早瀬
-  date: '2026-11-29'
+  date: '2026-11-30'
   unmapped_danbooru: []
   near_miss:
   - id: yaeba
@@ -13892,7 +13892,7 @@
   new_tag_proposals: []
 - id: rengoku-kyojuro
   name: 煉獄杏寿郎
-  date: '2026-11-29'
+  date: '2026-11-30'
   unmapped_danbooru: []
   near_miss:
   - id: kin-no-me
@@ -14682,16 +14682,16 @@
   new_tag_proposals: []
 - id: sakura-kyouko
   name: 佐倉杏子
-  date: '2026-11-29'
+  date: '2026-11-30'
   unmapped_danbooru: []
   near_miss:
   - id: buki
     tag: weapon
-    frequency: 0.2769
+    frequency: 0.2771
     threshold: 0.35
   - id: yaeba
     tag: fang
-    frequency: 0.1948
+    frequency: 0.1949
     threshold: 0.35
   new_tag_proposals: []
 - id: sakura-miko
@@ -15818,7 +15818,7 @@
   new_tag_proposals: []
 - id: shirai-kuroko
   name: 白井黒子
-  date: '2026-11-29'
+  date: '2026-11-30'
   unmapped_danbooru: []
   near_miss:
   - id: hinnyuu
@@ -17815,7 +17815,7 @@
   new_tag_proposals: []
 - id: tomoe-mami
   name: 巴マミ
-  date: '2026-11-29'
+  date: '2026-11-30'
   unmapped_danbooru: []
   near_miss:
   - id: kyonyuu
