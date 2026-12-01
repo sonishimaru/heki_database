@@ -1563,7 +1563,7 @@
   near_miss:
   - id: kusekke
     tag: hair_between_eyes
-    frequency: 0.2966
+    frequency: 0.2964
     threshold: 0.5
   - id: seifuku
     tag: school_uniform
@@ -2030,6 +2030,20 @@
     frequency: 0.1585
     threshold: 0.35
   new_tag_proposals: []
+- id: biwa-hayahide
+  name: ビワハヤヒデ
+  date: '2026-12-01'
+  unmapped_danbooru:
+  - tag: under-rim_eyewear
+    frequency: 0.4352
+  - tag: ear_ornament
+    frequency: 0.413
+  near_miss:
+  - id: kusekke
+    tag: hair_between_eyes
+    frequency: 0.2204
+    threshold: 0.5
+  new_tag_proposals: []
 - id: black-jack
   name: ブラック・ジャック
   date: '2026-12-01'
@@ -2204,6 +2218,28 @@
   - id: keikan
     tag: police
     frequency: 0.1642
+    threshold: 0.35
+  new_tag_proposals: []
+- id: cammy-white
+  name: キャミィ
+  date: '2026-12-01'
+  unmapped_danbooru: []
+  near_miss:
+  - id: kyonyuu
+    tag: large_breasts
+    frequency: 0.2581
+    threshold: 0.5
+  - id: ahoge
+    tag: ahoge
+    frequency: 0.2404
+    threshold: 0.35
+  - id: kinniku
+    tag: muscular
+    frequency: 0.1565
+    threshold: 0.35
+  - id: tanpatsu
+    tag: short_hair
+    frequency: 0.1512
     threshold: 0.35
   new_tag_proposals: []
 - id: casca
@@ -3139,11 +3175,11 @@
   near_miss:
   - id: kyonyuu
     tag: large_breasts
-    frequency: 0.2328
+    frequency: 0.2327
     threshold: 0.5
   - id: pattsun
     tag: blunt_bangs
-    frequency: 0.2118
+    frequency: 0.212
     threshold: 0.4
   new_tag_proposals: []
 - id: emiya-kiritsugu
@@ -3941,6 +3977,40 @@
     tag: ponytail
     frequency: 0.21
     threshold: 0.35
+  new_tag_proposals: []
+- id: gardevoir
+  name: ガーデヴォワール
+  date: '2026-12-01'
+  unmapped_danbooru:
+  - tag: pokemon_(creature)
+    frequency: 0.9678
+  - tag: multicolored_skin
+    frequency: 0.5666
+  - tag: two-tone_skin
+    frequency: 0.558
+  - tag: one_eye_covered
+    frequency: 0.4272
+  near_miss:
+  - id: hinnyuu
+    tag: flat_chest
+    frequency: 0.3624
+    threshold: 0.5
+  - id: sakotsu
+    tag: collarbone
+    frequency: 0.1774
+    threshold: 0.35
+  - id: aogami
+    tag: blue_hair
+    frequency: 0.1748
+    threshold: 0.35
+  - id: jitome
+    tag: half-closed_eyes
+    frequency: 0.1544
+    threshold: 0.35
+  - id: kyonyuu
+    tag: large_breasts
+    frequency: 0.1538
+    threshold: 0.5
   new_tag_proposals: []
 - id: garnet-til-alexandros
   name: ガーネット
@@ -12506,7 +12576,7 @@
   near_miss:
   - id: megane
     tag: glasses
-    frequency: 0.2654
+    frequency: 0.2653
     threshold: 0.35
   new_tag_proposals: []
 - id: nagatoro-hayase
@@ -13788,6 +13858,14 @@
     tag: black_eyes
     frequency: 0.1517
     threshold: 0.35
+  new_tag_proposals: []
+- id: oguri-cap
+  name: オグリキャップ
+  date: '2026-12-01'
+  unmapped_danbooru:
+  - tag: ear_ornament
+    frequency: 0.4421
+  near_miss: []
   new_tag_proposals: []
 - id: oikawa-tooru
   name: 及川徹
@@ -15198,6 +15276,22 @@
   - id: hachimaki
     tag: bandana
     frequency: 0.1701
+    threshold: 0.35
+  new_tag_proposals: []
+- id: rosalina
+  name: ロゼッタ
+  date: '2026-12-01'
+  unmapped_danbooru:
+  - tag: star_earrings
+    frequency: 0.5876
+  near_miss:
+  - id: kyonyuu
+    tag: large_breasts
+    frequency: 0.3472
+    threshold: 0.5
+  - id: sakotsu
+    tag: collarbone
+    frequency: 0.2039
     threshold: 0.35
   new_tag_proposals: []
 - id: rosaria-genshin
@@ -20193,6 +20287,28 @@
   - id: haiiro-no-me
     tag: grey_eyes
     frequency: 0.1562
+    threshold: 0.35
+  new_tag_proposals: []
+- id: winning-ticket
+  name: ウイニングチケット
+  date: '2026-12-01'
+  unmapped_danbooru:
+  - tag: bandaid_on_face
+    frequency: 0.6156
+  - tag: bandaid_on_cheek
+    frequency: 0.3873
+  near_miss:
+  - id: kyonyuu
+    tag: large_breasts
+    frequency: 0.2312
+    threshold: 0.5
+  - id: regent
+    tag: swept_bangs
+    frequency: 0.2168
+    threshold: 0.35
+  - id: paakaa
+    tag: hood
+    frequency: 0.1936
     threshold: 0.35
   new_tag_proposals: []
 - id: winry-rockbell

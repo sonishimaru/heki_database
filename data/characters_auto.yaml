@@ -1833,7 +1833,7 @@
   analysis:
     method: danbooru+auto
     date: '2026-12-01'
-    作例: 5712
+    作例: 5715
   elements:
     - {id: aogami, weight: core, note: 'danbooru blue_hair 84%', src: danbooru}
     - {id: akame, weight: sub, note: 'danbooru red_eyes 80%（共有 14% のため比重を下げた）', src: danbooru}
@@ -2325,6 +2325,32 @@
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 72%（共有 38% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: biwa-hayahide
+  name: ビワハヤヒデ
+  kana: びわはやひで
+  work: ウマ娘 プリティーダービー
+  year: 2021
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b174851-NYbXUXOqACOs.png'
+    page: 'https://anilist.co/character/174851'
+    credit: AniList
+    media: 'ウマ娘 プリティーダービー / Uma Musume: Pretty Derby / ウマ娘 プリティーダービー Season 2 / Uma Musume: Pretty Derby Season 2 / ウマ娘 プリティーダービー 新時代の扉 / Uma Musume: Pretty Derby - Shin Jidai no Tobira / ウマ娘 プリティーダービー Season 3 /'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-01'
+    作例: 540
+  elements:
+    - {id: ahoge, weight: core, note: 'danbooru ahoge 64%', src: danbooru}
+    - {id: kemomimi, weight: core, note: 'danbooru animal_ears 97%', src: danbooru}
+    - {id: kin-no-me, weight: core, note: 'danbooru yellow_eyes 69%', src: danbooru}
+    - {id: megane, weight: core, note: 'danbooru glasses 76%', src: danbooru}
+    - {id: kyonyuu, weight: sub, note: 'danbooru large_breasts 58%', src: danbooru}
+    - {id: shippo, weight: sub, note: 'danbooru tail 55%', src: danbooru}
+    - {id: shirogami, weight: sub, note: 'danbooru grey_hair 61%（共有 9% のため比重を下げた）', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 90%（共有 44% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: black-jack
   name: ブラック・ジャック
   kana: ぶらっくじゃっく
@@ -2507,6 +2533,25 @@
   elements:
     - {id: aome, weight: spice, note: 'danbooru blue_eyes 44%（共有 23% のため比重を下げた）', src: danbooru}
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 79%（共有 44% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: cammy-white
+  name: キャミィ
+  kana: きゃみぃ
+  work: ストリートファイター
+  year: 1993
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-01'
+    作例: 3386
+  elements:
+    - {id: mitsuami, weight: core, note: 'danbooru braid 70%', src: danbooru}
+    - {id: kinpatsu, weight: sub, note: 'danbooru blonde_hair 83%（共有 15% のため比重を下げた）', src: danbooru}
+    - {id: kizuato, weight: sub, note: 'danbooru scar 53%', src: danbooru}
+    - {id: tebukuro, weight: sub, note: 'danbooru gloves 69%（共有 14% のため比重を下げた）', src: danbooru}
+    - {id: aome, weight: spice, note: 'danbooru blue_eyes 70%（共有 24% のため比重を下げた）', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 67%（共有 44% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: casca
@@ -3625,7 +3670,7 @@
   analysis:
     method: danbooru+auto
     date: '2026-12-01'
-    作例: 2994
+    作例: 2995
   elements:
     - {id: erufu, weight: core, note: 'danbooru pointy_ears 71%', src: danbooru}
     - {id: mitsuami, weight: core, note: 'danbooru braid 60%', src: danbooru}
@@ -4661,6 +4706,30 @@
     - {id: juusha, weight: sub, note: '資料: 璃月七星の秘書である。', src: gemini}
     - {id: tebukuro, weight: sub, note: 'danbooru gloves 45%', src: danbooru}
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 89%（共有 44% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: gardevoir
+  name: ガーデヴォワール
+  kana: がーでゔぉわーる
+  work: ポケットモンスター
+  year: 2002
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b390998-7J2LzTLENkWn.png'
+    page: 'https://anilist.co/character/390998'
+    credit: AniList
+    media: POKÉTOON (2025) / クロスロード (Music) / Crossroad
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-01'
+    作例: 5899
+  elements:
+    - {id: bob-cut, weight: core, note: 'danbooru bob_cut 67%', src: danbooru}
+    - {id: mekakure, weight: core, note: 'danbooru hair_over_one_eye 61%', src: danbooru}
+    - {id: midorigami, weight: core, note: 'danbooru green_hair 65%', src: danbooru}
+    - {id: akame, weight: sub, note: 'danbooru red_eyes 60%', src: danbooru}
+    - {id: jingai, weight: sub, note: 'danbooru green_skin 45%', src: danbooru}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 71%（共有 38% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: garnet-til-alexandros
@@ -14627,7 +14696,7 @@
   analysis:
     method: danbooru+auto
     date: '2026-12-01'
-    作例: 4612
+    作例: 4613
   elements:
     - {id: chairo-no-me, weight: sub, note: 'danbooru brown_eyes 37%', src: danbooru}
     - {id: murasaki-gami, weight: sub, note: 'danbooru purple_hair 54%', src: danbooru}
@@ -16031,6 +16100,33 @@
     - {id: ponytail, weight: sub, note: 'danbooru ponytail 73%（共有 9% のため比重を下げた）', src: danbooru}
     - {id: shujuu, weight: sub, note: '資料: 豚に変えられた両親を元に戻すため、湯婆婆の下で働くことになる。', src: gemini}
     - {id: yosomono, weight: sub, note: '資料: 引っ越しの途中で道を間違え、神々の油屋という異世界・外部の場所に迷い込んでいる。', src: gemini}
+  patterns: []
+
+- id: oguri-cap
+  name: オグリキャップ
+  kana: おぐりきゃっぷ
+  work: ウマ娘 プリティーダービー
+  year: 2021
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b96114-uqnjPK9012rB.png'
+    page: 'https://anilist.co/character/96114'
+    credit: AniList
+    media: 'ウマ娘 プリティーダービー / Uma Musume: Pretty Derby / ウマ娘 シンデレラグレイ / Uma Musume: Cinderella Gray / ウマ娘 プリティーダービー Season 2 / Uma Musume: Pretty Derby Season 2 / ウマ娘 プリティーダービー 新時代の扉 / Uma Musume: Pretty Derby - Sh'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-01'
+    作例: 2506
+  elements:
+    - {id: ahoge, weight: core, note: 'danbooru ahoge 80%', src: danbooru}
+    - {id: kemomimi, weight: core, note: 'danbooru animal_ears 98%', src: danbooru}
+    - {id: kusekke, weight: sub, note: 'danbooru hair_between_eyes 54%', src: danbooru}
+    - {id: messhu, weight: sub, note: 'danbooru multicolored_hair 50%', src: danbooru}
+    - {id: seifuku, weight: sub, note: 'danbooru sailor_collar 33%', src: danbooru}
+    - {id: shippo, weight: sub, note: 'danbooru tail 55%', src: danbooru}
+    - {id: shirogami, weight: sub, note: 'danbooru grey_hair 89%（共有 9% のため比重を下げた）', src: danbooru}
+    - {id: aome, weight: spice, note: 'danbooru blue_eyes 76%（共有 24% のため比重を下げた）', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 86%（共有 44% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: oikawa-tooru
@@ -17710,6 +17806,25 @@
     - {id: muhoumono, weight: sub, note: '資料: 懸賞金（1,111,000,000等）が掛けられた賞金首である。', src: gemini}
     - {id: piasu, weight: sub, note: 'danbooru earrings 57%', src: danbooru}
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 83%（共有 38% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: rosalina
+  name: ロゼッタ
+  kana: ろぜった
+  work: スーパーマリオ
+  year: 2007
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-01'
+    作例: 2192
+  elements:
+    - {id: mekakure, weight: core, note: 'danbooru hair_over_one_eye 86%', src: danbooru}
+    - {id: oukan, weight: core, note: 'danbooru crown 62%', src: danbooru}
+    - {id: piasu, weight: core, note: 'danbooru earrings 76%', src: danbooru}
+    - {id: kinpatsu, weight: sub, note: 'danbooru blonde_hair 93%（共有 15% のため比重を下げた）', src: danbooru}
+    - {id: aome, weight: spice, note: 'danbooru blue_eyes 75%（共有 24% のため比重を下げた）', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 82%（共有 44% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: rosaria-genshin
@@ -23438,6 +23553,30 @@
     - {id: shirogami, weight: sub, note: 'danbooru white_hair 45%', src: danbooru}
     - {id: tebukuro, weight: sub, note: 'danbooru gloves 67%（共有 14% のため比重を下げた）', src: danbooru}
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 57%（共有 44% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: winning-ticket
+  name: ウイニングチケット
+  kana: ういにんぐちけっと
+  work: ウマ娘 プリティーダービー
+  year: 2021
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b174852-lfncTjSNRYAp.jpg'
+    page: 'https://anilist.co/character/174852'
+    credit: AniList
+    media: 'ウマ娘 プリティーダービー / Uma Musume: Pretty Derby / ウマ娘 プリティーダービー Season 2 / Uma Musume: Pretty Derby Season 2 / ウマ娘 プリティーダービー Season 3 / Uma Musume: Pretty Derby Season 3 / ウマ娘「BNWの誓い」 / Uma Musume: BNW no Ch'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-01'
+    作例: 346
+  elements:
+    - {id: houtai, weight: core, note: 'danbooru bandaid 62%', src: danbooru}
+    - {id: kemomimi, weight: core, note: 'danbooru animal_ears 97%', src: danbooru}
+    - {id: shippo, weight: core, note: 'danbooru tail 63%', src: danbooru}
+    - {id: akame, weight: sub, note: 'danbooru red_eyes 63%（共有 14% のため比重を下げた）', src: danbooru}
+    - {id: kurokami, weight: spice, note: 'danbooru black_hair 89%（共有 26% のため比重を下げた）', src: danbooru}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 77%（共有 38% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: winry-rockbell
