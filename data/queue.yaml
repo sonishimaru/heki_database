@@ -7630,3 +7630,278 @@ characters:
     year: 1982
     danbooru: shima_tetsuo
     anilist: Tetsuo Shima
+
+  # --- 38期目。狙いの決め方を変えた。
+  #
+  # 79巡目に全件（1008 名）の母数が揃ったので、母数と要素数の関係を測った。
+  # 「要素が薄いのは母数が小さいから」と 73 巡目に 6 例だけで結論づけていたが、
+  # 全件で見ると半分しか当たっていなかった。
+  #   ・髪色・目色・体型のような恒常的な軸は、母数が増えるほど埋まる
+  #     （1人あたり 2.68 → 4.31 語）。ここは 73 巡目の読み通り。
+  #   ・衣装・小物の軸は逆で、母数が増えるほど減る（0.97 → 0.61 語）。
+  #     最も写る衣装タグの頻度の中央値も 0.50（〜50枚）から 0.38（5千枚超）へ下がる。
+  #     描かれる枚数が多い人物は衣装の種類も多く、どの衣装も全体の 35% に届かない。
+  #
+  # つまり母数が大きすぎる人物は、記録が濃くならない。東風谷早苗は 17375 枚あって
+  # 3 要素（髪色・目色・長髪）しかなく、巫女装束は閾値に一度も届いていない。
+  # 記録が最も濃くなるのは 500〜1000 枚の帯（衣装・小物 0.96 語、その他 2.04 語）。
+  #
+  # そこで候補を作例 400〜3000 枚の帯から選ぶことにした。併せて、収録が 0〜3 名
+  # しかなかった作品（コードギアス・ズートピア・月姫・ガルパン・ストライクウィッチーズ）
+  # を埋める。タグは lookup ワークフローの出力にあったものだけを使っており、
+  # 実在と作例数は確認済み。
+  - id: cirno
+    name: チルノ
+    kana: ちるの
+    work: 東方Project
+    year: 2002
+    danbooru: cirno
+    anilist: Cirno
+  - id: alice-margatroid
+    name: アリス・マーガトロイド
+    kana: ありすまーがとろいど
+    work: 東方Project
+    year: 1998
+    danbooru: alice_margatroid
+    anilist: Alice Margatroid
+  - id: koakuma
+    name: 小悪魔
+    kana: こあくま
+    work: 東方Project
+    year: 2002
+    danbooru: koakuma
+    anilist: Koakuma
+  - id: reisen-udongein-inaba
+    name: 鈴仙・優曇華院・イナバ
+    kana: れいせんうどんげいんいなば
+    work: 東方Project
+    year: 2004
+    danbooru: reisen_udongein_inaba
+    anilist: Reisen Udongein Inaba
+  - id: matara-okina
+    name: 摩多羅隠岐奈
+    kana: またらおきな
+    work: 東方Project
+    year: 2015
+    danbooru: matara_okina
+    anilist: Okina Matara
+  - id: ciel-tsukihime
+    name: シエル
+    kana: しえる
+    work: 月姫
+    year: 2000
+    danbooru: ciel_(tsukihime)
+    anilist: Ciel
+  - id: hisui-tsukihime
+    name: 翡翠
+    kana: ひすい
+    work: 月姫
+    year: 2000
+    danbooru: hisui_(tsukihime)
+    anilist: Hisui
+  - id: ada-wong
+    name: エイダ・ウォン
+    kana: えいだうぉん
+    work: バイオハザード
+    year: 1998
+    danbooru: ada_wong
+    anilist: Ada Wong
+  - id: erica-hartmann
+    name: エーリカ・ハルトマン
+    kana: えーりかはるとまん
+    work: ストライクウィッチーズ
+    year: 2008
+    danbooru: erica_hartmann
+    anilist: Erica Hartmann
+  - id: gertrud-barkhorn
+    name: ゲルトルート・バルクホルン
+    kana: げるとるーとばるくほるん
+    work: ストライクウィッチーズ
+    year: 2008
+    danbooru: gertrud_barkhorn
+    anilist: Gertrud Barkhorn
+  - id: jean-pierre-polnareff
+    name: ジャン・ピエール・ポルナレフ
+    kana: じゃんぴえーるぽるなれふ
+    work: ジョジョの奇妙な冒険
+    year: 1989
+    danbooru: jean_pierre_polnareff
+    anilist: Jean Pierre Polnareff
+  - id: nunnally-vi-britannia
+    name: ナナリー・ヴィ・ブリタニア
+    kana: ななりーゔぃぶりたにあ
+    work: コードギアス
+    year: 2006
+    danbooru: nunnally_vi_britannia
+    anilist: Nunnally Lamperouge
+  # --- 39期目。38期目と同じ狙い（作例 400〜3000 の帯／収録の薄い作品）。
+  - id: takemi-tae
+    name: 武見妙
+    kana: たけみたえ
+    work: ペルソナ5
+    year: 2016
+    danbooru: takemi_tae
+    anilist: Tae Takemi
+  - id: iroha-samurai-spirits
+    name: いろは
+    kana: いろは
+    work: サムライスピリッツ
+    year: 2008
+    danbooru: iroha_(samurai_spirits)
+    anilist: Iroha
+  - id: judy-hopps
+    name: ジュディ・ホップス
+    kana: じゅでぃほっぷす
+    work: ズートピア
+    year: 2016
+    danbooru: judy_hopps
+    anilist: Judy Hopps
+  - id: nick-wilde
+    name: ニック・ワイルド
+    kana: にっくわいるど
+    work: ズートピア
+    year: 2016
+    danbooru: nick_wilde
+    anilist: Nick Wilde
+  - id: caitlyn-league
+    name: ケイトリン
+    kana: けいとりん
+    work: リーグ・オブ・レジェンド
+    year: 2011
+    danbooru: caitlyn_(league)
+    anilist: Caitlyn
+  - id: vi-league
+    name: ヴァイ
+    kana: ゔぁい
+    work: リーグ・オブ・レジェンド
+    year: 2012
+    danbooru: vi_(league)
+    anilist: Vi
+  - id: sayla-mass
+    name: セイラ・マス
+    kana: せいらます
+    work: 機動戦士ガンダム
+    year: 1979
+    danbooru: sayla_mass
+    anilist: Sayla Mass
+  - id: johnny-joestar
+    name: ジョニィ・ジョースター
+    kana: じょにぃじょーすたー
+    work: ジョジョの奇妙な冒険
+    year: 2004
+    danbooru: johnny_joestar
+    anilist: Johnny Joestar
+  - id: zack-fair
+    name: ザック・フェア
+    kana: ざっくふぇあ
+    work: ファイナルファンタジーVII
+    year: 2004
+    danbooru: zack_fair
+    anilist: Zack Fair
+  - id: kamijou-touma
+    name: 上条当麻
+    kana: かみじょうとうま
+    work: とある魔術の禁書目録
+    year: 2004
+    danbooru: kamijou_touma
+    anilist: Touma Kamijou
+  - id: morrigan-aensland
+    name: モリガン・アーンスランド
+    kana: もりがんあーんすらんど
+    work: ヴァンパイア
+    year: 1994
+    danbooru: morrigan_aensland
+    anilist: Morrigan Aensland
+  - id: zhu-yuan
+    name: 朱鳶
+    kana: しゅえん
+    work: ゼンレスゾーンゼロ
+    year: 2024
+    danbooru: zhu_yuan
+    anilist: Zhu Yuan
+
+  # --- 40期目。38期目と同じ狙い。
+  - id: belle-zzz
+    name: ベル
+    kana: べる
+    work: ゼンレスゾーンゼロ
+    year: 2024
+    danbooru: belle_(zenless_zone_zero)
+    anilist: Belle
+  - id: wise-zzz
+    name: ワイズ
+    kana: わいず
+    work: ゼンレスゾーンゼロ
+    year: 2024
+    danbooru: wise_(zenless_zone_zero)
+    anilist: Wise
+  - id: ellen-joe
+    name: エレン・ジョー
+    kana: えれんじょー
+    work: ゼンレスゾーンゼロ
+    year: 2024
+    danbooru: ellen_joe
+    anilist: Ellen Joe
+  - id: nishizumi-maho
+    name: 西住まほ
+    kana: にしずみまほ
+    work: ガールズ&パンツァー
+    year: 2012
+    danbooru: nishizumi_maho
+    anilist: Maho Nishizumi
+  - id: itsumi-erika
+    name: 逸見エリカ
+    kana: いつみえりか
+    work: ガールズ&パンツァー
+    year: 2012
+    danbooru: itsumi_erika
+    anilist: Erika Itsumi
+  - id: darjeeling-gup
+    name: ダージリン
+    kana: だーじりん
+    work: ガールズ&パンツァー
+    year: 2012
+    danbooru: darjeeling_(girls_und_panzer)
+    anilist: Darjeeling
+  - id: kongou-kancolle
+    name: 金剛
+    kana: こんごう
+    work: 艦隊これくしょん
+    year: 2013
+    danbooru: kongou_(kancolle)
+    anilist: Kongou
+  - id: daiwa-scarlet
+    name: ダイワスカーレット
+    kana: だいわすかーれっと
+    work: ウマ娘 プリティーダービー
+    year: 2018
+    danbooru: daiwa_scarlet_(umamusume)
+    anilist: Daiwa Scarlet
+  - id: exusiai-arknights
+    name: エクシア
+    kana: えくしあ
+    work: アークナイツ
+    year: 2019
+    danbooru: exusiai_(arknights)
+    anilist: Exusiai
+  - id: specter-arknights
+    name: スペクター
+    kana: すぺくたー
+    work: アークナイツ
+    year: 2019
+    danbooru: specter_(arknights)
+    anilist: Specter
+  - id: mostima-arknights
+    name: モスティマ
+    kana: もすてぃま
+    work: アークナイツ
+    year: 2019
+    danbooru: mostima_(arknights)
+    anilist: Mostima
+  - id: theresa-apocalypse
+    name: テレサ・アポカリプス
+    kana: てれさあぽかりぷす
+    work: 崩壊3rd
+    year: 2016
+    danbooru: theresa_apocalypse
+    anilist: Theresa Apocalypse
