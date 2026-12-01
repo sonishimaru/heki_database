@@ -172,10 +172,48 @@ def report_images(db: dict) -> None:
     出すだけで、ビルドは落とさない。media が空の記録は判定材料が無いので
     別に数える。
     """
+    # 作品名と AniList の題が違う綴りで同じものを指す場合の対応表（81巡目）。
+    # 996 件に当てたら 149 件挙がり、そのうち 77 件がこの型の空振りだった。
+    # 放っておくと毎回同じ 72 件が並んで、本物の取り違えが埋もれる。
+    # 鍵は data/queue.yaml の work、値は AniList の題に出る断片。
+    # 断片は「その作品のものだと言い切れる」ものだけにする。広く取ると
+    # 本物の取り違えを隠す。
+    ALIASES = {
+        "東方Project": ["東方", "秘封倶楽部", "grimoireofusami"],
+        "崩壊：スターレイル": ["崩坏"],
+        "崩壊:スターレイル": ["崩坏"],
+        "崩壊3rd": ["崩坏", "戦乙女", "黄金庭院"],
+        "ゼンレスゾーンゼロ": ["绝区零"],
+        "魔道祖師": ["魔道祖师"],
+        "VOCALOID": ["プロジェクトセカイ", "絶望先生"],
+        "UTAU": ["初音みっくす"],
+        "にじさんじ": ["バーチャルさんはみている", "ちょこさんじ"],
+        "リーグ・オブ・レジェンド": ["anewjourney", "英雄联盟", "乘风归", "光与蚀"],
+        "ペルソナ3": ["persona"],
+        "ペルソナ5": ["persona"],
+        "スーパーダンガンロンパ2": ["ダンガンロンパ", "danganronpa"],
+        "ドラゴンボール ファイターズ": ["ドラゴンボール"],
+        "Dr.スランプ": ["ドラゴンボール"],
+        "ファイナルファンタジーX": ["キングダムハーツ", "kingdomhearts"],
+        "ファイナルファンタジーVIII": ["キングダムハーツ", "kingdomhearts"],
+        "アークナイツ": ["明日方舟", "arknights", "テラライブ", "暮岁闲谈"],
+        "ファイアーエムブレム風花雪月": ["ファイアーエムブレム", "fireemblem"],
+        "頭文字D": ["頭文字"],
+        "ポケットモンスター スカーレット・バイオレット": ["ポケットモンスター"],
+        "賭博黙示録カイジ": ["カイジ"],
+        "サムライスピリッツ": ["samuraispirits"],
+        "世話やき狐の仙狐さん": ["世話やきキツネ"],
+        "メタルギアソリッド": ["metalgearsolid"],
+        "すーぱーそに子": ["そにアニ", "supersonico"],
+    }
+
     def norm(text: str) -> str:
         out = []
         for ch in text or "":
-            if ch.isalnum():
+            # ハイスクールD×D と ハイスクールDxD のような掛け算記号の違いを吸収する
+            if ch in "×✕╳":
+                out.append("x")
+            elif ch.isalnum():
                 out.append(ch.lower())
         return "".join(out)
 
@@ -186,9 +224,12 @@ def report_images(db: dict) -> None:
         media = (c.get("image") or {}).get("media") or ""
         if not media:
             continue
-        work = norm(c.get("work") or "")
+        work_raw = c.get("work") or ""
+        work = norm(work_raw)
         titles = [norm(t) for t in media.split(" / ")]
-        if work and not any(work in t or t in work for t in titles if t):
+        keys = [work] + [norm(a) for a in ALIASES.get(work_raw, [])]
+        hit = any(k and any(k in t or t in k for t in titles if t) for k in keys)
+        if work and not hit:
             suspect.append((c, media))
     print(f"\n■ 肖像の出典が作品と噛み合わない件: {len(suspect)} 件")
     print(f"  判定材料が無い（出演作が取れていない）記録: {len(no_media)} 件")

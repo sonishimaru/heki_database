@@ -143,7 +143,8 @@ characters:
     work: とある魔術の禁書目録
     year: 2004
     danbooru: index_(toaru_majutsu_no_index)
-    anilist: Index
+    # anilist は外した（81巡目）。AniList は最上位 1 件を無条件に採るので
+    # 別作品の同名キャラの肖像が付いていた。report.py images で検出。
   - id: kagari-atsuko
     name: 篝敦子
     kana: かがりあつこ
@@ -657,7 +658,8 @@ characters:
     work: もののけ姫
     year: 1997
     danbooru: san_(mononoke_hime)
-    anilist: San
+    # anilist は外した（81巡目）。AniList は最上位 1 件を無条件に採るので
+    # 別作品の同名キャラの肖像が付いていた。report.py images で検出。
   - id: lum
     name: ラム
     kana: らむ
@@ -1150,7 +1152,8 @@ characters:
     work: 艦隊これくしょん
     year: 2013
     danbooru: kaga_(kancolle)
-    anilist: Kaga
+    # anilist は外した（81巡目）。AniList は最上位 1 件を無条件に採るので
+    # 別作品の同名キャラの肖像が付いていた。report.py images で検出。
   - id: shimakaze-kancolle
     name: 島風
     kana: しまかぜ
@@ -1786,7 +1789,8 @@ characters:
     work: カードキャプターさくら
     year: 1996
     danbooru: li_syaoran
-    anilist: Syaoran Li
+    # anilist は外した（81巡目）。AniList は最上位 1 件を無条件に採るので
+    # 別作品の同名キャラの肖像が付いていた。report.py images で検出。
   - id: mutou-yuugi
     name: 武藤遊戯
     kana: むとうゆうぎ
@@ -2049,7 +2053,8 @@ characters:
     work: 蟲師
     year: 2005
     danbooru: ginko_(mushishi)
-    anilist: Ginko
+    # anilist は外した（81巡目）。AniList は最上位 1 件を無条件に採るので
+    # 別作品の同名キャラの肖像が付いていた。report.py images で検出。
   - id: ryuugazaki-rei
     name: 竜ヶ崎怜
     kana: りゅうがざきれい
@@ -2140,7 +2145,8 @@ characters:
     work: NieR
     year: 2010
     danbooru: kaine_(nier)
-    anilist: Kaine
+    # anilist は外した（81巡目）。AniList は最上位 1 件を無条件に採るので
+    # 別作品の同名キャラの肖像が付いていた。report.py images で検出。
   - id: yorha-2b
     name: 2B
     kana: つーびー
@@ -2450,7 +2456,8 @@ characters:
     work: メイドインアビス
     year: 2012
     danbooru: riko_(made_in_abyss)
-    anilist: Riko
+    # anilist は外した（81巡目）。AniList は最上位 1 件を無条件に採るので
+    # 別作品の同名キャラの肖像が付いていた。report.py images で検出。
   - id: reg
     name: レグ
     kana: れぐ
@@ -2508,7 +2515,8 @@ characters:
     work: アークナイツ
     year: 2019
     danbooru: amiya_(arknights)
-    anilist: Amiya
+    # anilist は外した（81巡目）。AniList は最上位 1 件を無条件に採るので
+    # 別作品の同名キャラの肖像が付いていた。report.py images で検出。
   - id: amamiya-ren
     name: 雨宮蓮
     kana: あまみやれん
@@ -2929,7 +2937,8 @@ characters:
     work: エルフェンリート
     year: 2002
     danbooru: lucy_(elfen_lied)
-    anilist: Lucy
+    # anilist は外した（81巡目）。AniList は最上位 1 件を無条件に採るので
+    # 別作品の同名キャラの肖像が付いていた。report.py images で検出。
   - id: iwakura-mitsumi
     name: 岩倉美津未
     kana: いわくらみつみ
@@ -3024,7 +3033,8 @@ characters:
     # Danbooru は括弧の中を日本語のローマ字で書く（ハウルも howl_no_ugoku_shiro）。
     # 英題で書いた shizue_(animal_crossing) は 404 だった
     danbooru: shizue_(doubutsu_no_mori)
-    anilist: Isabelle
+    # anilist は外した（81巡目）。AniList は最上位 1 件を無条件に採るので
+    # 別作品の同名キャラの肖像が付いていた。report.py images で検出。
   - id: princess-peach
     name: ピーチ姫
     kana: ぴーちひめ
@@ -3312,7 +3322,8 @@ characters:
     work: ファイナルファンタジーX
     year: 2001
     danbooru: yuna_(ff10)
-    anilist: Yuna
+    # anilist は外した（81巡目）。AniList は最上位 1 件を無条件に採るので
+    # 別作品の同名キャラの肖像が付いていた。report.py images で検出。
   - id: terra-branford
     name: ティナ・ブランフォード
     kana: てぃなぶらんふぉーど
@@ -3326,7 +3337,8 @@ characters:
     work: キングダムハーツ
     year: 2002
     danbooru: sora_(kingdom_hearts)
-    anilist: Sora
+    # anilist は外した（81巡目）。AniList は最上位 1 件を無条件に採るので
+    # 別作品の同名キャラの肖像が付いていた。report.py images で検出。
   - id: malenia
     name: マレニア
     kana: まれにあ
@@ -3551,7 +3563,8 @@ characters:
     work: うみねこのなく頃に
     year: 2007
     danbooru: beatrice_(umineko)
-    anilist: Beatrice
+    # anilist は外した（81巡目）。AniList は最上位 1 件を無条件に採るので
+    # 別作品の同名キャラの肖像が付いていた。report.py images で検出。
   - id: saihara-shuuichi
     name: 最原終一
     kana: さいはらしゅういち
@@ -3580,7 +3593,8 @@ characters:
     year: 2010
     # 裸の shulk は 404。Danbooru はゼノブレイドのキャラを作品名で括る
     danbooru: shulk_(xenoblade)
-    anilist: Shulk
+    # anilist は外した（81巡目）。AniList は最上位 1 件を無条件に採るので
+    # 別作品の同名キャラの肖像が付いていた。report.py images で検出。
   - id: tsukino-mito
     name: 月ノ美兎
     kana: つきのみと
@@ -3625,7 +3639,8 @@ characters:
     work: BEASTARS
     year: 2016
     danbooru: haru_(beastars)
-    anilist: Haru
+    # anilist は外した（81巡目）。AniList は最上位 1 件を無条件に採るので
+    # 別作品の同名キャラの肖像が付いていた。report.py images で検出。
   - id: nanachi
     name: ナナチ
     kana: ななち
@@ -3834,7 +3849,8 @@ characters:
     year: 1996
     # 短い名前なので Danbooru は作品名で括るはず（レヴィ・キャスカと同じ）
     danbooru: sango_(inuyasha)
-    anilist: Sango
+    # anilist は外した（81巡目）。AniList は最上位 1 件を無条件に採るので
+    # 別作品の同名キャラの肖像が付いていた。report.py images で検出。
   - id: kino-makoto
     name: 木野まこと
     kana: きのまこと
@@ -3984,8 +4000,13 @@ characters:
   - id: yamada-anna
     name: 山田杏奈
     kana: やまだあんな
-    work: ホリミヤ
-    year: 2011
+    # 81巡目に直した。ホリミヤ・2011 年と書いてあったが、山田杏奈は
+    # 僕の心のヤバイやつ（2018）の人物。ホリミヤに同名の人物は居ない。
+    # 肖像は正しく、作品名のほうが間違っていた。report.py images が
+    # 「作品と噛み合わない」として挙げたので気付いた。同じ作品の
+    # 市川京太郎は別に収録されている。
+    work: 僕の心のヤバイやつ
+    year: 2018
     danbooru: yamada_anna
     anilist: Anna Yamada
   - id: kisaragi-chihaya
@@ -4099,14 +4120,16 @@ characters:
     year: 1986
     # サムスが samus_aran で通っている。リドリーも名前が被らないので括弧を外す
     danbooru: ridley
-    anilist: Ridley
+    # anilist は外した（81巡目）。AniList は最上位 1 件を無条件に採るので
+    # 別作品の同名キャラの肖像が付いていた。report.py images で検出。
   - id: robin-fe
     name: ルフレ
     kana: るふれ
     work: ファイアーエムブレム
     year: 2012
     danbooru: robin_(fire_emblem)
-    anilist: Robin
+    # anilist は外した（81巡目）。AniList は最上位 1 件を無条件に採るので
+    # 別作品の同名キャラの肖像が付いていた。report.py images で検出。
   - id: majima-goro
     name: 真島吾朗
     kana: まじまごろう
@@ -4127,7 +4150,8 @@ characters:
     work: ストリートファイター
     year: 1991
     danbooru: ryu_(street_fighter)
-    anilist: Ryu
+    # anilist は外した（81巡目）。AniList は最上位 1 件を無条件に採るので
+    # 別作品の同名キャラの肖像が付いていた。report.py images で検出。
   # 18 期目。近年の作品で抜けていた主要人物。
   - id: uzui-tengen
     name: 宇髄天元
@@ -4320,7 +4344,8 @@ characters:
     work: 薄桜鬼
     year: 2008
     danbooru: hijikata_toshizou_(hakuouki)
-    anilist: Toshizo Hijikata
+    # anilist は外した（81巡目）。AniList は最上位 1 件を無条件に採るので
+    # 別作品の同名キャラの肖像が付いていた。report.py images で検出。
   - id: fujiwara-no-sai
     name: 藤原佐為
     kana: ふじわらのさい
@@ -4761,7 +4786,8 @@ characters:
     work: 聖闘士星矢
     year: 1986
     danbooru: pegasus_seiya
-    anilist: Seiya
+    # anilist は外した（81巡目）。AniList は最上位 1 件を無条件に採るので
+    # 別作品の同名キャラの肖像が付いていた。report.py images で検出。
   - id: dragon-shiryu
     name: 紫龍
     kana: しりゅう
@@ -4962,14 +4988,16 @@ characters:
     work: Undertale
     year: 2015
     danbooru: sans_(undertale)
-    anilist: Sans
+    # anilist は外した（81巡目）。AniList は最上位 1 件を無条件に採るので
+    # 別作品の同名キャラの肖像が付いていた。report.py images で検出。
   - id: toriko
     name: トリコ
     kana: とりこ
     work: トリコ
     year: 2008
     danbooru: toriko
-    anilist: Toriko
+    # anilist は外した（81巡目）。AniList は最上位 1 件を無条件に採るので
+    # 別作品の同名キャラの肖像が付いていた。report.py images で検出。
   - id: shinguuji-sakura
     name: 真宮寺さくら
     kana: しんぐうじさくら
@@ -5237,7 +5265,8 @@ characters:
     work: SAKAMOTO DAYS
     year: 2020
     danbooru: shin_(sakamoto_days)
-    anilist: Shin
+    # anilist は外した（81巡目）。AniList は最上位 1 件を無条件に採るので
+    # 別作品の同名キャラの肖像が付いていた。report.py images で検出。
   - id: inomata-taiki
     name: 猪股大喜
     kana: いのまただいき
@@ -5395,21 +5424,24 @@ characters:
     work: 崩壊:スターレイル
     year: 2023
     danbooru: kafka_(honkai:_star_rail)
-    anilist: Kafka
+    # anilist は外した（81巡目）。AniList は最上位 1 件を無条件に採るので
+    # 別作品の同名キャラの肖像が付いていた。report.py images で検出。
   - id: silver-wolf
     name: 銀狼
     kana: ぎんろう
     work: 崩壊:スターレイル
     year: 2023
     danbooru: silver_wolf_(honkai:_star_rail)
-    anilist: Silver Wolf
+    # anilist は外した（81巡目）。AniList は最上位 1 件を無条件に採るので
+    # 別作品の同名キャラの肖像が付いていた。report.py images で検出。
   - id: hoshino-blue-archive
     name: 小鳥遊ホシノ
     kana: たかなしほしの
     work: ブルーアーカイブ
     year: 2021
     danbooru: hoshino_(blue_archive)
-    anilist: Hoshino
+    # anilist は外した（81巡目）。AniList は最上位 1 件を無条件に採るので
+    # 別作品の同名キャラの肖像が付いていた。report.py images で検出。
   - id: yuuka-blue-archive
     name: 早瀬ユウカ
     kana: はやせゆうか
@@ -5423,7 +5455,8 @@ characters:
     work: ブルーアーカイブ
     year: 2021
     danbooru: hina_(blue_archive)
-    anilist: Hina
+    # anilist は外した（81巡目）。AniList は最上位 1 件を無条件に採るので
+    # 別作品の同名キャラの肖像が付いていた。report.py images で検出。
   - id: uesugi-fuutarou
     name: 上杉風太郎
     kana: うえすぎふうたろう
@@ -5999,7 +6032,8 @@ characters:
     work: 原神
     year: 2020
     danbooru: rosaria_(genshin_impact)
-    anilist: Rosaria
+    # anilist は外した（81巡目）。AniList は最上位 1 件を無条件に採るので
+    # 別作品の同名キャラの肖像が付いていた。report.py images で検出。
   - id: portgas-d-ace
     name: ポートガス・D・エース
     kana: ぽーとがすでぃーえーす
@@ -6160,7 +6194,8 @@ characters:
     work: ギルティギア
     year: 1998
     danbooru: bridget_(guilty_gear)
-    anilist: Bridget
+    # anilist は外した（81巡目）。AniList は最上位 1 件を無条件に採るので
+    # 別作品の同名キャラの肖像が付いていた。report.py images で検出。
   - id: shirasaka-koume
     name: 白坂小梅
     kana: しらさかこうめ
@@ -6181,7 +6216,8 @@ characters:
     work: 艦隊これくしょん
     year: 2013
     danbooru: kashima_(kancolle)
-    anilist: Kashima
+    # anilist は外した（81巡目）。AniList は最上位 1 件を無条件に採るので
+    # 別作品の同名キャラの肖像が付いていた。report.py images で検出。
   # 馬渕洸（アオハライド）は mabuchi_kou で取れなかった。兄弟の吉岡双葉が
   # yoshioka_futaba で通っているので、カッコを付けない形という決まりは
   # 裏が取れている。綴りの当てが無いので推測で直さずに外す。
@@ -6276,7 +6312,8 @@ characters:
     work: 艦隊これくしょん
     year: 2013
     danbooru: tenryuu_(kancolle)
-    anilist: Tenryuu
+    # anilist は外した（81巡目）。AniList は最上位 1 件を無条件に採るので
+    # 別作品の同名キャラの肖像が付いていた。report.py images で検出。
 
   - id: himeno-chainsaw-man
     name: 姫野
@@ -6340,7 +6377,8 @@ characters:
     work: ギルティギア
     year: 1998
     danbooru: baiken
-    anilist: Baiken
+    # anilist は外した（81巡目）。AniList は最上位 1 件を無条件に採るので
+    # 別作品の同名キャラの肖像が付いていた。report.py images で検出。
 
   - id: quanxi
     name: クァンシ
@@ -6396,7 +6434,8 @@ characters:
     work: ファイアーエムブレムif
     year: 2015
     danbooru: azura_(fire_emblem)
-    anilist: Azura
+    # anilist は外した（81巡目）。AniList は最上位 1 件を無条件に採るので
+    # 別作品の同名キャラの肖像が付いていた。report.py images で検出。
 
   - id: acheron
     name: 黄泉
@@ -6444,7 +6483,8 @@ characters:
     work: OMORI
     year: 2020
     danbooru: omori_(omori)
-    anilist: Omori
+    # anilist は外した（81巡目）。AniList は最上位 1 件を無条件に採るので
+    # 別作品の同名キャラの肖像が付いていた。report.py images で検出。
 
   - id: kisaki-blue-archive
     name: 妃咲
@@ -6452,7 +6492,8 @@ characters:
     work: ブルーアーカイブ
     year: 2021
     danbooru: kisaki_(blue_archive)
-    anilist: Kisaki
+    # anilist は外した（81巡目）。AniList は最上位 1 件を無条件に採るので
+    # 別作品の同名キャラの肖像が付いていた。report.py images で検出。
 
   - id: toki-blue-archive
     name: トキ
@@ -6460,7 +6501,8 @@ characters:
     work: ブルーアーカイブ
     year: 2021
     danbooru: toki_(blue_archive)
-    anilist: Toki
+    # anilist は外した（81巡目）。AniList は最上位 1 件を無条件に採るので
+    # 別作品の同名キャラの肖像が付いていた。report.py images で検出。
 
   - id: morgan-le-fay
     name: モルガン
@@ -6492,7 +6534,8 @@ characters:
     work: Fate/Grand Order
     year: 2015
     danbooru: altera_(fate)
-    anilist: Altera
+    # anilist は外した（81巡目）。AniList は最上位 1 件を無条件に採るので
+    # 別作品の同名キャラの肖像が付いていた。report.py images で検出。
 
   - id: koleda-belobog
     name: コレダ・ベロボーグ
@@ -6635,7 +6678,8 @@ characters:
     work: ブルーアーカイブ
     year: 2021
     danbooru: mika_(blue_archive)
-    anilist: Mika
+    # anilist は外した（81巡目）。AniList は最上位 1 件を無条件に採るので
+    # 別作品の同名キャラの肖像が付いていた。report.py images で検出。
 
   - id: angel-devil
     name: 天使の悪魔
@@ -6651,7 +6695,8 @@ characters:
     work: 光神話 パルテナの鏡
     year: 1986
     danbooru: pit_(kid_icarus)
-    anilist: Pit
+    # anilist は外した（81巡目）。AniList は最上位 1 件を無条件に採るので
+    # 別作品の同名キャラの肖像が付いていた。report.py images で検出。
 
   - id: dizzy-guilty-gear
     name: ディズィー
@@ -6691,7 +6736,8 @@ characters:
     work: スプラトゥーン3
     year: 2022
     danbooru: shiver_(splatoon)
-    anilist: Shiver
+    # anilist は外した（81巡目）。AniList は最上位 1 件を無条件に採るので
+    # 別作品の同名キャラの肖像が付いていた。report.py images で検出。
 
   - id: yakumo-ran
     name: 八雲藍
@@ -6747,7 +6793,8 @@ characters:
     work: ブルーアーカイブ
     year: 2021
     danbooru: hanako_(blue_archive)
-    anilist: Hanako
+    # anilist は外した（81巡目）。AniList は最上位 1 件を無条件に採るので
+    # 別作品の同名キャラの肖像が付いていた。report.py images で検出。
 
   - id: nanashi-mumei
     name: 七詩ムメイ
@@ -6811,7 +6858,8 @@ characters:
     work: 艦隊これくしょん
     year: 2013
     danbooru: kamoi_(kancolle)
-    anilist: Kamoi
+    # anilist は外した（81巡目）。AniList は最上位 1 件を無条件に採るので
+    # 別作品の同名キャラの肖像が付いていた。report.py images で検出。
 
   - id: nakoruru
     name: ナコルル
@@ -6904,7 +6952,8 @@ characters:
     work: 艦隊これくしょん
     year: 2013
     danbooru: hatsuyuki_(kancolle)
-    anilist: Hatsuyuki
+    # anilist は外した（81巡目）。AniList は最上位 1 件を無条件に採るので
+    # 別作品の同名キャラの肖像が付いていた。report.py images で検出。
 
   - id: ikaruga-senran-kagura
     name: 斑鳩
@@ -6912,7 +6961,8 @@ characters:
     work: 閃乱カグラ
     year: 2011
     danbooru: ikaruga_(senran_kagura)
-    anilist: Ikaruga
+    # anilist は外した（81巡目）。AniList は最上位 1 件を無条件に採るので
+    # 別作品の同名キャラの肖像が付いていた。report.py images で検出。
 
   - id: muten-roushi
     name: 亀仙人
@@ -6968,7 +7018,8 @@ characters:
     work: ポケットモンスター ソード・シールド
     year: 2019
     danbooru: melony_(pokemon)
-    anilist: Melony
+    # anilist は外した（81巡目）。AniList は最上位 1 件を無条件に採るので
+    # 別作品の同名キャラの肖像が付いていた。report.py images で検出。
 
   # --- 35期目。白衣 3・黒い白目 2・鬼 4・幽霊 4・袴 4・ヘッドホン 4・
   # リーゼント 4 を狙う。64巡目に昇格したピンク肌と第三の目も補強する。
@@ -7036,7 +7087,8 @@ characters:
     work: ゼンレスゾーンゼロ
     year: 2024
     danbooru: soukaku_(zenless_zone_zero)
-    anilist: Soukaku
+    # anilist は外した（81巡目）。AniList は最上位 1 件を無条件に採るので
+    # 別作品の同名キャラの肖像が付いていた。report.py images で検出。
 
   - id: perona
     name: ペローナ
@@ -7076,7 +7128,8 @@ characters:
     work: 艦隊これくしょん
     year: 2013
     danbooru: akagi_(kancolle)
-    anilist: Akagi
+    # anilist は外した（81巡目）。AniList は最上位 1 件を無条件に採るので
+    # 別作品の同名キャラの肖像が付いていた。report.py images で検出。
 
   - id: zuikaku-kancolle
     name: 瑞鶴
@@ -7084,7 +7137,8 @@ characters:
     work: 艦隊これくしょん
     year: 2013
     danbooru: zuikaku_(kancolle)
-    anilist: Zuikaku
+    # anilist は外した（81巡目）。AniList は最上位 1 件を無条件に採るので
+    # 別作品の同名キャラの肖像が付いていた。report.py images で検出。
 
   - id: houshou-kancolle
     name: 鳳翔
@@ -7092,7 +7146,8 @@ characters:
     work: 艦隊これくしょん
     year: 2013
     danbooru: houshou_(kancolle)
-    anilist: Houshou
+    # anilist は外した（81巡目）。AniList は最上位 1 件を無条件に採るので
+    # 別作品の同名キャラの肖像が付いていた。report.py images で検出。
 
   - id: hieda-no-akyuu
     name: 稗田阿求
@@ -7116,7 +7171,8 @@ characters:
     work: ブルーアーカイブ
     year: 2021
     danbooru: momoi_(blue_archive)
-    anilist: Momoi
+    # anilist は外した（81巡目）。AniList は最上位 1 件を無条件に採るので
+    # 別作品の同名キャラの肖像が付いていた。report.py images で検出。
 
   - id: midori-blue-archive
     name: ミドリ
@@ -7124,7 +7180,8 @@ characters:
     work: ブルーアーカイブ
     year: 2021
     danbooru: midori_(blue_archive)
-    anilist: Midori
+    # anilist は外した（81巡目）。AniList は最上位 1 件を無条件に採るので
+    # 別作品の同名キャラの肖像が付いていた。report.py images で検出。
 
   - id: megurine-luka
     name: 巡音ルカ
@@ -7204,7 +7261,8 @@ characters:
     work: DELTARUNE
     year: 2018
     danbooru: susie_(deltarune)
-    anilist: Susie
+    # anilist は外した（81巡目）。AniList は最上位 1 件を無条件に採るので
+    # 別作品の同名キャラの肖像が付いていた。report.py images で検出。
 
   - id: kris-deltarune
     name: クリス
@@ -7212,7 +7270,8 @@ characters:
     work: DELTARUNE
     year: 2018
     danbooru: kris_(deltarune)
-    anilist: Kris
+    # anilist は外した（81巡目）。AniList は最上位 1 件を無条件に採るので
+    # 別作品の同名キャラの肖像が付いていた。report.py images で検出。
 
   - id: princess-bubblegum
     name: バブルガム王女
@@ -7246,7 +7305,8 @@ characters:
     work: アークナイツ
     year: 2019
     danbooru: shu_(arknights)
-    anilist: Shu
+    # anilist は外した（81巡目）。AniList は最上位 1 件を無条件に採るので
+    # 別作品の同名キャラの肖像が付いていた。report.py images で検出。
 
   - id: dusk-arknights
     name: 夕
@@ -7254,7 +7314,8 @@ characters:
     work: アークナイツ
     year: 2019
     danbooru: dusk_(arknights)
-    anilist: Dusk
+    # anilist は外した（81巡目）。AniList は最上位 1 件を無条件に採るので
+    # 別作品の同名キャラの肖像が付いていた。report.py images で検出。
 
   - id: kiyohime
     name: 清姫
@@ -7270,7 +7331,8 @@ characters:
     work: アークナイツ
     year: 2019
     danbooru: nian_(arknights)
-    anilist: Nian
+    # anilist は外した（81巡目）。AniList は最上位 1 件を無条件に採るので
+    # 別作品の同名キャラの肖像が付いていた。report.py images で検出。
 
   - id: kicchou-yachie
     name: 吉弔八千慧
@@ -7326,7 +7388,8 @@ characters:
     work: 原神
     year: 2020
     danbooru: durin_(genshin_impact)
-    anilist: Durin
+    # anilist は外した（81巡目）。AniList は最上位 1 件を無条件に採るので
+    # 別作品の同名キャラの肖像が付いていた。report.py images で検出。
 
   - id: malleus-draconia
     name: マレウス・ドラコニア
@@ -7350,7 +7413,8 @@ characters:
     work: ポケットモンスター スカーレット・バイオレット
     year: 2022
     danbooru: rika_(pokemon)
-    anilist: Rika
+    # anilist は外した（81巡目）。AniList は最上位 1 件を無条件に採るので
+    # 別作品の同名キャラの肖像が付いていた。report.py images で検出。
 
   - id: astolfo
     name: アストルフォ
@@ -7422,7 +7486,8 @@ characters:
     work: 原神
     year: 2020
     danbooru: xiao_(genshin_impact)
-    anilist: Xiao
+    # anilist は外した（81巡目）。AniList は最上位 1 件を無条件に採るので
+    # 別作品の同名キャラの肖像が付いていた。report.py images で検出。
 
   - id: kaedehara-kazuha
     name: 楓原万葉
@@ -7446,7 +7511,8 @@ characters:
     work: ロックマンX
     year: 1993
     danbooru: zero_(mega_man)
-    anilist: Zero
+    # anilist は外した（81巡目）。AniList は最上位 1 件を無条件に採るので
+    # 別作品の同名キャラの肖像が付いていた。report.py images で検出。
 
   - id: kaban
     name: かばん
@@ -7454,7 +7520,8 @@ characters:
     work: けものフレンズ
     year: 2015
     danbooru: kaban_(kemono_friends)
-    anilist: Kaban
+    # anilist は外した（81巡目）。AniList は最上位 1 件を無条件に採るので
+    # 別作品の同名キャラの肖像が付いていた。report.py images で検出。
 
   - id: x-mega-man
     name: エックス
@@ -7462,7 +7529,8 @@ characters:
     work: ロックマンX
     year: 1993
     danbooru: x_(mega_man)
-    anilist: X
+    # anilist は外した（81巡目）。AniList は最上位 1 件を無条件に採るので
+    # 別作品の同名キャラの肖像が付いていた。report.py images で検出。
 
   - id: agnes-tachyon
     name: アグネスタキオン
@@ -7533,7 +7601,8 @@ characters:
     work: 北斗の拳
     year: 1983
     danbooru: raoh_(hokuto_no_ken)
-    anilist: Raoh
+    # anilist は外した（81巡目）。AniList は最上位 1 件を無条件に採るので
+    # 別作品の同名キャラの肖像が付いていた。report.py images で検出。
 
   - id: asakura-minami
     name: 浅倉南
@@ -7715,7 +7784,8 @@ characters:
     work: 月姫
     year: 2000
     danbooru: ciel_(tsukihime)
-    anilist: Ciel
+    # anilist は外した（81巡目）。AniList は最上位 1 件を無条件に採るので
+    # 別作品の同名キャラの肖像が付いていた。report.py images で検出。
   - id: hisui-tsukihime
     name: 翡翠
     kana: ひすい
@@ -7772,7 +7842,8 @@ characters:
     work: サムライスピリッツ
     year: 2008
     danbooru: iroha_(samurai_spirits)
-    anilist: Iroha
+    # anilist は外した（81巡目）。AniList は最上位 1 件を無条件に採るので
+    # 別作品の同名キャラの肖像が付いていた。report.py images で検出。
   - id: judy-hopps
     name: ジュディ・ホップス
     kana: じゅでぃほっぷす
@@ -7800,7 +7871,8 @@ characters:
     work: リーグ・オブ・レジェンド
     year: 2012
     danbooru: vi_(league)
-    anilist: Vi
+    # anilist は外した（81巡目）。AniList は最上位 1 件を無条件に採るので
+    # 別作品の同名キャラの肖像が付いていた。report.py images で検出。
   - id: sayla-mass
     name: セイラ・マス
     kana: せいらます
@@ -7851,14 +7923,16 @@ characters:
     work: ゼンレスゾーンゼロ
     year: 2024
     danbooru: belle_(zenless_zone_zero)
-    anilist: Belle
+    # anilist は外した（81巡目）。AniList は最上位 1 件を無条件に採るので
+    # 別作品の同名キャラの肖像が付いていた。report.py images で検出。
   - id: wise-zzz
     name: ワイズ
     kana: わいず
     work: ゼンレスゾーンゼロ
     year: 2024
     danbooru: wise_(zenless_zone_zero)
-    anilist: Wise
+    # anilist は外した（81巡目）。AniList は最上位 1 件を無条件に採るので
+    # 別作品の同名キャラの肖像が付いていた。report.py images で検出。
   - id: ellen-joe
     name: エレン・ジョー
     kana: えれんじょー
@@ -7893,7 +7967,8 @@ characters:
     work: 艦隊これくしょん
     year: 2013
     danbooru: kongou_(kancolle)
-    anilist: Kongou
+    # anilist は外した（81巡目）。AniList は最上位 1 件を無条件に採るので
+    # 別作品の同名キャラの肖像が付いていた。report.py images で検出。
   - id: daiwa-scarlet
     name: ダイワスカーレット
     kana: だいわすかーれっと
@@ -7914,7 +7989,8 @@ characters:
     work: アークナイツ
     year: 2019
     danbooru: specter_(arknights)
-    anilist: Specter
+    # anilist は外した（81巡目）。AniList は最上位 1 件を無条件に採るので
+    # 別作品の同名キャラの肖像が付いていた。report.py images で検出。
   - id: mostima-arknights
     name: モスティマ
     kana: もすてぃま
@@ -8069,3 +8145,28 @@ characters:
   # カンナ 0.684）はブルーアーカイブ全体の記号なので昇格させない。作品固有の
   # 衣装（gerudo・asticassia_school_uniform）と同じ扱い。収録が 18 名あるので
   # 未対応タグの一覧に出続けるが、穴ではない。
+
+  # --- 肖像の取り違えの後片付け（81巡目）。
+  #
+  # report.py images をコーパス全体（996 件）に当てて 149 件が挙がり、
+  # 1 件ずつ見た内訳は本物の取り違えが 71 件、題の綴り違いだけの空振りが
+  # 77 件、作品名の誤記が 1 件（山田杏奈）だった。公開していた肖像の
+  # 7% 強が別人の絵だったことになる。
+  #
+  # 空振りの型（直す必要が無いもの）:
+  #   東方Project → 東方三月精・東方鈴奈庵・東方茨歌仙・東方儚月抄
+  #   崩壊：スターレイル → 崩坏：星穹铁道（中国語題）、魔道祖師 → 魔道祖师
+  #   VOCALOID → プロジェクトセカイ、ペルソナ5 → PERSONA5 the Animation
+  #   頭文字D → 頭文字[イニシャル]D、ハイスクールD×D → ハイスクールDxD
+  #   世話やき狐の仙狐さん → 世話やきキツネの仙狐さん、にじさんじ →
+  #   バーチャルさんはみている、すーぱーそに子 → そにアニ
+  #
+  # 本物の取り違えは 71 件すべて anilist を外した。AniList にその人物の
+  # 項目が無いゲーム・VTuber が多く、検索名を直しても当たらないため。
+  # 肖像は消えるが、別人の絵を出し続けるより良い。具体名が分かったものは
+  # 書き戻してよい。
+  #
+  # 副作用: anilist を外すと auto.py の wants_gemini が偽になり、資料・識別
+  # レーンも走らなくなる。Gemini の残高が戻ったとき、この 77 件には
+  # 性格・関係性・物語役割が付かない。pages を書けばレーンは走るので、
+  # 残高が戻る前に Wikipedia か Fandom の URL を足すこと。これは宿題。
