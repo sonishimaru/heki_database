@@ -7970,14 +7970,18 @@ characters:
     work: ブルーアーカイブ
     year: 2021
     danbooru: kanna_(blue_archive)
-    anilist: Kanna
+    # anilist は外した（80巡目）。小林さんちのメイドラゴンのカンナが返っていた。
+    # AniList の検索は最上位 1 件を無条件に採るので、短い名前では別作品の
+    # 同名キャラが返る。具体名が分かったら書き戻すこと。
   - id: fubuki-blue-archive
     name: 吹雪
     kana: ふぶき
     work: ブルーアーカイブ
     year: 2021
     danbooru: fubuki_(blue_archive)
-    anilist: Fubuki
+    # anilist は外した（80巡目）。ワンパンマンのフブキが返っていた。
+    # AniList の検索は最上位 1 件を無条件に採るので、短い名前では別作品の
+    # 同名キャラが返る。具体名が分かったら書き戻すこと。
   - id: mari-blue-archive
     name: マリー
     kana: まりー
@@ -7998,7 +8002,9 @@ characters:
     work: ブルーアーカイブ
     year: 2021
     danbooru: sakurako_(blue_archive)
-    anilist: Sakurako
+    # anilist は外した（80巡目）。ぐらんぶるの同名キャラが返っていた。
+    # AniList の検索は最上位 1 件を無条件に採るので、短い名前では別作品の
+    # 同名キャラが返る。具体名が分かったら書き戻すこと。
   - id: sister-claire
     name: シスター・クレア
     kana: しすたーくれあ
@@ -8012,21 +8018,27 @@ characters:
     work: スカルガールズ
     year: 2012
     danbooru: valentine_(skullgirls)
-    anilist: Valentine
+    # anilist は外した（80巡目）。カウボーイビバップのフェイ・ヴァレンタインが返っていた。
+    # AniList の検索は最上位 1 件を無条件に採るので、短い名前では別作品の
+    # 同名キャラが返る。具体名が分かったら書き戻すこと。
   - id: serina-blue-archive
     name: セリナ
     kana: せりな
     work: ブルーアーカイブ
     year: 2021
     danbooru: serina_(blue_archive)
-    anilist: Serina
+    # anilist は外した（80巡目）。僕の心のヤバイやつの同名キャラが返っていた。
+    # AniList の検索は最上位 1 件を無条件に採るので、短い名前では別作品の
+    # 同名キャラが返る。具体名が分かったら書き戻すこと。
   - id: perseus-azur-lane
     name: ペルセウス
     kana: ぺるせうす
     work: アズールレーン
     year: 2017
     danbooru: perseus_(azur_lane)
-    anilist: Perseus
+    # anilist は外した（80巡目）。ダンまちの同名キャラが返っていた。
+    # AniList の検索は最上位 1 件を無条件に採るので、短い名前では別作品の
+    # 同名キャラが返る。具体名が分かったら書き戻すこと。
   - id: sukoya-kana
     name: 健屋花那
     kana: すこやかな
@@ -8034,3 +8046,26 @@ characters:
     year: 2019
     danbooru: sukoya_kana
     anilist: Sukoya Kana
+
+  # --- 41期目の後記（80巡目）。
+  #
+  # 狙った語の増え方。
+  #   シスター 3 → 6 件（ヒナタ 36%・シスター・クレア 49%・サクラコ 59%）
+  #   ナース   4 → 8 件（ペルセウス 44%・健屋花那 44%・セリナ 48%・ヴァレンタイン 72%）
+  #   警官     2 → 2 件（4 名とも届かなかった）
+  # 12 名のうち 7 名が狙った語を取った。38期目の「作例の帯で選ぶ」より明確に
+  # 良い。薄い語から人物を引くほうが効く、という 79巡目の読みはここで裏付いた。
+  #
+  # 警官が 0 だったのは私の人選が外れたから。共起の高い順に採ったが、共起は
+  # コーパス全体での結び付きの強さで、その人物の絵の何割にそれが写るかでは
+  # ない（62巡目に書いたのに、また同じ使い方をした）。実測はこうだった。
+  #   青衣 0.2394 … 惜しいが私服で描かれる方が多い
+  #   ジェーン・ドゥ・カンナ・吹雪 … 0.15 にも届かない
+  # 吹雪は white_one-piece_swimsuit が 0.4761 で、制服より水着で描かれている。
+  # 人選するなら共起ではなく、その人物の絵を実際に見た印象で決めるしかない。
+  # 警官は実例 2 件のままなので、次に狙うときは別の当て方を考えること。
+  #
+  # 光輪（yellow_halo マリー 0.749・セリナ 0.563・ヒナタ 0.458、blue_halo
+  # カンナ 0.684）はブルーアーカイブ全体の記号なので昇格させない。作品固有の
+  # 衣装（gerudo・asticassia_school_uniform）と同じ扱い。収録が 18 名あるので
+  # 未対応タグの一覧に出続けるが、穴ではない。
