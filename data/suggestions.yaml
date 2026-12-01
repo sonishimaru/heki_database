@@ -1220,6 +1220,20 @@
     frequency: 0.1792
     threshold: 0.35
   new_tag_proposals: []
+- id: aruruu
+  name: アルルゥ
+  date: '2026-12-01'
+  unmapped_danbooru: []
+  near_miss:
+  - id: chouhatsu
+    tag: long_hair
+    frequency: 0.1835
+    threshold: 0.35
+  - id: chapatsu
+    tag: brown_hair
+    frequency: 0.1646
+    threshold: 0.35
+  new_tag_proposals: []
 - id: asahina-mikuru
   name: 朝比奈みくる
   date: '2026-12-01'
@@ -2316,6 +2330,36 @@
     frequency: 0.205
     threshold: 0.4
   new_tag_proposals: []
+- id: charlotte-pudding
+  name: シャルロット・プリン
+  date: '2026-12-01'
+  unmapped_danbooru: []
+  near_miss:
+  - id: aome
+    tag: blue_eyes
+    frequency: 0.3486
+    threshold: 0.35
+  - id: piasu
+    tag: earrings
+    frequency: 0.3211
+    threshold: 0.5
+  - id: chairo-no-me
+    tag: brown_eyes
+    frequency: 0.2844
+    threshold: 0.35
+  - id: tate-rooru
+    tag: drill_hair
+    frequency: 0.2385
+    threshold: 0.35
+  - id: keshou
+    tag: makeup
+    frequency: 0.2294
+    threshold: 0.35
+  - id: kyonyuu
+    tag: large_breasts
+    frequency: 0.1651
+    threshold: 0.5
+  new_tag_proposals: []
 - id: chiaki-shinichi
   name: 千秋真一
   date: '2026-12-01'
@@ -3167,6 +3211,44 @@
     tag: white_hair
     frequency: 0.2058
     threshold: 0.35
+  new_tag_proposals: []
+- id: emil-nier
+  name: エミール
+  date: '2026-12-01'
+  unmapped_danbooru: []
+  near_miss:
+  - id: mekakushi
+    tag: blindfold
+    frequency: 0.2696
+    threshold: 0.35
+  - id: kusekke
+    tag: hair_between_eyes
+    frequency: 0.2348
+    threshold: 0.5
+  - id: namida-bokuro
+    tag: mole_under_mouth
+    frequency: 0.2174
+    threshold: 0.35
+  - id: murasaki-no-me
+    tag: purple_eyes
+    frequency: 0.2087
+    threshold: 0.35
+  - id: aome
+    tag: blue_eyes
+    frequency: 0.2
+    threshold: 0.35
+  - id: buki
+    tag: weapon
+    frequency: 0.1913
+    threshold: 0.35
+  - id: chapatsu
+    tag: brown_hair
+    frequency: 0.1739
+    threshold: 0.35
+  - id: kyonyuu
+    tag: large_breasts
+    frequency: 0.1739
+    threshold: 0.5
   new_tag_proposals: []
 - id: emilia
   name: エミリア
@@ -4052,6 +4134,42 @@
     frequency: 0.2285
     threshold: 0.35
   new_tag_proposals: []
+- id: gastly
+  name: ゴース
+  date: '2026-12-01'
+  unmapped_danbooru:
+  - tag: pokemon_(creature)
+    frequency: 0.7158
+  near_miss:
+  - id: chouhatsu
+    tag: long_hair
+    frequency: 0.3368
+    threshold: 0.35
+  - id: murasaki-no-me
+    tag: purple_eyes
+    frequency: 0.3158
+    threshold: 0.35
+  - id: kurome
+    tag: black_eyes
+    frequency: 0.2211
+    threshold: 0.35
+  - id: murasaki-gami
+    tag: purple_hair
+    frequency: 0.2
+    threshold: 0.35
+  - id: kurokami
+    tag: black_hair
+    frequency: 0.1895
+    threshold: 0.35
+  - id: yuurei
+    tag: ghost
+    frequency: 0.1895
+    threshold: 0.35
+  - id: kusekke
+    tag: hair_between_eyes
+    frequency: 0.1579
+    threshold: 0.5
+  new_tag_proposals: []
 - id: gawr-gura
   name: がうる・ぐら
   date: '2026-12-01'
@@ -4757,6 +4875,32 @@
     tag: school_uniform
     frequency: 0.1765
     threshold: 0.3
+  new_tag_proposals: []
+- id: haunter
+  name: ゴースト
+  date: '2026-12-01'
+  unmapped_danbooru:
+  - tag: pokemon_(creature)
+    frequency: 0.7848
+  - tag: rayman_limbs
+    frequency: 0.3924
+  near_miss:
+  - id: chouhatsu
+    tag: long_hair
+    frequency: 0.2658
+    threshold: 0.35
+  - id: murasaki-no-me
+    tag: purple_eyes
+    frequency: 0.2152
+    threshold: 0.35
+  - id: murasaki-gami
+    tag: purple_hair
+    frequency: 0.1519
+    threshold: 0.35
+  - id: kurome
+    tag: black_eyes
+    frequency: 0.1519
+    threshold: 0.35
   new_tag_proposals: []
 - id: hayakawa-aki
   name: 早川アキ
@@ -6328,6 +6472,20 @@
     frequency: 0.3286
     threshold: 0.35
   new_tag_proposals: []
+- id: inkarmat
+  name: インカラマッ
+  date: '2026-12-01'
+  unmapped_danbooru: []
+  near_miss:
+  - id: semi-long
+    tag: medium_hair
+    frequency: 0.3043
+    threshold: 0.35
+  - id: akame
+    tag: red_eyes
+    frequency: 0.2609
+    threshold: 0.35
+  new_tag_proposals: []
 - id: inoue-orihime
   name: 井上織姫
   date: '2026-12-01'
@@ -7092,6 +7250,24 @@
   - id: chouhatsu
     tag: long_hair
     frequency: 0.1811
+    threshold: 0.35
+  new_tag_proposals: []
+- id: kaai-yuki
+  name: 可愛ユキ
+  date: '2026-12-01'
+  unmapped_danbooru: []
+  near_miss:
+  - id: chairo-no-me
+    tag: brown_eyes
+    frequency: 0.3094
+    threshold: 0.35
+  - id: tanpatsu
+    tag: short_hair
+    frequency: 0.243
+    threshold: 0.35
+  - id: gakki
+    tag: instrument
+    frequency: 0.2343
     threshold: 0.35
   new_tag_proposals: []
 - id: kaban
@@ -8798,6 +8974,28 @@
     frequency: 0.2143
     threshold: 0.35
   new_tag_proposals: []
+- id: kiroranke
+  name: キロランケ
+  date: '2026-12-01'
+  unmapped_danbooru: []
+  near_miss:
+  - id: kinniku
+    tag: muscular
+    frequency: 0.2642
+    threshold: 0.35
+  - id: aome
+    tag: blue_eyes
+    frequency: 0.2453
+    threshold: 0.35
+  - id: wasou
+    tag: japanese_clothes
+    frequency: 0.2075
+    threshold: 0.35
+  - id: chouhatsu
+    tag: long_hair
+    frequency: 0.1698
+    threshold: 0.35
+  new_tag_proposals: []
 - id: kiryu-coco
   name: 桐生ココ
   date: '2026-12-01'
@@ -9050,6 +9248,30 @@
   - id: kusekke
     tag: hair_between_eyes
     frequency: 0.1686
+    threshold: 0.5
+  new_tag_proposals: []
+- id: kobayakawa-miyuki
+  name: 小早川美幸
+  date: '2026-12-01'
+  unmapped_danbooru:
+  - tag: japan_national_police
+    frequency: 0.4
+  near_miss:
+  - id: tebukuro
+    tag: gloves
+    frequency: 0.3143
+    threshold: 0.35
+  - id: aome
+    tag: blue_eyes
+    frequency: 0.2
+    threshold: 0.35
+  - id: chairo-no-me
+    tag: brown_eyes
+    frequency: 0.2
+    threshold: 0.35
+  - id: kyonyuu
+    tag: large_breasts
+    frequency: 0.1714
     threshold: 0.5
   new_tag_proposals: []
 - id: kobayakawa-sena
@@ -15198,6 +15420,16 @@
     frequency: 0.1989
     threshold: 0.35
   new_tag_proposals: []
+- id: rimururu
+  name: リムルル
+  date: '2026-12-01'
+  unmapped_danbooru: []
+  near_miss:
+  - id: wasou
+    tag: japanese_clothes
+    frequency: 0.2059
+    threshold: 0.35
+  new_tag_proposals: []
 - id: rinoa-heartilly
   name: リノア・ハーティリー
   date: '2026-12-01'
@@ -20263,6 +20495,30 @@
     frequency: 0.1885
     threshold: 0.35
   new_tag_proposals: []
+- id: whisper-youkai-watch
+  name: ウィスパー
+  date: '2026-12-01'
+  unmapped_danbooru:
+  - tag: youkai_(youkai_watch)
+    frequency: 0.8571
+  near_miss:
+  - id: chouhatsu
+    tag: long_hair
+    frequency: 0.2653
+    threshold: 0.35
+  - id: chapatsu
+    tag: brown_hair
+    frequency: 0.2449
+    threshold: 0.35
+  - id: itome
+    tag: closed_eyes
+    frequency: 0.2041
+    threshold: 0.6
+  - id: chairo-no-me
+    tag: brown_eyes
+    frequency: 0.1837
+    threshold: 0.35
+  new_tag_proposals: []
 - id: white-blood-cell
   name: 白血球
   date: '2026-12-01'
@@ -20972,6 +21228,56 @@
   - tag: black_cardigan
     frequency: 0.5
   near_miss: []
+  new_tag_proposals: []
+- id: yubel
+  name: ユベル
+  date: '2026-12-01'
+  unmapped_danbooru:
+  - tag: duel_monster
+    frequency: 0.7097
+  - tag: single_breast
+    frequency: 0.3871
+  near_miss:
+  - id: shirogami
+    tag: white_hair
+    frequency: 0.3226
+    threshold: 0.35
+  - id: akame
+    tag: red_eyes
+    frequency: 0.2581
+    threshold: 0.35
+  - id: tanpatsu
+    tag: short_hair
+    frequency: 0.2419
+    threshold: 0.35
+  - id: aogami
+    tag: blue_hair
+    frequency: 0.2258
+    threshold: 0.35
+  - id: aome
+    tag: blue_eyes
+    frequency: 0.1774
+    threshold: 0.35
+  - id: semi-long
+    tag: medium_hair
+    frequency: 0.1774
+    threshold: 0.35
+  - id: chouhatsu
+    tag: long_hair
+    frequency: 0.1613
+    threshold: 0.35
+  - id: kokuin
+    tag: facial_mark
+    frequency: 0.1613
+    threshold: 0.35
+  - id: chapatsu
+    tag: brown_hair
+    frequency: 0.1613
+    threshold: 0.35
+  - id: sakadachi-gami
+    tag: spiked_hair
+    frequency: 0.1613
+    threshold: 0.35
   new_tag_proposals: []
 - id: yugi-amane
   name: 花子くん
