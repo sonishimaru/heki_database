@@ -8170,3 +8170,141 @@ characters:
   # レーンも走らなくなる。Gemini の残高が戻ったとき、この 77 件には
   # 性格・関係性・物語役割が付かない。pages を書けばレーンは走るので、
   # 残高が戻る前に Wikipedia か Fandom の URL を足すこと。これは宿題。
+
+  # --- 42期目。41期目と同じ狙い（薄い見出し語から人物を引く）だが、人選の
+  # 基準を変えた。41期目は共起の高い順に採って警官が 0/4 だった。共起は
+  # コーパス全体での結び付きで、その人物の絵の何割に写るかではない。
+  # 今回は「その語がその人物の定義そのものになっている」人物だけを採る。
+  #   部屋着 0 件 … OMORI の面々は寝間着が正装（4名）
+  #   警官   2 件 … 職業が警官で、それ以外の姿がほぼ無い人物（3名）
+  #   ギャル 1 件 … 題名がギャルである人物（1名）
+  #   たれ目 1 件 … 2名
+  #   ジト目 1 件 … 5名
+  #   華奢   1 件 … 3名
+  #
+  # 件数を 18 名に絞った。日次の手順は 40〜50 名の補充を言うが、作品名・
+  # 年・読みを手元から確かめる術が無く（Danbooru も AniList もこの環境から
+  # 引けない）、推測で埋めると山田杏奈のような誤記をまた作る。確信のある
+  # ものだけ書いた。
+  #
+  # anilist は、AniList にその作品の項目が無いと分かっているもの（ゲーム単体）
+  # では最初から書かない。81巡目に 71 件の取り違えを直したのと同じ理由。
+  - id: hero-omori
+    name: ヒーロー
+    kana: ひーろー
+    work: OMORI
+    year: 2020
+    danbooru: hero_(omori)
+  - id: kel-omori
+    name: ケル
+    kana: ける
+    work: OMORI
+    year: 2020
+    danbooru: kel_(omori)
+  - id: aubrey-omori
+    name: オーブリー
+    kana: おーぶりー
+    work: OMORI
+    year: 2020
+    danbooru: aubrey_(omori)
+  - id: mari-omori
+    name: マリ
+    kana: まり
+    work: OMORI
+    year: 2020
+    danbooru: mari_(omori)
+  - id: tsujimoto-natsumi
+    name: 辻本夏実
+    kana: つじもとなつみ
+    work: 逮捕しちゃうぞ
+    year: 1986
+    danbooru: tsujimoto_natsumi
+    anilist: Natsumi Tsujimoto
+  - id: officer-jenny
+    name: ジュンサー
+    kana: じゅんさー
+    work: ポケットモンスター
+    year: 1996
+    danbooru: officer_jenny
+    anilist: Officer Jenny
+  - id: kirino-blue-archive
+    name: 桐乃
+    kana: きりの
+    work: ブルーアーカイブ
+    year: 2021
+    danbooru: kirino_(blue_archive)
+  - id: galko
+    name: ギャル子
+    kana: ぎゃるこ
+    work: おしえて！ギャル子ちゃん
+    year: 2014
+    danbooru: galko
+    anilist: Galko
+  - id: sagisawa-fumika
+    name: 鷺沢文香
+    kana: さぎさわふみか
+    work: アイドルマスター シンデレラガールズ
+    year: 2011
+    danbooru: sagisawa_fumika
+    anilist: Fumika Sagisawa
+  - id: hiiragi-tsukasa
+    name: 柊つかさ
+    kana: ひいらぎつかさ
+    work: らき☆すた
+    year: 2004
+    danbooru: hiiragi_tsukasa
+    anilist: Tsukasa Hiiragi
+  - id: unryuu-kancolle
+    name: 雲龍
+    kana: うんりゅう
+    work: 艦隊これくしょん
+    year: 2013
+    danbooru: unryuu_(kancolle)
+  - id: narita-taishin
+    name: ナリタタイシン
+    kana: なりたたいしん
+    work: ウマ娘 プリティーダービー
+    year: 2021
+    danbooru: narita_taishin_(umamusume)
+    anilist: Narita Taishin
+  - id: biwa-hayahide
+    name: ビワハヤヒデ
+    kana: びわはやひで
+    work: ウマ娘 プリティーダービー
+    year: 2021
+    danbooru: biwa_hayahide_(umamusume)
+    anilist: Biwa Hayahide
+  - id: winning-ticket
+    name: ウイニングチケット
+    kana: ういにんぐちけっと
+    work: ウマ娘 プリティーダービー
+    year: 2021
+    danbooru: winning_ticket_(umamusume)
+    anilist: Winning Ticket
+  - id: oguri-cap
+    name: オグリキャップ
+    kana: おぐりきゃっぷ
+    work: ウマ娘 プリティーダービー
+    year: 2021
+    danbooru: oguri_cap_(umamusume)
+    anilist: Oguri Cap
+  - id: cammy-white
+    name: キャミィ
+    kana: きゃみぃ
+    work: ストリートファイター
+    year: 1993
+    danbooru: cammy_white
+    anilist: Cammy White
+  - id: rosalina
+    name: ロゼッタ
+    kana: ろぜった
+    work: スーパーマリオ
+    year: 2007
+    danbooru: rosalina
+  - id: gardevoir
+    name: ガーデヴォワール
+    kana: がーでゔぉわーる
+    work: ポケットモンスター
+    year: 2002
+    danbooru: gardevoir
+    anilist: Gardevoir
