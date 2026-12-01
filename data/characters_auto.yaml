@@ -2390,6 +2390,25 @@
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 37%（共有 43% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: caitlyn-league
+  name: ケイトリン
+  kana: けいとりん
+  work: リーグ・オブ・レジェンド
+  year: 2011
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b200022-IroSA35DKwdW.png'
+    page: 'https://anilist.co/character/200022'
+    credit: AniList
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-01'
+    作例: 335
+  elements:
+    - {id: aome, weight: spice, note: 'danbooru blue_eyes 44%（共有 23% のため比重を下げた）', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 79%（共有 43% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: casca
   name: キャスカ
   kana: きゃすか
@@ -7098,6 +7117,31 @@
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 82%（共有 43% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: iroha-samurai-spirits
+  name: いろは
+  kana: いろは
+  work: サムライスピリッツ
+  year: 2008
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b88727-K9H1teOxoSLP.png'
+    page: 'https://anilist.co/character/88727'
+    credit: AniList
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-01'
+    作例: 879
+  elements:
+    - {id: meido, weight: core, note: 'danbooru maid 71%', src: danbooru}
+    - {id: buki, weight: sub, note: 'danbooru weapon 36%', src: danbooru}
+    - {id: choker, weight: sub, note: 'danbooru choker 39%', src: danbooru}
+    - {id: kyonyuu, weight: sub, note: 'danbooru large_breasts 52%', src: danbooru}
+    - {id: wasou, weight: sub, note: 'danbooru japanese_clothes 38%', src: danbooru}
+    - {id: aome, weight: spice, note: 'danbooru blue_eyes 37%（共有 23% のため比重を下げた）', src: danbooru}
+    - {id: kurokami, weight: spice, note: 'danbooru black_hair 74%（共有 27% のため比重を下げた）', src: danbooru}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 70%（共有 38% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: ishida-shouya
   name: 石田将也
   kana: いしだしょうや
@@ -7733,6 +7777,26 @@
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 67%（共有 38% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: johnny-joestar
+  name: ジョニィ・ジョースター
+  kana: じょにぃじょーすたー
+  work: ジョジョの奇妙な冒険
+  year: 2004
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b19492-gvMnKxhUhT9V.jpg'
+    page: 'https://anilist.co/character/19492'
+    credit: AniList
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-01'
+    作例: 742
+  elements:
+    - {id: kinpatsu, weight: sub, note: 'danbooru blonde_hair 73%（共有 15% のため比重を下げた）', src: danbooru}
+    - {id: paakaa, weight: sub, note: 'danbooru hood 47%', src: danbooru}
+    - {id: aome, weight: spice, note: 'danbooru blue_eyes 66%（共有 23% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: jonathan-joestar
   name: ジョナサン・ジョースター
   kana: じょなさんじょーすたー
@@ -7790,6 +7854,23 @@
     - {id: kin-no-me, weight: core, note: 'danbooru yellow_eyes 74%', src: danbooru}
     - {id: pinku-gami, weight: core, note: 'danbooru pink_hair 90%', src: danbooru}
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 44%（共有 43% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: judy-hopps
+  name: ジュディ・ホップス
+  kana: じゅでぃほっぷす
+  work: ズートピア
+  year: 2016
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-01'
+    作例: 127
+  elements:
+    - {id: juujin, weight: core, note: 'danbooru furry 67%', src: danbooru}
+    - {id: kemomimi, weight: core, note: 'danbooru animal_ears 80%', src: danbooru}
+    - {id: murasaki-no-me, weight: core, note: 'danbooru purple_eyes 62%', src: danbooru}
+    - {id: shippo, weight: sub, note: 'danbooru tail 43%', src: danbooru}
   patterns: []
 
 - id: kaban
@@ -8360,6 +8441,27 @@
     - {id: nouryokusha, weight: sub, note: '資料: 水の呼吸および日の呼吸を戦闘スタイルとし、伝説の日の呼吸の使い手である。', src: gemini}
     - {id: toshiue, weight: sub, note: '資料: 妹である禰豆子に対して兄（年上）の立場にある。', src: gemini}
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 51%（共有 38% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: kamijou-touma
+  name: 上条当麻
+  kana: かみじょうとうま
+  work: とある魔術の禁書目録
+  year: 2004
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b13700-UidPPlVkGJLP.jpg'
+    page: 'https://anilist.co/character/13700'
+    credit: AniList
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-01'
+    作例: 173
+  elements:
+    - {id: sakadachi-gami, weight: sub, note: 'danbooru spiked_hair 49%', src: danbooru}
+    - {id: seifuku, weight: sub, note: 'danbooru school_uniform 58%', src: danbooru}
+    - {id: kurokami, weight: spice, note: 'danbooru black_hair 62%（共有 27% のため比重を下げた）', src: danbooru}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 38%（共有 38% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: kamille-bidan
@@ -13541,6 +13643,29 @@
     - {id: tsuno, weight: sub, note: 'danbooru horns 39%', src: danbooru}
   patterns: []
 
+- id: morrigan-aensland
+  name: モリガン・アーンスランド
+  kana: もりがんあーんすらんど
+  work: ヴァンパイア
+  year: 1994
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b9963-7ASB7IiUqiuh.png'
+    page: 'https://anilist.co/character/9963'
+    credit: AniList
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-01'
+    作例: 4784
+  elements:
+    - {id: akuma, weight: core, note: 'danbooru demon_girl 62%', src: danbooru}
+    - {id: kyonyuu, weight: core, note: 'danbooru large_breasts 64%', src: danbooru}
+    - {id: midorigami, weight: core, note: 'danbooru green_hair 65%', src: danbooru}
+    - {id: tsubasa, weight: core, note: 'danbooru wings 95%', src: danbooru}
+    - {id: midori-no-me, weight: sub, note: 'danbooru green_eyes 47%', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 85%（共有 43% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: mouri-ran
   name: 毛利蘭
   kana: もうりらん
@@ -14456,6 +14581,22 @@
     - {id: shippo, weight: sub, note: 'danbooru tail 60%', src: danbooru}
     - {id: shirogami, weight: sub, note: 'danbooru white_hair 71%（共有 9% のため比重を下げた）', src: danbooru}
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 64%（共有 43% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: nick-wilde
+  name: ニック・ワイルド
+  kana: にっくわいるど
+  work: ズートピア
+  year: 2016
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-01'
+    作例: 17
+  elements:
+    - {id: kemomimi, weight: core, note: 'danbooru animal_ears 65%', src: danbooru}
+    - {id: midori-no-me, weight: sub, note: 'danbooru green_eyes 47%', src: danbooru}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 35%（共有 38% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: nico-robin
@@ -17605,6 +17746,27 @@
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 82%（共有 43% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: sayla-mass
+  name: セイラ・マス
+  kana: せいらます
+  work: 機動戦士ガンダム
+  year: 1979
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b1338-gAbM9bSiwexP.png'
+    page: 'https://anilist.co/character/1338'
+    credit: AniList
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-01'
+    作例: 340
+  elements:
+    - {id: gunpuku, weight: sub, note: 'danbooru military_uniform 37%', src: danbooru}
+    - {id: kinpatsu, weight: sub, note: 'danbooru blonde_hair 91%（共有 15% のため比重を下げた）', src: danbooru}
+    - {id: aome, weight: spice, note: 'danbooru blue_eyes 76%（共有 23% のため比重を下げた）', src: danbooru}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 58%（共有 38% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: scaramouche-genshin
   name: スカラマシュ
   kana: すからましゅ
@@ -20042,6 +20204,28 @@
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 88%（共有 43% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: takemi-tae
+  name: 武見妙
+  kana: たけみたえ
+  work: ペルソナ5
+  year: 2016
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b153724-L6q8afwUs5BQ.jpg'
+    page: 'https://anilist.co/character/153724'
+    credit: AniList
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-01'
+    作例: 444
+  elements:
+    - {id: choker, weight: core, note: 'danbooru choker 68%', src: danbooru}
+    - {id: chairo-no-me, weight: sub, note: 'danbooru brown_eyes 56%', src: danbooru}
+    - {id: hakui, weight: sub, note: 'danbooru lab_coat 59%', src: danbooru}
+    - {id: kurokami, weight: spice, note: 'danbooru black_hair 65%（共有 27% のため比重を下げた）', src: danbooru}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 87%（共有 38% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: takeo-gouda
   name: 剛田猛男
   kana: ごうだたけお
@@ -21703,6 +21887,27 @@
     - {id: kurokami, weight: spice, note: 'danbooru black_hair 85%（共有 27% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: vi-league
+  name: ヴァイ
+  kana: ゔぁい
+  work: リーグ・オブ・レジェンド
+  year: 2012
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b90169-4wr1Zehnsac8.png'
+    page: 'https://anilist.co/character/90169'
+    credit: AniList
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-01'
+    作例: 310
+  elements:
+    - {id: akagami, weight: sub, note: 'danbooru red_hair 36%', src: danbooru}
+    - {id: kokuin, weight: sub, note: 'danbooru tattoo 56%', src: danbooru}
+    - {id: pinku-gami, weight: sub, note: 'danbooru pink_hair 42%', src: danbooru}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 59%（共有 38% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: victor-nikiforov
   name: ヴィクトル・ニキフォロフ
   kana: ゔぃくとるにきふぉろふ
@@ -22866,6 +23071,33 @@
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 92%（共有 43% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: zack-fair
+  name: ザック・フェア
+  kana: ざっくふぇあ
+  work: ファイナルファンタジーVII
+  year: 2004
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b4319-B87gfpXecBTc.png'
+    page: 'https://anilist.co/character/4319'
+    credit: AniList
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-01'
+    作例: 418
+  elements:
+    - {id: buki, weight: sub, note: 'danbooru weapon 37%', src: danbooru}
+    - {id: kishi, weight: sub, note: 'danbooru armor 54%', src: danbooru}
+    - {id: kizuato, weight: sub, note: 'danbooru scar 41%', src: danbooru}
+    - {id: knit, weight: sub, note: 'danbooru turtleneck 58%', src: danbooru}
+    - {id: sakadachi-gami, weight: sub, note: 'danbooru spiked_hair 54%', src: danbooru}
+    - {id: tebukuro, weight: sub, note: 'danbooru gloves 53%', src: danbooru}
+    - {id: yoroi, weight: sub, note: 'danbooru armor 54%', src: danbooru}
+    - {id: aome, weight: spice, note: 'danbooru blue_eyes 59%（共有 23% のため比重を下げた）', src: danbooru}
+    - {id: kurokami, weight: spice, note: 'danbooru black_hair 84%（共有 27% のため比重を下げた）', src: danbooru}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 41%（共有 38% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: zelda
   name: ゼルダ
   kana: ぜるだ
@@ -23014,6 +23246,29 @@
     - {id: tebukuro, weight: sub, note: 'danbooru gloves 54%', src: danbooru}
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 82%（共有 43% のため比重を下げた）', src: danbooru}
     - {id: kurokami, weight: spice, note: 'danbooru black_hair 46%（共有 27% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: zhu-yuan
+  name: 朱鳶
+  kana: しゅえん
+  work: ゼンレスゾーンゼロ
+  year: 2024
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b383125-DCtnCkBJlh8H.png'
+    page: 'https://anilist.co/character/383125'
+    credit: AniList
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-01'
+    作例: 1567
+  elements:
+    - {id: messhu, weight: core, note: 'danbooru multicolored_hair 89%', src: danbooru}
+    - {id: akame, weight: sub, note: 'danbooru red_eyes 50%', src: danbooru}
+    - {id: kyonyuu, weight: sub, note: 'danbooru large_breasts 59%', src: danbooru}
+    - {id: ponytail, weight: sub, note: 'danbooru ponytail 73%（共有 9% のため比重を下げた）', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 41%（共有 43% のため比重を下げた）', src: danbooru}
+    - {id: kurokami, weight: spice, note: 'danbooru black_hair 87%（共有 27% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: zidane-tribal
