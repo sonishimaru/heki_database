@@ -3121,7 +3121,7 @@
   near_miss:
   - id: kyonyuu
     tag: large_breasts
-    frequency: 0.2329
+    frequency: 0.2328
     threshold: 0.5
   - id: pattsun
     tag: blunt_bangs
@@ -7621,7 +7621,7 @@
     threshold: 0.35
   - id: chouhatsu
     tag: long_hair
-    frequency: 0.2662
+    frequency: 0.2664
     threshold: 0.35
   new_tag_proposals: []
 - id: kanbaru-suruga
