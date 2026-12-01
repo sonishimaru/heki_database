@@ -8,7 +8,7 @@
 # 採用・却下は人が決める。処理済みのエントリは消してよい。
 - id: 9s
   name: 9S
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: buki
@@ -22,7 +22,7 @@
   new_tag_proposals: []
 - id: a2
   name: A2
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kusekke
@@ -48,7 +48,7 @@
   new_tag_proposals: []
 - id: abarai-renji
   name: 阿散井恋次
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: buki
@@ -90,7 +90,7 @@
   new_tag_proposals: []
 - id: accelerator
   name: アクセラレータ
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kusekke
@@ -112,7 +112,7 @@
   new_tag_proposals: []
 - id: acheron
   name: 黄泉
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru:
   - tag: single_bare_shoulder
     frequency: 0.3508
@@ -190,21 +190,21 @@
   new_tag_proposals: []
 - id: aerith-gainsborough
   name: エアリス・ゲインズブール
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: choker
     tag: choker
-    frequency: 0.3115
+    frequency: 0.3117
     threshold: 0.35
   - id: kusekke
     tag: wavy_hair
-    frequency: 0.2357
+    frequency: 0.2356
     threshold: 0.5
   new_tag_proposals: []
 - id: agatsuma-zenitsu
   name: 我妻善逸
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: itome
@@ -240,7 +240,7 @@
   new_tag_proposals: []
 - id: ahri
   name: アーリ
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: sakotsu
@@ -254,7 +254,7 @@
   new_tag_proposals: []
 - id: aino-minako
   name: 愛野美奈子
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru:
   - tag: orange_skirt
     frequency: 0.4543
@@ -274,7 +274,7 @@
   new_tag_proposals: []
 - id: ainz-ooal-gown
   name: アインズ・ウール・ゴウン
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: paakaa
@@ -320,7 +320,7 @@
   new_tag_proposals: []
 - id: aisaka-taiga
   name: 逢坂大河
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kusekke
@@ -330,7 +330,7 @@
   new_tag_proposals: []
 - id: aizawa-shouta
   name: 相澤消太
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kusekke
@@ -348,7 +348,7 @@
   new_tag_proposals: []
 - id: akaashi-keiji
   name: 赤葦京治
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: megane
@@ -366,7 +366,7 @@
   new_tag_proposals: []
 - id: akabane-karma
   name: 赤羽業
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: buki
@@ -384,7 +384,7 @@
   new_tag_proposals: []
 - id: akagi-haruko
   name: 赤木晴子
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru:
   - tag: holding_ball
     frequency: 0.4
@@ -446,7 +446,7 @@
   new_tag_proposals: []
 - id: akashi-seijuurou
   name: 赤司征十郎
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kin-no-me
@@ -464,7 +464,7 @@
   new_tag_proposals: []
 - id: akashiya-moka
   name: 赤夜萌香
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru:
   - tag: youkai_academy_school_uniform
     frequency: 0.4091
@@ -484,7 +484,7 @@
   new_tag_proposals: []
 - id: akimichi-chouji
   name: 秋道チョウジ
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: chouhatsu
@@ -502,7 +502,7 @@
   new_tag_proposals: []
 - id: akiyama-mio
   name: 秋山澪
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: seifuku
@@ -528,7 +528,7 @@
   new_tag_proposals: []
 - id: akutagawa-ryuunosuke
   name: 芥川龍之介
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: shirogami
@@ -542,7 +542,7 @@
   new_tag_proposals: []
 - id: aladdin
   name: アラジン
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: buki
@@ -552,7 +552,7 @@
   new_tag_proposals: []
 - id: alastor
   name: アラストール
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: ahoge
@@ -570,7 +570,7 @@
   new_tag_proposals: []
 - id: alibaba-saluja
   name: アリババ・サルージャ
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: tanpatsu
@@ -584,7 +584,7 @@
   new_tag_proposals: []
 - id: alice-cartelet
   name: アリス・カータレット
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: tanpatsu
@@ -604,7 +604,7 @@
   new_tag_proposals: []
 - id: allen-walker
   name: アレン・ウォーカー
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kusekke
@@ -646,7 +646,7 @@
   new_tag_proposals: []
 - id: alphonse-elric
   name: アルフォンス・エルリック
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kishi
@@ -676,7 +676,7 @@
   new_tag_proposals: []
 - id: altera
   name: アルテラ
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: hinnyuu
@@ -706,7 +706,7 @@
   new_tag_proposals: []
 - id: alucard
   name: アーカード
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: gaitou
@@ -724,37 +724,37 @@
   new_tag_proposals: []
 - id: amamiya-ren
   name: 雨宮蓮
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kusekke
     tag: hair_between_eyes
-    frequency: 0.4228
+    frequency: 0.4224
     threshold: 0.5
   - id: kamen
     tag: mask
-    frequency: 0.3046
+    frequency: 0.3043
     threshold: 0.4
   - id: akame
     tag: red_eyes
-    frequency: 0.2761
+    frequency: 0.2759
     threshold: 0.35
   - id: seifuku
     tag: school_uniform
-    frequency: 0.2614
+    frequency: 0.2621
     threshold: 0.3
   - id: gaitou
     tag: coat
-    frequency: 0.214
+    frequency: 0.2138
     threshold: 0.35
   - id: kurome
     tag: black_eyes
-    frequency: 0.176
+    frequency: 0.1759
     threshold: 0.35
   new_tag_proposals: []
 - id: amane-kanata
   name: 天音かなた
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru:
   - tag: single_hair_intake
     frequency: 0.5857
@@ -794,7 +794,7 @@
   new_tag_proposals: []
 - id: amane-misa
   name: 弥海砂
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: piasu
@@ -808,7 +808,7 @@
   new_tag_proposals: []
 - id: amayadori-machi
   name: 雨宿まち
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: chapatsu
@@ -826,12 +826,12 @@
   new_tag_proposals: []
 - id: amiya
   name: アーミヤ
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: ponytail
     tag: ponytail
-    frequency: 0.3408
+    frequency: 0.3406
     threshold: 0.35
   - id: paakaa
     tag: hood
@@ -840,7 +840,7 @@
   new_tag_proposals: []
 - id: amuro-ray
   name: アムロ・レイ
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: gunpuku
@@ -850,7 +850,7 @@
   new_tag_proposals: []
 - id: amuro-tooru
   name: 安室透
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: tebukuro
@@ -860,7 +860,7 @@
   new_tag_proposals: []
 - id: anchovy
   name: アンチョビ
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru:
   - tag: anzio_school_uniform
     frequency: 0.3677
@@ -876,7 +876,7 @@
   new_tag_proposals: []
 - id: andre-grandier
   name: アンドレ・グランディエ
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: tanpatsu
@@ -902,7 +902,7 @@
   new_tag_proposals: []
 - id: android-18
   name: 人造人間18号
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kyonyuu
@@ -962,7 +962,7 @@
   new_tag_proposals: []
 - id: angel-devil
   name: 天使の悪魔
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru:
   - tag: traditional_halo
     frequency: 0.5901
@@ -990,7 +990,7 @@
   new_tag_proposals: []
 - id: anya-forger
   name: アーニャ・フォージャー
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: tanpatsu
@@ -1000,7 +1000,7 @@
   new_tag_proposals: []
 - id: anzu-hinazuki
   name: 雛月加代
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kusekke
@@ -1010,7 +1010,7 @@
   new_tag_proposals: []
 - id: aomine-daiki
   name: 青峰大輝
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kurokami
@@ -1028,7 +1028,7 @@
   new_tag_proposals: []
 - id: aono-tsukune
   name: 青野月音
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: hikari-nashi
@@ -1054,21 +1054,21 @@
   new_tag_proposals: []
 - id: aozaki-aoko
   name: 蒼崎青子
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: akagami
     tag: red_hair
-    frequency: 0.2255
+    frequency: 0.2253
     threshold: 0.35
   - id: knit
     tag: sweater
-    frequency: 0.1727
+    frequency: 0.1734
     threshold: 0.35
   new_tag_proposals: []
 - id: aqua-konosuba
   name: アクア
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kyonyuu
@@ -1082,7 +1082,7 @@
   new_tag_proposals: []
 - id: araragi-koyomi
   name: 阿良々木暦
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: ahoge
@@ -1116,29 +1116,29 @@
   new_tag_proposals: []
 - id: arcueid-brunestud
   name: アルクェイド
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kyonyuu
     tag: large_breasts
-    frequency: 0.3698
+    frequency: 0.3697
     threshold: 0.5
   - id: kusekke
     tag: hair_between_eyes
-    frequency: 0.2762
+    frequency: 0.2764
     threshold: 0.5
   - id: chouhatsu
     tag: long_hair
-    frequency: 0.1734
+    frequency: 0.1733
     threshold: 0.35
   - id: tebukuro
     tag: gloves
-    frequency: 0.1553
+    frequency: 0.1552
     threshold: 0.35
   new_tag_proposals: []
 - id: arima-kana
   name: 有馬かな
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: semi-long
@@ -1152,7 +1152,7 @@
   new_tag_proposals: []
 - id: arima-kousei
   name: 有馬公生
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: heddohon
@@ -1162,21 +1162,21 @@
   new_tag_proposals: []
 - id: armin-arlert
   name: アルミン・アルレルト
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: tanpatsu
     tag: short_hair
-    frequency: 0.3315
+    frequency: 0.3333
     threshold: 0.35
   - id: josou
     tag: trap
-    frequency: 0.2247
+    frequency: 0.224
     threshold: 0.5
   new_tag_proposals: []
 - id: artoria-pendragon
   name: アルトリア・ペンドラゴン
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: chouhatsu
@@ -1222,7 +1222,7 @@
   new_tag_proposals: []
 - id: asahina-mikuru
   name: 朝比奈みくる
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kyonyuu
@@ -1270,7 +1270,7 @@
   new_tag_proposals: []
 - id: asakura-ryoko
   name: 朝倉涼子
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: buki
@@ -1280,7 +1280,7 @@
   new_tag_proposals: []
 - id: asakura-yoh
   name: 麻倉葉
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: buki
@@ -1290,7 +1290,7 @@
   new_tag_proposals: []
 - id: ash-lynx
   name: アッシュ・リンクス
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: aome
@@ -1318,7 +1318,7 @@
   new_tag_proposals: []
 - id: asirpa
   name: アシリパ
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: gaitou
@@ -1336,7 +1336,7 @@
   new_tag_proposals: []
 - id: asta-black-clover
   name: アスタ
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: akame
@@ -1404,7 +1404,7 @@
   new_tag_proposals: []
 - id: asui-tsuyu
   name: 蛙吹梅雨
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kusekke
@@ -1426,7 +1426,7 @@
   new_tag_proposals: []
 - id: atago-azur-lane
   name: 愛宕
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kin-no-me
@@ -1448,7 +1448,7 @@
   new_tag_proposals: []
 - id: atobe-keigo
   name: 跡部景吾
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: namida-bokuro
@@ -1462,7 +1462,7 @@
   new_tag_proposals: []
 - id: auron
   name: アーロン
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: shirogami
@@ -1508,7 +1508,7 @@
   new_tag_proposals: []
 - id: aventurine
   name: アベンチュリン
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru:
   - tag: aqua_shirt
     frequency: 0.3852
@@ -1540,7 +1540,7 @@
   new_tag_proposals: []
 - id: ayanami-rei
   name: 綾波レイ
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kusekke
@@ -1554,7 +1554,7 @@
   new_tag_proposals: []
 - id: ayanokouji-kiyotaka
   name: 綾小路清隆
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: muhyoujou
@@ -1568,7 +1568,7 @@
   new_tag_proposals: []
 - id: ayasaki-hayate
   name: 綾崎ハヤテ
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: tanpatsu
@@ -1582,7 +1582,7 @@
   new_tag_proposals: []
 - id: ayasato-mayoi
   name: 綾里真宵
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: pattsun
@@ -1600,7 +1600,7 @@
   new_tag_proposals: []
 - id: ayase-chihaya
   name: 綾瀬千早
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: seifuku
@@ -1610,7 +1610,7 @@
   new_tag_proposals: []
 - id: ayase-eli
   name: 絢瀬絵里
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kyonyuu
@@ -1628,7 +1628,7 @@
   new_tag_proposals: []
 - id: ayase-momo
   name: 綾瀬桃
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: semi-long
@@ -1654,7 +1654,7 @@
   new_tag_proposals: []
 - id: ayuzawa-misaki
   name: 鮎沢美咲
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kurokami
@@ -1688,7 +1688,7 @@
   new_tag_proposals: []
 - id: azura-fire-emblem
   name: アクア
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: buki
@@ -1698,7 +1698,7 @@
   new_tag_proposals: []
 - id: baiken
   name: バイケン
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru:
   - tag: one-eyed
     frequency: 0.5876
@@ -1724,7 +1724,7 @@
   new_tag_proposals: []
 - id: bakugou-katsuki
   name: 爆豪勝己
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: tebukuro
@@ -1742,7 +1742,7 @@
   new_tag_proposals: []
 - id: balalaika
   name: バラライカ
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru:
   - tag: cigar
     frequency: 0.4731
@@ -1762,7 +1762,7 @@
   new_tag_proposals: []
 - id: baobhan-sith
   name: バーヴァン・シー
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: piasu
@@ -1784,7 +1784,7 @@
   new_tag_proposals: []
 - id: barret-wallace
   name: バレット・ウォーレス
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kizuato
@@ -1814,7 +1814,7 @@
   new_tag_proposals: []
 - id: bayonetta
   name: ベヨネッタ
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kyonyuu
@@ -1832,7 +1832,7 @@
   new_tag_proposals: []
 - id: beatrice-umineko
   name: ベアトリーチェ
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: furiru
@@ -1866,7 +1866,7 @@
   new_tag_proposals: []
 - id: becky-blackbell
   name: ベッキー・ブラックベル
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: hinnyuu
@@ -1896,7 +1896,7 @@
   new_tag_proposals: []
 - id: bedivere
   name: ベディヴィエール
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru:
   - tag: airgetlam_(fate)
     frequency: 0.58
@@ -1932,7 +1932,7 @@
   new_tag_proposals: []
 - id: beidou
   name: 北斗
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru:
   - tag: hair_stick
     frequency: 0.4725
@@ -1960,7 +1960,7 @@
   new_tag_proposals: []
 - id: belfast-azur-lane
   name: ベルファスト
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: furiru
@@ -1974,7 +1974,7 @@
   new_tag_proposals: []
 - id: belldandy
   name: ベルダンディー
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kyonyuu
@@ -1990,9 +1990,31 @@
     frequency: 0.2
     threshold: 0.3
   new_tag_proposals: []
+- id: belle-zzz
+  name: ベル
+  date: '2026-12-01'
+  unmapped_danbooru: []
+  near_miss:
+  - id: kusekke
+    tag: hair_between_eyes
+    frequency: 0.4322
+    threshold: 0.5
+  - id: kyonyuu
+    tag: large_breasts
+    frequency: 0.3723
+    threshold: 0.5
+  - id: piasu
+    tag: earrings
+    frequency: 0.3296
+    threshold: 0.5
+  - id: tebukuro
+    tag: gloves
+    frequency: 0.1585
+    threshold: 0.35
+  new_tag_proposals: []
 - id: black-jack
   name: ブラック・ジャック
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: gaitou
@@ -2002,7 +2024,7 @@
   new_tag_proposals: []
 - id: black-swan
   name: ブラックスワン
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru:
   - tag: purple_dress
     frequency: 0.5406
@@ -2018,7 +2040,7 @@
   new_tag_proposals: []
 - id: boa-hancock
   name: ボア・ハンコック
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kyonyuu
@@ -2028,47 +2050,47 @@
   new_tag_proposals: []
 - id: bowser
   name: クッパ
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru:
   - tag: spiked_collar
-    frequency: 0.4231
+    frequency: 0.4217
   near_miss:
   - id: shippo
     tag: tail
-    frequency: 0.3173
+    frequency: 0.3163
     threshold: 0.35
   - id: yaeba
     tag: fangs
-    frequency: 0.2564
+    frequency: 0.2556
     threshold: 0.35
   - id: futomayu
     tag: thick_eyebrows
-    frequency: 0.2404
+    frequency: 0.2396
     threshold: 0.35
   - id: tanpatsu
     tag: short_hair
-    frequency: 0.2308
+    frequency: 0.23
     threshold: 0.35
   - id: akame
     tag: red_eyes
-    frequency: 0.2308
+    frequency: 0.23
     threshold: 0.35
   - id: bushouhige
     tag: facial_hair
-    frequency: 0.2083
+    frequency: 0.2077
     threshold: 0.35
   - id: gizaba
     tag: sharp_teeth
-    frequency: 0.2051
+    frequency: 0.2045
     threshold: 0.35
   - id: chouhatsu
     tag: long_hair
-    frequency: 0.1699
+    frequency: 0.1725
     threshold: 0.35
   new_tag_proposals: []
 - id: bridget-guilty-gear
   name: ブリジット
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru:
   - tag: hooded_jacket
     frequency: 0.5053
@@ -2098,7 +2120,7 @@
   new_tag_proposals: []
 - id: bruno-bucciarati
   name: ブローノ・ブチャラティ
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: tanpatsu
@@ -2108,7 +2130,7 @@
   new_tag_proposals: []
 - id: bulma
   name: ブルマ
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kyonyuu
@@ -2161,10 +2183,14 @@
     tag: purple_hair
     frequency: 0.1642
     threshold: 0.35
+  - id: keikan
+    tag: police
+    frequency: 0.1642
+    threshold: 0.35
   new_tag_proposals: []
 - id: casca
   name: キャスカ
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kishi
@@ -2194,7 +2220,7 @@
   new_tag_proposals: []
 - id: cc
   name: C.C.
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kusekke
@@ -2204,7 +2230,7 @@
   new_tag_proposals: []
 - id: celestia-ludenberg
   name: セレスティア・ルーデンベルク
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru:
   - tag: bonnet
     frequency: 0.3964
@@ -2220,7 +2246,7 @@
   new_tag_proposals: []
 - id: char-aznable
   name: シャア・アズナブル
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: helmet
@@ -2238,7 +2264,7 @@
   new_tag_proposals: []
 - id: chiaki-shinichi
   name: 千秋真一
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru:
   - tag: conductor_baton
     frequency: 1.0
@@ -2248,7 +2274,7 @@
   new_tag_proposals: []
 - id: chiba-mamoru
   name: 地場衛
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru:
   - tag: tuxedo
     frequency: 0.4062
@@ -2260,7 +2286,7 @@
   new_tag_proposals: []
 - id: chibiusa
   name: ちびうさ
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: piasu
@@ -2290,7 +2316,7 @@
   new_tag_proposals: []
 - id: chidori-kaname
   name: 千鳥かなめ
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: ponytail
@@ -2308,7 +2334,7 @@
   new_tag_proposals: []
 - id: chilchuck
   name: チルチャック
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: chairo-no-me
@@ -2334,7 +2360,7 @@
   new_tag_proposals: []
 - id: chinatsu-kano
   name: 鹿野千夏
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: semi-long
@@ -2370,7 +2396,7 @@
   new_tag_proposals: []
 - id: chun-li
   name: 春麗
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: piasu
@@ -2396,7 +2422,7 @@
   new_tag_proposals: []
 - id: ciel-phantomhive
   name: シエル・ファントムハイヴ
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: piasu
@@ -2439,27 +2465,27 @@
   near_miss:
   - id: megane
     tag: glasses
-    frequency: 0.3453
+    frequency: 0.345
     threshold: 0.35
   - id: kyonyuu
     tag: large_breasts
-    frequency: 0.2819
+    frequency: 0.2817
     threshold: 0.5
   - id: buki
     tag: weapon
-    frequency: 0.2213
+    frequency: 0.2211
     threshold: 0.35
   - id: kusekke
     tag: hair_between_eyes
-    frequency: 0.1818
+    frequency: 0.1826
     threshold: 0.5
   - id: seifuku
     tag: school_uniform
-    frequency: 0.1616
+    frequency: 0.1615
     threshold: 0.3
   - id: tebukuro
     tag: gloves
-    frequency: 0.157
+    frequency: 0.1569
     threshold: 0.35
   new_tag_proposals: []
 - id: cinnabar
@@ -2534,7 +2560,7 @@
   new_tag_proposals: []
 - id: columbina
   name: コロンビーナ
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru:
   - tag: head_wings
     frequency: 0.5943
@@ -2556,7 +2582,7 @@
   new_tag_proposals: []
 - id: daidouji-tomoyo
   name: 大道寺知世
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: murasaki-gami
@@ -2564,9 +2590,31 @@
     frequency: 0.2247
     threshold: 0.35
   new_tag_proposals: []
+- id: daiwa-scarlet
+  name: ダイワスカーレット
+  date: '2026-12-01'
+  unmapped_danbooru: []
+  near_miss:
+  - id: kusekke
+    tag: hair_between_eyes
+    frequency: 0.4616
+    threshold: 0.5
+  - id: furiru
+    tag: frills
+    frequency: 0.258
+    threshold: 0.35
+  - id: gunpuku
+    tag: epaulettes
+    frequency: 0.1938
+    threshold: 0.35
+  - id: sakotsu
+    tag: collarbone
+    frequency: 0.1818
+    threshold: 0.35
+  new_tag_proposals: []
 - id: damian-desmond
   name: ダミアン・デズモンド
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru:
   - tag: eden_academy_school_uniform
     frequency: 0.4565
@@ -2622,9 +2670,35 @@
     frequency: 0.219
     threshold: 0.35
   new_tag_proposals: []
+- id: darjeeling-gup
+  name: ダージリン
+  date: '2026-12-01'
+  unmapped_danbooru: []
+  near_miss:
+  - id: kyonyuu
+    tag: large_breasts
+    frequency: 0.2957
+    threshold: 0.5
+  - id: seifuku
+    tag: school_uniform
+    frequency: 0.2844
+    threshold: 0.3
+  - id: knit
+    tag: sweater
+    frequency: 0.2216
+    threshold: 0.35
+  - id: sakotsu
+    tag: collarbone
+    frequency: 0.1903
+    threshold: 0.35
+  - id: gunpuku
+    tag: military_uniform
+    frequency: 0.1722
+    threshold: 0.35
+  new_tag_proposals: []
 - id: darkness-konosuba
   name: ダクネス
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kusekke
@@ -2646,7 +2720,7 @@
   new_tag_proposals: []
 - id: dazai-osamu
   name: 太宰治
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: gaitou
@@ -2656,7 +2730,7 @@
   new_tag_proposals: []
 - id: diamond-hnk
   name: ダイヤモンド
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: shirogami
@@ -2682,7 +2756,7 @@
   new_tag_proposals: []
 - id: diluc
   name: ディルック
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: ahoge
@@ -2696,7 +2770,7 @@
   new_tag_proposals: []
 - id: dimitri-blaiddyd
   name: ディミトリ・アレクサンドル・ブレーダッド
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru:
   - tag: one_eye_covered
     frequency: 0.4078
@@ -2720,7 +2794,7 @@
   new_tag_proposals: []
 - id: dio-brando
   name: ディオ・ブランドー
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: piasu
@@ -2742,7 +2816,7 @@
   new_tag_proposals: []
 - id: dizzy-guilty-gear
   name: ディズィー
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru:
   - tag: asymmetrical_wings
     frequency: 0.5017
@@ -2770,7 +2844,7 @@
   new_tag_proposals: []
 - id: dragon-shiryu
   name: 紫龍
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: jingai
@@ -2817,28 +2891,28 @@
   near_miss:
   - id: chuukafuku
     tag: chinese_clothes
-    frequency: 0.2341
+    frequency: 0.234
     threshold: 0.35
   - id: midorigami
     tag: green_hair
-    frequency: 0.198
+    frequency: 0.1984
     threshold: 0.35
   - id: kin-no-me
     tag: orange_eyes
-    frequency: 0.1771
+    frequency: 0.177
     threshold: 0.35
   - id: buki
     tag: weapon
-    frequency: 0.1747
+    frequency: 0.1746
     threshold: 0.35
   - id: kyonyuu
     tag: large_breasts
-    frequency: 0.1624
+    frequency: 0.1623
     threshold: 0.5
   new_tag_proposals: []
 - id: dva
   name: D.Va
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: regent
@@ -2856,7 +2930,7 @@
   new_tag_proposals: []
 - id: echizen-ryoma
   name: 越前リョーマ
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: uniform
@@ -2870,7 +2944,7 @@
   new_tag_proposals: []
 - id: eda
   name: エダ
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kyonyuu
@@ -2888,7 +2962,7 @@
   new_tag_proposals: []
 - id: edogawa-conan
   name: 江戸川コナン
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kusekke
@@ -2902,7 +2976,7 @@
   new_tag_proposals: []
 - id: edward-elric
   name: エドワード・エルリック
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: tebukuro
@@ -2920,7 +2994,7 @@
   new_tag_proposals: []
 - id: elaina
   name: イレイナ
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: mitsuami
@@ -2972,7 +3046,7 @@
   new_tag_proposals: []
 - id: elias-ainsworth
   name: エリアス・エインズワース
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: chouhatsu
@@ -3004,31 +3078,45 @@
     frequency: 0.1875
     threshold: 0.35
   new_tag_proposals: []
+- id: ellen-joe
+  name: エレン・ジョー
+  date: '2026-12-01'
+  unmapped_danbooru: []
+  near_miss:
+  - id: choker
+    tag: choker
+    frequency: 0.1566
+    threshold: 0.35
+  - id: gizaba
+    tag: sharp_teeth
+    frequency: 0.1548
+    threshold: 0.35
+  new_tag_proposals: []
 - id: elysia
   name: エリシア
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru:
   - tag: diamond_(shape)
-    frequency: 0.371
+    frequency: 0.3708
   - tag: diamond-shaped_pupils
-    frequency: 0.3704
+    frequency: 0.3702
   near_miss:
   - id: tebukuro
     tag: gloves
-    frequency: 0.3298
+    frequency: 0.3302
     threshold: 0.35
   - id: messhu
     tag: multicolored_hair
-    frequency: 0.2154
+    frequency: 0.2152
     threshold: 0.35
   - id: shirogami
     tag: white_hair
-    frequency: 0.206
+    frequency: 0.2058
     threshold: 0.35
   new_tag_proposals: []
 - id: emilia
   name: エミリア
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kyonyuu
@@ -3042,7 +3130,7 @@
   new_tag_proposals: []
 - id: emiya-kiritsugu
   name: 衛宮切嗣
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: buki
@@ -3056,7 +3144,7 @@
   new_tag_proposals: []
 - id: emiya-shirou
   name: 衛宮士郎
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: buki
@@ -3082,7 +3170,7 @@
   new_tag_proposals: []
 - id: emma-neverland
   name: エマ
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kusekke
@@ -3096,7 +3184,7 @@
   new_tag_proposals: []
 - id: endou-mamoru
   name: 円堂守
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: uniform
@@ -3110,7 +3198,7 @@
   new_tag_proposals: []
 - id: enkidu
   name: エルキドゥ
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru:
   - tag: white_robe
     frequency: 0.4628
@@ -3122,7 +3210,7 @@
   new_tag_proposals: []
 - id: eren-yeager
   name: エレン・イェーガー
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: tanpatsu
@@ -3166,7 +3254,7 @@
   new_tag_proposals: []
 - id: eris-boreas-greyrat
   name: エリス・ボレアス・グレイラット
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kyonyuu
@@ -3200,7 +3288,7 @@
   new_tag_proposals: []
 - id: eureka
   name: エウレカ
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: choker
@@ -3212,9 +3300,39 @@
     frequency: 0.2005
     threshold: 0.35
   new_tag_proposals: []
+- id: exusiai-arknights
+  name: エクシア
+  date: '2026-12-01'
+  unmapped_danbooru:
+  - tag: traditional_halo
+    frequency: 0.4321
+  - tag: detached_wings
+    frequency: 0.426
+  near_miss:
+  - id: kin-no-me
+    tag: orange_eyes
+    frequency: 0.286
+    threshold: 0.35
+  - id: akame
+    tag: red_eyes
+    frequency: 0.2429
+    threshold: 0.35
+  - id: buki
+    tag: weapon
+    frequency: 0.2304
+    threshold: 0.35
+  - id: kusekke
+    tag: hair_between_eyes
+    frequency: 0.2147
+    threshold: 0.5
+  - id: ponytail
+    tag: one_side_up
+    frequency: 0.1541
+    threshold: 0.35
+  new_tag_proposals: []
 - id: fate-testarossa
   name: フェイト・テスタロッサ
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kyonyuu
@@ -3240,7 +3358,7 @@
   new_tag_proposals: []
 - id: faye-valentine
   name: フェイ・ヴァレンタイン
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kyonyuu
@@ -3258,7 +3376,7 @@
   new_tag_proposals: []
 - id: fennec
   name: フェネック
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kusekke
@@ -3268,7 +3386,7 @@
   new_tag_proposals: []
 - id: fern
   name: フェルン
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: buki
@@ -3282,7 +3400,7 @@
   new_tag_proposals: []
 - id: fiona-frost
   name: ナイトフォール
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kyonyuu
@@ -3320,7 +3438,7 @@
   new_tag_proposals: []
 - id: fischl
   name: フィッシュル
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: hinnyuu
@@ -3334,7 +3452,7 @@
   new_tag_proposals: []
 - id: flandre-scarlet
   name: フランドール・スカーレット
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: tanpatsu
@@ -3356,7 +3474,7 @@
   new_tag_proposals: []
 - id: florence-nightingale
   name: ナイチンゲール
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: naasu
@@ -3374,7 +3492,7 @@
   new_tag_proposals: []
 - id: frieren
   name: フリーレン
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: futomayu
@@ -3388,7 +3506,7 @@
   new_tag_proposals: []
 - id: frieza
   name: フリーザ
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kinniku
@@ -3448,7 +3566,7 @@
   new_tag_proposals: []
 - id: fuji-shuusuke
   name: 不二周助
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: uniform
@@ -3466,7 +3584,7 @@
   new_tag_proposals: []
 - id: fujibayashi-kyou
   name: 藤林杏
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: uniform
@@ -3480,7 +3598,7 @@
   new_tag_proposals: []
 - id: fujimiya-kaori
   name: 藤宮香織
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: knit
@@ -3498,16 +3616,16 @@
   new_tag_proposals: []
 - id: fujioka-haruhi
   name: 藤岡ハルヒ
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: chuuseiteki
     tag: reverse_trap
-    frequency: 0.376
+    frequency: 0.373
     threshold: 0.5
   - id: josou
     tag: crossdressing
-    frequency: 0.32
+    frequency: 0.3175
     threshold: 0.5
   new_tag_proposals: []
 - id: fujisaki-chihiro
@@ -3526,7 +3644,7 @@
   new_tag_proposals: []
 - id: fujiwara-chika
   name: 藤原千花
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: sakotsu
@@ -3536,7 +3654,7 @@
   new_tag_proposals: []
 - id: fujiwara-no-sai
   name: 藤原佐為
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: bukabuka
@@ -3562,7 +3680,7 @@
   new_tag_proposals: []
 - id: fujiwara-takumi
   name: 藤原拓海
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: tanpatsu
@@ -3580,7 +3698,7 @@
   new_tag_proposals: []
 - id: furina
   name: フリーナ
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru:
   - tag: blue_hat
     frequency: 0.388
@@ -3594,7 +3712,7 @@
   new_tag_proposals: []
 - id: furude-rika
   name: 古手梨花
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kemomimi
@@ -3608,7 +3726,7 @@
   new_tag_proposals: []
 - id: furukawa-nagisa
   name: 古河渚
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: semi-long
@@ -3622,7 +3740,7 @@
   new_tag_proposals: []
 - id: fushiguro-megumi
   name: 伏黒恵
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kusekke
@@ -3640,7 +3758,7 @@
   new_tag_proposals: []
 - id: gaara
   name: 我愛羅
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: midori-no-me
@@ -3662,7 +3780,7 @@
   new_tag_proposals: []
 - id: gabimaru
   name: 画眉丸
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kin-no-me
@@ -3672,7 +3790,7 @@
   new_tag_proposals: []
 - id: gabriel-tenma-white
   name: ガヴリール
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kusekke
@@ -3698,7 +3816,7 @@
   new_tag_proposals: []
 - id: ganondorf
   name: ガノンドロフ
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru:
   - tag: gerudo
     frequency: 0.3511
@@ -3742,7 +3860,7 @@
   new_tag_proposals: []
 - id: ganyu
   name: 甘雨
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kyonyuu
@@ -3760,7 +3878,7 @@
   new_tag_proposals: []
 - id: garnet-til-alexandros
   name: ガーネット
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: ponytail
@@ -3782,7 +3900,7 @@
   new_tag_proposals: []
 - id: gasai-yuno
   name: 我妻由乃
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: twintail
@@ -3800,7 +3918,7 @@
   new_tag_proposals: []
 - id: gawr-gura
   name: がうる・ぐら
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru:
   - tag: shark_hair_ornament
     frequency: 0.4304
@@ -3820,7 +3938,7 @@
   new_tag_proposals: []
 - id: genkai
   name: 幻海
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kodomo
@@ -3834,7 +3952,7 @@
   new_tag_proposals: []
 - id: genos
   name: ジェノス
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: piasu
@@ -3870,7 +3988,7 @@
   new_tag_proposals: []
 - id: geto-suguru
   name: 夏油傑
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: piasu
@@ -3892,7 +4010,7 @@
   new_tag_proposals: []
 - id: ghislaine-dedoldia
   name: ギレーヌ・デドルディア
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru:
   - tag: scar_on_stomach
     frequency: 0.7051
@@ -3916,7 +4034,7 @@
   new_tag_proposals: []
 - id: gilgamesh-fate
   name: ギルガメッシュ
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kishi
@@ -3934,7 +4052,7 @@
   new_tag_proposals: []
 - id: ginko
   name: ギンコ
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: midori-no-me
@@ -3948,7 +4066,7 @@
   new_tag_proposals: []
 - id: giorno-giovanna
   name: ジョルノ・ジョバァーナ
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: aome
@@ -3970,7 +4088,7 @@
   new_tag_proposals: []
 - id: gojo-satoru
   name: 五条悟
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kusekke
@@ -3988,7 +4106,7 @@
   new_tag_proposals: []
 - id: gojou-wakana
   name: 五条新菜
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: piasu
@@ -4034,7 +4152,7 @@
   new_tag_proposals: []
 - id: gokou-ruri
   name: 五更瑠璃
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: murasaki-no-me
@@ -4060,7 +4178,7 @@
   new_tag_proposals: []
 - id: gokudera-hayato
   name: 獄寺隼人
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: tanpatsu
@@ -4070,7 +4188,7 @@
   new_tag_proposals: []
 - id: gon-freecss
   name: ゴン＝フリークス
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: chairo-no-me
@@ -4088,7 +4206,7 @@
   new_tag_proposals: []
 - id: gotou-hitori
   name: 後藤ひとり
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kusekke
@@ -4106,7 +4224,7 @@
   new_tag_proposals: []
 - id: guts
   name: ガッツ
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: houtai
@@ -4120,7 +4238,7 @@
   new_tag_proposals: []
 - id: hachiken-yuugo
   name: 八軒勇吾
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: tanpatsu
@@ -4162,7 +4280,7 @@
   new_tag_proposals: []
 - id: hachikuji-mayoi
   name: 八九寺真宵
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: yaeba
@@ -4188,7 +4306,7 @@
   new_tag_proposals: []
 - id: haibara-ai
   name: 灰原哀
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kusekke
@@ -4202,7 +4320,7 @@
   new_tag_proposals: []
 - id: hakurei-reimu
   name: 博麗霊夢
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: chairo-no-me
@@ -4220,7 +4338,7 @@
   new_tag_proposals: []
 - id: hanagaki-takemichi
   name: 花垣武道
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: houtai
@@ -4239,12 +4357,12 @@
   near_miss:
   - id: kusekke
     tag: hair_between_eyes
-    frequency: 0.3832
+    frequency: 0.3833
     threshold: 0.5
   new_tag_proposals: []
 - id: hanamoto-hagumi
   name: 花本はぐみ
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: murasaki-no-me
@@ -4270,7 +4388,7 @@
   new_tag_proposals: []
 - id: hanekawa-tsubasa
   name: 羽川翼
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: murasaki-no-me
@@ -4296,7 +4414,7 @@
   new_tag_proposals: []
 - id: hange-zoe
   name: ハンジ・ゾエ
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: tanpatsu
@@ -4310,7 +4428,7 @@
   new_tag_proposals: []
 - id: harry-potter
   name: ハリー・ポッター
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru:
   - tag: hogwarts_school_uniform
     frequency: 0.646
@@ -4344,7 +4462,7 @@
   new_tag_proposals: []
 - id: haru-beastars
   name: ハル
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: shippo
@@ -4366,7 +4484,7 @@
   new_tag_proposals: []
 - id: haruno-sakura
   name: 春野サクラ
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: ninja
@@ -4388,7 +4506,7 @@
   new_tag_proposals: []
 - id: hashibira-inosuke
   name: 嘴平伊之助
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: tanpatsu
@@ -4418,7 +4536,7 @@
   new_tag_proposals: []
 - id: hashida-itaru
   name: 橋田至
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: tanpatsu
@@ -4428,7 +4546,7 @@
   new_tag_proposals: []
 - id: hata-no-kokoro
   name: 秦こころ
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru:
   - tag: plaid_shirt
     frequency: 0.5631
@@ -4442,7 +4560,7 @@
   new_tag_proposals: []
 - id: hatake-kakashi
   name: はたけカカシ
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: sakadachi-gami
@@ -4468,7 +4586,7 @@
   new_tag_proposals: []
 - id: hatori-chise
   name: 羽鳥チセ
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kusekke
@@ -4486,17 +4604,17 @@
   new_tag_proposals: []
 - id: hatsune-miku
   name: 初音ミク
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kusekke
     tag: hair_between_eyes
-    frequency: 0.2656
+    frequency: 0.2658
     threshold: 0.5
   new_tag_proposals: []
 - id: hattori-heiji
   name: 服部平次
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: seifuku
@@ -4506,7 +4624,7 @@
   new_tag_proposals: []
 - id: hayakawa-aki
   name: 早川アキ
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: piasu
@@ -4532,21 +4650,21 @@
   new_tag_proposals: []
 - id: hayasaka-ai
   name: 早坂愛
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: sakotsu
     tag: collarbone
-    frequency: 0.2987
+    frequency: 0.2995
     threshold: 0.35
   - id: kyonyuu
     tag: large_breasts
-    frequency: 0.1981
+    frequency: 0.1979
     threshold: 0.5
   new_tag_proposals: []
 - id: heero-yuy
   name: ヒイロ・ユイ
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kusekke
@@ -4560,7 +4678,7 @@
   new_tag_proposals: []
 - id: heiwajima-shizuo
   name: 平和島静雄
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kin-no-me
@@ -4574,7 +4692,7 @@
   new_tag_proposals: []
 - id: hibari-kyoya
   name: 雲雀恭弥
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: buki
@@ -4588,7 +4706,7 @@
   new_tag_proposals: []
 - id: hibino-kafka
   name: 日比野カフカ
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: sakadachi-gami
@@ -4612,7 +4730,7 @@
   new_tag_proposals: []
 - id: hiei
   name: 飛影
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: daisan-no-me
@@ -4630,7 +4748,7 @@
   new_tag_proposals: []
 - id: higashikata-jousuke
   name: 東方仗助
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: piasu
@@ -4652,7 +4770,7 @@
   new_tag_proposals: []
 - id: higurashi-kagome
   name: 日暮かごめ
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kusekke
@@ -4670,7 +4788,7 @@
   new_tag_proposals: []
 - id: higuruma-hiromi
   name: 日車寛見
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kurome
@@ -4680,7 +4798,7 @@
   new_tag_proposals: []
 - id: hiiragi-kagami
   name: 柊かがみ
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: tsurime
@@ -4694,7 +4812,7 @@
   new_tag_proposals: []
 - id: hijikata-toshizou
   name: 土方歳三
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: ponytail
@@ -4740,7 +4858,7 @@
   new_tag_proposals: []
 - id: hijikata-toushirou
   name: 土方十四郎
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: buki
@@ -4758,7 +4876,7 @@
   new_tag_proposals: []
 - id: hikigaya-hachiman
   name: 比企谷八幡
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: seifuku
@@ -4772,7 +4890,7 @@
   new_tag_proposals: []
 - id: hikigaya-komachi
   name: 比企谷小町
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: hinnyuu
@@ -4794,7 +4912,7 @@
   new_tag_proposals: []
 - id: himemiya-anthy
   name: 姫宮アンシー
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru:
   - tag: bindi
     frequency: 0.3529
@@ -4826,7 +4944,7 @@
   new_tag_proposals: []
 - id: himeno-chainsaw-man
   name: 姫野
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kyonyuu
@@ -4844,7 +4962,7 @@
   new_tag_proposals: []
 - id: himmel
   name: ヒンメル
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: erufu
@@ -4886,7 +5004,7 @@
   new_tag_proposals: []
 - id: himura-kenshin
   name: 緋村剣心
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru:
   - tag: red_kimono
     frequency: 0.3597
@@ -4914,12 +5032,12 @@
   new_tag_proposals: []
 - id: hina-blue-archive
   name: 空崎ヒナ
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: hinnyuu
     tag: small_breasts
-    frequency: 0.347
+    frequency: 0.3468
     threshold: 0.5
   - id: tebukuro
     tag: gloves
@@ -4928,7 +5046,7 @@
   new_tag_proposals: []
 - id: hinata-hajime
   name: 日向創
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: akame
@@ -4938,7 +5056,7 @@
   new_tag_proposals: []
 - id: hinata-hideki
   name: 日向秀樹
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: aome
@@ -4956,7 +5074,7 @@
   new_tag_proposals: []
 - id: hinata-shouyou
   name: 日向翔陽
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: uniform
@@ -4970,7 +5088,7 @@
   new_tag_proposals: []
 - id: hino-rei
   name: 火野レイ
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: oukan
@@ -4984,7 +5102,7 @@
   new_tag_proposals: []
 - id: hirasawa-yui
   name: 平沢唯
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: gakki
@@ -4994,7 +5112,7 @@
   new_tag_proposals: []
 - id: hiratsuka-shizuka
   name: 平塚静
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kyonyuu
@@ -5028,7 +5146,7 @@
   new_tag_proposals: []
 - id: hiruma-youichi
   name: 蛭魔妖一
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: tanpatsu
@@ -5038,7 +5156,7 @@
   new_tag_proposals: []
 - id: hisoka-morow
   name: ヒソカ
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: piasu
@@ -5060,7 +5178,7 @@
   new_tag_proposals: []
 - id: hitsugaya-toushirou
   name: 日番谷冬獅郎
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: sakadachi-gami
@@ -5078,7 +5196,7 @@
   new_tag_proposals: []
 - id: hodaka-morishima
   name: 森嶋帆高
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru:
   - tag: wet
     frequency: 0.5
@@ -5112,25 +5230,25 @@
   new_tag_proposals: []
 - id: holo
   name: ホロ
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: yaeba
     tag: fang
-    frequency: 0.2296
+    frequency: 0.2295
     threshold: 0.35
   - id: hinnyuu
     tag: small_breasts
-    frequency: 0.2271
+    frequency: 0.227
     threshold: 0.5
   - id: pattsun
     tag: blunt_bangs
-    frequency: 0.1659
+    frequency: 0.1658
     threshold: 0.4
   new_tag_proposals: []
 - id: honda-tooru
   name: 本田透
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: itome
@@ -5148,12 +5266,12 @@
   new_tag_proposals: []
 - id: hong-meiling
   name: 紅美鈴
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru:
   - tag: hat_ornament
-    frequency: 0.3708
+    frequency: 0.3706
   - tag: star_hat_ornament
-    frequency: 0.3676
+    frequency: 0.3674
   near_miss:
   - id: kyonyuu
     tag: large_breasts
@@ -5166,7 +5284,7 @@
   new_tag_proposals: []
 - id: hori-kyouko
   name: 堀京子
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: knit
@@ -5194,7 +5312,7 @@
   new_tag_proposals: []
 - id: horikita-suzune
   name: 堀北鈴音
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: murasaki-no-me
@@ -5211,28 +5329,28 @@
   date: '2026-12-01'
   unmapped_danbooru:
   - tag: cuffs
-    frequency: 0.3868
+    frequency: 0.3871
   near_miss:
   - id: kyonyuu
     tag: large_breasts
-    frequency: 0.4369
+    frequency: 0.4368
     threshold: 0.5
   - id: erufu
     tag: pointy_ears
-    frequency: 0.3218
+    frequency: 0.3217
     threshold: 0.35
   - id: wasou
     tag: japanese_clothes
-    frequency: 0.1883
+    frequency: 0.1882
     threshold: 0.35
   - id: oni
     tag: oni
-    frequency: 0.1759
+    frequency: 0.1758
     threshold: 0.35
   new_tag_proposals: []
 - id: hoshii-miki
   name: 星井美希
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kyonyuu
@@ -5242,7 +5360,7 @@
   new_tag_proposals: []
 - id: hoshino-ai
   name: 星野アイ
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kusekke
@@ -5264,7 +5382,7 @@
   new_tag_proposals: []
 - id: hoshino-aquamarine
   name: 星野アクアマリン
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: paakaa
@@ -5278,12 +5396,12 @@
   new_tag_proposals: []
 - id: hoshino-blue-archive
   name: 小鳥遊ホシノ
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: tebukuro
     tag: gloves
-    frequency: 0.225
+    frequency: 0.2248
     threshold: 0.35
   - id: hinnyuu
     tag: small_breasts
@@ -5308,7 +5426,7 @@
   new_tag_proposals: []
 - id: hoshino-ruby
   name: 星野ルビー
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kusekke
@@ -5330,7 +5448,7 @@
   new_tag_proposals: []
 - id: hoshizora-rin
   name: 星空凛
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: midori-no-me
@@ -5348,7 +5466,7 @@
   new_tag_proposals: []
 - id: houjou-satoko
   name: 北条沙都子
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kusekke
@@ -5382,7 +5500,7 @@
   new_tag_proposals: []
 - id: hououji-fuu
   name: 鳳凰寺風
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kishi
@@ -5456,7 +5574,7 @@
   new_tag_proposals: []
 - id: houshou-marine
   name: 宝鐘マリン
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: tebukuro
@@ -5470,7 +5588,7 @@
   new_tag_proposals: []
 - id: howl
   name: ハウル
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kusekke
@@ -5496,7 +5614,7 @@
   new_tag_proposals: []
 - id: hu-tao
   name: 胡桃
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kusekke
@@ -5564,7 +5682,7 @@
   new_tag_proposals: []
 - id: hyuuga-hinata
   name: 日向ヒナタ
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kyonyuu
@@ -5586,7 +5704,7 @@
   new_tag_proposals: []
 - id: hyuuga-neji
   name: 日向ネジ
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: houtai
@@ -5656,7 +5774,7 @@
   new_tag_proposals: []
 - id: ichihara-yuuko
   name: 壱原侑子
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kyonyuu
@@ -5674,7 +5792,7 @@
   new_tag_proposals: []
 - id: ichijou-hotaru
   name: 一条蛍
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: chapatsu
@@ -5692,7 +5810,7 @@
   new_tag_proposals: []
 - id: ichikawa-kyoutarou
   name: 市川京太郎
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: chouhatsu
@@ -5722,7 +5840,7 @@
   new_tag_proposals: []
 - id: ichimaru-gin
   name: 市丸ギン
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: itome
@@ -5744,7 +5862,7 @@
   new_tag_proposals: []
 - id: ichinose-kotomi
   name: 一ノ瀬ことみ
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: murasaki-gami
@@ -5754,7 +5872,7 @@
   new_tag_proposals: []
 - id: ieiri-shouko
   name: 家入硝子
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: tanpatsu
@@ -5788,7 +5906,7 @@
   new_tag_proposals: []
 - id: iguro-obanai
   name: 伊黒小芭内
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru:
   - tag: snake
     frequency: 0.8182
@@ -5824,7 +5942,7 @@
   new_tag_proposals: []
 - id: ijichi-nijika
   name: 伊地知虹夏
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: seifuku
@@ -5838,7 +5956,7 @@
   new_tag_proposals: []
 - id: ikari-shinji
   name: 碇シンジ
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kurokami
@@ -5866,7 +5984,7 @@
   new_tag_proposals: []
 - id: ikusaba-mukuro
   name: 戦刃むくろ
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: aome
@@ -5904,7 +6022,7 @@
   new_tag_proposals: []
 - id: illyasviel-von-einzbern
   name: イリヤスフィール・フォン・アインツベルン
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: hinnyuu
@@ -5960,7 +6078,7 @@
   new_tag_proposals: []
 - id: imaizumi-shunsuke
   name: 今泉俊輔
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: chouhatsu
@@ -5998,7 +6116,7 @@
   new_tag_proposals: []
 - id: index
   name: インデックス
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: shirogami
@@ -6008,17 +6126,17 @@
   new_tag_proposals: []
 - id: inoue-orihime
   name: 井上織姫
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: chapatsu
     tag: brown_hair
-    frequency: 0.2156
+    frequency: 0.2154
     threshold: 0.35
   new_tag_proposals: []
 - id: inoue-takina
   name: 井ノ上たきな
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: buki
@@ -6028,7 +6146,7 @@
   new_tag_proposals: []
 - id: integra-hellsing
   name: インテグラ
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kasshoku
@@ -6046,7 +6164,7 @@
   new_tag_proposals: []
 - id: inumaki-toge
   name: 狗巻棘
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kusekke
@@ -6060,7 +6178,7 @@
   new_tag_proposals: []
 - id: inuyasha
   name: 犬夜叉
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kusekke
@@ -6083,15 +6201,15 @@
   - tag: character_hair_ornament
     frequency: 0.7438
   - tag: bow-shaped_hair
-    frequency: 0.7006
+    frequency: 0.7007
   - tag: yellow_jacket
-    frequency: 0.683
+    frequency: 0.6828
   - tag: single_leg_pantyhose
-    frequency: 0.3872
+    frequency: 0.3874
   near_miss:
   - id: twintail
     tag: twintails
-    frequency: 0.2754
+    frequency: 0.2753
     threshold: 0.35
   - id: momoiro-no-me
     tag: pink_eyes
@@ -6107,7 +6225,7 @@
     threshold: 0.35
   - id: sakotsu
     tag: collarbone
-    frequency: 0.1614
+    frequency: 0.1613
     threshold: 0.35
   new_tag_proposals: []
 - id: iroha-samurai-spirits
@@ -6130,7 +6248,7 @@
   new_tag_proposals: []
 - id: ishida-shouya
   name: 石田将也
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: seifuku
@@ -6144,7 +6262,7 @@
   new_tag_proposals: []
 - id: ishigami-senku
   name: 石神千空
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kusekke
@@ -6162,7 +6280,7 @@
   new_tag_proposals: []
 - id: ishigami-yuu
   name: 石上優
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: sakotsu
@@ -6180,7 +6298,7 @@
   new_tag_proposals: []
 - id: ishikawa-goemon
   name: 石川五ェ門
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kurome
@@ -6210,7 +6328,7 @@
   new_tag_proposals: []
 - id: isshiki-iroha
   name: 一色いろは
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: sakotsu
@@ -6228,7 +6346,7 @@
   new_tag_proposals: []
 - id: itadori-yuuji
   name: 虎杖悠仁
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kokuin
@@ -6262,7 +6380,7 @@
   new_tag_proposals: []
 - id: itoshiki-nozomu
   name: 糸色望
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: ahoge
@@ -6288,7 +6406,7 @@
   new_tag_proposals: []
 - id: itou-kaiji
   name: 伊藤開司
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: tabako
@@ -6296,9 +6414,31 @@
     frequency: 0.1963
     threshold: 0.3
   new_tag_proposals: []
+- id: itsumi-erika
+  name: 逸見エリカ
+  date: '2026-12-01'
+  unmapped_danbooru: []
+  near_miss:
+  - id: semi-long
+    tag: medium_hair
+    frequency: 0.3309
+    threshold: 0.35
+  - id: gunpuku
+    tag: military_uniform
+    frequency: 0.28
+    threshold: 0.35
+  - id: seifuku
+    tag: school_uniform
+    frequency: 0.1844
+    threshold: 0.3
+  - id: kyonyuu
+    tag: large_breasts
+    frequency: 0.1708
+    threshold: 0.5
+  new_tag_proposals: []
 - id: iwakura-lain
   name: 岩倉玲音
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: muhyoujou
@@ -6308,7 +6448,7 @@
   new_tag_proposals: []
 - id: iwakura-mitsumi
   name: 岩倉美津未
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: itome
@@ -6334,7 +6474,7 @@
   new_tag_proposals: []
 - id: iwatani-naofumi
   name: 岩谷尚文
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: paakaa
@@ -6352,7 +6492,7 @@
   new_tag_proposals: []
 - id: izayoi-sakuya
   name: 十六夜咲夜
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: akame
@@ -6366,17 +6506,17 @@
   new_tag_proposals: []
 - id: izumi-konata
   name: 泉こなた
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kusekke
     tag: hair_between_eyes
-    frequency: 0.2477
+    frequency: 0.2476
     threshold: 0.5
   new_tag_proposals: []
 - id: izumi-sagiri
   name: 和泉紗霧
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: ponytail
@@ -6398,7 +6538,7 @@
   new_tag_proposals: []
 - id: izumo-fuuko
   name: 出雲風子
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kusekke
@@ -6420,7 +6560,7 @@
   new_tag_proposals: []
 - id: jabami-yumeko
   name: 蛇喰夢子
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: yubiwa
@@ -6430,7 +6570,7 @@
   new_tag_proposals: []
 - id: jakob-fire-emblem
   name: ジョーカー
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru:
   - tag: nohrian_butler_uniform
     frequency: 0.552
@@ -6460,7 +6600,7 @@
   new_tag_proposals: []
 - id: jeanne-alter
   name: ジャンヌ・ダルク〔オルタ〕
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: tebukuro
@@ -6477,15 +6617,15 @@
     threshold: 0.35
   - id: kishi
     tag: armor
-    frequency: 0.2082
+    frequency: 0.2084
     threshold: 0.4
   - id: yoroi
     tag: armor
-    frequency: 0.2082
+    frequency: 0.2084
     threshold: 0.35
   - id: sakotsu
     tag: collarbone
-    frequency: 0.1984
+    frequency: 0.1982
     threshold: 0.35
   - id: choker
     tag: choker
@@ -6494,7 +6634,7 @@
   new_tag_proposals: []
 - id: jeanne-d-arc-fate
   name: ジャンヌ・ダルク
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru:
   - tag: headpiece
     frequency: 0.3765
@@ -6526,7 +6666,7 @@
   new_tag_proposals: []
 - id: jibril
   name: ジブリール
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru:
   - tag: spiked_halo
     frequency: 0.8522
@@ -6542,7 +6682,7 @@
   new_tag_proposals: []
 - id: jigen-daisuke
   name: 次元大介
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kurome
@@ -6552,7 +6692,7 @@
   new_tag_proposals: []
 - id: jill-valentine
   name: ジル・バレンタイン
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kyonyuu
@@ -6562,7 +6702,7 @@
   new_tag_proposals: []
 - id: jingliu
   name: 鏡流
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru:
   - tag: blue_dress
     frequency: 0.3516
@@ -6598,7 +6738,7 @@
   new_tag_proposals: []
 - id: jinshi
   name: 壬氏
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: roobu
@@ -6608,7 +6748,7 @@
   new_tag_proposals: []
 - id: jiraiya
   name: 自来也
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kurome
@@ -6652,7 +6792,7 @@
   new_tag_proposals: []
 - id: joseph-joestar
   name: ジョセフ・ジョースター
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: chapatsu
@@ -6714,8 +6854,6 @@
     frequency: 0.4409
   - tag: rabbit_tail
     frequency: 0.4094
-  - tag: police
-    frequency: 0.3543
   near_miss:
   - id: hinnyuu
     tag: small_breasts
@@ -6754,7 +6892,7 @@
   new_tag_proposals: []
 - id: kabru
   name: カブルー
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kusekke
@@ -6838,7 +6976,7 @@
   new_tag_proposals: []
 - id: kaeya
   name: ガイア
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kusekke
@@ -6856,7 +6994,7 @@
   new_tag_proposals: []
 - id: kafka-honkai
   name: カフカ
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru:
   - tag: purple_gloves
     frequency: 0.3926
@@ -6876,7 +7014,7 @@
   new_tag_proposals: []
 - id: kafuu-chino
   name: 香風智乃
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kusekke
@@ -6894,7 +7032,7 @@
   new_tag_proposals: []
 - id: kaga-kancolle
   name: 加賀
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kyonyuu
@@ -6920,7 +7058,7 @@
   new_tag_proposals: []
 - id: kagami-taiga
   name: 火神大我
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: sakotsu
@@ -6942,7 +7080,7 @@
   new_tag_proposals: []
 - id: kagamihara-nadeshiko
   name: 各務原なでしこ
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: twintail
@@ -6990,7 +7128,7 @@
   new_tag_proposals: []
 - id: kagamine-rin
   name: 鏡音リン
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: heddohon
@@ -7008,7 +7146,7 @@
   new_tag_proposals: []
 - id: kagari-atsuko
   name: 篝敦子
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: majo
@@ -7030,21 +7168,21 @@
   new_tag_proposals: []
 - id: kageyama-shigeo
   name: 影山茂夫
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kurome
     tag: black_eyes
-    frequency: 0.3184
+    frequency: 0.3202
     threshold: 0.35
   - id: pattsun
     tag: blunt_bangs
-    frequency: 0.2737
+    frequency: 0.273
     threshold: 0.4
   new_tag_proposals: []
 - id: kageyama-tobio
   name: 影山飛雄
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kusekke
@@ -7054,7 +7192,7 @@
   new_tag_proposals: []
 - id: kagura
   name: 神楽
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: chouhatsu
@@ -7068,7 +7206,7 @@
   new_tag_proposals: []
 - id: kagurazaka-asuna
   name: 神楽坂明日菜
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: seifuku
@@ -7090,7 +7228,7 @@
   new_tag_proposals: []
 - id: kaiba-seto
   name: 海馬瀬人
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kusekke
@@ -7100,7 +7238,7 @@
   new_tag_proposals: []
 - id: kaidou-shun
   name: 海藤瞬
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru:
   - tag: torn_clothes
     frequency: 0.5
@@ -7150,7 +7288,7 @@
   new_tag_proposals: []
 - id: kaine
   name: カイネ
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kyonyuu
@@ -7172,7 +7310,7 @@
   new_tag_proposals: []
 - id: kaitou-kid
   name: 怪盗キッド
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kurokami
@@ -7186,29 +7324,29 @@
   new_tag_proposals: []
 - id: kaltsit
   name: ケルシー
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: midorigami
     tag: green_hair
-    frequency: 0.3411
+    frequency: 0.3412
     threshold: 0.35
   - id: chouhatsu
     tag: long_hair
-    frequency: 0.2719
+    frequency: 0.2724
     threshold: 0.35
   - id: semi-long
     tag: medium_hair
-    frequency: 0.1923
+    frequency: 0.1921
     threshold: 0.35
   - id: kyonyuu
     tag: large_breasts
-    frequency: 0.1767
+    frequency: 0.1766
     threshold: 0.5
   new_tag_proposals: []
 - id: kamado-nezuko
   name: 竈門禰豆子
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: akagami
@@ -7218,7 +7356,7 @@
   new_tag_proposals: []
 - id: kamado-tanjirou
   name: 竈門炭治郎
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: akagami
@@ -7276,7 +7414,7 @@
   new_tag_proposals: []
 - id: kamina
   name: カミナ
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: akame
@@ -7290,7 +7428,7 @@
   new_tag_proposals: []
 - id: kaminari-denki
   name: 上鳴電気
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kurokami
@@ -7312,7 +7450,7 @@
   new_tag_proposals: []
 - id: kamio-haruko
   name: 神尾晴子
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: ponytail
@@ -7330,7 +7468,7 @@
   new_tag_proposals: []
 - id: kamisato-ayaka
   name: 神里綾華
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kishi
@@ -7364,7 +7502,7 @@
   new_tag_proposals: []
 - id: kamiya-kaoru
   name: 神谷薫
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: aogami
@@ -7396,7 +7534,7 @@
   new_tag_proposals: []
 - id: kaname-madoka
   name: 鹿目まどか
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: furiru
@@ -7410,37 +7548,37 @@
   new_tag_proposals: []
 - id: kanbaru-suruga
   name: 神原駿河
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: aogami
     tag: blue_hair
-    frequency: 0.2766
+    frequency: 0.2762
     threshold: 0.35
   - id: murasaki-gami
     tag: purple_hair
-    frequency: 0.1854
+    frequency: 0.1851
     threshold: 0.35
   - id: kusekke
     tag: hair_between_eyes
-    frequency: 0.1839
+    frequency: 0.1836
     threshold: 0.5
   - id: chouhatsu
     tag: long_hair
-    frequency: 0.1809
+    frequency: 0.1821
     threshold: 0.35
   - id: sakotsu
     tag: collarbone
-    frequency: 0.1702
+    frequency: 0.17
     threshold: 0.35
   - id: futomayu
     tag: thick_eyebrows
-    frequency: 0.1535
+    frequency: 0.1548
     threshold: 0.35
   new_tag_proposals: []
 - id: kanda-yuu
   name: 神田ユウ
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kusekke
@@ -7470,7 +7608,7 @@
   new_tag_proposals: []
 - id: kaneki-ken
   name: 金木研
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kamen
@@ -7500,7 +7638,7 @@
   new_tag_proposals: []
 - id: kanna-kamui
   name: カンナカムイ
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru:
   - tag: hair_beads
     frequency: 0.5144
@@ -7520,7 +7658,7 @@
   new_tag_proposals: []
 - id: kanroji-mitsuri
   name: 甘露寺蜜璃
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: buki
@@ -7534,7 +7672,7 @@
   new_tag_proposals: []
 - id: kanzaki-ranko
   name: 神崎蘭子
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: furiru
@@ -7600,7 +7738,7 @@
   new_tag_proposals: []
 - id: kasane-teto
   name: 重音テト
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: tanpatsu
@@ -7610,7 +7748,7 @@
   new_tag_proposals: []
 - id: kashima-kancolle
   name: 鹿島
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: gunpuku
@@ -7624,7 +7762,7 @@
   new_tag_proposals: []
 - id: kasuga-ayumu
   name: 春日歩
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: chouhatsu
@@ -7642,7 +7780,7 @@
   new_tag_proposals: []
 - id: kataoka-yuuki
   name: 片岡優希
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: midori-no-me
@@ -7656,7 +7794,7 @@
   new_tag_proposals: []
 - id: katou-asuka
   name: 加藤明日香
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: aome
@@ -7678,7 +7816,7 @@
   new_tag_proposals: []
 - id: katsura-kotonoha
   name: 桂言葉
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kyonyuu
@@ -7692,7 +7830,7 @@
   new_tag_proposals: []
 - id: katsuragi-misato
   name: 葛城ミサト
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kyonyuu
@@ -7706,7 +7844,7 @@
   new_tag_proposals: []
 - id: kawamoto-hinata
   name: 川本ひなた
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru:
   - tag: dot_nose
     frequency: 0.4444
@@ -7722,7 +7860,7 @@
   new_tag_proposals: []
 - id: kawasaki-saki
   name: 川崎沙希
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru:
   - tag: pink_scrunchie
     frequency: 0.4333
@@ -7738,7 +7876,7 @@
   new_tag_proposals: []
 - id: kawashima-ami
   name: 川嶋亜美
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: aome
@@ -7752,7 +7890,7 @@
   new_tag_proposals: []
 - id: kazama-jin
   name: 風間仁
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru:
   - tag: v-shaped_eyebrows
     frequency: 0.4201
@@ -7786,7 +7924,7 @@
   new_tag_proposals: []
 - id: kazanari-tsubasa
   name: 風鳴翼
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kusekke
@@ -7804,7 +7942,7 @@
   new_tag_proposals: []
 - id: kazehaya-shouta
   name: 風早翔太
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: chouhatsu
@@ -7842,7 +7980,7 @@
   new_tag_proposals: []
 - id: kenshirou
   name: ケンシロウ
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kurokami
@@ -7872,7 +8010,7 @@
   new_tag_proposals: []
 - id: kibutsuji-muzan
   name: 鬼舞辻無惨
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: chouhatsu
@@ -7906,7 +8044,7 @@
   new_tag_proposals: []
 - id: kiki
   name: キキ
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: chairo-no-me
@@ -7924,7 +8062,7 @@
   new_tag_proposals: []
 - id: kikuchi-makoto
   name: 菊地真
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kurome
@@ -7950,7 +8088,7 @@
   new_tag_proposals: []
 - id: kikyou
   name: 桔梗
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: buki
@@ -7972,7 +8110,7 @@
   new_tag_proposals: []
 - id: killua-zoldyck
   name: キルア＝ゾルディック
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: sakadachi-gami
@@ -7990,7 +8128,7 @@
   new_tag_proposals: []
 - id: kindaichi-hajime
   name: 金田一一
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: sakotsu
@@ -8086,7 +8224,7 @@
   new_tag_proposals: []
 - id: kino-makoto
   name: 木野まこと
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kyonyuu
@@ -8104,7 +8242,7 @@
   new_tag_proposals: []
 - id: kinomoto-sakura
   name: 木之本桜
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: tebukuro
@@ -8122,7 +8260,7 @@
   new_tag_proposals: []
 - id: kinomoto-touya
   name: 木之本桃矢
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kurokami
@@ -8156,7 +8294,7 @@
   new_tag_proposals: []
 - id: kira-yamato
   name: キラ・ヤマト
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kusekke
@@ -8170,7 +8308,7 @@
   new_tag_proposals: []
 - id: kirby
   name: カービィ
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: chouhatsu
@@ -8180,7 +8318,7 @@
   new_tag_proposals: []
 - id: kirigaya-kazuto
   name: キリト
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kusekke
@@ -8210,7 +8348,7 @@
   new_tag_proposals: []
 - id: kirigiri-kyouko
   name: 霧切響子
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: pattsun
@@ -8228,7 +8366,7 @@
   new_tag_proposals: []
 - id: kirijo-mitsuru
   name: 桐条美鶴
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kyonyuu
@@ -8246,7 +8384,7 @@
   new_tag_proposals: []
 - id: kirima-syaro
   name: 桐間紗路
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru:
   - tag: fleur_de_lapin_uniform
     frequency: 0.375
@@ -8270,7 +8408,7 @@
   new_tag_proposals: []
 - id: kirisaki-chitoge
   name: 桐崎千棘
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kusekke
@@ -8288,7 +8426,7 @@
   new_tag_proposals: []
 - id: kirisame-marisa
   name: 霧雨魔理沙
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: furiru
@@ -8298,7 +8436,7 @@
   new_tag_proposals: []
 - id: kirishima-touka
   name: 霧嶋董香
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: aogami
@@ -8324,7 +8462,7 @@
   new_tag_proposals: []
 - id: kiriyama-rei
   name: 桐山零
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: tanpatsu
@@ -8374,7 +8512,7 @@
   new_tag_proposals: []
 - id: kiryu-kazuma
   name: 桐生一馬
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kinniku
@@ -8388,7 +8526,7 @@
   new_tag_proposals: []
 - id: kiryuuin-satsuki
   name: 鬼龍院皐月
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kyonyuu
@@ -8406,31 +8544,31 @@
   new_tag_proposals: []
 - id: kisaki-blue-archive
   name: 妃咲
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru:
   - tag: grey_halo
-    frequency: 0.4676
+    frequency: 0.4674
   - tag: dragon_print
-    frequency: 0.4624
+    frequency: 0.4622
   - tag: sleeveless_dress
     frequency: 0.3856
   near_miss:
   - id: tebukuro
     tag: gloves
-    frequency: 0.3488
+    frequency: 0.3486
     threshold: 0.35
   - id: mitsuami
     tag: braid
-    frequency: 0.3386
+    frequency: 0.3384
     threshold: 0.35
   - id: gaitou
     tag: coat
-    frequency: 0.2052
+    frequency: 0.2054
     threshold: 0.35
   new_tag_proposals: []
 - id: kisaragi-chihaya
   name: 如月千早
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: hinnyuu
@@ -8444,7 +8582,7 @@
   new_tag_proposals: []
 - id: kise-ryouta
   name: 黄瀬涼太
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: piasu
@@ -8466,7 +8604,7 @@
   new_tag_proposals: []
 - id: kishibe-rohan
   name: 岸辺露伴
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kurokami
@@ -8484,7 +8622,7 @@
   new_tag_proposals: []
 - id: kita-ikuyo
   name: 喜多郁代
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kusekke
@@ -8502,7 +8640,7 @@
   new_tag_proposals: []
 - id: kitagawa-marin
   name: 喜多川海夢
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kyonyuu
@@ -8558,7 +8696,7 @@
   new_tag_proposals: []
 - id: klee
   name: クレー
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: gaitou
@@ -8604,7 +8742,7 @@
   new_tag_proposals: []
 - id: kobayakawa-sena
   name: 小早川瀬那
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: tanpatsu
@@ -8622,7 +8760,7 @@
   new_tag_proposals: []
 - id: kobeni-higashiyama
   name: 東山コベニ
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: tanpatsu
@@ -8652,7 +8790,7 @@
   new_tag_proposals: []
 - id: kobuchizawa-shirase
   name: 小淵沢報瀬
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: itome
@@ -8662,7 +8800,7 @@
   new_tag_proposals: []
 - id: kochiya-sanae
   name: 東風谷早苗
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru:
   - tag: frog_hair_ornament
     frequency: 0.6526
@@ -8680,17 +8818,17 @@
   new_tag_proposals: []
 - id: kochou-shinobu
   name: 胡蝶しのぶ
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kyonyuu
     tag: large_breasts
-    frequency: 0.1864
+    frequency: 0.1863
     threshold: 0.5
   new_tag_proposals: []
 - id: koito-yuu
   name: 小糸侑
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kusekke
@@ -8712,7 +8850,7 @@
   new_tag_proposals: []
 - id: koiwai-yotsuba
   name: 小岩井よつば
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: tanpatsu
@@ -8730,7 +8868,7 @@
   new_tag_proposals: []
 - id: koizumi-hanayo
   name: 小泉花陽
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: seifuku
@@ -8744,7 +8882,7 @@
   new_tag_proposals: []
 - id: koizumi-itsuki
   name: 古泉一樹
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kusekke
@@ -8754,7 +8892,7 @@
   new_tag_proposals: []
 - id: koizumi-mahiru
   name: 小泉真昼
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru:
   - tag: camera
     frequency: 0.3986
@@ -8776,7 +8914,7 @@
   new_tag_proposals: []
 - id: koleda-belobog
   name: コレダ・ベロボーグ
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru:
   - tag: bear_ears
     frequency: 0.629
@@ -8792,7 +8930,7 @@
   new_tag_proposals: []
 - id: komaeda-nagito
   name: 狛枝凪斗
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: haiiro-no-me
@@ -8806,7 +8944,7 @@
   new_tag_proposals: []
 - id: komatsu-nana
   name: 小松奈々
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: piasu
@@ -8832,7 +8970,7 @@
   new_tag_proposals: []
 - id: komeiji-koishi
   name: 古明地こいし
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru:
   - tag: disembodied_linked_eye
     frequency: 0.8214
@@ -8858,7 +8996,7 @@
   new_tag_proposals: []
 - id: komeiji-satori
   name: 古明地さとり
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru:
   - tag: disembodied_linked_eye
     frequency: 0.8012
@@ -8867,11 +9005,11 @@
   near_miss:
   - id: murasaki-gami
     tag: purple_hair
-    frequency: 0.294
+    frequency: 0.2942
     threshold: 0.35
   - id: murasaki-no-me
     tag: purple_eyes
-    frequency: 0.253
+    frequency: 0.2532
     threshold: 0.35
   - id: akame
     tag: red_eyes
@@ -8880,29 +9018,51 @@
   new_tag_proposals: []
 - id: komi-shouko
   name: 古見硝子
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kyonyuu
     tag: large_breasts
-    frequency: 0.3038
+    frequency: 0.3036
     threshold: 0.5
   - id: murasaki-no-me
     tag: purple_eyes
-    frequency: 0.2915
+    frequency: 0.2913
     threshold: 0.35
   - id: murasaki-gami
     tag: purple_hair
-    frequency: 0.1846
+    frequency: 0.1845
     threshold: 0.35
   - id: regent
     tag: swept_bangs
-    frequency: 0.1669
+    frequency: 0.1676
+    threshold: 0.35
+  new_tag_proposals: []
+- id: kongou-kancolle
+  name: 金剛
+  date: '2026-12-01'
+  unmapped_danbooru:
+  - tag: headgear
+    frequency: 0.5291
+  - tag: nontraditional_miko
+    frequency: 0.5091
+  near_miss:
+  - id: murasaki-no-me
+    tag: purple_eyes
+    frequency: 0.3305
+    threshold: 0.35
+  - id: kyonyuu
+    tag: large_breasts
+    frequency: 0.2788
+    threshold: 0.5
+  - id: aome
+    tag: blue_eyes
+    frequency: 0.1664
     threshold: 0.35
   new_tag_proposals: []
 - id: konjiki-no-yami
   name: 金色の闇
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: hinnyuu
@@ -8916,7 +9076,7 @@
   new_tag_proposals: []
 - id: konpaku-youmu
   name: 魂魄妖夢
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: midori-no-me
@@ -8930,7 +9090,7 @@
   new_tag_proposals: []
 - id: korosensei
   name: 殺せんせー
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: tanpatsu
@@ -8956,7 +9116,7 @@
   new_tag_proposals: []
 - id: koshigaya-natsumi
   name: 越谷夏海
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kusekke
@@ -8970,7 +9130,7 @@
   new_tag_proposals: []
 - id: kotoko-iwanaga
   name: 岩永琴子
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: ahoge
@@ -8996,7 +9156,7 @@
   new_tag_proposals: []
 - id: kougami-shinya
   name: 狡噛慎也
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: tabako
@@ -9014,7 +9174,7 @@
   new_tag_proposals: []
 - id: kousaka-honoka
   name: 高坂穂乃果
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: chapatsu
@@ -9036,7 +9196,7 @@
   new_tag_proposals: []
 - id: kousaka-kirino
   name: 高坂桐乃
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kinpatsu
@@ -9054,7 +9214,7 @@
   new_tag_proposals: []
 - id: kousaka-reina
   name: 高坂麗奈
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: ponytail
@@ -9072,7 +9232,7 @@
   new_tag_proposals: []
 - id: kraft-lawrence
   name: クラフト・ロレンス
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: tanpatsu
@@ -9144,7 +9304,7 @@
   new_tag_proposals: []
 - id: krista-lenz
   name: クリスタ・レンズ
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kusekke
@@ -9158,7 +9318,7 @@
   new_tag_proposals: []
 - id: kuchiki-rukia
   name: 朽木ルキア
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: wasou
@@ -9176,7 +9336,7 @@
   new_tag_proposals: []
 - id: kudou-shinichi
   name: 工藤新一
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kusekke
@@ -9194,7 +9354,7 @@
   new_tag_proposals: []
 - id: kugisaki-nobara
   name: 釘崎野薔薇
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru:
   - tag: jujutsu_high_school_uniform
     frequency: 0.5728
@@ -9210,33 +9370,33 @@
   new_tag_proposals: []
 - id: kujo-jolyne
   name: 空条徐倫
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru:
   - tag: green_lips
-    frequency: 0.4373
+    frequency: 0.4376
   - tag: spider_web_print
-    frequency: 0.3593
+    frequency: 0.3591
   near_miss:
   - id: kinpatsu
     tag: blonde_hair
-    frequency: 0.2497
+    frequency: 0.2495
     threshold: 0.35
   - id: kokuin
     tag: tattoo
-    frequency: 0.2338
+    frequency: 0.2337
     threshold: 0.35
   - id: chouhatsu
     tag: long_hair
-    frequency: 0.1731
+    frequency: 0.1736
     threshold: 0.35
   - id: aome
     tag: blue_eyes
-    frequency: 0.1711
+    frequency: 0.171
     threshold: 0.35
   new_tag_proposals: []
 - id: kujo-sara
   name: 九条裟羅
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kyonyuu
@@ -9254,7 +9414,7 @@
   new_tag_proposals: []
 - id: kujou-karen
   name: 九条カレン
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: itome
@@ -9268,7 +9428,7 @@
   new_tag_proposals: []
 - id: kurama-yyh
   name: 蔵馬
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kusekke
@@ -9282,7 +9442,7 @@
   new_tag_proposals: []
 - id: kurapika
   name: クラピカ
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: piasu
@@ -9304,7 +9464,7 @@
   new_tag_proposals: []
 - id: kuririn
   name: クリリン
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: piasu
@@ -9322,7 +9482,7 @@
   new_tag_proposals: []
 - id: kuroba-kaito
   name: 黒羽快斗
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kusekke
@@ -9340,7 +9500,7 @@
   new_tag_proposals: []
 - id: kurokami-medaka
   name: 黒神めだか
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: akame
@@ -9362,7 +9522,7 @@
   new_tag_proposals: []
 - id: kurokawa-akane
   name: 黒川あかね
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: chouhatsu
@@ -9396,7 +9556,7 @@
   new_tag_proposals: []
 - id: kuroki-tomoko
   name: 黒木智子
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kusekke
@@ -9410,7 +9570,7 @@
   new_tag_proposals: []
 - id: kuroko-tetsuya
   name: 黒子テツヤ
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: uniform
@@ -9424,7 +9584,7 @@
   new_tag_proposals: []
 - id: kuronuma-sawako
   name: 黒沼爽子
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: chairo-no-me
@@ -9442,7 +9602,7 @@
   new_tag_proposals: []
 - id: kurosaki-ichigo
   name: 黒崎一護
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kusekke
@@ -9464,7 +9624,7 @@
   new_tag_proposals: []
 - id: kurugaya-yuiko
   name: 来ヶ谷唯湖
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kyonyuu
@@ -9482,7 +9642,7 @@
   new_tag_proposals: []
 - id: kusanagi-motoko
   name: 草薙素子
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kyonyuu
@@ -9508,7 +9668,7 @@
   new_tag_proposals: []
 - id: kushieda-minori
   name: 櫛枝実乃梨
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: murasaki-no-me
@@ -9518,29 +9678,29 @@
   new_tag_proposals: []
 - id: kuujou-joutarou
   name: 空条承太郎
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: gaitou
     tag: long_coat
-    frequency: 0.2701
+    frequency: 0.2699
     threshold: 0.35
   - id: piasu
     tag: earrings
-    frequency: 0.2682
+    frequency: 0.2681
     threshold: 0.5
   - id: aome
     tag: blue_eyes
-    frequency: 0.2546
+    frequency: 0.2545
     threshold: 0.35
   - id: midori-no-me
     tag: green_eyes
-    frequency: 0.246
+    frequency: 0.2458
     threshold: 0.35
   new_tag_proposals: []
 - id: kuwabara-kazuma
   name: 桑原和真
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: gaitou
@@ -9554,7 +9714,7 @@
   new_tag_proposals: []
 - id: kyo-kusanagi
   name: 草薙京
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru:
   - tag: pyrokinesis
     frequency: 0.3951
@@ -9570,7 +9730,7 @@
   new_tag_proposals: []
 - id: kyoraku-shunsui
   name: 京楽春水
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru:
   - tag: one_eye_covered
     frequency: 0.3871
@@ -9590,7 +9750,7 @@
   new_tag_proposals: []
 - id: l-lawliet
   name: L
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: sakotsu
@@ -9600,7 +9760,7 @@
   new_tag_proposals: []
 - id: lacus-clyne
   name: ラクス・クライン
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kyonyuu
@@ -9618,7 +9778,7 @@
   new_tag_proposals: []
 - id: laios-touden
   name: ライオス
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kinniku
@@ -9636,7 +9796,7 @@
   new_tag_proposals: []
 - id: lala-deviluke
   name: ララ・サタリン・デビルーク
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kyonyuu
@@ -9668,7 +9828,7 @@
   new_tag_proposals: []
 - id: lan-wangji
   name: 藍忘機
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru:
   - tag: white_hanfu
     frequency: 0.7824
@@ -9688,7 +9848,7 @@
   new_tag_proposals: []
 - id: lelouch-lamperouge
   name: ルルーシュ・ランペルージ
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: tanpatsu
@@ -9710,7 +9870,7 @@
   new_tag_proposals: []
 - id: lenalee-lee
   name: リナリー・リー
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kusekke
@@ -9728,7 +9888,7 @@
   new_tag_proposals: []
 - id: leon-s-kennedy
   name: レオン・S・ケネディ
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: bushouhige
@@ -9746,7 +9906,7 @@
   new_tag_proposals: []
 - id: leorio
   name: レオリオ
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: bushouhige
@@ -9760,7 +9920,7 @@
   new_tag_proposals: []
 - id: levi
   name: リヴァイ
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: gaitou
@@ -9778,7 +9938,7 @@
   new_tag_proposals: []
 - id: li-syaoran
   name: 李小狼
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: chuukafuku
@@ -9796,7 +9956,7 @@
   new_tag_proposals: []
 - id: lina-inverse
   name: リナ・インバース
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kishi
@@ -9826,32 +9986,32 @@
   new_tag_proposals: []
 - id: link
   name: リンク
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: piasu
     tag: earrings
-    frequency: 0.3791
+    frequency: 0.3792
     threshold: 0.5
   - id: tebukuro
     tag: gloves
-    frequency: 0.297
+    frequency: 0.2971
     threshold: 0.35
   - id: tanpatsu
     tag: short_hair
-    frequency: 0.1869
+    frequency: 0.1868
     threshold: 0.35
   - id: ponytail
     tag: ponytail
-    frequency: 0.179
+    frequency: 0.1789
     threshold: 0.35
   - id: chouhatsu
     tag: long_hair
-    frequency: 0.159
+    frequency: 0.1589
     threshold: 0.35
   - id: semi-long
     tag: medium_hair
-    frequency: 0.1537
+    frequency: 0.1538
     threshold: 0.35
   new_tag_proposals: []
 - id: lio-fotia
@@ -9882,7 +10042,7 @@
   new_tag_proposals: []
 - id: loid-forger
   name: ロイド・フォージャー
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: tebukuro
@@ -9900,7 +10060,7 @@
   new_tag_proposals: []
 - id: louise
   name: ルイズ
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: hinnyuu
@@ -9910,7 +10070,7 @@
   new_tag_proposals: []
 - id: lucina
   name: ルキナ
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kusekke
@@ -9968,41 +10128,41 @@
   new_tag_proposals: []
 - id: lucy-elfen
   name: ルーシー
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: akagami
     tag: red_hair
-    frequency: 0.2356
+    frequency: 0.2335
     threshold: 0.35
   - id: momoiro-no-me
     tag: pink_eyes
-    frequency: 0.2089
+    frequency: 0.207
     threshold: 0.35
   - id: mekakure
     tag: hair_over_one_eye
-    frequency: 0.1956
+    frequency: 0.1938
     threshold: 0.35
   - id: sakotsu
     tag: collarbone
-    frequency: 0.1911
+    frequency: 0.1894
     threshold: 0.35
   - id: kyonyuu
     tag: large_breasts
-    frequency: 0.1689
+    frequency: 0.1674
     threshold: 0.5
   - id: houtai
     tag: bandages
-    frequency: 0.1644
+    frequency: 0.163
     threshold: 0.35
   - id: kusekke
     tag: hair_between_eyes
-    frequency: 0.1556
+    frequency: 0.1542
     threshold: 0.5
   new_tag_proposals: []
 - id: lucy-heartfilia
   name: ルーシィ・ハートフィリア
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: twintail
@@ -10016,7 +10176,7 @@
   new_tag_proposals: []
 - id: lum
   name: ラム
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: oni
@@ -10117,7 +10277,7 @@
   new_tag_proposals: []
 - id: m16a1
   name: M16A1
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: chairo-no-me
@@ -10155,7 +10315,7 @@
   new_tag_proposals: []
 - id: maebara-keiichi
   name: 前原圭一
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: aome
@@ -10181,7 +10341,7 @@
   new_tag_proposals: []
 - id: maetel
   name: メーテル
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: gaitou
@@ -10191,7 +10351,7 @@
   new_tag_proposals: []
 - id: mahito
   name: 真人
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kusekke
@@ -10217,7 +10377,7 @@
   new_tag_proposals: []
 - id: maizono-sayaka
   name: 舞園さやか
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kurokami
@@ -10235,7 +10395,7 @@
   new_tag_proposals: []
 - id: majima-goro
   name: 真島吾朗
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: buki
@@ -10257,7 +10417,7 @@
   new_tag_proposals: []
 - id: maka-albarn
   name: マカ・アルバーン
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: chouhatsu
@@ -10275,7 +10435,7 @@
   new_tag_proposals: []
 - id: makima
   name: マキマ
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kyonyuu
@@ -10289,7 +10449,7 @@
   new_tag_proposals: []
 - id: makimura-kaori
   name: 槇村香
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: chairo-no-me
@@ -10327,7 +10487,7 @@
   new_tag_proposals: []
 - id: makinami-mari
   name: 真希波・マリ
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kyonyuu
@@ -10341,7 +10501,7 @@
   new_tag_proposals: []
 - id: makise-kurisu
   name: 牧瀬紅莉栖
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kusekke
@@ -10363,7 +10523,7 @@
   new_tag_proposals: []
 - id: makishima-yuusuke
   name: 巻島裕介
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kusekke
@@ -10401,7 +10561,7 @@
   new_tag_proposals: []
 - id: makunouchi-ippo
   name: 幕之内一歩
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: chairo-no-me
@@ -10423,7 +10583,7 @@
   new_tag_proposals: []
 - id: malenia
   name: マレニア
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kishi
@@ -10467,7 +10627,7 @@
   new_tag_proposals: []
 - id: mankanshoku-mako
   name: 満艦飾マコ
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: bob-cut
@@ -10481,7 +10641,7 @@
   new_tag_proposals: []
 - id: maomao
   name: 猫猫
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: piasu
@@ -10503,7 +10663,7 @@
   new_tag_proposals: []
 - id: march-7th
   name: 三月なのか
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kusekke
@@ -10529,7 +10689,7 @@
   new_tag_proposals: []
 - id: marcille-donato
   name: マルシル
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: buki
@@ -10547,7 +10707,7 @@
   new_tag_proposals: []
 - id: mash-kyrielight
   name: マシュ・キリエライト
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: megane
@@ -10564,7 +10724,7 @@
     threshold: 0.35
   - id: sakotsu
     tag: collarbone
-    frequency: 0.1552
+    frequency: 0.155
     threshold: 0.35
   new_tag_proposals: []
 - id: matara-okina
@@ -10593,7 +10753,7 @@
   new_tag_proposals: []
 - id: matoi-ryuuko
   name: 纏流子
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: tebukuro
@@ -10623,7 +10783,7 @@
   new_tag_proposals: []
 - id: matou-sakura
   name: 間桐桜
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kyonyuu
@@ -10645,7 +10805,7 @@
   new_tag_proposals: []
 - id: matsumae-ohana
   name: 松前緒花
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: seifuku
@@ -10655,7 +10815,7 @@
   new_tag_proposals: []
 - id: matsumoto-rangiku
   name: 松本乱菊
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kyonyuu
@@ -10669,7 +10829,7 @@
   new_tag_proposals: []
 - id: matsuno-karamatsu
   name: 松野カラ松
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: megane
@@ -10695,7 +10855,7 @@
   new_tag_proposals: []
 - id: matsuno-osomatsu
   name: 松野おそ松
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: chapatsu
@@ -10717,7 +10877,7 @@
   new_tag_proposals: []
 - id: matsuoka-rin
   name: 松岡凛
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: gizaba
@@ -10727,7 +10887,7 @@
   new_tag_proposals: []
 - id: medusa-rider
   name: メドゥーサ
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: choker
@@ -10745,7 +10905,7 @@
   new_tag_proposals: []
 - id: megumin
   name: めぐみん
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: hinnyuu
@@ -10781,7 +10941,7 @@
   new_tag_proposals: []
 - id: meliodas
   name: メリオダス
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kusekke
@@ -10841,7 +11001,7 @@
   new_tag_proposals: []
 - id: meltryllis
   name: メルトリリス
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: hinnyuu
@@ -10943,7 +11103,7 @@
   new_tag_proposals: []
 - id: midorima-shintarou
   name: 緑間真太郎
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: houtai
@@ -10961,7 +11121,7 @@
   new_tag_proposals: []
 - id: midoriya-izuku
   name: 緑谷出久
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: tebukuro
@@ -10975,7 +11135,7 @@
   new_tag_proposals: []
 - id: mihashi-ren
   name: 三橋廉
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: chapatsu
@@ -11005,7 +11165,7 @@
   new_tag_proposals: []
 - id: mika-blue-archive
   name: ミカ
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru:
   - tag: wing_ornament
     frequency: 0.6232
@@ -11025,7 +11185,7 @@
   new_tag_proposals: []
 - id: mikasa-ackerman
   name: ミカサ・アッカーマン
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: buki
@@ -11039,7 +11199,7 @@
   new_tag_proposals: []
 - id: mikazuki-augus
   name: 三日月・オーガス
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kinniku
@@ -11049,7 +11209,7 @@
   new_tag_proposals: []
 - id: mikazuki-munechika
   name: 三日月宗近
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: buki
@@ -11067,7 +11227,7 @@
   new_tag_proposals: []
 - id: miki-sayaka
   name: 美樹さやか
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: buki
@@ -11077,7 +11237,7 @@
   new_tag_proposals: []
 - id: milim-nava
   name: ミリム・ナーヴァ
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kusekke
@@ -11101,7 +11261,7 @@
   new_tag_proposals: []
 - id: minami-kotori
   name: 南ことり
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: furiru
@@ -11111,7 +11271,7 @@
   new_tag_proposals: []
 - id: minamoto-sakura
   name: 源さくら
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kyonyuu
@@ -11159,7 +11319,7 @@
   new_tag_proposals: []
 - id: minase-iori
   name: 水瀬伊織
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: akame
@@ -11173,7 +11333,7 @@
   new_tag_proposals: []
 - id: minase-nayuki
   name: 水瀬名雪
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: tareme
@@ -11183,7 +11343,7 @@
   new_tag_proposals: []
 - id: minato-aqua
   name: 湊あくあ
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kyonyuu
@@ -11225,7 +11385,7 @@
   new_tag_proposals: []
 - id: mine-fujiko
   name: 峰不二子
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: keshou
@@ -11243,7 +11403,7 @@
   new_tag_proposals: []
 - id: mioda-ibuki
   name: 澪田唯吹
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru:
   - tag: hair_horns
     frequency: 0.8133
@@ -11275,7 +11435,7 @@
   new_tag_proposals: []
 - id: miorine-rembran
   name: ミオリネ・レンブラン
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru:
   - tag: asticassia_school_uniform
     frequency: 0.435
@@ -11287,7 +11447,7 @@
   new_tag_proposals: []
 - id: mirko
   name: ミルコ
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru:
   - tag: rabbit_tail
     frequency: 0.4327
@@ -11307,7 +11467,7 @@
   new_tag_proposals: []
 - id: miroku-inuyasha
   name: 弥勒
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru:
   - tag: prayer_beads
     frequency: 0.3636
@@ -11335,7 +11495,7 @@
   new_tag_proposals: []
 - id: misaka-mikoto
   name: 御坂美琴
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: hinnyuu
@@ -11345,7 +11505,7 @@
   new_tag_proposals: []
 - id: misaki-mei
   name: 見崎鳴
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: heterochromia
@@ -11355,7 +11515,7 @@
   new_tag_proposals: []
 - id: mishima-kazuya
   name: 三島一八
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru:
   - tag: v-shaped_eyebrows
     frequency: 0.6053
@@ -11369,7 +11529,7 @@
   new_tag_proposals: []
 - id: mithrun
   name: ミスルン
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru:
   - tag: notched_ear
     frequency: 0.532
@@ -11405,7 +11565,7 @@
   new_tag_proposals: []
 - id: mitsui-hisashi
   name: 三井寿
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kurome
@@ -11427,7 +11587,7 @@
   new_tag_proposals: []
 - id: mitsurugi-reiji
   name: 御剣怜侍
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: haiiro-no-me
@@ -11437,7 +11597,7 @@
   new_tag_proposals: []
 - id: miyafuji-yoshika
   name: 宮藤芳佳
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: buki
@@ -11447,7 +11607,7 @@
   new_tag_proposals: []
 - id: miyagi-ryouta
   name: 宮城リョータ
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: piasu
@@ -11473,7 +11633,7 @@
   new_tag_proposals: []
 - id: miyamizu-mitsuha
   name: 宮水三葉
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: tanpatsu
@@ -11495,7 +11655,7 @@
   new_tag_proposals: []
 - id: miyamori-aoi
   name: 宮森あおい
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kinpatsu
@@ -11521,7 +11681,7 @@
   new_tag_proposals: []
 - id: miyamura-izumi
   name: 宮村伊澄
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kusekke
@@ -11543,7 +11703,7 @@
   new_tag_proposals: []
 - id: miyanaga-saki
   name: 宮永咲
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: chairo-no-me
@@ -11558,28 +11718,28 @@
   near_miss:
   - id: sakotsu
     tag: collarbone
-    frequency: 0.2628
+    frequency: 0.2636
     threshold: 0.35
   - id: kyonyuu
     tag: large_breasts
-    frequency: 0.2547
+    frequency: 0.2544
     threshold: 0.5
   - id: seifuku
     tag: school_uniform
-    frequency: 0.2244
+    frequency: 0.2242
     threshold: 0.3
   - id: mitsuami
     tag: braid
-    frequency: 0.1942
+    frequency: 0.194
     threshold: 0.35
   - id: gyaru
     tag: gyaru
-    frequency: 0.1756
+    frequency: 0.1754
     threshold: 0.35
   new_tag_proposals: []
 - id: miyata-ichirou
   name: 宮田一郎
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kusekke
@@ -11601,7 +11761,7 @@
   new_tag_proposals: []
 - id: miyauchi-renge
   name: 宮内れんげ
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kusekke
@@ -11615,7 +11775,7 @@
   new_tag_proposals: []
 - id: miyazaki-nodoka
   name: 宮崎のどか
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: seifuku
@@ -11641,7 +11801,7 @@
   new_tag_proposals: []
 - id: miyazono-kaori
   name: 宮園かをり
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: itome
@@ -11655,7 +11815,7 @@
   new_tag_proposals: []
 - id: mizuhara-chizuru
   name: 水原千鶴
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kyonyuu
@@ -11673,7 +11833,7 @@
   new_tag_proposals: []
 - id: mizunashi-akari
   name: 水無灯里
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: tebukuro
@@ -11683,7 +11843,7 @@
   new_tag_proposals: []
 - id: mizuno-ami
   name: 水野亜美
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: piasu
@@ -11704,17 +11864,17 @@
   date: '2026-12-01'
   unmapped_danbooru:
   - tag: animal_ear_headphones
-    frequency: 0.8528
+    frequency: 0.8524
   - tag: cat_ear_headphones
-    frequency: 0.8169
+    frequency: 0.8165
   near_miss:
   - id: akame
     tag: red_eyes
-    frequency: 0.2709
+    frequency: 0.2707
     threshold: 0.35
   - id: furiru
     tag: frills
-    frequency: 0.163
+    frequency: 0.1629
     threshold: 0.35
   - id: semi-long
     tag: medium_hair
@@ -11723,7 +11883,7 @@
   new_tag_proposals: []
 - id: momose-narumi
   name: 桃瀬成海
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru:
   - tag: office_lady
     frequency: 0.5
@@ -11739,7 +11899,7 @@
   new_tag_proposals: []
 - id: mona-genshin
   name: モナ
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: piasu
@@ -11777,7 +11937,7 @@
   new_tag_proposals: []
 - id: monkey-d-luffy
   name: モンキー・D・ルフィ
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: shirogami
@@ -11795,7 +11955,7 @@
   new_tag_proposals: []
 - id: morgan-le-fay
   name: モルガン
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kusekke
@@ -11805,7 +11965,7 @@
   new_tag_proposals: []
 - id: mori-calliope
   name: 森カリオペ
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: oukan
@@ -11827,7 +11987,7 @@
   new_tag_proposals: []
 - id: morichika-rinnosuke
   name: 森近霖之助
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: tanpatsu
@@ -11899,9 +12059,31 @@
     frequency: 0.209
     threshold: 0.35
   new_tag_proposals: []
+- id: mostima-arknights
+  name: モスティマ
+  date: '2026-12-01'
+  unmapped_danbooru: []
+  near_miss:
+  - id: shippo
+    tag: tail
+    frequency: 0.3119
+    threshold: 0.35
+  - id: kusekke
+    tag: hair_between_eyes
+    frequency: 0.307
+    threshold: 0.5
+  - id: paakaa
+    tag: hood
+    frequency: 0.2871
+    threshold: 0.35
+  - id: buki
+    tag: staff
+    frequency: 0.1598
+    threshold: 0.35
+  new_tag_proposals: []
 - id: mouri-ran
   name: 毛利蘭
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kurokami
@@ -11927,7 +12109,7 @@
   new_tag_proposals: []
 - id: mugen
   name: ムゲン
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: tanpatsu
@@ -11967,7 +12149,7 @@
   new_tag_proposals: []
 - id: mutou-yuugi
   name: 武藤遊戯
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: murasaki-gami
@@ -11997,7 +12179,7 @@
   new_tag_proposals: []
 - id: naegi-makoto
   name: 苗木誠
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: midori-no-me
@@ -12015,7 +12197,7 @@
   new_tag_proposals: []
 - id: nagato-yuki
   name: 長門有希
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: megane
@@ -12025,7 +12207,7 @@
   new_tag_proposals: []
 - id: nagatoro-hayase
   name: 長瀞早瀬
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: yaeba
@@ -12047,7 +12229,7 @@
   new_tag_proposals: []
 - id: nagisa-kaworu
   name: 渚カヲル
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kusekke
@@ -12057,7 +12239,7 @@
   new_tag_proposals: []
 - id: nahida-genshin
   name: ナヒーダ
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru:
   - tag: leaf_hair_ornament
     frequency: 0.4984
@@ -12075,7 +12257,7 @@
   new_tag_proposals: []
 - id: nakahara-chuuya
   name: 中原中也
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: choker
@@ -12097,7 +12279,7 @@
   new_tag_proposals: []
 - id: nakajima-atsushi
   name: 中島敦
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: heterochromia
@@ -12119,7 +12301,7 @@
   new_tag_proposals: []
 - id: nakamura-yuri
   name: 仲村ゆり
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: chouhatsu
@@ -12137,7 +12319,7 @@
   new_tag_proposals: []
 - id: nakano-azusa
   name: 中野梓
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kemomimi
@@ -12147,7 +12329,7 @@
   new_tag_proposals: []
 - id: nakano-ichika
   name: 中野一花
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kusekke
@@ -12165,7 +12347,7 @@
   new_tag_proposals: []
 - id: nakano-itsuki
   name: 中野五月
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kyonyuu
@@ -12187,7 +12369,7 @@
   new_tag_proposals: []
 - id: nakano-miku
   name: 中野三玖
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: sakotsu
@@ -12201,7 +12383,7 @@
   new_tag_proposals: []
 - id: nakano-nino
   name: 中野二乃
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: sakotsu
@@ -12227,7 +12409,7 @@
   new_tag_proposals: []
 - id: nakano-yotsuba
   name: 中野四葉
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru:
   - tag: eyebrows_hidden_by_hair
     frequency: 0.4538
@@ -12293,7 +12475,7 @@
   new_tag_proposals: []
 - id: nakiri-erina
   name: 薙切えりな
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru:
   - tag: tootsuki_saryou_ryouri_gakuen_uniform
     frequency: 0.368
@@ -12327,16 +12509,16 @@
   new_tag_proposals: []
 - id: nami
   name: ナミ
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: piasu
     tag: earrings
-    frequency: 0.3974
+    frequency: 0.3973
     threshold: 0.5
   - id: sakotsu
     tag: collarbone
-    frequency: 0.2956
+    frequency: 0.2958
     threshold: 0.35
   - id: kin-no-me
     tag: orange_eyes
@@ -12344,7 +12526,7 @@
     threshold: 0.35
   - id: kusekke
     tag: wavy_hair
-    frequency: 0.204
+    frequency: 0.2039
     threshold: 0.5
   - id: tanpatsu
     tag: short_hair
@@ -12353,45 +12535,45 @@
   new_tag_proposals: []
 - id: nanachi
   name: ナナチ
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru:
   - tag: whiskers
-    frequency: 0.6841
+    frequency: 0.68
   - tag: horizontal_pupils
-    frequency: 0.3875
+    frequency: 0.3852
   near_miss:
   - id: chouhatsu
     tag: long_hair
-    frequency: 0.3189
+    frequency: 0.323
     threshold: 0.35
   - id: helmet
     tag: helmet
-    frequency: 0.2861
+    frequency: 0.2844
     threshold: 0.35
   - id: jingai
     tag: horns
-    frequency: 0.2727
+    frequency: 0.2711
     threshold: 0.35
   - id: tsuno
     tag: horns
-    frequency: 0.2727
+    frequency: 0.2711
     threshold: 0.35
   - id: tanpatsu
     tag: short_hair
-    frequency: 0.2623
+    frequency: 0.2607
     threshold: 0.35
   - id: chuuseiteki
     tag: androgynous
-    frequency: 0.2101
+    frequency: 0.2089
     threshold: 0.5
   - id: midori-no-me
     tag: green_eyes
-    frequency: 0.1759
+    frequency: 0.1748
     threshold: 0.35
   new_tag_proposals: []
 - id: nanami-chiaki
   name: 七海千秋
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru:
   - tag: flipped_hair
     frequency: 0.5208
@@ -12407,7 +12589,7 @@
   new_tag_proposals: []
 - id: nanami-kento
   name: 七海建人
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: googuru
@@ -12417,7 +12599,7 @@
   new_tag_proposals: []
 - id: nanami-touko
   name: 七海燈子
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kusekke
@@ -12435,7 +12617,7 @@
   new_tag_proposals: []
 - id: nanase-haruka
   name: 七瀬遙
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kusekke
@@ -12448,15 +12630,15 @@
   date: '2026-12-01'
   unmapped_danbooru:
   - tag: feather_hair_ornament
-    frequency: 0.3848
+    frequency: 0.3847
   near_miss:
   - id: ponytail
     tag: ponytail
-    frequency: 0.3461
+    frequency: 0.3462
     threshold: 0.35
   - id: kusekke
     tag: hair_between_eyes
-    frequency: 0.2855
+    frequency: 0.2854
     threshold: 0.5
   - id: choker
     tag: choker
@@ -12464,16 +12646,16 @@
     threshold: 0.35
   - id: tebukuro
     tag: gloves
-    frequency: 0.2031
+    frequency: 0.203
     threshold: 0.35
   - id: knit
     tag: sweater
-    frequency: 0.1802
+    frequency: 0.1801
     threshold: 0.35
   new_tag_proposals: []
 - id: naoe-riki
   name: 直枝理樹
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: bob-cut
@@ -12487,7 +12669,7 @@
   new_tag_proposals: []
 - id: nara-shikamaru
   name: 奈良シカマル
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: piasu
@@ -12509,7 +12691,7 @@
   new_tag_proposals: []
 - id: naruhodou-ryuuichi
   name: 成歩堂龍一
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: aome
@@ -12523,7 +12705,7 @@
   new_tag_proposals: []
 - id: narukami-yuu
   name: 鳴上悠
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: megane
@@ -12537,7 +12719,7 @@
   new_tag_proposals: []
 - id: naruko-shoukichi
   name: 鳴子章吉
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: sakadachi-gami
@@ -12551,7 +12733,7 @@
   new_tag_proposals: []
 - id: natsu-dragneel
   name: ナツ・ドラグニル
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: chairo-no-me
@@ -12569,7 +12751,7 @@
   new_tag_proposals: []
 - id: natsuki-subaru
   name: ナツキ・スバル
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: aome
@@ -12599,7 +12781,7 @@
   new_tag_proposals: []
 - id: natsume-reiko
   name: 夏目レイコ
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru:
   - tag: playing_games
     frequency: 0.5
@@ -12617,7 +12799,7 @@
   new_tag_proposals: []
 - id: natsume-rin
   name: 棗鈴
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: ahoge
@@ -12635,7 +12817,7 @@
   new_tag_proposals: []
 - id: natsume-takashi
   name: 夏目貴志
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: wasou
@@ -12665,7 +12847,7 @@
   new_tag_proposals: []
 - id: near
   name: ニア
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: hikari-nashi
@@ -12679,7 +12861,7 @@
   new_tag_proposals: []
 - id: nero-claudius
   name: ネロ・クラウディウス
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: mitsuami
@@ -12772,6 +12954,10 @@
     tag: tail
     frequency: 0.2941
     threshold: 0.35
+  - id: keikan
+    tag: police
+    frequency: 0.2353
+    threshold: 0.35
   - id: messhu
     tag: multicolored_hair
     frequency: 0.1765
@@ -12779,7 +12965,7 @@
   new_tag_proposals: []
 - id: nico-robin
   name: ニコ・ロビン
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kyonyuu
@@ -12801,7 +12987,7 @@
   new_tag_proposals: []
 - id: nijima-makoto
   name: 新島真
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: tebukuro
@@ -12827,7 +13013,7 @@
   new_tag_proposals: []
 - id: nilou
   name: ニィロウ
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru:
   - tag: white_veil
     frequency: 0.4835
@@ -12847,7 +13033,7 @@
   new_tag_proposals: []
 - id: ninomae-inanis
   name: 一伊那尓栖
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru:
   - tag: tentacle_hair
     frequency: 0.7584
@@ -12875,7 +13061,7 @@
   new_tag_proposals: []
 - id: nishikata
   name: 西片
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru:
   - tag: spoken_heart
     frequency: 0.6
@@ -12925,7 +13111,7 @@
   new_tag_proposals: []
 - id: nishikigi-chisato
   name: 錦木千束
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kyonyuu
@@ -12947,7 +13133,7 @@
   new_tag_proposals: []
 - id: nishikino-maki
   name: 西木野真姫
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: tebukuro
@@ -12957,7 +13143,7 @@
   new_tag_proposals: []
 - id: nishimiya-shouko
   name: 西宮硝子
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: ponytail
@@ -12975,7 +13161,7 @@
   new_tag_proposals: []
 - id: nishinoya-yuu
   name: 西谷夕
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: chapatsu
@@ -12991,9 +13177,27 @@
     frequency: 0.2586
     threshold: 0.35
   new_tag_proposals: []
+- id: nishizumi-maho
+  name: 西住まほ
+  date: '2026-12-01'
+  unmapped_danbooru: []
+  near_miss:
+  - id: kyonyuu
+    tag: large_breasts
+    frequency: 0.3978
+    threshold: 0.5
+  - id: gunpuku
+    tag: military_uniform
+    frequency: 0.2582
+    threshold: 0.35
+  - id: kusekke
+    tag: hair_between_eyes
+    frequency: 0.1695
+    threshold: 0.5
+  new_tag_proposals: []
 - id: nishizumi-miho
   name: 西住みほ
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: gunpuku
@@ -13003,7 +13207,7 @@
   new_tag_proposals: []
 - id: nitta-minami
   name: 新田美波
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kyonyuu
@@ -13017,7 +13221,7 @@
   new_tag_proposals: []
 - id: nobi-nobita
   name: 野比のび太
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: tanpatsu
@@ -13035,7 +13239,7 @@
   new_tag_proposals: []
 - id: noda-megumi
   name: 野田恵
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: gakki
@@ -13069,7 +13273,7 @@
   new_tag_proposals: []
 - id: nohara-shinnosuke
   name: 野原しんのすけ
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru:
   - tag: phone
     frequency: 0.4286
@@ -13143,7 +13347,7 @@
   new_tag_proposals: []
 - id: nu-13
   name: ν -ノーティーン-
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: mahou-shoujo
@@ -13175,7 +13379,7 @@
   new_tag_proposals: []
 - id: nurse-joy
   name: ジョーイ
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: chouhatsu
@@ -13189,7 +13393,7 @@
   new_tag_proposals: []
 - id: ogata-hyakunosuke
   name: 尾形百之助
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru:
   - tag: hair_slicked_back
     frequency: 0.571
@@ -13209,7 +13413,7 @@
   new_tag_proposals: []
 - id: ogino-chihiro
   name: 荻野千尋
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: chouhatsu
@@ -13235,7 +13439,7 @@
   new_tag_proposals: []
 - id: oikawa-tooru
   name: 及川徹
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru:
   - tag: blue_sky
     frequency: 0.3571
@@ -13265,7 +13469,7 @@
   new_tag_proposals: []
 - id: okabe-rintarou
   name: 岡部倫太郎
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: sakotsu
@@ -13296,7 +13500,7 @@
     reason: ターボババアという妖怪に呪われており、元の姿に戻ろうとしているため。
 - id: okita-sougo
   name: 沖田総悟
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: tanpatsu
@@ -13318,7 +13522,7 @@
   new_tag_proposals: []
 - id: okita-souji-fate
   name: 沖田総司
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru:
   - tag: black_scarf
     frequency: 0.3559
@@ -13346,7 +13550,7 @@
   new_tag_proposals: []
 - id: okkotsu-yuuta
   name: 乙骨憂太
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kurome
@@ -13364,7 +13568,7 @@
   new_tag_proposals: []
 - id: okumura-eiji
   name: 奥村英二
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: megane
@@ -13378,7 +13582,7 @@
   new_tag_proposals: []
 - id: okumura-rin
   name: 奥村燐
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: tanpatsu
@@ -13396,7 +13600,7 @@
   new_tag_proposals: []
 - id: okumura-yukio
   name: 奥村雪男
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: tanpatsu
@@ -13418,7 +13622,7 @@
   new_tag_proposals: []
 - id: omori
   name: オモリ
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru:
   - tag: double-parted_bangs
     frequency: 0.4146
@@ -13434,7 +13638,7 @@
   new_tag_proposals: []
 - id: onoda-sakamichi
   name: 小野田坂道
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: chouhatsu
@@ -13468,7 +13672,7 @@
   new_tag_proposals: []
 - id: onodera-kosaki
   name: 小野寺小咲
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: sakotsu
@@ -13496,7 +13700,7 @@
   new_tag_proposals: []
 - id: oozora-tsubasa
   name: 大空翼
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kurokami
@@ -13514,7 +13718,7 @@
   new_tag_proposals: []
 - id: oreki-houtarou
   name: 折木奉太郎
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru:
   - tag: logo
     frequency: 0.3828
@@ -13528,7 +13732,7 @@
   new_tag_proposals: []
 - id: orga-itsuka
   name: オルガ・イツカ
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kinniku
@@ -13542,7 +13746,7 @@
   new_tag_proposals: []
 - id: orihara-izaya
   name: 折原臨也
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: paakaa
@@ -13564,7 +13768,7 @@
   new_tag_proposals: []
 - id: oscar-de-jarjayes
   name: オスカル
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kusekke
@@ -13583,16 +13787,16 @@
   near_miss:
   - id: hinnyuu
     tag: small_breasts
-    frequency: 0.3618
+    frequency: 0.3612
     threshold: 0.5
   - id: tebukuro
     tag: gloves
-    frequency: 0.274
+    frequency: 0.2742
     threshold: 0.35
   new_tag_proposals: []
 - id: oshino-shinobu
   name: 忍野忍
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: sakotsu
@@ -13610,7 +13814,7 @@
   new_tag_proposals: []
 - id: otonashi-kyouko
   name: 音無響子
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: aome
@@ -13628,7 +13832,7 @@
   new_tag_proposals: []
 - id: otonashi-yuzuru
   name: 音無結弦
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: buki
@@ -13642,7 +13846,7 @@
   new_tag_proposals: []
 - id: ouma-kokichi
   name: 王馬小吉
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru:
   - tag: flipped_hair
     frequency: 0.4319
@@ -13654,7 +13858,7 @@
   new_tag_proposals: []
 - id: oumae-kumiko
   name: 黄前久美子
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: semi-long
@@ -13740,7 +13944,7 @@
   new_tag_proposals: []
 - id: patchouli-knowledge
   name: パチュリー・ノーレッジ
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru:
   - tag: hat_ornament
     frequency: 0.4734
@@ -13786,7 +13990,7 @@
   new_tag_proposals: []
 - id: pecorine
   name: ペコリーヌ
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kusekke
@@ -13800,7 +14004,7 @@
   new_tag_proposals: []
 - id: pegasus-seiya
   name: 星矢
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: tebukuro
@@ -13836,7 +14040,7 @@
   new_tag_proposals: []
 - id: phosphophyllite
   name: フォスフォフィライト
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: midorigami
@@ -13854,7 +14058,7 @@
   new_tag_proposals: []
 - id: piccolo
   name: ピッコロ
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kinniku
@@ -13876,7 +14080,7 @@
   new_tag_proposals: []
 - id: pinoko
   name: ピノコ
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: bob-cut
@@ -13898,7 +14102,7 @@
   new_tag_proposals: []
 - id: pit-kid-icarus
   name: ピット
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru:
   - tag: laurel_crown
     frequency: 0.6772
@@ -13930,7 +14134,7 @@
   new_tag_proposals: []
 - id: portgas-d-ace
   name: ポートガス・D・エース
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru:
   - tag: pearl_necklace
     frequency: 0.3669
@@ -13944,16 +14148,16 @@
   new_tag_proposals: []
 - id: power
   name: パワー
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kin-no-me
     tag: yellow_eyes
-    frequency: 0.3082
+    frequency: 0.3081
     threshold: 0.35
   - id: akame
     tag: red_eyes
-    frequency: 0.2108
+    frequency: 0.2107
     threshold: 0.35
   - id: pinku-gami
     tag: pink_hair
@@ -13978,7 +14182,7 @@
   new_tag_proposals: []
 - id: princess-peach
   name: ピーチ姫
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kyonyuu
@@ -13992,7 +14196,7 @@
   new_tag_proposals: []
 - id: quanxi
   name: クァンシ
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: buki
@@ -14010,7 +14214,7 @@
   new_tag_proposals: []
 - id: raiden-shogun
   name: 雷電将軍
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: pattsun
@@ -14036,7 +14240,7 @@
   new_tag_proposals: []
 - id: ram-re-zero
   name: ラム
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: hinnyuu
@@ -14050,7 +14254,7 @@
   new_tag_proposals: []
 - id: ranka-lee
   name: ランカ・リー
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: ahoge
@@ -14074,7 +14278,7 @@
   new_tag_proposals: []
 - id: raphtalia
   name: ラフタリア
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: pattsun
@@ -14120,7 +14324,7 @@
   new_tag_proposals: []
 - id: ray-yakusoku
   name: レイ
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kurome
@@ -14170,7 +14374,7 @@
   new_tag_proposals: []
 - id: red-blood-cell
   name: 赤血球
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kusekke
@@ -14184,7 +14388,7 @@
   new_tag_proposals: []
 - id: reg
   name: レグ
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kusekke
@@ -14218,7 +14422,7 @@
   new_tag_proposals: []
 - id: reigen-arataka
   name: 霊幻新隆
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kurome
@@ -14264,7 +14468,7 @@
   new_tag_proposals: []
 - id: reiuji-utsuho
   name: 霊烏路空
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru:
   - tag: arm_cannon
     frequency: 0.42
@@ -14280,7 +14484,7 @@
   new_tag_proposals: []
 - id: relena-peacecraft
   name: リリーナ・ピースクラフト
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kinpatsu
@@ -14294,7 +14498,7 @@
   new_tag_proposals: []
 - id: rem
   name: レム
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kyonyuu
@@ -14304,7 +14508,7 @@
   new_tag_proposals: []
 - id: remilia-scarlet
   name: レミリア・スカーレット
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: furiru
@@ -14330,7 +14534,7 @@
   new_tag_proposals: []
 - id: rengoku-kyojuro
   name: 煉獄杏寿郎
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kin-no-me
@@ -14352,7 +14556,7 @@
   new_tag_proposals: []
 - id: renton-thurston
   name: レントン・サーストン
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: tanpatsu
@@ -14370,7 +14574,7 @@
   new_tag_proposals: []
 - id: revy
   name: レヴィ
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kyonyuu
@@ -14380,7 +14584,7 @@
   new_tag_proposals: []
 - id: reze-chainsaw-man
   name: レゼ
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kurokami
@@ -14398,21 +14602,21 @@
   new_tag_proposals: []
 - id: rias-gremory
   name: リアス・グレモリー
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kusekke
     tag: hair_between_eyes
-    frequency: 0.3532
+    frequency: 0.3548
     threshold: 0.5
   - id: tebukuro
     tag: gloves
-    frequency: 0.162
+    frequency: 0.1618
     threshold: 0.35
   new_tag_proposals: []
 - id: ridley
   name: リドリー
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru:
   - tag: claws
     frequency: 0.4737
@@ -14466,7 +14670,7 @@
   new_tag_proposals: []
 - id: rikiishi-tooru
   name: 力石徹
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru:
   - tag: red_shorts
     frequency: 0.6667
@@ -14494,7 +14698,7 @@
   new_tag_proposals: []
 - id: riko
   name: リコ
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: tebukuro
@@ -14512,7 +14716,7 @@
   new_tag_proposals: []
 - id: rimuru-tempest
   name: リムル＝テンペスト
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: chuuseiteki
@@ -14526,7 +14730,7 @@
   new_tag_proposals: []
 - id: rinoa-heartilly
   name: リノア・ハーティリー
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru:
   - tag: arm_warmers
     frequency: 0.4786
@@ -14554,7 +14758,7 @@
   new_tag_proposals: []
 - id: riza-hawkeye
   name: リザ・ホークアイ
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: piasu
@@ -14588,7 +14792,7 @@
   new_tag_proposals: []
 - id: roronoa-zoro
   name: ロロノア・ゾロ
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kinniku
@@ -14606,7 +14810,7 @@
   new_tag_proposals: []
 - id: rosaria-genshin
   name: ロサリア
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru:
   - tag: fishnets
     frequency: 0.5816
@@ -14636,21 +14840,21 @@
   new_tag_proposals: []
 - id: roxy-migurdia
   name: ロキシー・ミグルディア
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: hinnyuu
     tag: small_breasts
-    frequency: 0.2818
+    frequency: 0.2822
     threshold: 0.5
   - id: buki
     tag: staff
-    frequency: 0.2356
+    frequency: 0.2354
     threshold: 0.35
   new_tag_proposals: []
 - id: rudeus-greyrat
   name: ルーデウス・グレイラット
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: ponytail
@@ -14684,7 +14888,7 @@
   new_tag_proposals: []
 - id: rukawa-kaede
   name: 流川楓
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: sakotsu
@@ -14702,7 +14906,7 @@
   new_tag_proposals: []
 - id: ryomen-sukuna
   name: 両面宿儺
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru:
   - tag: extra_eyes
     frequency: 0.6244
@@ -14726,7 +14930,7 @@
   new_tag_proposals: []
 - id: ryougi-shiki
   name: 両儀式
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: aome
@@ -14748,7 +14952,7 @@
   new_tag_proposals: []
 - id: ryu-sf
   name: リュウ
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: chapatsu
@@ -14758,25 +14962,25 @@
   new_tag_proposals: []
 - id: ryuuguu-rena
   name: 竜宮レナ
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: chapatsu
     tag: brown_hair
-    frequency: 0.2565
+    frequency: 0.2568
     threshold: 0.35
   - id: kusekke
     tag: hair_between_eyes
-    frequency: 0.1694
+    frequency: 0.1693
     threshold: 0.5
   - id: buki
     tag: weapon
-    frequency: 0.1681
+    frequency: 0.168
     threshold: 0.35
   new_tag_proposals: []
 - id: ryuuguuji-ken
   name: 龍宮寺堅
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: hikari-nashi
@@ -14790,7 +14994,7 @@
   new_tag_proposals: []
 - id: ryuuzaki-sakuno
   name: 竜崎桜乃
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru:
   - tag: seishun_academy_school_uniform
     frequency: 0.4286
@@ -14806,7 +15010,7 @@
   new_tag_proposals: []
 - id: ryuuzaki-umi
   name: 龍咲海
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: buki
@@ -14828,7 +15032,7 @@
   new_tag_proposals: []
 - id: saeba-ryou
   name: 冴羽獠
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: buki
@@ -14846,7 +15050,7 @@
   new_tag_proposals: []
 - id: sagara-sanosuke
   name: 相楽左之助
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: chapatsu
@@ -14872,7 +15076,7 @@
   new_tag_proposals: []
 - id: sagara-sousuke
   name: 相良宗介
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kizuato
@@ -14914,7 +15118,7 @@
   new_tag_proposals: []
 - id: saigyouji-yuyuko
   name: 西行寺幽々子
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: furiru
@@ -14936,7 +15140,7 @@
   new_tag_proposals: []
 - id: saihara-shuuichi
   name: 最原終一
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kin-no-me
@@ -14946,7 +15150,7 @@
   new_tag_proposals: []
 - id: saiki-kusuo
   name: 斉木楠雄
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: murasaki-no-me
@@ -14964,7 +15168,7 @@
   new_tag_proposals: []
 - id: saitama
   name: サイタマ
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: tanpatsu
@@ -14986,7 +15190,7 @@
   new_tag_proposals: []
 - id: saitou-hajime
   name: 斎藤一
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: sakotsu
@@ -15000,7 +15204,7 @@
   new_tag_proposals: []
 - id: sakamata-chloe
   name: 沙花叉クロヱ
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: choker
@@ -15034,7 +15238,7 @@
   new_tag_proposals: []
 - id: sakamoto-mio
   name: 坂本美緒
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: gunpuku
@@ -15056,7 +15260,7 @@
   new_tag_proposals: []
 - id: sakamoto-tatsuma
   name: 坂本辰馬
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: tanpatsu
@@ -15082,7 +15286,7 @@
   new_tag_proposals: []
 - id: sakata-gintoki
   name: 坂田銀時
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: buki
@@ -15122,7 +15326,7 @@
   new_tag_proposals: []
 - id: sakura-kyouko
   name: 佐倉杏子
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: buki
@@ -15136,7 +15340,7 @@
   new_tag_proposals: []
 - id: sakura-miko
   name: さくらみこ
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kusekke
@@ -15158,7 +15362,7 @@
   new_tag_proposals: []
 - id: sakuragi-hanamichi
   name: 桜木花道
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: uniform
@@ -15172,7 +15376,7 @@
   new_tag_proposals: []
 - id: sakurajima-mai
   name: 桜島麻衣
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kyonyuu
@@ -15190,7 +15394,7 @@
   new_tag_proposals: []
 - id: sakurauchi-riko
   name: 桜内梨子
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: sakotsu
@@ -15216,29 +15420,29 @@
   new_tag_proposals: []
 - id: samus-aran
   name: サムス・アラン
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kyonyuu
     tag: large_breasts
-    frequency: 0.4432
+    frequency: 0.4433
     threshold: 0.5
   - id: namida-bokuro
     tag: mole_under_mouth
-    frequency: 0.305
+    frequency: 0.3049
     threshold: 0.35
   - id: kishi
     tag: armor
-    frequency: 0.1914
+    frequency: 0.1913
     threshold: 0.4
   - id: yoroi
     tag: armor
-    frequency: 0.1914
+    frequency: 0.1913
     threshold: 0.35
   new_tag_proposals: []
 - id: san
   name: サン
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kamen
@@ -15268,7 +15472,7 @@
   new_tag_proposals: []
 - id: sango
   name: 珊瑚
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: keshou
@@ -15290,7 +15494,7 @@
   new_tag_proposals: []
 - id: sanji
   name: サンジ
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru:
   - tag: curly_eyebrows
     frequency: 0.8145
@@ -15302,7 +15506,7 @@
   new_tag_proposals: []
 - id: sano-manjirou
   name: 佐野万次郎
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: sakotsu
@@ -15316,7 +15520,7 @@
   new_tag_proposals: []
 - id: sans-undertale
   name: サンズ
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: tebukuro
@@ -15334,7 +15538,7 @@
   new_tag_proposals: []
 - id: sanzenin-nagi
   name: 三千院ナギ
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: seifuku
@@ -15344,7 +15548,7 @@
   new_tag_proposals: []
 - id: saotome-ranma
   name: 早乙女乱馬
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: chouhatsu
@@ -15358,7 +15562,7 @@
   new_tag_proposals: []
 - id: sasha-blouse
   name: サシャ・ブラウス
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru:
   - tag: emblem
     frequency: 0.3813
@@ -15378,7 +15582,7 @@
   new_tag_proposals: []
 - id: satonaka-chie
   name: 里中千枝
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: seifuku
@@ -15392,7 +15596,7 @@
   new_tag_proposals: []
 - id: satoshi-pokemon
   name: サトシ
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: aome
@@ -15410,7 +15614,7 @@
   new_tag_proposals: []
 - id: sawada-tsunayoshi
   name: 沢田綱吉
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kusekke
@@ -15428,7 +15632,7 @@
   new_tag_proposals: []
 - id: sawatari-makoto
   name: 沢渡真琴
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: twintail
@@ -15456,7 +15660,7 @@
   new_tag_proposals: []
 - id: scaramouche-genshin
   name: スカラマシュ
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru:
   - tag: blunt_ends
     frequency: 0.7058
@@ -15488,7 +15692,7 @@
   new_tag_proposals: []
 - id: sebastian-michaelis
   name: セバスチャン・ミカエリス
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kusekke
@@ -15502,7 +15706,7 @@
   new_tag_proposals: []
 - id: sengoku-nadeko
   name: 千石撫子
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: hinnyuu
@@ -15524,7 +15728,7 @@
   new_tag_proposals: []
 - id: senjougahara-hitagi
   name: 戦場ヶ原ひたぎ
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: sakotsu
@@ -15534,7 +15738,7 @@
   new_tag_proposals: []
 - id: senko
   name: 仙狐
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: hakama
@@ -15552,7 +15756,7 @@
   new_tag_proposals: []
 - id: senshi
   name: センシ
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru:
   - tag: dwarf
     frequency: 0.9057
@@ -15568,7 +15772,7 @@
   new_tag_proposals: []
 - id: seras-victoria
   name: セラス・ヴィクトリア
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: aome
@@ -15594,7 +15798,7 @@
   new_tag_proposals: []
 - id: serval
   name: サーバル
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kusekke
@@ -15616,7 +15820,7 @@
   new_tag_proposals: []
 - id: sesshoumaru
   name: 殺生丸
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kishi
@@ -15626,7 +15830,7 @@
   new_tag_proposals: []
 - id: sessyoin-kiara
   name: 殺生院キアラ
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: beeru
@@ -15648,7 +15852,7 @@
   new_tag_proposals: []
 - id: setsuna-f-seiei
   name: 刹那・F・セイエイ
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: tanpatsu
@@ -15674,7 +15878,7 @@
   new_tag_proposals: []
 - id: shalltear-bloodfallen
   name: シャルティア・ブラッドフォールン
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: shirogami
@@ -15688,7 +15892,7 @@
   new_tag_proposals: []
 - id: shameimaru-aya
   name: 射命丸文
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru:
   - tag: tokin_hat
     frequency: 0.863
@@ -15710,7 +15914,7 @@
   new_tag_proposals: []
 - id: shana
   name: シャナ
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: buki
@@ -15740,7 +15944,7 @@
   new_tag_proposals: []
 - id: sheeta
   name: シータ
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kurome
@@ -15754,7 +15958,7 @@
   new_tag_proposals: []
 - id: sheryl-nome
   name: シェリル・ノーム
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: piasu
@@ -15772,7 +15976,7 @@
   new_tag_proposals: []
 - id: shiba-miyuki
   name: 司波深雪
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: pattsun
@@ -15786,7 +15990,7 @@
   new_tag_proposals: []
 - id: shibuya-rin
   name: 渋谷凛
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: piasu
@@ -15800,7 +16004,7 @@
   new_tag_proposals: []
 - id: shidou-hikaru
   name: 獅堂光
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kishi
@@ -15826,7 +16030,7 @@
   new_tag_proposals: []
 - id: shiina-mahiru
   name: 椎名真昼
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: chapatsu
@@ -15836,7 +16040,7 @@
   new_tag_proposals: []
 - id: shiina-mayuri
   name: 椎名まゆり
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: sakotsu
@@ -15862,7 +16066,7 @@
   new_tag_proposals: []
 - id: shima-rin
   name: 志摩リン
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: chouhatsu
@@ -15876,7 +16080,7 @@
   new_tag_proposals: []
 - id: shima-sousuke
   name: 志摩聡介
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kusekke
@@ -15928,7 +16132,7 @@
   new_tag_proposals: []
 - id: shimakaze-kancolle
   name: 島風
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kusekke
@@ -15950,7 +16154,7 @@
   new_tag_proposals: []
 - id: shimura-shinpachi
   name: 志村新八
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: chouhatsu
@@ -15964,7 +16168,7 @@
   new_tag_proposals: []
 - id: shin-sakamoto-days
   name: シン
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: chairo-no-me
@@ -15990,7 +16194,7 @@
   new_tag_proposals: []
 - id: shinazugawa-sanemi
   name: 不死川実弥
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru:
   - tag: scar_on_chest
     frequency: 0.4204
@@ -16014,7 +16218,7 @@
   new_tag_proposals: []
 - id: shindou-hikaru
   name: 進藤ヒカル
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kusekke
@@ -16032,7 +16236,7 @@
   new_tag_proposals: []
 - id: shinei-nouzen
   name: シンエイ・ノウゼン
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kusekke
@@ -16054,7 +16258,7 @@
   new_tag_proposals: []
 - id: shinguuji-sakura
   name: 真宮寺さくら
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: aogami
@@ -16064,7 +16268,7 @@
   new_tag_proposals: []
 - id: shinjou-akane
   name: 新条アカネ
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru:
   - tag: off_shoulder
     frequency: 0.4007
@@ -16092,7 +16296,7 @@
   new_tag_proposals: []
 - id: shinohara-natsuki
   name: 篠原夏希
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: wasou
@@ -16118,7 +16322,7 @@
   new_tag_proposals: []
 - id: shinomiya-kaguya
   name: 四宮かぐや
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: hinnyuu
@@ -16136,7 +16340,7 @@
   new_tag_proposals: []
 - id: shinomiya-kikoru
   name: 四ノ宮キコル
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: tebukuro
@@ -16162,7 +16366,7 @@
   new_tag_proposals: []
 - id: shinomori-aoshi
   name: 四乃森蒼紫
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: ahoge
@@ -16204,7 +16408,7 @@
   new_tag_proposals: []
 - id: shinonome-nano
   name: 東雲なの
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: jinzou
@@ -16214,7 +16418,7 @@
   new_tag_proposals: []
 - id: shinonono-houki
   name: 篠ノ之箒
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: seifuku
@@ -16232,7 +16436,7 @@
   new_tag_proposals: []
 - id: shion-tensura
   name: シオン
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: buki
@@ -16242,7 +16446,7 @@
   new_tag_proposals: []
 - id: shiota-nagisa
   name: 潮田渚
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kusekke
@@ -16264,7 +16468,7 @@
   new_tag_proposals: []
 - id: shirai-kuroko
   name: 白井黒子
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: hinnyuu
@@ -16274,7 +16478,7 @@
   new_tag_proposals: []
 - id: shirakami-fubuki
   name: 白上フブキ
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru:
   - tag: animal_ear_piercing
     frequency: 0.3788
@@ -16286,7 +16490,7 @@
   new_tag_proposals: []
 - id: shiranui-flare
   name: 不知火フレア
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru:
   - tag: dark_elf
     frequency: 0.3584
@@ -16310,7 +16514,7 @@
   new_tag_proposals: []
 - id: shiranui-mai
   name: 不知火舞
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: sakotsu
@@ -16320,7 +16524,7 @@
   new_tag_proposals: []
 - id: shirasaka-koume
   name: 白坂小梅
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: piasu
@@ -16338,7 +16542,7 @@
   new_tag_proposals: []
 - id: shirayuki
   name: 白雪
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: piasu
@@ -16352,7 +16556,7 @@
   new_tag_proposals: []
 - id: shiro-ngnl
   name: 白
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kin-no-me
@@ -16386,7 +16590,7 @@
   new_tag_proposals: []
 - id: shirogane-miyuki
   name: 白銀御行
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: sakotsu
@@ -16430,7 +16634,7 @@
   new_tag_proposals: []
 - id: shirogane-noel
   name: 白銀ノエル
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kusekke
@@ -16460,7 +16664,7 @@
   new_tag_proposals: []
 - id: shiroko
   name: シロコ
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru:
   - tag: mismatched_pupils
     frequency: 0.5904
@@ -16492,7 +16696,7 @@
   new_tag_proposals: []
 - id: shishio-makoto
   name: 志々雄真実
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru:
   - tag: hadanugi_dousa
     frequency: 0.3611
@@ -16500,7 +16704,7 @@
   new_tag_proposals: []
 - id: shiver-splatoon
   name: フウカ
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru:
   - tag: octoling
     frequency: 0.9426
@@ -16542,7 +16746,7 @@
   new_tag_proposals: []
 - id: shizue
   name: しずえ
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru:
   - tag: yellow_fur
     frequency: 0.35
@@ -16562,7 +16766,7 @@
   new_tag_proposals: []
 - id: shizuku-tsukishima
   name: 月島雫
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: chairo-no-me
@@ -16610,7 +16814,7 @@
   new_tag_proposals: []
 - id: shulk
   name: シュルク
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: tanpatsu
@@ -16674,7 +16878,7 @@
   new_tag_proposals: []
 - id: silver-wolf
   name: 銀狼
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kusekke
@@ -16696,7 +16900,7 @@
   new_tag_proposals: []
 - id: simon
   name: シモン
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: gaitou
@@ -16748,7 +16952,7 @@
   new_tag_proposals: []
 - id: sol-badguy
   name: ソル・バッドガイ
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: sakadachi-gami
@@ -16766,7 +16970,7 @@
   new_tag_proposals: []
 - id: solid-snake
   name: ソリッド・スネーク
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: buki
@@ -16796,7 +17000,7 @@
   new_tag_proposals: []
 - id: son-gohan
   name: 孫悟飯
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kinpatsu
@@ -16830,7 +17034,7 @@
   new_tag_proposals: []
 - id: son-goku
   name: 孫悟空
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kinpatsu
@@ -16856,7 +17060,7 @@
   new_tag_proposals: []
 - id: sonoda-umi
   name: 園田海未
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kusekke
@@ -16878,7 +17082,7 @@
   new_tag_proposals: []
 - id: sonozaki-mion
   name: 園崎魅音
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kyonyuu
@@ -16892,7 +17096,7 @@
   new_tag_proposals: []
 - id: sonozaki-shion
   name: 園崎詩音
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kyonyuu
@@ -16919,7 +17123,7 @@
     reason: 荒地の魔女によって90歳の老婆の姿に変えられているため。
 - id: sora-kh
   name: ソラ
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kusekke
@@ -16929,7 +17133,7 @@
   new_tag_proposals: []
 - id: sora-ngnl
   name: 空
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru:
   - tag: purple_shirt
     frequency: 0.3636
@@ -17013,7 +17217,7 @@
   new_tag_proposals: []
 - id: souma-kyou
   name: 草摩夾
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: chouhatsu
@@ -17039,7 +17243,7 @@
   new_tag_proposals: []
 - id: souryuu-asuka-langley
   name: 惣流・アスカ・ラングレー
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: chapatsu
@@ -17069,7 +17273,7 @@
   new_tag_proposals: []
 - id: sousuke-aizen
   name: 藍染惣右介
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: gantai
@@ -17103,7 +17307,7 @@
   new_tag_proposals: []
 - id: special-week
   name: スペシャルウィーク
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kusekke
@@ -17115,9 +17319,31 @@
     frequency: 0.169
     threshold: 0.3
   new_tag_proposals: []
+- id: specter-arknights
+  name: スペクター
+  date: '2026-12-01'
+  unmapped_danbooru: []
+  near_miss:
+  - id: shisutaa
+    tag: nun
+    frequency: 0.3074
+    threshold: 0.35
+  - id: kyonyuu
+    tag: large_breasts
+    frequency: 0.1974
+    threshold: 0.5
+  - id: buki
+    tag: weapon
+    frequency: 0.178
+    threshold: 0.35
+  - id: beeru
+    tag: veil
+    frequency: 0.1644
+    threshold: 0.35
+  new_tag_proposals: []
 - id: spike-spiegel
   name: スパイク・スピーゲル
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kurokami
@@ -17143,7 +17369,7 @@
   new_tag_proposals: []
 - id: squall-leonhart
   name: スコール・レオンハート
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru:
   - tag: fur-trimmed_jacket
     frequency: 0.4492
@@ -17163,7 +17389,7 @@
   new_tag_proposals: []
 - id: stark
   name: シュタルク
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kurokami
@@ -17211,7 +17437,7 @@
   new_tag_proposals: []
 - id: sugimoto-saichi
   name: 杉元佐一
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: chairo-no-me
@@ -17241,7 +17467,7 @@
   new_tag_proposals: []
 - id: suletta-mercury
   name: スレッタ・マーキュリー
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru:
   - tag: asticassia_school_uniform
     frequency: 0.4447
@@ -17261,7 +17487,7 @@
   new_tag_proposals: []
 - id: suou-tamaki
   name: 須王環
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kusekke
@@ -17299,7 +17525,7 @@
   new_tag_proposals: []
 - id: suzuki-sonoko
   name: 鈴木園子
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: midori-no-me
@@ -17317,7 +17543,7 @@
   new_tag_proposals: []
 - id: suzume-iwato
   name: 岩戸鈴芽
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: chapatsu
@@ -17327,7 +17553,7 @@
   new_tag_proposals: []
 - id: suzumiya-haruhi
   name: 涼宮ハルヒ
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: semi-long
@@ -17337,7 +17563,7 @@
   new_tag_proposals: []
 - id: sword-maiden
   name: 剣の乙女
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: shisutaa
@@ -17363,7 +17589,7 @@
   new_tag_proposals: []
 - id: tachibana-hibiki
   name: 立花響
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: tebukuro
@@ -17397,7 +17623,7 @@
   new_tag_proposals: []
 - id: tachibana-kanade
   name: 立華かなで
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: tsubasa
@@ -17415,7 +17641,7 @@
   new_tag_proposals: []
 - id: tachibana-makoto
   name: 橘真琴
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kinniku
@@ -17425,7 +17651,7 @@
   new_tag_proposals: []
 - id: tachibana-taki
   name: 立花瀧
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru:
   - tag: night
     frequency: 0.35
@@ -17449,7 +17675,7 @@
   new_tag_proposals: []
 - id: tadano-hitohito
   name: 只野仁人
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: seifuku
@@ -17471,7 +17697,7 @@
   new_tag_proposals: []
 - id: takagi-san
   name: 高木さん
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: sakotsu
@@ -17481,7 +17707,7 @@
   new_tag_proposals: []
 - id: takakura-himari
   name: 高倉陽毬
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru:
   - tag: penguin_hat_(mawaru_penguindrum)
     frequency: 0.7275
@@ -17497,7 +17723,7 @@
   new_tag_proposals: []
 - id: takamachi-nanoha
   name: 高町なのは
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: tebukuro
@@ -17515,7 +17741,7 @@
   new_tag_proposals: []
 - id: takami-chika
   name: 高海千歌
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: sakotsu
@@ -17533,7 +17759,7 @@
   new_tag_proposals: []
 - id: takamura-mamoru
   name: 鷹村守
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kizuato
@@ -17551,27 +17777,27 @@
   new_tag_proposals: []
 - id: takanashi-kiara
   name: 小鳥遊キアラ
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru:
   - tag: feather_earrings
-    frequency: 0.4519
+    frequency: 0.4518
   near_miss:
   - id: kyonyuu
     tag: large_breasts
-    frequency: 0.4616
+    frequency: 0.4617
     threshold: 0.5
   - id: choker
     tag: choker
-    frequency: 0.2072
+    frequency: 0.2071
     threshold: 0.35
   - id: sakotsu
     tag: collarbone
-    frequency: 0.1592
+    frequency: 0.1591
     threshold: 0.35
   new_tag_proposals: []
 - id: takanashi-rikka
   name: 小鳥遊六花
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: furiru
@@ -17593,7 +17819,7 @@
   new_tag_proposals: []
 - id: takasu-ryuuji
   name: 高須竜児
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: seifuku
@@ -17619,7 +17845,7 @@
   new_tag_proposals: []
 - id: takasugi-shinsuke
   name: 高杉晋助
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: tanpatsu
@@ -17649,7 +17875,7 @@
   new_tag_proposals: []
 - id: takebe-saori
   name: 武部沙織
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kyonyuu
@@ -17707,7 +17933,7 @@
   new_tag_proposals: []
 - id: tamura-yuri
   name: 田村ゆり
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: muhyoujou
@@ -17717,7 +17943,7 @@
   new_tag_proposals: []
 - id: tanaka-asuka
   name: 田中あすか
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru:
   - tag: over-rim_eyewear
     frequency: 0.3952
@@ -17733,7 +17959,7 @@
   new_tag_proposals: []
 - id: tanaka-gundam
   name: 田中眼蛇夢
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: piasu
@@ -17755,7 +17981,7 @@
   new_tag_proposals: []
 - id: tanaka-ryuunosuke
   name: 田中龍之介
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: shirogami
@@ -17785,7 +18011,7 @@
   new_tag_proposals: []
 - id: taneshima-popura
   name: 種島ぽぷら
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru:
   - tag: waitress
     frequency: 0.3982
@@ -17797,7 +18023,7 @@
   new_tag_proposals: []
 - id: tanya-degurechaff
   name: ターニャ・デグレチャフ
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kusekke
@@ -17838,12 +18064,12 @@
   near_miss:
   - id: hinnyuu
     tag: small_breasts
-    frequency: 0.4731
+    frequency: 0.4727
     threshold: 0.5
   new_tag_proposals: []
 - id: tedeza-rize
   name: 天々座理世
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kusekke
@@ -17861,7 +18087,7 @@
   new_tag_proposals: []
 - id: tendou-akane
   name: 天道あかね
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: seifuku
@@ -17879,14 +18105,14 @@
   new_tag_proposals: []
 - id: tendou-arisu
   name: 天童アリス
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru:
   - tag: double-parted_bangs
-    frequency: 0.4172
+    frequency: 0.417
   near_miss:
   - id: meido
     tag: maid_headdress
-    frequency: 0.1956
+    frequency: 0.1958
     threshold: 0.35
   - id: hinnyuu
     tag: small_breasts
@@ -17895,17 +18121,17 @@
   new_tag_proposals: []
 - id: tenjou-utena
   name: 天上ウテナ
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: seifuku
     tag: school_uniform
-    frequency: 0.2137
+    frequency: 0.2157
     threshold: 0.3
   new_tag_proposals: []
 - id: tenma-kenzou
   name: テンマ
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kurome
@@ -17927,14 +18153,14 @@
   new_tag_proposals: []
 - id: tenryuu-kancolle
   name: 天龍
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru:
   - tag: headgear
-    frequency: 0.7737
+    frequency: 0.7738
   near_miss:
   - id: buki
     tag: weapon
-    frequency: 0.1862
+    frequency: 0.1861
     threshold: 0.35
   - id: seifuku
     tag: school_uniform
@@ -17957,7 +18183,7 @@
   new_tag_proposals: []
 - id: terra-branford
   name: ティナ・ブランフォード
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: aome
@@ -17987,7 +18213,7 @@
   new_tag_proposals: []
 - id: terry-bogard
   name: テリー・ボガード
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kyonyuu
@@ -18001,7 +18227,7 @@
   new_tag_proposals: []
 - id: teshima-junta
   name: 手嶋純太
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: tanpatsu
@@ -18035,7 +18261,7 @@
   new_tag_proposals: []
 - id: tezuka-kunimitsu
   name: 手塚国光
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru:
   - tag: legs_apart
     frequency: 0.4
@@ -18071,9 +18297,31 @@
     frequency: 0.2
     threshold: 0.35
   new_tag_proposals: []
+- id: theresa-apocalypse
+  name: テレサ・アポカリプス
+  date: '2026-12-01'
+  unmapped_danbooru: []
+  near_miss:
+  - id: kusekke
+    tag: hair_between_eyes
+    frequency: 0.4613
+    threshold: 0.5
+  - id: ponytail
+    tag: side_ponytail
+    frequency: 0.2107
+    threshold: 0.35
+  - id: hinnyuu
+    tag: small_breasts
+    frequency: 0.2094
+    threshold: 0.5
+  - id: tebukuro
+    tag: gloves
+    frequency: 0.208
+    threshold: 0.35
+  new_tag_proposals: []
 - id: thorfinn
   name: トルフィン
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: chairo-no-me
@@ -18095,7 +18343,7 @@
   new_tag_proposals: []
 - id: tifa-lockhart
   name: ティファ・ロックハート
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: chapatsu
@@ -18117,7 +18365,7 @@
   new_tag_proposals: []
 - id: todoroki-shouto
   name: 轟焦凍
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kusekke
@@ -18131,7 +18379,7 @@
   new_tag_proposals: []
 - id: toga-himiko
   name: 渡我被身子
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: yaeba
@@ -18153,7 +18401,7 @@
   new_tag_proposals: []
 - id: togami-byakuya
   name: 十神白夜
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru:
   - tag: cross_tie
     frequency: 0.3582
@@ -18169,7 +18417,7 @@
   new_tag_proposals: []
 - id: tohru
   name: トール
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kusekke
@@ -18195,7 +18443,7 @@
   new_tag_proposals: []
 - id: tohsaka-rin
   name: 遠坂凛
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: chapatsu
@@ -18209,7 +18457,7 @@
   new_tag_proposals: []
 - id: tokai-teio
   name: トウカイテイオー
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: gaitou
@@ -18227,7 +18475,7 @@
   new_tag_proposals: []
 - id: toki-blue-archive
   name: トキ
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru:
   - tag: blue_halo
     frequency: 0.765
@@ -18259,7 +18507,7 @@
   new_tag_proposals: []
 - id: tokitou-muichirou
   name: 時透無一郎
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: wasou
@@ -18273,7 +18521,7 @@
   new_tag_proposals: []
 - id: tokoyami-fumikage
   name: 常闇踏陰
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru:
   - tag: animal_head
     frequency: 0.5938
@@ -18297,7 +18545,7 @@
   new_tag_proposals: []
 - id: tomioka-giyuu
   name: 冨岡義勇
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kusekke
@@ -18311,7 +18559,7 @@
   new_tag_proposals: []
 - id: tomoe-mami
   name: 巴マミ
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kyonyuu
@@ -18329,7 +18577,7 @@
   new_tag_proposals: []
 - id: tony-tony-chopper
   name: トニートニー・チョッパー
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru:
   - tag: reindeer_antlers
     frequency: 0.4767
@@ -18347,7 +18595,7 @@
   new_tag_proposals: []
 - id: toriko
   name: トリコ
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru:
   - tag: jumpsuit
     frequency: 0.3636
@@ -18381,7 +18629,7 @@
   new_tag_proposals: []
 - id: toudou-jinpachi
   name: 東堂尽八
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: tanpatsu
@@ -18411,7 +18659,7 @@
   new_tag_proposals: []
 - id: toujou-nozomi
   name: 東條希
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: aome
@@ -18425,7 +18673,7 @@
   new_tag_proposals: []
 - id: tousen-kaname
   name: 東仙要
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: wasou
@@ -18447,7 +18695,7 @@
   new_tag_proposals: []
 - id: touya-akira
   name: 塔矢アキラ
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: pattsun
@@ -18469,7 +18717,7 @@
   new_tag_proposals: []
 - id: toyama-kasumi
   name: 戸山香澄
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: chouhatsu
@@ -18495,7 +18743,7 @@
   new_tag_proposals: []
 - id: trafalgar-law
   name: トラファルガー・ロー
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kin-no-me
@@ -18509,7 +18757,7 @@
   new_tag_proposals: []
 - id: trunks
   name: トランクス
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: tanpatsu
@@ -18531,7 +18779,7 @@
   new_tag_proposals: []
 - id: tsukamoto-tenma
   name: 塚本天満
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: aome
@@ -18545,7 +18793,7 @@
   new_tag_proposals: []
 - id: tsukimi-kurashita
   name: 倉下月海
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru:
   - tag: jimiko
     frequency: 0.4545
@@ -18565,7 +18813,7 @@
   new_tag_proposals: []
 - id: tsukimiya-ayu
   name: 月宮あゆ
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: semi-long
@@ -18591,7 +18839,7 @@
   new_tag_proposals: []
 - id: tsukino-mito
   name: 月ノ美兎
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: murasaki-no-me
@@ -18605,7 +18853,7 @@
   new_tag_proposals: []
 - id: tsukino-usagi
   name: 月野うさぎ
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: tebukuro
@@ -18623,7 +18871,7 @@
   new_tag_proposals: []
 - id: tsukishima-kei
   name: 月島蛍
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: chairo-no-me
@@ -18645,7 +18893,7 @@
   new_tag_proposals: []
 - id: tsumiki-mikan
   name: 罪木蜜柑
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru:
   - tag: puffy_short_sleeves
     frequency: 0.5016
@@ -18671,7 +18919,7 @@
   new_tag_proposals: []
 - id: tsumura-tokiko
   name: 津村斗貴子
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kin-no-me
@@ -18681,7 +18929,7 @@
   new_tag_proposals: []
 - id: tsunade-naruto
   name: 綱手
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: twintail
@@ -18691,7 +18939,7 @@
   new_tag_proposals: []
 - id: tsunemori-akane
   name: 常守朱
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: pattsun
@@ -18701,7 +18949,7 @@
   new_tag_proposals: []
 - id: tsurumi-tokushirou
   name: 鶴見篤四郎
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru:
   - tag: hair_slicked_back
     frequency: 0.3971
@@ -18717,7 +18965,7 @@
   new_tag_proposals: []
 - id: uchiha-itachi
   name: うちはイタチ
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru:
   - tag: sharingan
     frequency: 0.3831
@@ -18739,25 +18987,25 @@
   new_tag_proposals: []
 - id: uchiha-sasuke
   name: うちはサスケ
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: buki
     tag: weapon
-    frequency: 0.2812
+    frequency: 0.2807
     threshold: 0.35
   - id: kurome
     tag: black_eyes
-    frequency: 0.2647
+    frequency: 0.2642
     threshold: 0.35
   - id: sakadachi-gami
     tag: spiked_hair
-    frequency: 0.2004
+    frequency: 0.2
     threshold: 0.35
   new_tag_proposals: []
 - id: uesugi-fuutarou
   name: 上杉風太郎
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kusekke
@@ -18799,7 +19047,7 @@
   new_tag_proposals: []
 - id: urahara-kisuke
   name: 浦原喜助
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: sakotsu
@@ -18817,7 +19065,7 @@
   new_tag_proposals: []
 - id: urameshi-keiko
   name: 雪村螢子
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: ahoge
@@ -18847,7 +19095,7 @@
   new_tag_proposals: []
 - id: uraraka-ochako
   name: 麗日お茶子
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kyonyuu
@@ -18861,7 +19109,7 @@
   new_tag_proposals: []
 - id: urbosa
   name: ウルボザ
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru:
   - tag: gerudo
     frequency: 0.9494
@@ -18893,7 +19141,7 @@
   new_tag_proposals: []
 - id: urushibara-luka
   name: 漆原るか
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: miko
@@ -18911,7 +19159,7 @@
   new_tag_proposals: []
 - id: usada-pekora
   name: 兎田ぺこら
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru:
   - tag: short_eyebrows
     frequency: 0.4664
@@ -18935,7 +19183,7 @@
   new_tag_proposals: []
 - id: usami-renko
   name: 宇佐見蓮子
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: semi-long
@@ -18949,7 +19197,7 @@
   new_tag_proposals: []
 - id: ushiromiya-battler
   name: 右代宮戦人
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: gaitou
@@ -18967,7 +19215,7 @@
   new_tag_proposals: []
 - id: ushiromiya-maria
   name: 右代宮真里亞
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: akagami
@@ -18989,7 +19237,7 @@
   new_tag_proposals: []
 - id: usopp
   name: ウソップ
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru:
   - tag: long_nose
     frequency: 0.7697
@@ -19033,7 +19281,7 @@
   new_tag_proposals: []
 - id: uzaki-hana
   name: 宇崎花
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kusekke
@@ -19047,7 +19295,7 @@
   new_tag_proposals: []
 - id: uzui-tengen
   name: 宇髄天元
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: piasu
@@ -19089,7 +19337,7 @@
   new_tag_proposals: []
 - id: vash-the-stampede
   name: ヴァッシュ・ザ・スタンピード
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: gishi
@@ -19111,7 +19359,7 @@
   new_tag_proposals: []
 - id: vegeta
   name: ベジータ
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kishi
@@ -19203,7 +19451,7 @@
   new_tag_proposals: []
 - id: victor-nikiforov
   name: ヴィクトル・ニキフォロフ
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kodomo
@@ -19217,7 +19465,7 @@
   new_tag_proposals: []
 - id: violet-evergarden
   name: ヴァイオレット・エヴァーガーデン
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: odango
@@ -19239,7 +19487,7 @@
   new_tag_proposals: []
 - id: von-lycaon
   name: フォン・ライカン
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru:
   - tag: wolf_boy
     frequency: 0.763
@@ -19265,7 +19513,7 @@
   new_tag_proposals: []
 - id: wakasagihime
   name: わかさぎ姫
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru:
   - tag: head_fins
     frequency: 0.8936
@@ -19283,7 +19531,7 @@
   new_tag_proposals: []
 - id: watanuki-kimihiro
   name: 四月一日君尋
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kin-no-me
@@ -19301,7 +19549,7 @@
   new_tag_proposals: []
 - id: wataya-arata
   name: 綿谷新
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru:
   - tag: karuta_(card_game)
     frequency: 0.375
@@ -19323,7 +19571,7 @@
   new_tag_proposals: []
 - id: wei-wuxian
   name: 魏無羨
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru:
   - tag: black_hanfu
     frequency: 0.701
@@ -19363,7 +19611,7 @@
   new_tag_proposals: []
 - id: white-blood-cell
   name: 白血球
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kyonyuu
@@ -19389,7 +19637,7 @@
   new_tag_proposals: []
 - id: winry-rockbell
   name: ウィンリィ・ロックベル
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: piasu
@@ -19399,6 +19647,52 @@
   - id: tebukuro
     tag: gloves
     frequency: 0.2048
+    threshold: 0.35
+  new_tag_proposals: []
+- id: wise-zzz
+  name: ワイズ
+  date: '2026-12-01'
+  unmapped_danbooru: []
+  near_miss:
+  - id: tanpatsu
+    tag: short_hair
+    frequency: 0.3482
+    threshold: 0.35
+  - id: kusekke
+    tag: hair_between_eyes
+    frequency: 0.3387
+    threshold: 0.5
+  - id: midori-no-me
+    tag: green_eyes
+    frequency: 0.3195
+    threshold: 0.35
+  - id: chouhatsu
+    tag: long_hair
+    frequency: 0.3035
+    threshold: 0.35
+  - id: kyonyuu
+    tag: large_breasts
+    frequency: 0.2556
+    threshold: 0.5
+  - id: akame
+    tag: red_eyes
+    frequency: 0.23
+    threshold: 0.35
+  - id: erufu
+    tag: pointy_ears
+    frequency: 0.2173
+    threshold: 0.35
+  - id: murasaki-gami
+    tag: purple_hair
+    frequency: 0.1757
+    threshold: 0.35
+  - id: messhu
+    tag: multicolored_hair
+    frequency: 0.1629
+    threshold: 0.35
+  - id: ahoge
+    tag: ahoge
+    frequency: 0.1565
     threshold: 0.35
   new_tag_proposals: []
 - id: x-mega-man
@@ -19483,7 +19777,7 @@
   new_tag_proposals: []
 - id: yabuki-joe
   name: 矢吹丈
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: tebukuro
@@ -19521,7 +19815,7 @@
   new_tag_proposals: []
 - id: yae-miko
   name: 八重神子
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: piasu
@@ -19531,7 +19825,7 @@
   new_tag_proposals: []
 - id: yagami-light
   name: 夜神月
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kusekke
@@ -19549,7 +19843,7 @@
   new_tag_proposals: []
 - id: yagami-taichi
   name: 八神太一
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kusekke
@@ -19575,7 +19869,7 @@
   new_tag_proposals: []
 - id: yagokoro-eirin
   name: 八意永琳
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: aome
@@ -19593,7 +19887,7 @@
   new_tag_proposals: []
 - id: yakumo-ran
   name: 八雲藍
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru:
   - tag: tabard
     frequency: 0.4642
@@ -19605,7 +19899,7 @@
   new_tag_proposals: []
 - id: yakumo-yukari
   name: 八雲紫
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru:
   - tag: hat_ribbon
     frequency: 0.4142
@@ -19633,19 +19927,19 @@
   new_tag_proposals: []
 - id: yamada-anna
   name: 山田杏奈
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru:
   - tag: mole_on_neck
-    frequency: 0.3673
+    frequency: 0.3668
   near_miss:
   - id: sakotsu
     tag: collarbone
-    frequency: 0.3389
+    frequency: 0.3398
     threshold: 0.35
   new_tag_proposals: []
 - id: yamada-ryo
   name: 山田リョウ
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: seifuku
@@ -19655,7 +19949,7 @@
   new_tag_proposals: []
 - id: yamaguchi-tadashi
   name: 山口忠
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: uniform
@@ -19685,7 +19979,7 @@
   new_tag_proposals: []
 - id: yamanaka-ino
   name: 山中いの
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kyonyuu
@@ -19703,7 +19997,7 @@
   new_tag_proposals: []
 - id: yamato-rinko
   name: 大和凛子
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru:
   - tag: eyelashes
     frequency: 0.5
@@ -19743,7 +20037,7 @@
   new_tag_proposals: []
 - id: yaoyorozu-momo
   name: 八百万百
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru:
   - tag: hair_pulled_back
     frequency: 0.4196
@@ -19755,7 +20049,7 @@
   new_tag_proposals: []
 - id: yashiro-nene
   name: 八尋寧々
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: shirogami
@@ -19789,7 +20083,7 @@
   new_tag_proposals: []
 - id: yato-noragami
   name: 夜ト
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kusekke
@@ -19819,7 +20113,7 @@
   new_tag_proposals: []
 - id: yazawa-nico
   name: 矢澤にこ
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: chouhatsu
@@ -19849,7 +20143,7 @@
   new_tag_proposals: []
 - id: ymir-shingeki
   name: ユミル
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kurokami
@@ -19867,7 +20161,7 @@
   new_tag_proposals: []
 - id: yoko-littner
   name: ヨーコ・リットナー
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: buki
@@ -19877,7 +20171,7 @@
   new_tag_proposals: []
 - id: yona
   name: ヨナ
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: semi-long
@@ -19899,7 +20193,7 @@
   new_tag_proposals: []
 - id: yor-forger
   name: ヨル・フォージャー
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: tebukuro
@@ -19925,7 +20219,7 @@
   new_tag_proposals: []
 - id: yorha-2b
   name: 2B
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kyonyuu
@@ -19947,29 +20241,29 @@
   new_tag_proposals: []
 - id: yoruichi-shihouin
   name: 四楓院夜一
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kinniku
     tag: toned
-    frequency: 0.2049
+    frequency: 0.2048
     threshold: 0.35
   - id: kemomimi
     tag: animal_ears
-    frequency: 0.1809
+    frequency: 0.1808
     threshold: 0.35
   - id: shippo
     tag: tail
-    frequency: 0.1701
+    frequency: 0.17
     threshold: 0.35
   - id: tebukuro
     tag: gloves
-    frequency: 0.1621
+    frequency: 0.162
     threshold: 0.35
   new_tag_proposals: []
 - id: yoshida-haru
   name: 吉田春
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru:
   - tag: tentacles
     frequency: 0.5
@@ -19979,7 +20273,7 @@
   new_tag_proposals: []
 - id: yoshioka-futaba
   name: 吉岡双葉
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru:
   - tag: sleeves_rolled_up
     frequency: 0.5
@@ -20005,7 +20299,7 @@
   new_tag_proposals: []
 - id: yugi-amane
   name: 花子くん
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru:
   - tag: ofuda
     frequency: 0.4125
@@ -20029,7 +20323,7 @@
   new_tag_proposals: []
 - id: yuigahama-yui
   name: 由比ヶ浜結衣
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kyonyuu
@@ -20067,7 +20361,7 @@
   new_tag_proposals: []
 - id: yukihira-souma
   name: 幸平創真
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kinpatsu
@@ -20089,7 +20383,7 @@
   new_tag_proposals: []
 - id: yukimura-chizuru
   name: 雪村千鶴
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kurokami
@@ -20103,7 +20397,7 @@
   new_tag_proposals: []
 - id: yukimura-seiichi
   name: 幸村精市
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: aome
@@ -20125,7 +20419,7 @@
   new_tag_proposals: []
 - id: yukinoshita-haruno
   name: 雪ノ下陽乃
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kyonyuu
@@ -20163,7 +20457,7 @@
   new_tag_proposals: []
 - id: yukinoshita-yukino
   name: 雪ノ下雪乃
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: hinnyuu
@@ -20185,7 +20479,7 @@
   new_tag_proposals: []
 - id: yukishiro-tomoe
   name: 雪代巴
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: ponytail
@@ -20203,7 +20497,7 @@
   new_tag_proposals: []
 - id: yuna-ff10
   name: ユウナ
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: buki
@@ -20217,12 +20511,12 @@
   new_tag_proposals: []
 - id: yuuka-blue-archive
   name: 早瀬ユウカ
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kyonyuu
     tag: large_breasts
-    frequency: 0.3228
+    frequency: 0.3226
     threshold: 0.5
   - id: aogami
     tag: blue_hair
@@ -20243,7 +20537,7 @@
   new_tag_proposals: []
 - id: yuuki-asuna
   name: アスナ
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: kishi
@@ -20273,7 +20567,7 @@
   new_tag_proposals: []
 - id: yuzuriha-inori
   name: 楪いのり
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: hinnyuu
@@ -20301,7 +20595,7 @@
   new_tag_proposals: []
 - id: zelda
   name: ゼルダ
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: tanpatsu
@@ -20314,7 +20608,7 @@
     threshold: 0.5
   - id: tebukuro
     tag: gloves
-    frequency: 0.239
+    frequency: 0.2388
     threshold: 0.35
   - id: kyonyuu
     tag: large_breasts
@@ -20323,7 +20617,7 @@
   new_tag_proposals: []
 - id: zenigata-koichi
   name: 銭形幸一
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru:
   - tag: cleft_chin
     frequency: 0.5556
@@ -20345,7 +20639,7 @@
   new_tag_proposals: []
 - id: zenin-maki
   name: 禪院真希
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru:
   - tag: multiple_scars
     frequency: 0.4246
@@ -20415,7 +20709,7 @@
   new_tag_proposals: []
 - id: zero-two
   name: ゼロツー
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: keshou
@@ -20441,7 +20735,7 @@
   new_tag_proposals: []
 - id: zhongli
   name: 鍾離
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: akagami
@@ -20456,13 +20750,7 @@
 - id: zhu-yuan
   name: 朱鳶
   date: '2026-12-01'
-  unmapped_danbooru:
-  - tag: police
-    frequency: 0.4065
-  - tag: police_uniform
-    frequency: 0.4046
-  - tag: policewoman
-    frequency: 0.3599
+  unmapped_danbooru: []
   near_miss:
   - id: tebukuro
     tag: gloves
@@ -20491,7 +20779,7 @@
   new_tag_proposals: []
 - id: zidane-tribal
   name: ジタン・トライバル
-  date: '2026-11-30'
+  date: '2026-12-01'
   unmapped_danbooru: []
   near_miss:
   - id: buki
