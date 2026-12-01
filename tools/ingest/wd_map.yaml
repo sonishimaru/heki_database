@@ -286,6 +286,13 @@ elements:
     tags: [nun, habit, nun_headdress]
   naasu:
     tags: [nurse, nurse_cap]
+  keikan:
+    tags: [police, police_uniform, policewoman, police_hat]
+    note: |
+      79巡目に昇格。police は「画面に警察が居る」だけでも付きうるタグなので
+      誤検出が心配だったが、既定の 0.35 で様子を見る。実測は朱鳶 0.4065・
+      ジュディ・ホップス 0.3543 の 2 名で、どちらも本人の職業。次の全件
+      取り直しで、職業でない人物に付いていないか一覧を見ること。
   majo:
     tags: [witch, witch_hat, broom]
   kishi:
