@@ -1816,7 +1816,7 @@
   analysis:
     method: danbooru+auto
     date: '2026-12-01'
-    作例: 5711
+    作例: 5712
   elements:
     - {id: aogami, weight: core, note: 'danbooru blue_hair 84%', src: danbooru}
     - {id: akame, weight: sub, note: 'danbooru red_eyes 80%（共有 14% のため比重を下げた）', src: danbooru}
