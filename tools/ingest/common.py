@@ -116,7 +116,9 @@ def emit_character_yaml(entry: dict) -> str:
     image = entry.get("image") or {}
     if image.get("url"):
         out.append("  image:")
-        for key in ("url", "page", "credit"):
+        # analysis と同じ固定列。ここに無いキーは黙って捨てられる（74巡目）。
+        # media は 80巡目に足した。肖像の取り違えを後から検出するための出典。
+        for key in ("url", "page", "credit", "media"):
             if image.get(key):
                 out.append(f"    {key}: {yaml_quote(image[key])}")
 

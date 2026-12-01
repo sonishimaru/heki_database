@@ -156,6 +156,50 @@ def report_orphans() -> None:
         print("  なし")
 
 
+def report_images(db: dict) -> None:
+    """肖像が別作品の同名キャラのものになっていないか見る。
+
+    80巡目に見つけた。fetch.py の AniList 検索は Character(search:) で
+    最上位 1 件を無条件に採る。検索名が 1 語の人物が 1044 名のうち 257 名
+    居るので、「ヒナタ」や「カンナ」のような名前では別作品の同名キャラが
+    返り、その肖像が静かに入れ替わる。記録には URL しか残っていなかったので
+    気付く手がかりが無かった。merge.py が image.media にその人物の出演作品を
+    残すようにしたので、ここで作品名と突き合わせる。
+
+    合わないからといって間違いとは限らない。AniList はゲーム単体を持たない
+    ことが多く（東方Project・原神・ブルーアーカイブなど）、アニメ化された
+    題だけが載る。なので「作品名が出演作に無い」は人が見る手掛かりとして
+    出すだけで、ビルドは落とさない。media が空の記録は判定材料が無いので
+    別に数える。
+    """
+    def norm(text: str) -> str:
+        out = []
+        for ch in text or "":
+            if ch.isalnum():
+                out.append(ch.lower())
+        return "".join(out)
+
+    rows = [c for c in db["characters"] if (c.get("image") or {}).get("url")]
+    no_media = [c for c in rows if not (c.get("image") or {}).get("media")]
+    suspect = []
+    for c in rows:
+        media = (c.get("image") or {}).get("media") or ""
+        if not media:
+            continue
+        work = norm(c.get("work") or "")
+        titles = [norm(t) for t in media.split(" / ")]
+        if work and not any(work in t or t in work for t in titles if t):
+            suspect.append((c, media))
+    print(f"\n■ 肖像の出典が作品と噛み合わない件: {len(suspect)} 件")
+    print(f"  判定材料が無い（出演作が取れていない）記録: {len(no_media)} 件")
+    print("  AniList がゲーム単体を持たない場合もあるので、別人かどうかは人が見る。")
+    for c, media in suspect[:40]:
+        print(f"  {c.get('name')}（{c.get('work')}）")
+        print(f"      AniList の出演作: {media[:110]}")
+    if not suspect:
+        print("  なし")
+
+
 def report_unmapped(suggestions: list[dict]) -> None:
     """対応表に無い高頻度タグと、資料レーンからの新語提案。
 
@@ -465,6 +509,8 @@ def main() -> None:
         report_unmapped(suggestions)
     if which in ("all", "orphans"):
         report_orphans()
+    if which in ("all", "images"):
+        report_images(db)
     if which in ("all", "identity"):
         report_identity(db)
     if which in ("all", "chars"):

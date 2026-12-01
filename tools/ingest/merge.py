@@ -373,7 +373,22 @@ def image_from_anilist(path: Path) -> dict:
     url = payload.get("image")
     if not url:
         return {}
-    return {"url": url, "page": payload.get("url") or "", "credit": "AniList"}
+    # AniList の検索は最上位 1 件を無条件に採る（fetch.py の Character(search:)）。
+    # 検索名が 1 語だと別作品の同名キャラが返り、肖像が静かに入れ替わる。
+    # 記録には URL しか残らないので、後から気付く手がかりが無かった。
+    # 80巡目に、その人物が出ている作品名を併せて残すことにした。
+    # tools/report.py images が、ここの文字列に作品名が入っていない記録を一覧する。
+    titles: list[str] = []
+    for node in payload.get("media") or []:
+        for key in ("native", "romaji"):
+            name = ((node or {}).get("title") or {}).get(key)
+            if name and name not in titles:
+                titles.append(name)
+    media = " / ".join(titles)[:200]
+    out = {"url": url, "page": payload.get("url") or "", "credit": "AniList"}
+    if media:
+        out["media"] = media
+    return out
 
 
 def from_vision(vision_path: Path) -> tuple[list[dict], dict]:

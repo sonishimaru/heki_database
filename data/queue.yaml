@@ -7929,3 +7929,108 @@ characters:
     year: 2016
     danbooru: theresa_apocalypse
     anilist: Theresa Apocalypse
+
+  # --- 41期目。motif の軸（職業の記号）が薄いので、そこを狙う。
+  #
+  # 80巡目。実例の少ない語は 警官 2・執事 2・シスター 3・ナース 4 件で、
+  # どれも motif の軸に集まっている。lookup の出力から、その衣装が
+  # 「その人物の既定の姿」になっている人物を共起の高い順に採った。
+  #
+  # 執事は外した。セバスチャン・ミカエリス（黒執事）で butler が 0.2381
+  # しか無い（84 枚）。原型の執事で届かないなら、他を足しても増えない。
+  # 執事の 2 件のうち 1 件はそのセバスチャンだが、これは資料レーン
+  # （Gemini）が付けたもので Danbooru 由来ではない。綾崎ハヤテも meido 0.2、
+  # フォン・ライカンも閾値未達。この語は Danbooru では埋まらない。
+  #
+  # AniList の検索名は曖昧なものも書いた（Valentine・Perseus・Jane Doe など）。
+  # 80巡目に image.media（その人物の出演作）を記録へ残すようにし、
+  # tools/report.py images が作品名と噛み合わない記録を一覧するので、
+  # 別作品の同名キャラが返っていれば次の取り直しで分かる。それまでは
+  # 肖像を信用しない。
+  #
+  # ブルーアーカイブが 11 名から 18 名になる。収録が偏るのは承知の上で、
+  # 薄い語を埋めるほうを採った。次の期で別の作品へ寄せて戻すこと。
+  - id: qingyi-zzz
+    name: 青衣
+    kana: ちんい
+    work: ゼンレスゾーンゼロ
+    year: 2024
+    danbooru: qingyi_(zenless_zone_zero)
+    anilist: Qingyi
+  - id: jane-doe-zzz
+    name: ジェーン・ドゥ
+    kana: じぇーんどぅ
+    work: ゼンレスゾーンゼロ
+    year: 2024
+    danbooru: jane_doe_(zenless_zone_zero)
+    anilist: Jane Doe
+  - id: kanna-blue-archive
+    name: カンナ
+    kana: かんな
+    work: ブルーアーカイブ
+    year: 2021
+    danbooru: kanna_(blue_archive)
+    anilist: Kanna
+  - id: fubuki-blue-archive
+    name: 吹雪
+    kana: ふぶき
+    work: ブルーアーカイブ
+    year: 2021
+    danbooru: fubuki_(blue_archive)
+    anilist: Fubuki
+  - id: mari-blue-archive
+    name: マリー
+    kana: まりー
+    work: ブルーアーカイブ
+    year: 2021
+    danbooru: mari_(blue_archive)
+    anilist: Iochi Mari
+  - id: hinata-blue-archive
+    name: ヒナタ
+    kana: ひなた
+    work: ブルーアーカイブ
+    year: 2021
+    danbooru: hinata_(blue_archive)
+    anilist: Wakaba Hinata
+  - id: sakurako-blue-archive
+    name: サクラコ
+    kana: さくらこ
+    work: ブルーアーカイブ
+    year: 2021
+    danbooru: sakurako_(blue_archive)
+    anilist: Sakurako
+  - id: sister-claire
+    name: シスター・クレア
+    kana: しすたーくれあ
+    work: にじさんじ
+    year: 2018
+    danbooru: sister_claire
+    anilist: Sister Claire
+  - id: valentine-skullgirls
+    name: ヴァレンタイン
+    kana: ゔぁれんたいん
+    work: スカルガールズ
+    year: 2012
+    danbooru: valentine_(skullgirls)
+    anilist: Valentine
+  - id: serina-blue-archive
+    name: セリナ
+    kana: せりな
+    work: ブルーアーカイブ
+    year: 2021
+    danbooru: serina_(blue_archive)
+    anilist: Serina
+  - id: perseus-azur-lane
+    name: ペルセウス
+    kana: ぺるせうす
+    work: アズールレーン
+    year: 2017
+    danbooru: perseus_(azur_lane)
+    anilist: Perseus
+  - id: sukoya-kana
+    name: 健屋花那
+    kana: すこやかな
+    work: にじさんじ
+    year: 2019
+    danbooru: sukoya_kana
+    anilist: Sukoya Kana
