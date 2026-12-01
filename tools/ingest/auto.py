@@ -97,6 +97,10 @@ def write_run_summary(targets: list[dict], failed: list[str], tally: dict) -> No
     """
     summary = {
         "date": datetime.date.today().isoformat(),
+        # 81巡目に足した。reconcile.py がこれを読んで、自分の出力をこの回が
+        # 実際に処理した id だけに絞る。これが無いと、3 時間かかる取り直しの
+        # 成果を、その間に始まった 12 件の実行が古い写しで上書きしてしまう。
+        "処理した id": " ".join(e["id"] for e in targets if e.get("id")),
         "対象": len(targets),
         "完了": len(targets) - len(failed),
         "失敗": failed,
