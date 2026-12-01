@@ -8347,3 +8347,98 @@ characters:
   #    鷺沢文香・柊つかさ・ナリタタイシン）。41期目は 9 件中 3 件しか
   #    正しくなかった。AniList に項目があると分かっている作品にだけ
   #    anilist を書く、という 81巡目の直し方が効いている。
+
+  # --- 43期目。82巡目に確かめた規則で選んだ。
+  #   「その語がその人物の定義そのもの」かつ「母数が小さい」人物を、
+  #   Danbooru で届いている語に対してだけ当てる。
+  #   狙い: 警官1・ランドセル1・目隠し1・幽霊3・民族衣装4・第三の目2
+  #
+  # 作例 1500 枚以下に絞って逆引きの結果から選んだ。母数が大きい人物は
+  # 衣装の種類も多く、どの衣装も閾値に届かない（79巡目）。42期目の
+  # 当たり（辻本夏実 41枚・ジュンサー 65枚・ギャル子 490枚）と外れ
+  # （桐乃 551枚・ウマ娘 346〜2506枚）もこれと整合する。
+  #
+  # ギャルと韓服は見送った。逆引きに出た人物の作品名・読みをこの環境から
+  # 確かめられず、推測で書けば山田杏奈の誤記と同じものを作る。12 名に留めた。
+  - id: kobayakawa-miyuki
+    name: 小早川美幸
+    kana: こばやかわみゆき
+    work: 逮捕しちゃうぞ
+    year: 1986
+    danbooru: kobayakawa_miyuki
+    anilist: Miyuki Kobayakawa
+  - id: kaai-yuki
+    name: 可愛ユキ
+    kana: かあいゆき
+    work: VOCALOID
+    year: 2009
+    danbooru: kaai_yuki
+  - id: emil-nier
+    name: エミール
+    kana: えみーる
+    work: NieR
+    year: 2010
+    danbooru: emil_(nier)
+  - id: whisper-youkai-watch
+    name: ウィスパー
+    kana: うぃすぱー
+    work: 妖怪ウォッチ
+    year: 2013
+    danbooru: whisper_(youkai_watch)
+    anilist: Whisper
+  - id: haunter
+    name: ゴースト
+    kana: ごーすと
+    work: ポケットモンスター
+    year: 1996
+    danbooru: haunter
+    anilist: Haunter
+  - id: gastly
+    name: ゴース
+    kana: ごーす
+    work: ポケットモンスター
+    year: 1996
+    danbooru: gastly
+    anilist: Gastly
+  - id: rimururu
+    name: リムルル
+    kana: りむるる
+    work: サムライスピリッツ
+    year: 1995
+    danbooru: rimururu
+    anilist: Rimururu
+  - id: inkarmat
+    name: インカラマッ
+    kana: いんからまっ
+    work: ゴールデンカムイ
+    year: 2014
+    danbooru: inkarmat
+    anilist: Inkarmat
+  - id: kiroranke
+    name: キロランケ
+    kana: きろらんけ
+    work: ゴールデンカムイ
+    year: 2014
+    danbooru: kiroranke
+    anilist: Kiroranke
+  - id: aruruu
+    name: アルルゥ
+    kana: あるるぅ
+    work: うたわれるもの
+    year: 2002
+    danbooru: aruruu
+    anilist: Aruruu
+  - id: yubel
+    name: ユベル
+    kana: ゆべる
+    work: 遊☆戯☆王
+    year: 2004
+    danbooru: yubel
+    anilist: Yubel
+  - id: charlotte-pudding
+    name: シャルロット・プリン
+    kana: しゃるろっとぷりん
+    work: ONE PIECE
+    year: 1997
+    danbooru: charlotte_pudding
+    anilist: Charlotte Pudding
