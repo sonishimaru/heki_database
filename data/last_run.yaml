@@ -2,19 +2,19 @@
 # 日次の確認でここを読めば、どの件が落ちたか Actions のログを
 # 掘らずに分かる。tools/report.py run で整形して表示できる。
 
-date: '2026-11-30'
-対象: 12
-完了: 12
+date: '2026-12-01'
+対象: 1008
+完了: 1008
 失敗: []
 レーン:
-  資料: 0 / 11
-  識別: 0 / 12
+  資料: 0 / 951
+  識別: 1 / 1008
 レーンの理由:
   資料: Gemini の残高が尽きています。AI Studio（https://ai.studio/projects）で課金を確認してください。
   識別: Gemini の残高が尽きています。AI Studio（https://ai.studio/projects）で課金を確認してください。
 取得元:
-  danbooru: 12 / 12
-  anilist: 11 / 12
+  danbooru: 1008 / 1008
+  anilist: 951 / 1008
 再試行: 0
 取得元の理由:
   anilist: 'HTTP 404: https://graphql.anilist.co'
