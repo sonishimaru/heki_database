@@ -20550,16 +20550,17 @@
   summary: （要記入）
   analysis:
     method: danbooru+auto
-    date: '2026-12-01'
-    作例: 2888
+    date: '2026-12-02'
+    作例: 2896
   elements:
     - {id: haiiro-no-me, weight: core, note: 'danbooru grey_eyes 77%', src: danbooru}
+    - {id: googuru, weight: sub, note: 'danbooru goggles 31%', src: danbooru}
     - {id: megane, weight: sub, note: 'danbooru eyewear_on_head 51%', src: danbooru}
     - {id: ponytail, weight: sub, note: 'danbooru ponytail 44%', src: danbooru}
     - {id: shirogami, weight: sub, note: 'danbooru grey_hair 89%（共有 9% のため比重を下げた）', src: danbooru}
     - {id: tate-rooru, weight: sub, note: 'danbooru drill_hair 49%', src: danbooru}
     - {id: tebukuro, weight: sub, note: 'danbooru gloves 53%', src: danbooru}
-    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 74%（共有 44% のため比重を下げた）', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 74%（共有 43% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: simon
@@ -23368,10 +23369,11 @@
     media: 'ONE PIECE / ONE PIECE FILM RED / ONE PIECE FILM: RED / ONE PIECE FILM Z / ONE PIECE FILM: Z / ONE PIECE STAMPEDE'
   analysis:
     method: danbooru+auto
-    date: '2026-12-01'
-    作例: 165
+    date: '2026-12-02'
+    作例: 166
   elements:
     - {id: bushouhige, weight: sub, note: 'danbooru facial_hair 39%', src: danbooru}
+    - {id: googuru, weight: sub, note: 'danbooru goggles 34%', src: danbooru}
     - {id: kurokami, weight: spice, note: 'danbooru black_hair 62%（共有 27% のため比重を下げた）', src: danbooru}
   patterns: []
 
@@ -24087,8 +24089,8 @@
 - id: yamada-anna
   name: 山田杏奈
   kana: やまだあんな
-  work: ホリミヤ
-  year: 2011
+  work: 僕の心のヤバイやつ
+  year: 2018
   summary: （要記入）
   image:
     url: 'https://s4.anilist.co/file/anilistcdn/character/large/b174190-Yl9xcIc5VTtI.jpg'
@@ -24097,12 +24099,12 @@
     media: 僕の心のヤバイやつ / Boku no Kokoro no Yabai Yatsu / 僕の心のヤバイやつ 第2期 / Boku no Kokoro no Yabai Yatsu 2nd Season / 劇場版 僕の心のヤバイやつ / Boku no Kokoro no Yabai Yatsu Movie / 僕の心のヤバイやつ ツイヤバ / Boku no Kokoro no Yabai Ya
   analysis:
     method: danbooru+auto
-    date: '2026-12-01'
+    date: '2026-12-02'
     作例: 777
   elements:
     - {id: chairo-no-me, weight: sub, note: 'danbooru brown_eyes 76%（共有 14% のため比重を下げた）', src: danbooru}
     - {id: kyonyuu, weight: sub, note: 'danbooru large_breasts 53%', src: danbooru}
-    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 88%（共有 44% のため比重を下げた）', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 88%（共有 43% のため比重を下げた）', src: danbooru}
     - {id: kurokami, weight: spice, note: 'danbooru black_hair 82%（共有 27% のため比重を下げた）', src: danbooru}
   patterns: []
 

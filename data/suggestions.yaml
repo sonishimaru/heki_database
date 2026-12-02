@@ -17668,24 +17668,20 @@
   new_tag_proposals: []
 - id: silver-wolf
   name: 銀狼
-  date: '2026-12-01'
+  date: '2026-12-02'
   unmapped_danbooru: []
   near_miss:
   - id: kusekke
     tag: hair_between_eyes
-    frequency: 0.4429
+    frequency: 0.4416
     threshold: 0.5
-  - id: googuru
-    tag: goggles
-    frequency: 0.3064
-    threshold: 0.35
   - id: hinnyuu
     tag: small_breasts
-    frequency: 0.1963
+    frequency: 0.1961
     threshold: 0.5
   - id: choker
     tag: choker
-    frequency: 0.1832
+    frequency: 0.183
     threshold: 0.35
   new_tag_proposals: []
 - id: simon
@@ -20097,46 +20093,42 @@
   new_tag_proposals: []
 - id: usopp
   name: ウソップ
-  date: '2026-12-01'
+  date: '2026-12-02'
   unmapped_danbooru:
   - tag: long_nose
-    frequency: 0.7697
+    frequency: 0.7711
   near_miss:
   - id: kusekke
     tag: curly_hair
-    frequency: 0.3576
+    frequency: 0.3554
     threshold: 0.5
-  - id: googuru
-    tag: goggles
-    frequency: 0.3455
-    threshold: 0.35
   - id: buki
     tag: weapon
-    frequency: 0.3394
+    frequency: 0.3373
     threshold: 0.35
   - id: heddohon
     tag: headphones
-    frequency: 0.2606
+    frequency: 0.259
     threshold: 0.35
   - id: chouhatsu
     tag: long_hair
-    frequency: 0.2303
+    frequency: 0.2289
     threshold: 0.35
   - id: houtai
     tag: bandages
-    frequency: 0.2
+    frequency: 0.1988
     threshold: 0.35
   - id: kamen
     tag: mask
-    frequency: 0.1939
+    frequency: 0.1928
     threshold: 0.4
   - id: gaitou
     tag: cape
-    frequency: 0.1636
+    frequency: 0.1627
     threshold: 0.35
   - id: kurome
     tag: black_eyes
-    frequency: 0.1515
+    frequency: 0.1506
     threshold: 0.35
   new_tag_proposals: []
 - id: uzaki-hana
@@ -20859,7 +20851,7 @@
   new_tag_proposals: []
 - id: yamada-anna
   name: 山田杏奈
-  date: '2026-12-01'
+  date: '2026-12-02'
   unmapped_danbooru:
   - tag: mole_on_neck
     frequency: 0.3668
