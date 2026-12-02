@@ -149,7 +149,7 @@ def select_targets(
     queue: list[dict],
     auto_meta: dict[str, dict],
     max_age_days: int,
-    only: str | None,
+    only: set[str] | None,
     backfill_gemini: bool,
     refresh_all: bool = False,
 ) -> list[dict]:
@@ -174,7 +174,12 @@ def select_targets(
                 continue
         entry["id"] = cid
         if only:
-            if cid == only:
+            # 84巡目に複数の id を受けるようにした。閾値をひとつ動かすと
+            # 影響するのは数名なのに、当て直す手段が全件（3 時間）しか
+            # 無かった。ゴーグルを 0.30 へ下げた 82巡目は、ウソップと銀狼の
+            # 2 名を取り直すために全件を回すか、30 日の順番待ちを待つかの
+            # 二択になっていた。カンマか空白で区切って渡せるようにする。
+            if cid in only:
                 fresh.append(entry)
             continue
         meta = auto_meta.get(cid)
@@ -337,7 +342,7 @@ def main() -> int:
     parser = argparse.ArgumentParser()
     parser.add_argument("--limit", type=int, default=5, help="1 回の実行で処理する最大件数")
     parser.add_argument("--max-age-days", type=int, default=30, help="この日数より古いエントリを再取得する")
-    parser.add_argument("--only", help="このキャラ id だけ強制実行する")
+    parser.add_argument("--only", help="このキャラ id だけ強制実行する（カンマか空白で複数指定できる）")
     parser.add_argument("--refresh-all", action="store_true", help="期限に関係なく全件を取り直す（見出し語を足した後に使う）")
     parser.add_argument("--sleep", type=float, default=2.0, help="リクエスト間隔（秒）")
     parser.add_argument("--dry-run", action="store_true")
@@ -353,7 +358,8 @@ def main() -> int:
 
     api_key = os.environ.get("GEMINI_API_KEY") or os.environ.get("GOOGLE_API_KEY")
     targets = select_targets(
-        queue, load_auto_meta(), args.max_age_days, args.only,
+        queue, load_auto_meta(), args.max_age_days,
+        set(args.only.replace(",", " ").split()) if args.only else None,
         backfill_gemini=bool(api_key), refresh_all=args.refresh_all,
     )
     if not targets:

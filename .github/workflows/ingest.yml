@@ -47,14 +47,31 @@ jobs:
         continue-on-error: true
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          ONLY: ${{ inputs.only }}
+          LIMIT: ${{ inputs.limit }}
+          REFRESH_ALL: ${{ inputs.refresh_all }}
         run: |
-          ARGS="--limit ${{ github.event.inputs.limit || 12 }}"
-          if [ -n "${{ github.event.inputs.only }}" ]; then
-            ARGS="$ARGS --only ${{ github.event.inputs.only }}"
+          # 84巡目。入力を run の中へ直接展開していたので、記号を混ぜられると
+          # そのままコマンドになっていた（lookup.yml は 前から env 経由にして
+          # ある）。env で渡し、使える字だけに絞ってから渡す。
+          # only は複数の id をカンマか空白で区切って指定できる。
+          case "${LIMIT:-12}" in
+            ""|*[!0-9]*) echo "::error::limit は数字で指定してください: $LIMIT"; exit 1;;
+          esac
+          ARGS="--limit ${LIMIT:-12}"
+          if [ -n "$ONLY" ]; then
+            for i in $(echo "$ONLY" | tr ',' ' '); do
+              case "$i" in
+                *[!a-z0-9.-]*)
+                  echo "::error::id に使えない字が入っています: $i"; exit 1;;
+              esac
+            done
+            ARGS="$ARGS --only $(echo "$ONLY" | tr ' ' ',')"
           fi
-          if [ "${{ github.event.inputs.refresh_all }}" = "true" ]; then
+          if [ "$REFRESH_ALL" = "true" ]; then
             ARGS="$ARGS --refresh-all"
           fi
+          # shellcheck disable=SC2086  # 組み立てた引数を展開したい
           python3 tools/ingest/auto.py $ARGS
 
       - name: 検証してビルドする
