@@ -8442,3 +8442,100 @@ characters:
     year: 1997
     danbooru: charlotte_pudding
     anilist: Charlotte Pudding
+
+  # --- 44期目。狙いを「語」から「年代の偏り」へ変えた。
+  #
+  # 83巡目に測った通り、薄い語を埋める採り方（母数の小さい人物）は記録が
+  # 薄くなる（43期目は 1人あたり 4.17 要素）。期ごとに目的を決める、と
+  # wd_map.yaml に書いたので、今回は記録を濃くする側＝母数のある人物を採る。
+  #
+  # 併せて年代の偏りを埋める。1086 名の内訳は 2010年代 39.7%・2000年代
+  # 27.9%・1990年代 15.9% に対して、1960〜80年代は合わせて 7.1%（77 名）
+  # しかない。古い作品の人物を 12 名入れる。
+  #
+  # メーテル・不動明・シータ・オスカル・峰不二子は既に収録済みだった。
+  # 両津勘吉は警官（実例 5 件）も兼ねて狙える。
+  - id: ryotsu-kankichi
+    name: 両津勘吉
+    kana: りょうつかんきち
+    work: こちら葛飾区亀有公園前派出所
+    year: 1976
+    danbooru: ryotsu_kankichi
+    anilist: Kankichi Ryotsu
+  - id: kisaragi-honey
+    name: 如月ハニー
+    kana: きさらぎはにー
+    work: キューティーハニー
+    year: 1973
+    danbooru: kisaragi_honey
+    anilist: Honey Kisaragi
+  - id: mori-yuki
+    name: 森雪
+    kana: もりゆき
+    work: 宇宙戦艦ヤマト
+    year: 1974
+    danbooru: mori_yuki
+    anilist: Yuki Mori
+  - id: kabuto-kouji
+    name: 兜甲児
+    kana: かぶとこうじ
+    work: マジンガーZ
+    year: 1972
+    danbooru: kabuto_kouji
+    anilist: Kouji Kabuto
+  - id: yumi-sayaka
+    name: 弓さやか
+    kana: ゆみさやか
+    work: マジンガーZ
+    year: 1972
+    danbooru: yumi_sayaka
+    anilist: Sayaka Yumi
+  - id: nausicaa
+    name: ナウシカ
+    kana: なうしか
+    work: 風の谷のナウシカ
+    year: 1984
+    danbooru: nausicaa
+    anilist: Nausicaa
+  - id: kitarou
+    name: 鬼太郎
+    kana: きたろう
+    work: ゲゲゲの鬼太郎
+    year: 1968
+    danbooru: kitarou
+    anilist: Kitarou
+  - id: nekomusume
+    name: 猫娘
+    kana: ねこむすめ
+    work: ゲゲゲの鬼太郎
+    year: 1968
+    danbooru: nekomusume
+    anilist: Neko-Musume
+  - id: hoshi-hyuuma
+    name: 星飛雄馬
+    kana: ほしひゅうま
+    work: 巨人の星
+    year: 1966
+    danbooru: hoshi_hyuuma
+    anilist: Hyuuma Hoshi
+  - id: shimamura-joe
+    name: 島村ジョー
+    kana: しまむらじょー
+    work: サイボーグ009
+    year: 1964
+    danbooru: shimamura_joe
+    anilist: Joe Shimamura
+  - id: doronjo
+    name: ドロンジョ
+    kana: どろんじょ
+    work: ヤッターマン
+    year: 1977
+    danbooru: doronjo
+    anilist: Doronjo
+  - id: harlock
+    name: キャプテンハーロック
+    kana: きゃぷてんはーろっく
+    work: 宇宙海賊キャプテンハーロック
+    year: 1978
+    danbooru: harlock
+    anilist: Harlock
