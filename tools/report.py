@@ -16,6 +16,7 @@ from __future__ import annotations
 import json
 import re
 import sys
+import unicodedata
 from collections import Counter, defaultdict
 from pathlib import Path
 
@@ -206,11 +207,17 @@ def report_images(db: dict) -> None:
         "世話やき狐の仙狐さん": ["世話やきキツネ"],
         "メタルギアソリッド": ["metalgearsolid"],
         "すーぱーそに子": ["そにアニ", "supersonico"],
+        "キューティーハニー": ["キューティーハニー", "cutiehoney"],
+        "宇宙戦艦ヤマト": ["宇宙戦艦ヤマト"],
+        "巨人の星": ["巨人の星", "新・巨人の星"],
     }
 
     def norm(text: str) -> str:
+        # 84巡目に NFKC を通すようにした。マジンガーＺ（全角）と マジンガーZ、
+        # 銀河鉄道９９９ と 銀河鉄道999 のように、同じ題が全角・半角の違いだけで
+        # 別物と判定されていた。NFKC は全角英数を半角へ、半角カナを全角へ揃える。
         out = []
-        for ch in text or "":
+        for ch in unicodedata.normalize("NFKC", text or ""):
             # ハイスクールD×D と ハイスクールDxD のような掛け算記号の違いを吸収する
             if ch in "×✕╳":
                 out.append("x")
