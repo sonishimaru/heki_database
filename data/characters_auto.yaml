@@ -3394,6 +3394,31 @@
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 69%（共有 44% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: doronjo
+  name: ドロンジョ
+  kana: どろんじょ
+  work: ヤッターマン
+  year: 1977
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/8263.jpg'
+    page: 'https://anilist.co/character/8263'
+    credit: AniList
+    media: 'タイムボカンシリーズ ヤッターマン / Time Bokan Series: Yatterman / ヤッターマン / Yatterman / タイムボカン王道復古 / Time Bokan Oudou Fukko / 一発必中!! デバンダー / Ippatsu Hicchuu!! Devander / 劇場版 ヤッターマン 新ヤッターメカ大集合！ オモチャの国で大決断だコロン！ / Yatte'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-02'
+    作例: 279
+  elements:
+    - {id: gaitou, weight: core, note: 'danbooru cape 61%', src: danbooru}
+    - {id: kamen, weight: core, note: 'danbooru mask 74%', src: danbooru}
+    - {id: ahoge, weight: sub, note: 'danbooru ahoge 58%', src: danbooru}
+    - {id: kinpatsu, weight: sub, note: 'danbooru blonde_hair 90%（共有 15% のため比重を下げた）', src: danbooru}
+    - {id: tebukuro, weight: sub, note: 'danbooru gloves 72%（共有 14% のため比重を下げた）', src: danbooru}
+    - {id: aome, weight: spice, note: 'danbooru blue_eyes 52%（共有 24% のため比重を下げた）', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 86%（共有 43% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: dragon-shiryu
   name: 紫龍
   kana: しりゅう
@@ -5464,6 +5489,31 @@
     - {id: twintail, weight: sub, note: 'danbooru twintails 54%', src: danbooru}
     - {id: aome, weight: spice, note: 'danbooru blue_eyes 79%（共有 23% のため比重を下げた）', src: danbooru}
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 71%（共有 44% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: harlock
+  name: キャプテンハーロック
+  kana: きゃぷてんはーろっく
+  work: 宇宙海賊キャプテンハーロック
+  year: 1978
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/2888.jpg'
+    page: 'https://anilist.co/character/2888'
+    credit: AniList
+    media: 銀河鉄道９９９ / Ginga Tetsudou 999 / 宇宙海賊キャプテンハーロック / Uchuu Kaizoku Captain Harlock / 銀河鉄道999 / Ginga Tetsudou 999 (Movie) / わが青春のアルカディア / Waga Seishun no Arcadia
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-02'
+    作例: 46
+  elements:
+    - {id: gaitou, weight: core, note: 'danbooru cape 61%', src: danbooru}
+    - {id: gantai, weight: core, note: 'danbooru eyepatch 72%', src: danbooru}
+    - {id: kizuato, weight: core, note: 'danbooru scar 85%', src: danbooru}
+    - {id: buki, weight: sub, note: 'danbooru weapon 37%', src: danbooru}
+    - {id: chairo-no-me, weight: sub, note: 'danbooru brown_eyes 43%', src: danbooru}
+    - {id: chapatsu, weight: sub, note: 'danbooru brown_hair 65%（共有 19% のため比重を下げた）', src: danbooru}
+    - {id: tebukuro, weight: sub, note: 'danbooru gloves 65%（共有 14% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: harry-potter
@@ -8622,6 +8672,28 @@
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 78%（共有 38% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: kabuto-kouji
+  name: 兜甲児
+  kana: かぶとこうじ
+  work: マジンガーZ
+  year: 1972
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/7372.jpg'
+    page: 'https://anilist.co/character/7372'
+    credit: AniList
+    media: 'マジンガーＺ / Mazinger Z / 真マジンガー 衝撃！Z編 / Shin Mazinger Shougeki! Z-hen / マジンカイザー / Mazinkaiser / ＵＦＯロボグレンダイザー / UFO Robo Grendizer / グレンダイザーU / Grendizer U'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-02'
+    作例: 5
+  elements:
+    - {id: sakadachi-gami, weight: sub, note: 'danbooru spiked_hair 40%', src: danbooru}
+    - {id: seifuku, weight: sub, note: 'danbooru school_uniform 40%', src: danbooru}
+    - {id: kurokami, weight: spice, note: 'danbooru black_hair 80%（共有 27% のため比重を下げた）', src: danbooru}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 80%（共有 38% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: kaedehara-kazuha
   name: 楓原万葉
   kana: かえではらかずは
@@ -10631,6 +10703,28 @@
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 88%（共有 44% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: kisaragi-honey
+  name: 如月ハニー
+  kana: きさらぎはにー
+  work: キューティーハニー
+  year: 1973
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b4722-sFrAtaXyndpK.png'
+    page: 'https://anilist.co/character/4722'
+    credit: AniList
+    media: 'Re:キューティーハニー / Re: Cutie Honey / キューティーハニー / Cutey Honey / Cutie Honey Universe / 新・キューティーハニー / Shin Cutey Honey / キューティーハニーＦ / Cutey Honey F'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-02'
+    作例: 74
+  elements:
+    - {id: choker, weight: core, note: 'danbooru choker 70%', src: danbooru}
+    - {id: kinpatsu, weight: sub, note: 'danbooru blonde_hair 70%（共有 15% のため比重を下げた）', src: danbooru}
+    - {id: aome, weight: spice, note: 'danbooru blue_eyes 58%（共有 24% のため比重を下げた）', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 84%（共有 43% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: kise-ryouta
   name: 黄瀬涼太
   kana: きせりょうた
@@ -10726,6 +10820,27 @@
     - {id: messhu, weight: sub, note: 'danbooru multicolored_hair 41%', src: danbooru}
     - {id: piasu, weight: sub, note: 'danbooru piercing 59%', src: danbooru}
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 86%（共有 44% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: kitarou
+  name: 鬼太郎
+  kana: きたろう
+  work: ゲゲゲの鬼太郎
+  year: 1968
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b7812-TBoQxhG0bGux.jpg'
+    page: 'https://anilist.co/character/7812'
+    credit: AniList
+    media: 'ゲゲゲの鬼太郎(2018) / Gegege no Kitarou (2018) / 鬼太郎誕生 ゲゲゲの謎 / Kitarou Tanjou: Gegege no Nazo / 墓場鬼太郎 / Hakaba Kitarou / ゲゲゲの鬼太郎 / GeGeGe no Kitarou / Gegege no Kitarou (1968)'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-02'
+    作例: 71
+  elements:
+    - {id: mekakure, weight: core, note: 'danbooru hair_over_one_eye 61%', src: danbooru}
+    - {id: chapatsu, weight: sub, note: 'danbooru brown_hair 54%', src: danbooru}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 73%（共有 38% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: kiyohime
@@ -14631,6 +14746,26 @@
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 87%（共有 44% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: mori-yuki
+  name: 森雪
+  kana: もりゆき
+  work: 宇宙戦艦ヤマト
+  year: 1974
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b42714-BOdxDbkIW3Hw.png'
+    page: 'https://anilist.co/character/42714'
+    credit: AniList
+    media: '宇宙戦艦ヤマト2199 / Uchuu Senkan Yamato 2199 / 宇宙戦艦ヤマト / Uchuu Senkan Yamato / 宇宙戦艦ヤマト2202 愛の戦士たち / Uchuu Senkan Yamato 2202: Ai no Senshi-tachi / 宇宙戦艦ヤマト2199 星巡る方舟 / Uchuu Senkan Yamato 2199 Hoshi-Meguru H'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-02'
+    作例: 194
+  elements:
+    - {id: kinpatsu, weight: sub, note: 'danbooru blonde_hair 61%（共有 15% のため比重を下げた）', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 80%（共有 43% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: morichika-rinnosuke
   name: 森近霖之助
   kana: もりちかりんのすけ
@@ -15640,6 +15775,24 @@
     - {id: yakusoku, weight: sub, note: '資料: 自分が死亡した際に友人帳を譲る約束と引き換えに、妖怪マダラに用心棒を務めてもらっている。', src: gemini}
   patterns: []
 
+- id: nausicaa
+  name: ナウシカ
+  kana: なうしか
+  work: 風の谷のナウシカ
+  year: 1984
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-02'
+    作例: 258
+  elements:
+    - {id: chairo-no-me, weight: sub, note: 'danbooru brown_eyes 50%', src: danbooru}
+    - {id: chapatsu, weight: sub, note: 'danbooru brown_hair 66%（共有 19% のため比重を下げた）', src: danbooru}
+    - {id: piasu, weight: sub, note: 'danbooru earrings 58%', src: danbooru}
+    - {id: tebukuro, weight: sub, note: 'danbooru gloves 45%', src: danbooru}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 64%（共有 38% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: near
   name: ニア
   kana: にあ
@@ -15660,6 +15813,29 @@
     - {id: kusekke, weight: sub, note: 'danbooru hair_between_eyes 54%', src: danbooru}
     - {id: shirogami, weight: sub, note: 'danbooru white_hair 57%', src: danbooru}
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 49%（共有 38% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: nekomusume
+  name: 猫娘
+  kana: ねこむすめ
+  work: ゲゲゲの鬼太郎
+  year: 1968
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b7814-XXBRPB27G1tG.jpg'
+    page: 'https://anilist.co/character/7814'
+    credit: AniList
+    media: 'ゲゲゲの鬼太郎(2018) / Gegege no Kitarou (2018) / 鬼太郎誕生 ゲゲゲの謎 / Kitarou Tanjou: Gegege no Nazo / 墓場鬼太郎 / Hakaba Kitarou / ゲゲゲの鬼太郎 / Gegege no Kitarou (1968) / ゲゲゲの鬼太郎 (2007) / Gegege no Kitarou (2007)'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-02'
+    作例: 892
+  elements:
+    - {id: choker, weight: sub, note: 'danbooru choker 37%', src: danbooru}
+    - {id: erufu, weight: sub, note: 'danbooru pointy_ears 52%', src: danbooru}
+    - {id: kin-no-me, weight: sub, note: 'danbooru yellow_eyes 54%', src: danbooru}
+    - {id: murasaki-gami, weight: sub, note: 'danbooru purple_hair 56%', src: danbooru}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 67%（共有 38% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: nero-claudius
@@ -18176,6 +18352,24 @@
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 69%（共有 38% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: ryotsu-kankichi
+  name: 両津勘吉
+  kana: りょうつかんきち
+  work: こちら葛飾区亀有公園前派出所
+  year: 1976
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-02'
+    作例: 26
+  elements:
+    - {id: bushouhige, weight: core, note: 'danbooru stubble 92%', src: danbooru}
+    - {id: kinniku, weight: core, note: 'danbooru muscular 81%', src: danbooru}
+    - {id: keikan, weight: sub, note: 'danbooru police 42%', src: danbooru}
+    - {id: kurokami, weight: spice, note: 'danbooru black_hair 81%（共有 27% のため比重を下げた）', src: danbooru}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 96%（共有 38% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: ryougi-shiki
   name: 両儀式
   kana: りょうぎしき
@@ -19752,6 +19946,29 @@
     - {id: seifuku, weight: sub, note: 'danbooru sailor_collar 52%', src: danbooru}
     - {id: tebukuro, weight: sub, note: 'danbooru gloves 83%（共有 14% のため比重を下げた）', src: danbooru}
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 88%（共有 44% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: shimamura-joe
+  name: 島村ジョー
+  kana: しまむらじょー
+  work: サイボーグ009
+  year: 1964
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b4451-kp1r8We6eImw.png'
+    page: 'https://anilist.co/character/4451'
+    credit: AniList
+    media: 'サイボーグ009 THE CYBORG SOLDIER / Cyborg 009: THE CYBORG SOLDIER / 009 RE:CYBORG / サイボーグ009VSデビルマン / Cyborg 009 VS Devilman / サイボーグ009 / Cyborg 009 (1979) / Cyborg 009'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-02'
+    作例: 21
+  elements:
+    - {id: mafuraa, weight: core, note: 'danbooru scarf 81%', src: danbooru}
+    - {id: mekakure, weight: core, note: 'danbooru hair_over_one_eye 71%', src: danbooru}
+    - {id: chairo-no-me, weight: sub, note: 'danbooru brown_eyes 38%', src: danbooru}
+    - {id: chapatsu, weight: sub, note: 'danbooru brown_hair 90%（共有 19% のため比重を下げた）', src: danbooru}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 48%（共有 38% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: shimura-shinpachi
@@ -24731,6 +24948,27 @@
     - {id: taijou, weight: sub, note: '資料: 剣心の命を救うために自身の命を捧げて死亡・退場した。', src: gemini}
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 80%（共有 44% のため比重を下げた）', src: danbooru}
     - {id: kurokami, weight: spice, note: 'danbooru black_hair 60%（共有 27% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: yumi-sayaka
+  name: 弓さやか
+  kana: ゆみさやか
+  work: マジンガーZ
+  year: 1972
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b20201-5K7xg28hCkTu.jpg'
+    page: 'https://anilist.co/character/20201'
+    credit: AniList
+    media: 'マジンガーＺ / Mazinger Z / 真マジンガー 衝撃！Z編 / Shin Mazinger Shougeki! Z-hen / マジンカイザー / Mazinkaiser / グレンダイザーU / Grendizer U / 劇場版 マジンガーZ ／ INFINITY / Mazinger Z: INFINITY'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-02'
+    作例: 106
+  elements:
+    - {id: chapatsu, weight: sub, note: 'danbooru brown_hair 55%', src: danbooru}
+    - {id: jinzou, weight: sub, note: 'danbooru robot 56%', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 42%（共有 43% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: yuna-ff10
