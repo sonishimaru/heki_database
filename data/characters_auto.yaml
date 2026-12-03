@@ -1503,6 +1503,28 @@
     - {id: kurokami, weight: spice, note: 'danbooru black_hair 40%（共有 26% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: asagami-fujino
+  name: 浅上藤乃
+  kana: あさがみふじの
+  work: 空の境界
+  year: 1998
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b6716-cI2dq1P7gKIX.png'
+    page: 'https://anilist.co/character/6716'
+    credit: AniList
+    media: '空の境界 殺人考察(前) / Kara no Kyoukai: Satsujin Kousatsu (Zen) / 空の境界 痛覚残留 / Kara no Kyoukai: Tsuukaku Zanryuu / 空の境界 伽藍の洞 / Kara no Kyoukai: Garan no Dou / 空の境界 忘却録音 / Kara no Kyoukai: Boukyaku Rokuon / 空の境'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-03'
+    作例: 254
+  elements:
+    - {id: murasaki-gami, weight: core, note: 'danbooru purple_hair 77%', src: danbooru}
+    - {id: akame, weight: sub, note: 'danbooru red_eyes 85%（共有 14% のため比重を下げた）', src: danbooru}
+    - {id: seifuku, weight: sub, note: 'danbooru school_uniform 63%（共有 16% のため比重を下げた）', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 91%（共有 43% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: asahina-mikuru
   name: 朝比奈みくる
   kana: あさひなみくる
@@ -2306,6 +2328,29 @@
     - {id: tebukuro, weight: sub, note: 'danbooru gloves 44%', src: danbooru}
     - {id: aome, weight: spice, note: 'danbooru blue_eyes 46%（共有 23% のため比重を下げた）', src: danbooru}
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 93%（共有 44% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: bell-cranel
+  name: ベル・クラネル
+  kana: べるくらねる
+  work: ダンジョンに出会いを求めるのは間違っているだろうか
+  year: 2013
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b88860-catfcwlvUYst.jpg'
+    page: 'https://anilist.co/character/88860'
+    credit: AniList
+    media: ダンジョンに出会いを求めるのは間違っているだろうか / Dungeon ni Deai wo Motomeru no wa Machigatteiru Darou ka / ダンジョンに出会いを求めるのは間違っているだろうかⅡ / Dungeon ni Deai wo Motomeru no wa Machigatteiru Darou ka II / ダンジョンに出会いを求めるのは間違っているだ
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-03'
+    作例: 72
+  elements:
+    - {id: akame, weight: sub, note: 'danbooru red_eyes 64%（共有 14% のため比重を下げた）', src: danbooru}
+    - {id: shirogami, weight: sub, note: 'danbooru white_hair 69%（共有 9% のため比重を下げた）', src: danbooru}
+    - {id: tebukuro, weight: sub, note: 'danbooru gloves 54%', src: danbooru}
+    - {id: yoroi, weight: sub, note: 'danbooru armor 38%', src: danbooru}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 57%（共有 38% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: belldandy
@@ -3243,6 +3288,29 @@
     - {id: kusekke, weight: sub, note: 'danbooru hair_between_eyes 59%', src: danbooru}
     - {id: kurokami, weight: spice, note: 'danbooru black_hair 43%（共有 27% のため比重を下げた）', src: danbooru}
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 87%（共有 38% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: dekomori-sanae
+  name: 凸守早苗
+  kana: でこもりさなえ
+  work: '中二病でも恋がしたい!'
+  year: 2011
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b67215-J87mEugyhVRO.png'
+    page: 'https://anilist.co/character/67215'
+    credit: AniList
+    media: '中二病でも恋がしたい! / Chuunibyou demo Koi ga Shitai! / 中二病でも恋がしたい！戀 / Chuunibyou demo Koi ga Shitai! Ren / 映画 中二病でも恋がしたい！ -Take On Me- / Chuunibyou demo Koi ga Shitai!: Take On Me / 中二病でも恋がしたい! 煌めきの... 聖爆誕祭（ス'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-03'
+    作例: 225
+  elements:
+    - {id: twintail, weight: core, note: 'danbooru twintails 77%', src: danbooru}
+    - {id: kinpatsu, weight: sub, note: 'danbooru blonde_hair 78%（共有 15% のため比重を下げた）', src: danbooru}
+    - {id: seifuku, weight: sub, note: 'danbooru school_uniform 62%（共有 16% のため比重を下げた）', src: danbooru}
+    - {id: aome, weight: spice, note: 'danbooru blue_eyes 84%（共有 24% のため比重を下げた）', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 95%（共有 43% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: denji
@@ -12465,6 +12533,29 @@
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 55%（共有 38% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: lilith-aensland
+  name: リリス・アーンスランド
+  kana: りりすあーんすらんど
+  work: ヴァンパイア
+  year: 1994
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/17011.jpg'
+    page: 'https://anilist.co/character/17011'
+    credit: AniList
+    media: 'ヴァンパイアセイヴァー - 魂の迷い子 / Vampire Savior: Tamashii no Mayoigo'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-03'
+    作例: 1807
+  elements:
+    - {id: akuma, weight: core, note: 'danbooru demon_girl 64%', src: danbooru}
+    - {id: murasaki-gami, weight: core, note: 'danbooru purple_hair 65%', src: danbooru}
+    - {id: tsubasa, weight: core, note: 'danbooru wings 94%', src: danbooru}
+    - {id: akame, weight: sub, note: 'danbooru red_eyes 62%（共有 14% のため比重を下げた）', src: danbooru}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 80%（共有 38% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: lina-inverse
   name: リナ・インバース
   kana: りないんばーす
@@ -13515,6 +13606,25 @@
     - {id: pinku-gami, weight: core, note: 'danbooru pink_hair 86%', src: danbooru}
     - {id: aome, weight: spice, note: 'danbooru blue_eyes 59%（共有 23% のため比重を下げた）', src: danbooru}
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 95%（共有 44% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: mei-overwatch
+  name: メイ
+  kana: めい
+  work: オーバーウォッチ
+  year: 2016
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-03'
+    作例: 1222
+  elements:
+    - {id: megane, weight: core, note: 'danbooru glasses 86%', src: danbooru}
+    - {id: odango, weight: core, note: 'danbooru hair_bun 69%', src: danbooru}
+    - {id: chairo-no-me, weight: sub, note: 'danbooru brown_eyes 69%（共有 14% のため比重を下げた）', src: danbooru}
+    - {id: chapatsu, weight: sub, note: 'danbooru brown_hair 80%（共有 19% のため比重を下げた）', src: danbooru}
+    - {id: kyonyuu, weight: sub, note: 'danbooru large_breasts 50%', src: danbooru}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 55%（共有 38% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: meliodas
@@ -15884,6 +15994,28 @@
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 64%（共有 44% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: nibutani-shinka
+  name: 丹生谷森夏
+  kana: にぶたにしんか
+  work: '中二病でも恋がしたい!'
+  year: 2011
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b65871-yuJ1aq2vynvC.png'
+    page: 'https://anilist.co/character/65871'
+    credit: AniList
+    media: '中二病でも恋がしたい! / Chuunibyou demo Koi ga Shitai! / 中二病でも恋がしたい！戀 / Chuunibyou demo Koi ga Shitai! Ren / 映画 中二病でも恋がしたい！ -Take On Me- / Chuunibyou demo Koi ga Shitai!: Take On Me / 中二病でも恋がしたい! 煌めきの... 聖爆誕祭（ス'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-03'
+    作例: 395
+  elements:
+    - {id: chairo-no-me, weight: sub, note: 'danbooru brown_eyes 79%（共有 14% のため比重を下げた）', src: danbooru}
+    - {id: chapatsu, weight: sub, note: 'danbooru brown_hair 94%（共有 19% のため比重を下げた）', src: danbooru}
+    - {id: ponytail, weight: sub, note: 'danbooru one_side_up 53%', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 90%（共有 43% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: nick-wilde
   name: ニック・ワイルド
   kana: にっくわいるど
@@ -17110,6 +17242,30 @@
     - {id: pinku-gami, weight: core, note: 'danbooru pink_hair 64%', src: danbooru}
     - {id: chairo-no-me, weight: sub, note: 'danbooru brown_eyes 67%（共有 14% のため比重を下げた）', src: danbooru}
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 84%（共有 44% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: oyama-mihari
+  name: 緒山みはり
+  kana: おやまみはり
+  work: 'お兄ちゃんはおしまい!'
+  year: 2017
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b130823-zK793dPoJnRv.png'
+    page: 'https://anilist.co/character/130823'
+    credit: AniList
+    media: 'お兄ちゃんはおしまい！ / Onii-chan wa Oshimai! / お兄ちゃんはおしまい！ 公式アンソロジーコミック / Onii-chan wa Oshimai!: Koushiki Anthology Comic / お兄ちゃんはおしまい！描き下ろしコミック / Onii-chan wa Oshimai! Kaki Oroshi Comic / お兄ちゃんはおしまい！特別編 / Oni'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-03'
+    作例: 614
+  elements:
+    - {id: messhu, weight: core, note: 'danbooru multicolored_hair 83%', src: danbooru}
+    - {id: murasaki-gami, weight: core, note: 'danbooru purple_hair 78%', src: danbooru}
+    - {id: twintail, weight: core, note: 'danbooru twintails 73%', src: danbooru}
+    - {id: chairo-no-me, weight: sub, note: 'danbooru brown_eyes 76%（共有 14% のため比重を下げた）', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 53%（共有 43% のため比重を下げた）', src: danbooru}
+    - {id: kurokami, weight: spice, note: 'danbooru black_hair 74%（共有 27% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: patchouli-knowledge
@@ -22922,6 +23078,26 @@
     - {id: semi-long, weight: sub, note: 'danbooru medium_hair 35%', src: danbooru}
   patterns: []
 
+- id: tracer-overwatch
+  name: トレーサー
+  kana: とれーさー
+  work: オーバーウォッチ
+  year: 2016
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-03'
+    作例: 907
+  elements:
+    - {id: googuru, weight: core, note: 'danbooru goggles 63%', src: danbooru}
+    - {id: buki, weight: sub, note: 'danbooru weapon 37%', src: danbooru}
+    - {id: chairo-no-me, weight: sub, note: 'danbooru brown_eyes 51%', src: danbooru}
+    - {id: chapatsu, weight: sub, note: 'danbooru brown_hair 75%（共有 19% のため比重を下げた）', src: danbooru}
+    - {id: sakadachi-gami, weight: sub, note: 'danbooru spiked_hair 57%', src: danbooru}
+    - {id: tebukuro, weight: sub, note: 'danbooru gloves 45%', src: danbooru}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 79%（共有 38% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: trafalgar-law
   name: トラファルガー・ロー
   kana: とらふぁるがーろー
@@ -24323,6 +24499,29 @@
     - {id: kyonyuu, weight: sub, note: 'danbooru large_breasts 53%', src: danbooru}
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 88%（共有 43% のため比重を下げた）', src: danbooru}
     - {id: kurokami, weight: spice, note: 'danbooru black_hair 82%（共有 27% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: yamada-elf
+  name: 山田エルフ
+  kana: やまだえるふ
+  work: エロマンガ先生
+  year: 2013
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b121473-6PlTb6U0RLFb.jpg'
+    page: 'https://anilist.co/character/121473'
+    credit: AniList
+    media: 'エロマンガ先生 / Eromanga Sensei / エロマンガ先生 OVA / Eromanga Sensei OVA / エロマンガ先生 山田エルフ大先生の恋する純真ごはん / Eromanga Sensei: Yamada Elf Dai-Sensei no Koisuru Junshin Gohan'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-03'
+    作例: 496
+  elements:
+    - {id: tate-rooru, weight: core, note: 'danbooru drill_hair 71%', src: danbooru}
+    - {id: chairo-no-me, weight: sub, note: 'danbooru brown_eyes 62%（共有 14% のため比重を下げた）', src: danbooru}
+    - {id: erufu, weight: sub, note: 'danbooru pointy_ears 55%', src: danbooru}
+    - {id: kinpatsu, weight: sub, note: 'danbooru blonde_hair 93%（共有 15% のため比重を下げた）', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 84%（共有 43% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: yamada-ryo
