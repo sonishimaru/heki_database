@@ -5098,6 +5098,20 @@
     frequency: 0.1979
     threshold: 0.5
   new_tag_proposals: []
+- id: hayase-misa
+  name: 早瀬未沙
+  date: '2026-12-03'
+  unmapped_danbooru:
+  - tag: retro_artstyle
+    frequency: 0.5469
+  - tag: 1980s_(style)
+    frequency: 0.4688
+  near_miss:
+  - id: midori-no-me
+    tag: green_eyes
+    frequency: 0.2969
+    threshold: 0.35
+  new_tag_proposals: []
 - id: heero-yuy
   name: ヒイロ・ユイ
   date: '2026-12-01'
@@ -5950,6 +5964,32 @@
     frequency: 0.1545
     threshold: 0.35
   new_tag_proposals: []
+- id: hoshino-tetsurou
+  name: 星野鉄郎
+  date: '2026-12-03'
+  unmapped_danbooru:
+  - tag: legs
+    frequency: 0.5
+  - tag: window
+    frequency: 0.5
+  - tag: star_(sky)
+    frequency: 0.5
+  - tag: wing_collar
+    frequency: 0.5
+  - tag: one_eye_covered
+    frequency: 0.5
+  - tag: long_legs
+    frequency: 0.5
+  - tag: open_hand
+    frequency: 0.5
+  - tag: collared_jacket
+    frequency: 0.5
+  - tag: space
+    frequency: 0.5
+  - tag: retro_artstyle
+    frequency: 0.5
+  near_miss: []
+  new_tag_proposals: []
 - id: hoshizora-rin
   name: 星空凛
   date: '2026-12-01'
@@ -6292,6 +6332,46 @@
   - id: choker
     tag: choker
     frequency: 0.15
+    threshold: 0.35
+  new_tag_proposals: []
+- id: ichijou-hikaru
+  name: 一条輝
+  date: '2026-12-03'
+  unmapped_danbooru:
+  - tag: retro_artstyle
+    frequency: 0.6429
+  - tag: 1980s_(style)
+    frequency: 0.6429
+  - tag: variable_fighter
+    frequency: 0.6429
+  - tag: u.n._spacy
+    frequency: 0.5714
+  - tag: mecha
+    frequency: 0.5
+  - tag: gunpod
+    frequency: 0.5
+  - tag: mecha_focus
+    frequency: 0.3571
+  near_miss:
+  - id: chapatsu
+    tag: brown_hair
+    frequency: 0.2857
+    threshold: 0.35
+  - id: chouhatsu
+    tag: long_hair
+    frequency: 0.2143
+    threshold: 0.35
+  - id: gunpuku
+    tag: military
+    frequency: 0.2143
+    threshold: 0.35
+  - id: buki
+    tag: weapon
+    frequency: 0.2143
+    threshold: 0.35
+  - id: kurokami
+    tag: black_hair
+    frequency: 0.2143
     threshold: 0.35
   new_tag_proposals: []
 - id: ichijou-hotaru
@@ -7031,6 +7111,28 @@
     tag: hair_between_eyes
     frequency: 0.2476
     threshold: 0.5
+  new_tag_proposals: []
+- id: izumi-noa
+  name: 泉野明
+  date: '2026-12-03'
+  unmapped_danbooru: []
+  near_miss:
+  - id: keikan
+    tag: police
+    frequency: 0.3289
+    threshold: 0.35
+  - id: helmet
+    tag: helmet
+    frequency: 0.25
+    threshold: 0.35
+  - id: jinzou
+    tag: robot
+    frequency: 0.2105
+    threshold: 0.35
+  - id: akagami
+    tag: red_hair
+    frequency: 0.1579
+    threshold: 0.35
   new_tag_proposals: []
 - id: izumi-sagiri
   name: 和泉紗霧
@@ -9354,6 +9456,30 @@
   - id: keshou
     tag: makeup
     frequency: 0.1926
+    threshold: 0.35
+  new_tag_proposals: []
+- id: kisugi-hitomi
+  name: 来生瞳
+  date: '2026-12-03'
+  unmapped_danbooru:
+  - tag: blue_bodysuit
+    frequency: 0.4167
+  near_miss:
+  - id: kurokami
+    tag: black_hair
+    frequency: 0.3333
+    threshold: 0.35
+  - id: kyonyuu
+    tag: large_breasts
+    frequency: 0.3333
+    threshold: 0.5
+  - id: sakotsu
+    tag: collarbone
+    frequency: 0.25
+    threshold: 0.35
+  - id: kurome
+    tag: black_eyes
+    frequency: 0.2083
     threshold: 0.35
   new_tag_proposals: []
 - id: kita-ikuyo
@@ -12951,6 +13077,30 @@
     frequency: 0.2389
     threshold: 0.35
   new_tag_proposals: []
+- id: morisawa-yuu
+  name: 森沢優
+  date: '2026-12-03'
+  unmapped_danbooru:
+  - tag: yellow_skirt
+    frequency: 0.475
+  near_miss:
+  - id: chairo-no-me
+    tag: brown_eyes
+    frequency: 0.275
+    threshold: 0.35
+  - id: aome
+    tag: blue_eyes
+    frequency: 0.2
+    threshold: 0.35
+  - id: mahou-shoujo
+    tag: magical_girl
+    frequency: 0.2
+    threshold: 0.35
+  - id: pattsun
+    tag: blunt_bangs
+    frequency: 0.15
+    threshold: 0.4
+  new_tag_proposals: []
 - id: moroboshi-ataru
   name: 諸星あたる
   date: '2026-12-01'
@@ -14348,6 +14498,32 @@
     tag: purple_eyes
     frequency: 0.2574
     threshold: 0.35
+  new_tag_proposals: []
+- id: norimaki-senbei
+  name: 則巻千兵衛
+  date: '2026-12-03'
+  unmapped_danbooru:
+  - tag: comic
+    frequency: 0.5
+  - tag: frown
+    frequency: 0.5
+  - tag: fruit
+    frequency: 0.5
+  - tag: table
+    frequency: 0.5
+  - tag: 4koma
+    frequency: 0.5
+  - tag: surprised
+    frequency: 0.5
+  - tag: gift
+    frequency: 0.5
+  - tag: paper
+    frequency: 0.5
+  - tag: confetti
+    frequency: 0.5
+  - tag: television
+    frequency: 0.5
+  near_miss: []
   new_tag_proposals: []
 - id: nu-13
   name: ν -ノーティーン-
@@ -20405,6 +20581,32 @@
     frequency: 0.15
     threshold: 0.35
   new_tag_proposals: []
+- id: uesugi-tatsuya
+  name: 上杉達也
+  date: '2026-12-03'
+  unmapped_danbooru:
+  - tag: frown
+    frequency: 0.5
+  - tag: pink_background
+    frequency: 0.5
+  - tag: outline
+    frequency: 0.5
+  - tag: white_outline
+    frequency: 0.5
+  - tag: single_glove
+    frequency: 0.5
+  - tag: serious
+    frequency: 0.5
+  - tag: holding_ball
+    frequency: 0.5
+  - tag: voice_actor_connection
+    frequency: 0.5
+  - tag: jester_cap
+    frequency: 0.5
+  - tag: purple_capelet
+    frequency: 0.5
+  near_miss: []
+  new_tag_proposals: []
 - id: undyne
   name: アンダイン
   date: '2026-12-03'
@@ -22081,6 +22283,24 @@
   - id: semi-long
     tag: medium_hair
     frequency: 0.2062
+    threshold: 0.35
+  new_tag_proposals: []
+- id: yuria-hokuto
+  name: ユリア
+  date: '2026-12-03'
+  unmapped_danbooru: []
+  near_miss:
+  - id: kishi
+    tag: armor
+    frequency: 0.2857
+    threshold: 0.4
+  - id: helmet
+    tag: helmet
+    frequency: 0.2857
+    threshold: 0.35
+  - id: yoroi
+    tag: armor
+    frequency: 0.2857
     threshold: 0.35
   new_tag_proposals: []
 - id: yuuka-blue-archive

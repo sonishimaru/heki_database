@@ -5969,6 +5969,27 @@
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 50%（共有 44% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: hayase-misa
+  name: 早瀬未沙
+  kana: はやせみさ
+  work: 超時空要塞マクロス
+  year: 1982
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b3275-M4q6XPSlCafh.png'
+    page: 'https://anilist.co/character/3275'
+    credit: AniList
+    media: '超時空要塞マクロス / Choujikuu Yousai Macross / 超時空要塞マクロス -愛・おぼえていますか- / Choujikuu Yousai Macross: Ai Oboete Imasu ka / 超時空要塞マクロス FLASH BACK 2012 / Choujikuu Yousai Macross: FLASH BACK 2012 / 超時空要塞マクロス THE FIR'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-03'
+    作例: 64
+  elements:
+    - {id: chapatsu, weight: sub, note: 'danbooru brown_hair 77%（共有 19% のため比重を下げた）', src: danbooru}
+    - {id: gunpuku, weight: sub, note: 'danbooru military 36%', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 72%（共有 44% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: heero-yuy
   name: ヒイロ・ユイ
   kana: ひいろゆい
@@ -7062,6 +7083,31 @@
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 83%（共有 44% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: hoshino-tetsurou
+  name: 星野鉄郎
+  kana: ほしのてつろう
+  work: 銀河鉄道999
+  year: 1977
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b7950-DWL6ezlYlGxH.jpg'
+    page: 'https://anilist.co/character/7950'
+    credit: AniList
+    media: '銀河鉄道９９９ / Ginga Tetsudou 999 / 銀河鉄道999 / Ginga Tetsudou 999 (Movie) / さよなら銀河鉄道999 -アンドロメダ終着駅- / Sayonara Ginga Tetsudou 999: Andromeda Shuuchakueki / 銀河鉄道９９９ エターナルファンタジー / Ginga Tetsudou 999: Eternal'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-03'
+    作例: 2
+  elements:
+    - {id: chairo-no-me, weight: sub, note: 'danbooru brown_eyes 50%', src: danbooru}
+    - {id: chapatsu, weight: sub, note: 'danbooru brown_hair 50%', src: danbooru}
+    - {id: kinpatsu, weight: sub, note: 'danbooru blonde_hair 50%', src: danbooru}
+    - {id: kyonyuu, weight: sub, note: 'danbooru large_breasts 50%', src: danbooru}
+    - {id: mekakure, weight: sub, note: 'danbooru hair_over_one_eye 50%', src: danbooru}
+    - {id: aome, weight: spice, note: 'danbooru blue_eyes 50%（共有 23% のため比重を下げた）', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 50%（共有 44% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: hoshizora-rin
   name: 星空凛
   kana: ほしぞらりん
@@ -7405,6 +7451,26 @@
     - {id: wasou, weight: sub, note: 'danbooru japanese_clothes 40%', src: danbooru}
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 91%（共有 44% のため比重を下げた）', src: danbooru}
     - {id: kurokami, weight: spice, note: 'danbooru black_hair 86%（共有 27% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: ichijou-hikaru
+  name: 一条輝
+  kana: いちじょうひかる
+  work: 超時空要塞マクロス
+  year: 1982
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b5301-dIrgkjSbsovW.png'
+    page: 'https://anilist.co/character/5301'
+    credit: AniList
+    media: '超時空要塞マクロス / Choujikuu Yousai Macross / 超時空要塞マクロス -愛・おぼえていますか- / Choujikuu Yousai Macross: Ai Oboete Imasu ka / 超時空要塞マクロス FLASH BACK 2012 / Choujikuu Yousai Macross: FLASH BACK 2012 / 超時空要塞マクロス THE FIR'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-03'
+    作例: 14
+  elements:
+    - {id: helmet, weight: sub, note: 'danbooru helmet 36%', src: danbooru}
+    - {id: jinzou, weight: sub, note: 'danbooru robot 50%', src: danbooru}
   patterns: []
 
 - id: ichijou-hotaru
@@ -8278,6 +8344,28 @@
     - {id: midori-no-me, weight: sub, note: 'danbooru green_eyes 68%（共有 8% のため比重を下げた）', src: danbooru}
     - {id: seifuku, weight: sub, note: 'danbooru school_uniform 49%', src: danbooru}
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 91%（共有 44% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: izumi-noa
+  name: 泉野明
+  kana: いずみのあ
+  work: 機動警察パトレイバー
+  year: 1988
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b7895-oT4XfNP2HdzQ.png'
+    page: 'https://anilist.co/character/7895'
+    credit: AniList
+    media: '機動警察パトレイバー / Kidou Keisatsu Patlabor / 機動警察パトレイバー 劇場版 / Kidou Keisatsu Patlabor: The Movie / 機動警察パトレイバー2 the Movie / Kidou Keisatsu Patlabor 2: the Movie / 機動警察パトレイバー ON TELEVISION / Kidou Keisatsu Pa'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-03'
+    作例: 76
+  elements:
+    - {id: chapatsu, weight: sub, note: 'danbooru brown_hair 70%（共有 19% のため比重を下げた）', src: danbooru}
+    - {id: tebukuro, weight: sub, note: 'danbooru gloves 42%', src: danbooru}
+    - {id: aome, weight: spice, note: 'danbooru blue_eyes 51%（共有 23% のため比重を下げた）', src: danbooru}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 91%（共有 38% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: izumi-sagiri
@@ -10919,6 +11007,27 @@
     - {id: hachimaki, weight: core, note: 'danbooru headband 84%', src: danbooru}
     - {id: piasu, weight: core, note: 'danbooru earrings 79%', src: danbooru}
     - {id: midori-no-me, weight: sub, note: 'danbooru green_eyes 45%', src: danbooru}
+  patterns: []
+
+- id: kisugi-hitomi
+  name: 来生瞳
+  kana: きすぎひとみ
+  work: キャッツ・アイ
+  year: 1981
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b6190-JrjThaM3Y9A9.png'
+    page: 'https://anilist.co/character/6190'
+    credit: AniList
+    media: 'キャッツ♥アイ / Cat''s♥Eye / キャッツ♥アイ (2025) / Cat''s♥Eye (2025) / シティーハンター 新宿プライベートアイズ / City Hunter: Shinjuku Private Eyes / シティーハンター 天使の涙(エンジェルダスト) / City Hunter: Angel Dust / ルパン三世VSキャッツ・アイ / Lupin III VS'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-03'
+    作例: 24
+  elements:
+    - {id: chairo-no-me, weight: sub, note: 'danbooru brown_eyes 54%', src: danbooru}
+    - {id: chapatsu, weight: sub, note: 'danbooru brown_hair 62%（共有 19% のため比重を下げた）', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 96%（共有 44% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: kita-ikuyo
@@ -15014,6 +15123,27 @@
     - {id: hogosha, weight: spice, note: '通説: 実家を飛び出した魔理沙を預かった過去があり、今でも彼女たちから親戚のお兄さんのように扱われている。', src: knowledge}
   patterns: []
 
+- id: morisawa-yuu
+  name: 森沢優
+  kana: もりさわゆう
+  work: 魔法の天使クリィミーマミ
+  year: 1983
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b12919-sSyD0xTV24uW.png'
+    page: 'https://anilist.co/character/12919'
+    credit: AniList
+    media: '魔法の天使 クリィミーマミ / Mahou no Tenshi Creamy Mami / 魔法の姉妹ルルットリリィ / Mahou no Shimai LuluttoLilly / 魔法の天使クリィミーマミ　ロング・グッドバイ / Mahou no Tenshi Creamy Mami: Long Goodbye / 魔法の天使クリィミーマミ　永遠のワンスモア / Mahou no Tenshi'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-03'
+    作例: 40
+  elements:
+    - {id: aogami, weight: core, note: 'danbooru blue_hair 72%', src: danbooru}
+    - {id: paakaa, weight: sub, note: 'danbooru hood 38%', src: danbooru}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 80%（共有 38% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: moroboshi-ataru
   name: 諸星あたる
   kana: もろぼしあたる
@@ -16536,6 +16666,29 @@
     - {id: murasaki-gami, weight: core, note: 'danbooru purple_hair 66%', src: danbooru}
     - {id: aome, weight: spice, note: 'danbooru blue_eyes 40%（共有 23% のため比重を下げた）', src: danbooru}
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 73%（共有 44% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: norimaki-senbei
+  name: 則巻千兵衛
+  kana: のりまきせんべえ
+  work: Dr.スランプ
+  year: 1980
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/3183.jpg'
+    page: 'https://anilist.co/character/3183'
+    credit: AniList
+    media: 'ドラゴンボール / Dragon Ball / ドラゴンボール超 / Dragon Ball Super / ドラゴンボール 摩訶不思議大冒険 / Dragon Ball: Makafushigi Daibouken / ドクタースランプ / Dr. Slump'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-03'
+    作例: 2
+  elements:
+    - {id: bushouhige, weight: sub, note: 'danbooru facial_hair 50%', src: danbooru}
+    - {id: hakui, weight: sub, note: 'danbooru lab_coat 50%', src: danbooru}
+    - {id: pattsun, weight: sub, note: 'danbooru blunt_bangs 50%', src: danbooru}
+    - {id: pocchari, weight: sub, note: 'danbooru fat 50%', src: danbooru}
+    - {id: kurokami, weight: spice, note: 'danbooru black_hair 50%（共有 26% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: norman-yakusoku
@@ -18129,7 +18282,7 @@
     作例: 771
   elements:
     - {id: messhu, weight: core, note: 'danbooru multicolored_hair 84%', src: danbooru}
-    - {id: akagami, weight: sub, note: 'danbooru red_hair 63%（共有 8% のため比重を下げた）', src: danbooru}
+    - {id: akagami, weight: sub, note: 'danbooru red_hair 63%（共有 9% のため比重を下げた）', src: danbooru}
     - {id: buki, weight: sub, note: 'danbooru weapon 50%', src: danbooru}
     - {id: gaitou, weight: sub, note: 'danbooru cape 43%', src: danbooru}
     - {id: kinpatsu, weight: sub, note: 'danbooru blonde_hair 78%（共有 15% のため比重を下げた）', src: danbooru}
@@ -23627,6 +23780,31 @@
     - {id: aome, weight: spice, note: 'danbooru blue_eyes 62%（共有 23% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: uesugi-tatsuya
+  name: 上杉達也
+  kana: うえすぎたつや
+  work: タッチ
+  year: 1981
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b7207-oF3HSJ9fhthg.jpg'
+    page: 'https://anilist.co/character/7207'
+    credit: AniList
+    media: タッチ / Touch
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-03'
+    作例: 2
+  elements:
+    - {id: uniform, weight: core, note: 'danbooru baseball_uniform 100%', src: danbooru}
+    - {id: kamen, weight: sub, note: 'danbooru mask 50%', src: danbooru}
+    - {id: kurome, weight: sub, note: 'danbooru black_eyes 50%', src: danbooru}
+    - {id: murasaki-gami, weight: sub, note: 'danbooru purple_hair 50%', src: danbooru}
+    - {id: tebukuro, weight: sub, note: 'danbooru gloves 50%', src: danbooru}
+    - {id: yaeba, weight: sub, note: 'danbooru fang 50%', src: danbooru}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 100%（共有 38% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: undyne
   name: アンダイン
   kana: あんだいん
@@ -25360,6 +25538,27 @@
     - {id: shirogami, weight: sub, note: 'danbooru white_hair 71%（共有 9% のため比重を下げた）', src: danbooru}
     - {id: wasou, weight: sub, note: 'danbooru japanese_clothes 36%', src: danbooru}
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 80%（共有 44% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: yuria-hokuto
+  name: ユリア
+  kana: ゆりあ
+  work: 北斗の拳
+  year: 1983
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b132553-RUyzMUGl4fDf.jpg'
+    page: 'https://anilist.co/character/132553'
+    credit: AniList
+    media: 'グリザイアの果実 / Grisaia no Kajitsu / グリザイアの楽園 / Grisaia no Rakuen / グリザイアの迷宮 / Grisaia no Meikyuu / グリザイアの楽園 グリザイアの特典 / Grisaia no Rakuen: Grisaia no Tokuten'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-03'
+    作例: 7
+  elements:
+    - {id: chapatsu, weight: sub, note: 'danbooru brown_hair 43%', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 100%（共有 44% のため比重を下げた）', src: danbooru}
+    - {id: kurokami, weight: spice, note: 'danbooru black_hair 43%（共有 26% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: yuuka-blue-archive
