@@ -8701,3 +8701,87 @@ characters:
     work: 崩壊：スターレイル
     year: 2023
     danbooru: tingyun_(honkai:_star_rail)
+
+  # --- 47期目。狙いは③「年代の偏りを直す」。1960〜80年代は 8.1% しかない。
+  #
+  # ①「薄い見出し語を埋める」は尽きかけている。46期目で傘と指輪が「候補が
+  # 全員既収録」だと分かり、残る狙える語は 第三の目・目隠し・ランドセル・
+  # ピンク肌・ギャル の 5 語ほど。それも逆引きに出た人物の作品が確かめられ
+  # ないものが多い。44期目と同じく③へ回す。
+  #
+  # 古い作品は母数が小さく記録は薄くなる（44期目 4.55 要素／母数中央値 74 枚）。
+  # それは承知の上。86巡目に決めた通り、濃さは狙わず結果として見る。
+  #
+  # 音無響子・リン・ミンメイ・槇村香・アンドレ・グランディエは既に収録済み
+  # だった。紫龍は聖闘士星矢で既収録（タグは dragon_shiryuu）。
+  # 泉野明は警官（6 件）も兼ねて狙える。
+  - id: hayase-misa
+    name: 早瀬未沙
+    kana: はやせみさ
+    work: 超時空要塞マクロス
+    year: 1982
+    danbooru: hayase_misa
+    anilist: Misa Hayase
+  - id: ichijou-hikaru
+    name: 一条輝
+    kana: いちじょうひかる
+    work: 超時空要塞マクロス
+    year: 1982
+    danbooru: ichijou_hikaru
+    anilist: Hikaru Ichijou
+  - id: kisugi-hitomi
+    name: 来生瞳
+    kana: きすぎひとみ
+    work: キャッツ・アイ
+    year: 1981
+    danbooru: kisugi_hitomi
+    anilist: Hitomi Kisugi
+  - id: uesugi-tatsuya
+    name: 上杉達也
+    kana: うえすぎたつや
+    work: タッチ
+    year: 1981
+    danbooru: uesugi_tatsuya
+    anilist: Tatsuya Uesugi
+  - id: izumi-noa
+    name: 泉野明
+    kana: いずみのあ
+    work: 機動警察パトレイバー
+    year: 1988
+    danbooru: izumi_noa
+    anilist: Noa Izumi
+  - id: kiriko-cuvie
+    name: キリコ・キュービィー
+    kana: きりこきゅーびぃー
+    work: 装甲騎兵ボトムズ
+    year: 1983
+    danbooru: kiriko_cuvie
+    anilist: Chirico Cuvie
+  - id: norimaki-senbei
+    name: 則巻千兵衛
+    kana: のりまきせんべえ
+    work: Dr.スランプ
+    year: 1980
+    danbooru: norimaki_senbei
+    anilist: Senbei Norimaki
+  - id: yuria-hokuto
+    name: ユリア
+    kana: ゆりあ
+    work: 北斗の拳
+    year: 1983
+    danbooru: yuria_(hokuto_no_ken)
+    anilist: Yuria
+  - id: morisawa-yuu
+    name: 森沢優
+    kana: もりさわゆう
+    work: 魔法の天使クリィミーマミ
+    year: 1983
+    danbooru: morisawa_yuu
+    anilist: Yuu Morisawa
+  - id: hoshino-tetsurou
+    name: 星野鉄郎
+    kana: ほしのてつろう
+    work: 銀河鉄道999
+    year: 1977
+    danbooru: hoshino_tetsurou
+    anilist: Tetsurou Hoshino
