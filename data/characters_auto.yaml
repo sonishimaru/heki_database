@@ -744,6 +744,25 @@
     - {id: kurokami, weight: spice, note: 'danbooru black_hair 84%（共有 27% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: alcina-dimitrescu
+  name: アルシナ・ディミトレスク
+  kana: あるしなでぃみとれすく
+  work: バイオハザード
+  year: 1998
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-03'
+    作例: 368
+  elements:
+    - {id: irojiro, weight: sub, note: 'danbooru pale_skin 42%', src: danbooru}
+    - {id: keshou, weight: sub, note: 'danbooru makeup 45%', src: danbooru}
+    - {id: kin-no-me, weight: sub, note: 'danbooru yellow_eyes 53%', src: danbooru}
+    - {id: tebukuro, weight: sub, note: 'danbooru gloves 53%', src: danbooru}
+    - {id: kurokami, weight: spice, note: 'danbooru black_hair 64%（共有 26% のため比重を下げた）', src: danbooru}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 49%（共有 38% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: alibaba-saluja
   name: アリババ・サルージャ
   kana: ありばばさるーじゃ
@@ -2494,6 +2513,20 @@
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 93%（共有 44% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: blue-pikmin
+  name: ブルーピクミン
+  kana: ぶるーぴくみん
+  work: ピクミン
+  year: 2001
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-03'
+    作例: 53
+  elements:
+    - {id: kurome, weight: sub, note: 'danbooru black_eyes 40%', src: danbooru}
+  patterns: []
+
 - id: boa-hancock
   name: ボア・ハンコック
   kana: ぼあはんこっく
@@ -3854,7 +3887,7 @@
     - {id: mitsuami, weight: core, note: 'danbooru braid 60%', src: danbooru}
     - {id: murasaki-no-me, weight: core, note: 'danbooru purple_eyes 87%', src: danbooru}
     - {id: shirogami, weight: sub, note: 'danbooru white_hair 54%', src: danbooru}
-    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 92%（共有 43% のため比重を下げた）', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 92%（共有 44% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: emiya-kiritsugu
@@ -4948,7 +4981,7 @@
     - {id: pinku-gami, weight: core, note: 'danbooru pink_hair 90%', src: danbooru}
     - {id: momoiro-no-me, weight: sub, note: 'danbooru pink_eyes 53%', src: danbooru}
     - {id: seifuku, weight: sub, note: 'danbooru school_uniform 38%', src: danbooru}
-    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 80%（共有 43% のため比重を下げた）', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 80%（共有 44% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: gastly
@@ -8509,6 +8542,32 @@
     - {id: tebukuro, weight: sub, note: 'danbooru gloves 45%', src: danbooru}
     - {id: aome, weight: spice, note: 'danbooru blue_eyes 62%（共有 23% のため比重を下げた）', src: danbooru}
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 66%（共有 38% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: jinbe
+  name: ジンベエ
+  kana: じんべえ
+  work: ONE PIECE
+  year: 1997
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b18938-yZANEfjsVhW4.png'
+    page: 'https://anilist.co/character/18938'
+    credit: AniList
+    media: 'ONE PIECE / ONE PIECE FILM RED / ONE PIECE FILM: RED / ONE PIECE FAN LETTER / ONE PIECE “3D2Y” エースの死を越えて! ルフィ仲間との誓い / ONE PIECE "3D2Y": Ace no shi wo Koete! Luffy Nakama to no Chikai'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-03'
+    作例: 167
+  elements:
+    - {id: aoi-hada, weight: core, note: 'danbooru blue_skin 83%', src: danbooru}
+    - {id: bushouhige, weight: core, note: 'danbooru facial_hair 85%', src: danbooru}
+    - {id: gizaba, weight: sub, note: 'danbooru sharp_teeth 38%', src: danbooru}
+    - {id: kizuato, weight: sub, note: 'danbooru scar 50%', src: danbooru}
+    - {id: kokuin, weight: sub, note: 'danbooru tattoo 50%', src: danbooru}
+    - {id: wasou, weight: sub, note: 'danbooru japanese_clothes 46%', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 54%（共有 44% のため比重を下げた）', src: danbooru}
+    - {id: kurokami, weight: spice, note: 'danbooru black_hair 80%（共有 26% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: jingliu
@@ -15192,7 +15251,7 @@
   elements:
     - {id: kasshoku, weight: core, note: 'danbooru tan 86%', src: danbooru}
     - {id: chairo-no-me, weight: sub, note: 'danbooru brown_eyes 70%（共有 14% のため比重を下げた）', src: danbooru}
-    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 85%（共有 43% のため比重を下げた）', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 85%（共有 44% のため比重を下げた）', src: danbooru}
     - {id: kurokami, weight: spice, note: 'danbooru black_hair 84%（共有 26% のため比重を下げた）', src: danbooru}
   patterns: []
 
@@ -18070,11 +18129,11 @@
     作例: 771
   elements:
     - {id: messhu, weight: core, note: 'danbooru multicolored_hair 84%', src: danbooru}
-    - {id: akagami, weight: sub, note: 'danbooru red_hair 63%（共有 9% のため比重を下げた）', src: danbooru}
+    - {id: akagami, weight: sub, note: 'danbooru red_hair 63%（共有 8% のため比重を下げた）', src: danbooru}
     - {id: buki, weight: sub, note: 'danbooru weapon 50%', src: danbooru}
     - {id: gaitou, weight: sub, note: 'danbooru cape 43%', src: danbooru}
     - {id: kinpatsu, weight: sub, note: 'danbooru blonde_hair 78%（共有 15% のため比重を下げた）', src: danbooru}
-    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 62%（共有 43% のため比重を下げた）', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 62%（共有 44% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: renton-thurston
@@ -22687,6 +22746,26 @@
     - {id: kurokami, weight: spice, note: 'danbooru black_hair 66%（共有 27% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: tingyun
+  name: 停雲
+  kana: ていうん
+  work: 崩壊：スターレイル
+  year: 2023
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-03'
+    作例: 821
+  elements:
+    - {id: kemomimi, weight: core, note: 'danbooru animal_ears 97%', src: danbooru}
+    - {id: kusekke, weight: core, note: 'danbooru hair_between_eyes 69%', src: danbooru}
+    - {id: midori-no-me, weight: core, note: 'danbooru green_eyes 85%', src: danbooru}
+    - {id: shippo, weight: core, note: 'danbooru tail 68%', src: danbooru}
+    - {id: chapatsu, weight: sub, note: 'danbooru brown_hair 86%（共有 19% のため比重を下げた）', src: danbooru}
+    - {id: chuukafuku, weight: sub, note: 'danbooru chinese_clothes 43%', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 72%（共有 44% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: todo-aoi
   name: 東堂葵
   kana: とうどうあおい
@@ -23546,6 +23625,27 @@
     作例: 60
   elements:
     - {id: aome, weight: spice, note: 'danbooru blue_eyes 62%（共有 23% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: undyne
+  name: アンダイン
+  kana: あんだいん
+  work: Undertale
+  year: 2015
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-03'
+    作例: 321
+  elements:
+    - {id: aoi-hada, weight: core, note: 'danbooru blue_skin 80%', src: danbooru}
+    - {id: gantai, weight: core, note: 'danbooru eyepatch 60%', src: danbooru}
+    - {id: jingai, weight: core, note: 'danbooru fins 82%', src: danbooru}
+    - {id: akagami, weight: sub, note: 'danbooru red_hair 71%（共有 8% のため比重を下げた）', src: danbooru}
+    - {id: gizaba, weight: sub, note: 'danbooru sharp_teeth 52%', src: danbooru}
+    - {id: kuroi-shiberne, weight: sub, note: 'danbooru colored_sclera 56%', src: danbooru}
+    - {id: ponytail, weight: sub, note: 'danbooru ponytail 64%（共有 8% のため比重を下げた）', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 61%（共有 44% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: unryuu-kancolle

@@ -586,6 +586,24 @@
     frequency: 0.2137
     threshold: 0.5
   new_tag_proposals: []
+- id: alcina-dimitrescu
+  name: アルシナ・ディミトレスク
+  date: '2026-12-03'
+  unmapped_danbooru:
+  - tag: sun_hat
+    frequency: 0.4918
+  - tag: pearl_necklace
+    frequency: 0.356
+  near_miss:
+  - id: kyonyuu
+    tag: large_breasts
+    frequency: 0.4918
+    threshold: 0.5
+  - id: piasu
+    tag: earrings
+    frequency: 0.4891
+    threshold: 0.5
+  new_tag_proposals: []
 - id: alibaba-saluja
   name: アリババ・サルージャ
   date: '2026-12-01'
@@ -2147,6 +2165,34 @@
     tag: hair_between_eyes
     frequency: 0.2959
     threshold: 0.5
+  new_tag_proposals: []
+- id: blue-pikmin
+  name: ブルーピクミン
+  date: '2026-12-03'
+  unmapped_danbooru:
+  - tag: pikmin_(creature)
+    frequency: 0.7547
+  near_miss:
+  - id: aoi-hada
+    tag: blue_skin
+    frequency: 0.283
+    threshold: 0.35
+  - id: tanpatsu
+    tag: short_hair
+    frequency: 0.2642
+    threshold: 0.35
+  - id: itome
+    tag: closed_eyes
+    frequency: 0.1887
+    threshold: 0.6
+  - id: erufu
+    tag: pointy_ears
+    frequency: 0.1887
+    threshold: 0.35
+  - id: tebukuro
+    tag: gloves
+    frequency: 0.1698
+    threshold: 0.35
   new_tag_proposals: []
 - id: boa-hancock
   name: ボア・ハンコック
@@ -7193,6 +7239,30 @@
     tag: large_breasts
     frequency: 0.2945
     threshold: 0.5
+  new_tag_proposals: []
+- id: jinbe
+  name: ジンベエ
+  date: '2026-12-03'
+  unmapped_danbooru:
+  - tag: tusks
+    frequency: 0.8204
+  - tag: fish_boy
+    frequency: 0.6407
+  - tag: curly_eyebrows
+    frequency: 0.491
+  near_miss:
+  - id: ponytail
+    tag: ponytail
+    frequency: 0.3473
+    threshold: 0.35
+  - id: kurome
+    tag: black_eyes
+    frequency: 0.1737
+    threshold: 0.35
+  - id: erufu
+    tag: pointy_ears
+    frequency: 0.1557
+    threshold: 0.35
   new_tag_proposals: []
 - id: jingliu
   name: 鏡流
@@ -19585,6 +19655,34 @@
     frequency: 0.1668
     threshold: 0.35
   new_tag_proposals: []
+- id: tingyun
+  name: 停雲
+  date: '2026-12-03'
+  unmapped_danbooru:
+  - tag: brown_dress
+    frequency: 0.4275
+  near_miss:
+  - id: kyonyuu
+    tag: large_breasts
+    frequency: 0.4616
+    threshold: 0.5
+  - id: ponytail
+    tag: ponytail
+    frequency: 0.2546
+    threshold: 0.35
+  - id: sensu
+    tag: hand_fan
+    frequency: 0.24
+    threshold: 0.3
+  - id: messhu
+    tag: multicolored_hair
+    frequency: 0.1985
+    threshold: 0.35
+  - id: sakotsu
+    tag: collarbone
+    frequency: 0.1705
+    threshold: 0.35
+  new_tag_proposals: []
 - id: todoroki-shouto
   name: 轟焦凍
   date: '2026-12-01'
@@ -20305,6 +20403,34 @@
   - id: ahoge
     tag: ahoge
     frequency: 0.15
+    threshold: 0.35
+  new_tag_proposals: []
+- id: undyne
+  name: アンダイン
+  date: '2026-12-03'
+  unmapped_danbooru:
+  - tag: head_fins
+    frequency: 0.8069
+  near_miss:
+  - id: buki
+    tag: weapon
+    frequency: 0.2679
+    threshold: 0.35
+  - id: kishi
+    tag: armor
+    frequency: 0.2212
+    threshold: 0.4
+  - id: yoroi
+    tag: armor
+    frequency: 0.2212
+    threshold: 0.35
+  - id: keshou
+    tag: makeup
+    frequency: 0.2118
+    threshold: 0.35
+  - id: sakotsu
+    tag: collarbone
+    frequency: 0.1526
     threshold: 0.35
   new_tag_proposals: []
 - id: unryuu-kancolle
