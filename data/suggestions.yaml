@@ -1572,16 +1572,16 @@
   new_tag_proposals: []
 - id: ayanami-rei
   name: 綾波レイ
-  date: '2026-12-02'
+  date: '2026-12-03'
   unmapped_danbooru: []
   near_miss:
   - id: kusekke
     tag: hair_between_eyes
-    frequency: 0.2958
+    frequency: 0.2954
     threshold: 0.5
   - id: seifuku
     tag: school_uniform
-    frequency: 0.2006
+    frequency: 0.2008
     threshold: 0.3
   new_tag_proposals: []
 - id: ayanokouji-kiyotaka
@@ -3274,7 +3274,7 @@
   new_tag_proposals: []
 - id: emilia
   name: エミリア
-  date: '2026-12-02'
+  date: '2026-12-03'
   unmapped_danbooru: []
   near_miss:
   - id: kyonyuu
@@ -4140,7 +4140,7 @@
   new_tag_proposals: []
 - id: gasai-yuno
   name: 我妻由乃
-  date: '2026-12-02'
+  date: '2026-12-03'
   unmapped_danbooru: []
   near_miss:
   - id: twintail
@@ -7668,16 +7668,16 @@
   new_tag_proposals: []
 - id: kagura
   name: 神楽
-  date: '2026-12-02'
+  date: '2026-12-03'
   unmapped_danbooru: []
   near_miss:
   - id: chouhatsu
     tag: long_hair
-    frequency: 0.1861
+    frequency: 0.1857
     threshold: 0.35
   - id: kusekke
     tag: hair_between_eyes
-    frequency: 0.1575
+    frequency: 0.1571
     threshold: 0.5
   new_tag_proposals: []
 - id: kagurazaka-asuna
@@ -8010,16 +8010,16 @@
   new_tag_proposals: []
 - id: kaname-madoka
   name: 鹿目まどか
-  date: '2026-12-02'
+  date: '2026-12-03'
   unmapped_danbooru: []
   near_miss:
   - id: furiru
     tag: frills
-    frequency: 0.2726
+    frequency: 0.2728
     threshold: 0.35
   - id: chouhatsu
     tag: long_hair
-    frequency: 0.267
+    frequency: 0.2672
     threshold: 0.35
   new_tag_proposals: []
 - id: kanbaru-suruga
@@ -12199,12 +12199,12 @@
   new_tag_proposals: []
 - id: misaka-mikoto
   name: 御坂美琴
-  date: '2026-12-02'
+  date: '2026-12-03'
   unmapped_danbooru: []
   near_miss:
   - id: hinnyuu
     tag: small_breasts
-    frequency: 0.2678
+    frequency: 0.2676
     threshold: 0.5
   new_tag_proposals: []
 - id: misaki-mei
@@ -12933,7 +12933,7 @@
   new_tag_proposals: []
 - id: nagato-yuki
   name: 長門有希
-  date: '2026-12-02'
+  date: '2026-12-03'
   unmapped_danbooru: []
   near_miss:
   - id: megane
@@ -12943,7 +12943,7 @@
   new_tag_proposals: []
 - id: nagatoro-hayase
   name: 長瀞早瀬
-  date: '2026-12-02'
+  date: '2026-12-03'
   unmapped_danbooru: []
   near_miss:
   - id: yaeba
@@ -15390,24 +15390,24 @@
   new_tag_proposals: []
 - id: rengoku-kyojuro
   name: 煉獄杏寿郎
-  date: '2026-12-02'
+  date: '2026-12-03'
   unmapped_danbooru: []
   near_miss:
   - id: kin-no-me
     tag: yellow_eyes
-    frequency: 0.3182
+    frequency: 0.3178
     threshold: 0.35
   - id: akame
     tag: red_eyes
-    frequency: 0.2948
+    frequency: 0.2957
     threshold: 0.35
   - id: wasou
     tag: japanese_clothes
-    frequency: 0.2481
+    frequency: 0.249
     threshold: 0.35
   - id: futomayu
     tag: thick_eyebrows
-    frequency: 0.2468
+    frequency: 0.2464
     threshold: 0.35
   new_tag_proposals: []
 - id: renton-thurston
@@ -16264,7 +16264,7 @@
   new_tag_proposals: []
 - id: sakura-kyouko
   name: 佐倉杏子
-  date: '2026-12-02'
+  date: '2026-12-03'
   unmapped_danbooru: []
   near_miss:
   - id: buki
@@ -19595,7 +19595,7 @@
   new_tag_proposals: []
 - id: tomoe-mami
   name: 巴マミ
-  date: '2026-12-02'
+  date: '2026-12-03'
   unmapped_danbooru: []
   near_miss:
   - id: kyonyuu

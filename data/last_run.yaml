@@ -2,22 +2,22 @@
 # 日次の確認でここを読めば、どの件が落ちたか Actions のログを
 # 掘らずに分かる。tools/report.py run で整形して表示できる。
 
-date: '2026-12-02'
-処理した id: ryotsu-kankichi kisaragi-honey mori-yuki kabuto-kouji yumi-sayaka nausicaa
-  kitarou nekomusume hoshi-hyuuma shimamura-joe doronjo harlock
+date: '2026-12-03'
+処理した id: hoshi-hyuuma rengoku-kyojuro misaka-mikoto gasai-yuno nagato-yuki ayanami-rei
+  emilia nagatoro-hayase kagura kaname-madoka tomoe-mami sakura-kyouko
 対象: 12
 完了: 11
 失敗:
 - hoshi-hyuuma
 レーン:
-  資料: 0 / 10
+  資料: 0 / 11
   識別: 0 / 12
 レーンの理由:
   資料: Gemini の残高が尽きています。AI Studio（https://ai.studio/projects）で課金を確認してください。
   識別: Gemini の残高が尽きています。AI Studio（https://ai.studio/projects）で課金を確認してください。
 取得元:
   danbooru: 11 / 12
-  anilist: 10 / 12
+  anilist: 11 / 12
 再試行: 0
 取得元の理由:
   danbooru: 'タグはあります（作例 3 件）が、solo の関連タグが集計できません: hoshi_hyuuma。綴りではなく作例の少なさが原因です'
