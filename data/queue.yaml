@@ -8518,6 +8518,14 @@ characters:
     year: 1966
     danbooru: hoshi_hyuuma
     anilist: Hyuuma Hoshi
+    # 84巡目に見送りにした。綴りは正しいが Danbooru の作例が 3 件しか無く、
+    # solo の関連タグが集計できない（取り込みの診断もそう言っている）。
+    # 資料・識別レーンは Gemini の残高切れで動かないので、この人物について
+    # 使える証拠が 1 つも無い。記録が出来ないので毎回「新規」として選ばれ、
+    # 日次 12 件のうち 1 枠を永久に失敗へ使っていた。
+    # 残高が戻れば資料レーンで取れる見込みがあるので、消さずに skip で置く。
+    # そのときは pages に Wikipedia の URL を足して skip を外すこと。
+    skip: Danbooru の作例が 3 件で solo の集計ができない。資料レーンの復帰待ち
   - id: shimamura-joe
     name: 島村ジョー
     kana: しまむらじょー
@@ -8539,3 +8547,92 @@ characters:
     year: 1978
     danbooru: harlock
     anilist: Harlock
+
+  # --- 45期目。84巡目に整理した 3 つの狙いのうち ②「記録を濃くする」。
+  #
+  # 44期目は年代の偏りを埋めるために古い作品を採ったが、母数の中央値が
+  # 74 枚で 1人あたり 4.55 要素しか付かなかった。今回は逆向きに、母数の
+  # ある人物を採る。41期目は母数中央値 914 枚で 7.33 要素だった。
+  #
+  # 人選は「収録が 1 名しか居ないのに、その 1 名の母数が 1500 枚以上の作品」
+  # から、その作品の他の主要人物を採る。盛り上がっている作品なので母数が
+  # 期待でき、同時に作品の偏りも減る。読みと作品名は既存の収録に合わせた
+  # （お兄ちゃんはおしまい! は 2017、中二病は 2011、エロマンガ先生は 2013）。
+  #
+  # anilist はトレーサーとメイに書いていない。オーバーウォッチは AniList に
+  # 短編しか無く、Tracer・Mei という短い名前では別作品の同名キャラを拾う。
+  - id: oyama-mihari
+    name: 緒山みはり
+    kana: おやまみはり
+    work: お兄ちゃんはおしまい!
+    year: 2017
+    danbooru: oyama_mihari
+    anilist: Mihari Oyama
+  - id: bell-cranel
+    name: ベル・クラネル
+    kana: べるくらねる
+    work: ダンジョンに出会いを求めるのは間違っているだろうか
+    year: 2013
+    danbooru: bell_cranel
+    anilist: Bell Cranel
+  - id: ais-wallenstein
+    name: アイズ・ヴァレンシュタイン
+    kana: あいずゔぁれんしゅたいん
+    work: ダンジョンに出会いを求めるのは間違っているだろうか
+    year: 2013
+    danbooru: ais_wallenstein
+    anilist: Ais Wallenstein
+  - id: asagami-fujino
+    name: 浅上藤乃
+    kana: あさがみふじの
+    work: 空の境界
+    year: 1998
+    danbooru: asagami_fujino
+    anilist: Fujino Asagami
+  - id: nibutani-shinka
+    name: 丹生谷森夏
+    kana: にぶたにしんか
+    work: 中二病でも恋がしたい!
+    year: 2011
+    danbooru: nibutani_shinka
+    anilist: Shinka Nibutani
+  - id: dekomori-sanae
+    name: 凸守早苗
+    kana: でこもりさなえ
+    work: 中二病でも恋がしたい!
+    year: 2011
+    danbooru: dekomori_sanae
+    anilist: Sanae Dekomori
+  - id: kokkoro
+    name: コッコロ
+    kana: こっころ
+    work: プリンセスコネクト!Re:Dive
+    year: 2018
+    danbooru: kokkoro
+    anilist: Kokkoro
+  - id: tracer-overwatch
+    name: トレーサー
+    kana: とれーさー
+    work: オーバーウォッチ
+    year: 2016
+    danbooru: tracer_(overwatch)
+  - id: mei-overwatch
+    name: メイ
+    kana: めい
+    work: オーバーウォッチ
+    year: 2016
+    danbooru: mei_(overwatch)
+  - id: lilith-aensland
+    name: リリス・アーンスランド
+    kana: りりすあーんすらんど
+    work: ヴァンパイア
+    year: 1994
+    danbooru: lilith_aensland
+    anilist: Lilith Aensland
+  - id: yamada-elf
+    name: 山田エルフ
+    kana: やまだえるふ
+    work: エロマンガ先生
+    year: 2013
+    danbooru: yamada_elf
+    anilist: Elf Yamada

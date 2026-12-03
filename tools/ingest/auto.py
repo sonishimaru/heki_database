@@ -156,6 +156,7 @@ def select_targets(
     cutoff = time.strftime("%Y-%m-%d", time.localtime(time.time() - max_age_days * 86400))
     fresh, stale, lane_gap = [], [], []
     no_id = []
+    skipped: list[tuple[str, str]] = []
     for entry in queue:
         cid = entry.get("id")
         if not cid:
@@ -173,6 +174,15 @@ def select_targets(
                 no_id.append(entry.get("name") or "(名前なし)")
                 continue
         entry["id"] = cid
+        # 84巡目に足した。証拠が原理的に取れない人物は、記録が出来ないので
+        # 毎回「新規」として選ばれ続け、毎日 1 枠を失敗に使う。限度は 12 件
+        # なので、1 名で日次の 1/12 が永久に潰れる。星飛雄馬は Danbooru に
+        # 作例が 3 件しか無く solo の関連タグが集計できない（綴りの誤りでは
+        # ない）。資料レーンが戻れば取れる見込みがあるものは pages を足して
+        # skip を外す。--refresh-all でも --only でも、skip がある限り選ばない。
+        if entry.get("skip"):
+            skipped.append((cid, entry["skip"]))
+            continue
         if only:
             # 84巡目に複数の id を受けるようにした。閾値をひとつ動かすと
             # 影響するのは数名なのに、当て直す手段が全件（3 時間）しか
@@ -208,6 +218,12 @@ def select_targets(
         print(f"::error::id を書いていないので処理できない件が {len(no_id)} 件あります。"
               "data/queue.yaml で id を指定してください: " + "・".join(no_id),
               file=sys.stderr)
+    if skipped:
+        # 黙って外すと、キューに居るのに一度も処理されない人物が増えていく。
+        # 毎回ログに出して、理由ごと見えるようにする。
+        print(f"  見送っている件（queue.yaml の skip）: {len(skipped)} 件")
+        for cid, why in skipped:
+            print(f"    {cid}: {why}")
     return fresh + stale + lane_gap
 
 
