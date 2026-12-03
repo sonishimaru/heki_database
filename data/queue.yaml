@@ -4736,7 +4736,7 @@ characters:
   - id: march-7th
     name: 三月なのか
     kana: さんがつなのか
-    work: 崩壊:スターレイル
+    work: 崩壊：スターレイル
     year: 2023
     danbooru: march_7th_(honkai:_star_rail)
     anilist: March 7th
@@ -5421,7 +5421,7 @@ characters:
   - id: kafka-honkai
     name: カフカ
     kana: かふか
-    work: 崩壊:スターレイル
+    work: 崩壊：スターレイル
     year: 2023
     danbooru: kafka_(honkai:_star_rail)
     # anilist は外した（81巡目）。AniList は最上位 1 件を無条件に採るので
@@ -5429,7 +5429,7 @@ characters:
   - id: silver-wolf
     name: 銀狼
     kana: ぎんろう
-    work: 崩壊:スターレイル
+    work: 崩壊：スターレイル
     year: 2023
     danbooru: silver_wolf_(honkai:_star_rail)
     # anilist は外した（81巡目）。AniList は最上位 1 件を無条件に採るので
@@ -8654,3 +8654,50 @@ characters:
     year: 2013
     danbooru: yamada_elf
     anilist: Elf Yamada
+
+  # --- 46期目。狙いは①「薄い見出し語を埋める」。43期目の採り方（10/12）。
+  #   青い肌 2 件 → ジンベエ・アンダイン・ブルーピクミン 3 名
+  #   色白   3 件 → アルシナ・ディミトレスク 1 名
+  #   扇子   3 件 → 停雲 1 名
+  #
+  # 傘（4 件）と指輪（3 件）は狙えなかった。逆引きの上位 30 名がどちらも
+  # 全員既収録で、未収録の候補が 1 人も出なかった。その語を持ちうる人物は
+  # もう入っていて、それでも閾値に届いていない。人物を足しても埋まらない。
+  #
+  # 第三の目・ランドセル・姫カットは、逆引きに出た人物の作品名や特徴を
+  # この環境から確かめられなかったので見送った。確信のあるものだけ 5 名。
+  #
+  # 併せて「崩壊:スターレイル」（半角コロン 3 件）を「崩壊：スターレイル」
+  # （全角コロン 5 件）へ揃えた。同じ作品が 2 通りに分かれていて、作品別の
+  # 集計で別作品として数えられていた（81巡目の肖像監査でも 2 行に割れていた）。
+  - id: jinbe
+    name: ジンベエ
+    kana: じんべえ
+    work: ONE PIECE
+    year: 1997
+    danbooru: jinbe_(one_piece)
+    anilist: Jinbe
+  - id: undyne
+    name: アンダイン
+    kana: あんだいん
+    work: Undertale
+    year: 2015
+    danbooru: undyne
+  - id: blue-pikmin
+    name: ブルーピクミン
+    kana: ぶるーぴくみん
+    work: ピクミン
+    year: 2001
+    danbooru: blue_pikmin
+  - id: alcina-dimitrescu
+    name: アルシナ・ディミトレスク
+    kana: あるしなでぃみとれすく
+    work: バイオハザード
+    year: 1998
+    danbooru: alcina_dimitrescu
+  - id: tingyun
+    name: 停雲
+    kana: ていうん
+    work: 崩壊：スターレイル
+    year: 2023
+    danbooru: tingyun_(honkai:_star_rail)
