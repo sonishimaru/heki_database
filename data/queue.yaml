@@ -8561,6 +8561,24 @@ characters:
   #
   # anilist はトレーサーとメイに書いていない。オーバーウォッチは AniList に
   # 短編しか無く、Tracer・Mei という短い名前では別作品の同名キャラを拾う。
+  #
+  # 【86巡目の後記・この狙いも外れた】9 名が着地した時点で 1人あたり 5.22 要素、
+  # 母数の中央値 496 枚。43期目（4.17）44期目（4.55）より良いが、41期目の
+  # 7.33 要素には遠い。
+  #
+  # 人選の前提が間違っていた。「作品が盛り上がっていれば、その作品の人物の
+  # 母数も大きい」と考えて、収録 1 名の母数が 1500 枚以上の作品から他の主要
+  # 人物を採ったが、母数は人物ごとに桁で違う。同じダンまちで
+  #   ヘスティア 3165 枚 ／ ベル・クラネル 72 枚
+  # 中二病でも 小鳥遊六花 1594 枚 ／ 丹生谷森夏 395 枚・凸守早苗 225 枚。
+  # 作品の人気から人物の母数は予測できない。②「記録を濃くする」を狙うには
+  # その人物の母数を先に知る必要があり、それは Danbooru を引くまで分からない。
+  # 逆引き（lookup）の出力には作例が載るので、そこから母数の大きい人物を
+  # 選ぶのが唯一の当て方。思い付いた人物を並べる方式では②は狙えない。
+  #
+  # タグを 2 件直した。ais_wallenstein → aiz_wallenstein（作例 495）、
+  # kokkoro → kokkoro_(princess_connect!)（作例 3941）。どちらも取り込みの
+  # 診断が候補を出していた。
   - id: oyama-mihari
     name: 緒山みはり
     kana: おやまみはり
@@ -8580,7 +8598,7 @@ characters:
     kana: あいずゔぁれんしゅたいん
     work: ダンジョンに出会いを求めるのは間違っているだろうか
     year: 2013
-    danbooru: ais_wallenstein
+    danbooru: aiz_wallenstein
     anilist: Ais Wallenstein
   - id: asagami-fujino
     name: 浅上藤乃
@@ -8608,7 +8626,7 @@ characters:
     kana: こっころ
     work: プリンセスコネクト!Re:Dive
     year: 2018
-    danbooru: kokkoro
+    danbooru: kokkoro_(princess_connect!)
     anilist: Kokkoro
   - id: tracer-overwatch
     name: トレーサー
