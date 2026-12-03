@@ -344,6 +344,30 @@
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 79%（共有 38% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: ais-wallenstein
+  name: アイズ・ヴァレンシュタイン
+  kana: あいずゔぁれんしゅたいん
+  work: ダンジョンに出会いを求めるのは間違っているだろうか
+  year: 2013
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b87655-50i1Y554Vs3z.png'
+    page: 'https://anilist.co/character/87655'
+    credit: AniList
+    media: ダンジョンに出会いを求めるのは間違っているだろうか / Dungeon ni Deai wo Motomeru no wa Machigatteiru Darou ka / ダンジョンに出会いを求めるのは間違っているだろうかⅡ / Dungeon ni Deai wo Motomeru no wa Machigatteiru Darou ka II / ダンジョンに出会いを求めるのは間違っているだ
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-03'
+    作例: 242
+  elements:
+    - {id: kin-no-me, weight: core, note: 'danbooru yellow_eyes 90%', src: danbooru}
+    - {id: buki, weight: sub, note: 'danbooru weapon 38%', src: danbooru}
+    - {id: kinpatsu, weight: sub, note: 'danbooru blonde_hair 97%（共有 15% のため比重を下げた）', src: danbooru}
+    - {id: tebukuro, weight: sub, note: 'danbooru gloves 39%', src: danbooru}
+    - {id: yoroi, weight: sub, note: 'danbooru armor 38%', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 93%（共有 43% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: aisaka-taiga
   name: 逢坂大河
   kana: あいさかたいが
@@ -9080,7 +9104,7 @@
     - {id: dokuzetsu, weight: sub, note: '通説: 可愛い顔をして、息をするように容赦のない暴言や下ネタを吐く', src: knowledge}
     - {id: kasa, weight: sub, note: 'danbooru umbrella 32%', src: danbooru}
     - {id: odango, weight: sub, note: 'danbooru hair_bun 57%', src: danbooru}
-    - {id: aome, weight: spice, note: 'danbooru blue_eyes 72%（共有 24% のため比重を下げた）', src: danbooru}
+    - {id: aome, weight: spice, note: 'danbooru blue_eyes 72%（共有 23% のため比重を下げた）', src: danbooru}
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 42%（共有 38% のため比重を下げた）', src: danbooru}
   patterns: []
 
@@ -11240,6 +11264,29 @@
     - {id: sobakasu, weight: core, note: 'danbooru freckles 83%', src: danbooru}
     - {id: akagami, weight: sub, note: 'danbooru red_hair 91%（共有 9% のため比重を下げた）', src: danbooru}
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 94%（共有 38% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: kokkoro
+  name: コッコロ
+  kana: こっころ
+  work: 'プリンセスコネクト!Re:Dive'
+  year: 2018
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b160248-Q37H6ZX30iwj.png'
+    page: 'https://anilist.co/character/160248'
+    credit: AniList
+    media: 'プリンセスコネクト！Re:Dive / Princess Connect! Re:Dive / プリンセスコネクト！Re:Dive Season 2 / Princess Connect! Re:Dive Season 2 / プリンセスコネクト！ Re:Dive / ぐらぶるっ！ / Guraburu! / ぷりこねっ！りだいぶ / Purikone! Re-dive'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-03'
+    作例: 2309
+  elements:
+    - {id: ahoge, weight: core, note: 'danbooru antenna_hair 74%', src: danbooru}
+    - {id: erufu, weight: core, note: 'danbooru pointy_ears 89%', src: danbooru}
+    - {id: kusekke, weight: core, note: 'danbooru hair_between_eyes 87%', src: danbooru}
+    - {id: shirogami, weight: sub, note: 'danbooru grey_hair 55%', src: danbooru}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 82%（共有 38% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: koleda-belobog
@@ -15146,7 +15193,7 @@
     - {id: kasshoku, weight: core, note: 'danbooru tan 86%', src: danbooru}
     - {id: chairo-no-me, weight: sub, note: 'danbooru brown_eyes 70%（共有 14% のため比重を下げた）', src: danbooru}
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 85%（共有 43% のため比重を下げた）', src: danbooru}
-    - {id: kurokami, weight: spice, note: 'danbooru black_hair 84%（共有 27% のため比重を下げた）', src: danbooru}
+    - {id: kurokami, weight: spice, note: 'danbooru black_hair 84%（共有 26% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: nagisa-kaworu

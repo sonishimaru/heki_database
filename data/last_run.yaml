@@ -3,38 +3,21 @@
 # 掘らずに分かる。tools/report.py run で整形して表示できる。
 
 date: '2026-12-03'
-処理した id: oyama-mihari bell-cranel ais-wallenstein asagami-fujino nibutani-shinka dekomori-sanae
-  kokkoro tracer-overwatch mei-overwatch lilith-aensland yamada-elf rengoku-kyojuro
+処理した id: ais-wallenstein kokkoro rengoku-kyojuro misaka-mikoto gasai-yuno nagato-yuki
+  ayanami-rei emilia nagatoro-hayase kagura kaname-madoka tomoe-mami
 対象: 12
-完了: 10
-失敗:
-- ais-wallenstein
-- kokkoro
+完了: 12
+失敗: []
 レーン:
-  資料: 0 / 9
+  資料: 0 / 11
   識別: 0 / 12
 レーンの理由:
   資料: Gemini の残高が尽きています。AI Studio（https://ai.studio/projects）で課金を確認してください。
   識別: Gemini の残高が尽きています。AI Studio（https://ai.studio/projects）で課金を確認してください。
 取得元:
-  danbooru: 10 / 12
-  anilist: 9 / 10
+  danbooru: 12 / 12
+  anilist: 11 / 12
 再試行: 0
 取得元の理由:
-  danbooru: '作例 0 件で別名もありません。名前が違います: ais_wallenstein。似た名前: aiz_wallenstein（作例 495）、aizu_wallenstein（作例
-    0）、elise_wallenstein（作例 6）、aiz_wallenstein_(jade_princess)（作例 4）、wallenstein_(romancing_saga_2)（作例
-    2）、maria_wallenstein_ryuuzaki（作例 2）。カッコ付き: wallenstein_(romancing_saga_2)（作例 2）'
   anilist: 'HTTP 404: https://graphql.anilist.co'
-失敗の理由:
-  ais-wallenstein: 'danbooru: 作例 0 件で別名もありません。名前が違います: ais_wallenstein。似た名前: aiz_wallenstein（作例
-    495）、aizu_wallenstein（作例 0）、elise_wallenstein（作例 6）、aiz_wallenstein_(jade_princess)（作例
-    4）、wallenstein_(romancing_saga_2)（作例 2）、maria_wallenstein_ryuuzaki（作例 2）。カッコ付き:
-    wallenstein_(romancing_saga_2)（作例 2）'
-  kokkoro: 'danbooru: 作例 0 件で別名もありません。名前が違います: kokkoro。似た名前: rukokkoro_(vtuber)（作例
-    1）、kokkoro_(princess_connect!)（作例 3941）、kokkoro_(real)_(princess_connect!)（作例
-    134）、kokkoro_(summer)_(princess_connect!)（作例 309）、kokkoro_(new_year)_(princess_connect!)（作例
-    131）、kokkoro_(ceremonial)_(princess_connect!)（作例 130）。カッコ付き: kokkoro_(princess_connect!)（作例
-    3941）、kokkoro_(summer)_(princess_connect!)（作例 309）、kokkoro_(real)_(princess_connect!)（作例
-    134）、kokkoro_(new_year)_(princess_connect!)（作例 131）、kokkoro_(ceremonial)_(princess_connect!)（作例
-    130）、kokkoro_(princess)_(princess_connect!)（作例 81）、kokkoro_(young_guide)_(princess_connect!)（作例
-    21）、kokkoro_(ranger)_(princess_connect!)（作例 10）'
+失敗の理由: {}
