@@ -1144,14 +1144,14 @@
     media: 'ベルサイユのばら / Versailles no Bara / 劇場版 ベルサイユのばら / Versailles no Bara Movie / ベルサイユのばら 生命あるかぎり愛して / Versailles no Bara: Seimei Aru Kagiri Aishite / Versailles no Bara (2007)'
   analysis:
     method: danbooru+auto
-    date: '2026-12-01'
+    date: '2026-12-04'
     作例: 8
   elements:
-    - {id: mekakure, weight: core, note: 'danbooru hair_over_one_eye 75%', src: danbooru}
-    - {id: chairo-no-me, weight: sub, note: 'danbooru brown_eyes 38%', src: danbooru}
-    - {id: chapatsu, weight: sub, note: 'danbooru brown_hair 50%', src: danbooru}
-    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 38%（共有 44% のため比重を下げた）', src: danbooru}
-    - {id: kurokami, weight: spice, note: 'danbooru black_hair 62%（共有 27% のため比重を下げた）', src: danbooru}
+    - {id: mekakure, weight: core, note: 'danbooru hair_over_one_eye 75%（作例 8 枚のみ）', src: danbooru}
+    - {id: chairo-no-me, weight: sub, note: 'danbooru brown_eyes 38%（作例 8 枚のみ）', src: danbooru}
+    - {id: chapatsu, weight: sub, note: 'danbooru brown_hair 50%（作例 8 枚のみ）', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 38%（作例 8 枚のみ）（共有 44% のため比重を下げた）', src: danbooru}
+    - {id: kurokami, weight: spice, note: 'danbooru black_hair 62%（作例 8 枚のみ）（共有 26% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: android-18
@@ -1322,11 +1322,11 @@
     media: 'ロザリオとバンパイア / Rosario to Vampire / ロザリオとバンパイア Capu2 / Rosario to Vampire Capu2 / ロザリオとバンパイア SeasonⅡ / Rosario to Vampire: Season II / プロトタイプ版 ロザリオとバンパイア / Rosario+Vampire: Prototype'
   analysis:
     method: danbooru+auto
-    date: '2026-12-01'
+    date: '2026-12-04'
     作例: 4
   elements:
-    - {id: akame, weight: sub, note: 'danbooru red_eyes 50%', src: danbooru}
-    - {id: chapatsu, weight: sub, note: 'danbooru brown_hair 50%', src: danbooru}
+    - {id: akame, weight: sub, note: 'danbooru red_eyes 50%（作例 4 枚のみ）', src: danbooru}
+    - {id: chapatsu, weight: sub, note: 'danbooru brown_hair 50%（作例 4 枚のみ）', src: danbooru}
   patterns: []
 
 - id: aozaki-aoko
@@ -1461,19 +1461,19 @@
     media: '四月は君の嘘 / Shigatsu wa Kimi no Uso / 四月は君の嘘 MOMENTS / Shigatsu wa Kimi no Uso: MOMENTS / 四月は君の嘘 Coda / Shigatsu wa Kimi no Uso: Coda / 小説 四月は君の嘘 6人のエチュード / Shigatsu wa Kimi no Uso: 6-nin no Études'
   analysis:
     method: danbooru+knowledge+auto
-    date: '2026-12-01'
+    date: '2026-12-04'
     作例: 8
   elements:
     - {id: kyuusai, weight: core, note: '通説: 自由奔放なヴァイオリニストに引っ張られ、再び音楽と向き合うことでモノトーンの景色が色付き始める。', src: knowledge}
-    - {id: megane, weight: core, note: 'danbooru glasses 88%', src: danbooru}
+    - {id: megane, weight: core, note: 'danbooru glasses 88%（作例 8 枚のみ）', src: danbooru}
     - {id: zaiakukan, weight: core, note: '通説: 母に放った最期の言葉への後悔が呪いとなり、彼を深い海の底に沈めている。', src: knowledge}
-    - {id: gakki, weight: sub, note: 'danbooru instrument 38%', src: danbooru}
+    - {id: gakki, weight: sub, note: 'danbooru instrument 38%（作例 8 枚のみ）', src: danbooru}
     - {id: osananajimi, weight: sub, note: '通説: 隣の家に住む椿が、ずっと彼の世話を焼き、心配し続けている。', src: knowledge}
-    - {id: seifuku, weight: sub, note: 'danbooru school_uniform 50%', src: danbooru}
+    - {id: seifuku, weight: sub, note: 'danbooru school_uniform 50%（作例 8 枚のみ）', src: danbooru}
     - {id: shukuteki, weight: sub, note: '通説: 同世代のピアニストたちから長年目標とされ、彼らの人生を狂わせた張本人。', src: knowledge}
-    - {id: aome, weight: spice, note: 'danbooru blue_eyes 50%（共有 23% のため比重を下げた）', src: danbooru}
-    - {id: kurokami, weight: spice, note: 'danbooru black_hair 50%（共有 27% のため比重を下げた）', src: danbooru}
-    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 38%（共有 38% のため比重を下げた）', src: danbooru}
+    - {id: aome, weight: spice, note: 'danbooru blue_eyes 50%（作例 8 枚のみ）（共有 23% のため比重を下げた）', src: danbooru}
+    - {id: kurokami, weight: spice, note: 'danbooru black_hair 50%（作例 8 枚のみ）（共有 26% のため比重を下げた）', src: danbooru}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 38%（作例 8 枚のみ）（共有 38% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: armin-arlert
@@ -2815,7 +2815,7 @@
     media: 'のだめカンタービレ / Nodame Cantabile / のだめカンタービレ フィナーレ / Nodame Cantabile Finale / のだめカンタービレ 巴里編 / Nodame Cantabile: Paris-hen / Nodame Cantabile Finale Special'
   analysis:
     method: danbooru+gemini+auto
-    date: '2026-12-01'
+    date: '2026-12-04'
     作例: 1
   elements:
     - {id: akogare, weight: core, note: '資料: メンターであるセバスチャーノ・ヴィエラのような有名な指揮者になることを夢見ていること。', src: gemini}
@@ -2824,7 +2824,7 @@
     - {id: kyouizon, weight: sub, note: '資料: のだめの隠された才能に共感し、後に彼女のサポートなしでは前に進めないと実感していること。', src: gemini}
     - {id: kyuusai, weight: sub, note: '資料: のだめの催眠術によって飛行機と海に対する恐怖症を克服したこと。', src: gemini}
     - {id: reijou, weight: sub, note: '資料: 裕福で名のある家庭の出身であること。', src: gemini}
-    - {id: shirogami, weight: sub, note: 'danbooru grey_hair 100%（共有 9% のため比重を下げた）', src: danbooru}
+    - {id: shirogami, weight: sub, note: 'danbooru grey_hair 100%（作例 1 枚のみ）（共有 9% のため比重を下げた）', src: danbooru}
     - {id: shitei, weight: sub, note: '資料: セバスチャーノ・ヴィエラをメンター（師）としていること。', src: gemini}
   patterns: []
 
@@ -3557,16 +3557,16 @@
     media: '聖闘士星矢 / Saint Seiya / 聖闘士星矢 冥王ハーデス十二宮編 / Saint Seiya: Meiou Hades Juuni Kyuu-hen / 聖闘士星矢 冥王ハーデス冥界編 / Saint Seiya: Meiou Hades Meikai-hen / 聖闘士星矢Ω / Saint Seiya Ω / 聖闘士星矢 冥王ハーデス エリシオン編 / Saint Seiya: M'
   analysis:
     method: danbooru+auto
-    date: '2026-12-01'
+    date: '2026-12-04'
     作例: 8
   elements:
-    - {id: kishi, weight: core, note: 'danbooru armor 62%', src: danbooru}
-    - {id: yoroi, weight: core, note: 'danbooru armor 62%', src: danbooru}
-    - {id: bishounen, weight: sub, note: 'danbooru bishounen 38%', src: danbooru}
-    - {id: buki, weight: sub, note: 'danbooru arm_shield 50%', src: danbooru}
-    - {id: midori-no-me, weight: sub, note: 'danbooru green_eyes 38%', src: danbooru}
-    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 100%（共有 44% のため比重を下げた）', src: danbooru}
-    - {id: kurokami, weight: spice, note: 'danbooru black_hair 75%（共有 27% のため比重を下げた）', src: danbooru}
+    - {id: kishi, weight: core, note: 'danbooru armor 62%（作例 8 枚のみ）', src: danbooru}
+    - {id: yoroi, weight: core, note: 'danbooru armor 62%（作例 8 枚のみ）', src: danbooru}
+    - {id: bishounen, weight: sub, note: 'danbooru bishounen 38%（作例 8 枚のみ）', src: danbooru}
+    - {id: buki, weight: sub, note: 'danbooru arm_shield 50%（作例 8 枚のみ）', src: danbooru}
+    - {id: midori-no-me, weight: sub, note: 'danbooru green_eyes 38%（作例 8 枚のみ）', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 100%（作例 8 枚のみ）（共有 44% のため比重を下げた）', src: danbooru}
+    - {id: kurokami, weight: spice, note: 'danbooru black_hair 75%（作例 8 枚のみ）（共有 26% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: durin
@@ -4470,7 +4470,7 @@
   summary: （要記入）
   analysis:
     method: danbooru+auto
-    date: '2026-12-01'
+    date: '2026-12-04'
     作例: 10
   elements:
     - {id: chapatsu, weight: sub, note: 'danbooru brown_hair 90%（共有 19% のため比重を下げた）', src: danbooru}
@@ -4765,13 +4765,13 @@
     media: '呪術廻戦 / Jujutsu Kaisen / 呪術廻戦 第2期 / Jujutsu Kaisen 2nd Season / 呪術廻戦 死滅回游 前編 / Jujutsu Kaisen: Shimetsu Kaiyuu - Zenpen / 呪術廻戦 懐玉・玉折 / Jujutsu Kaisen: Kaigyoku・Gyokusetsu'
   analysis:
     method: danbooru+auto
-    date: '2026-12-01'
+    date: '2026-12-04'
     作例: 1
   elements:
-    - {id: sakadachi-gami, weight: core, note: 'danbooru spiked_hair 100%', src: danbooru}
-    - {id: tsubasa, weight: core, note: 'danbooru wings 100%', src: danbooru}
-    - {id: aome, weight: spice, note: 'danbooru blue_eyes 100%（共有 23% のため比重を下げた）', src: danbooru}
-    - {id: kurokami, weight: spice, note: 'danbooru black_hair 100%（共有 27% のため比重を下げた）', src: danbooru}
+    - {id: sakadachi-gami, weight: core, note: 'danbooru spiked_hair 100%（作例 1 枚のみ）', src: danbooru}
+    - {id: tsubasa, weight: core, note: 'danbooru wings 100%（作例 1 枚のみ）', src: danbooru}
+    - {id: aome, weight: spice, note: 'danbooru blue_eyes 100%（作例 1 枚のみ）（共有 23% のため比重を下げた）', src: danbooru}
+    - {id: kurokami, weight: spice, note: 'danbooru black_hair 100%（作例 1 枚のみ）（共有 26% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: gaara
@@ -5406,12 +5406,12 @@
     media: 銀の匙 / Gin no Saji / 銀の匙 2 / Gin no Saji 2
   analysis:
     method: danbooru+auto
-    date: '2026-12-01'
+    date: '2026-12-04'
     作例: 3
   elements:
-    - {id: megane, weight: core, note: 'danbooru glasses 100%', src: danbooru}
-    - {id: chairo-no-me, weight: sub, note: 'danbooru brown_eyes 67%（共有 14% のため比重を下げた）', src: danbooru}
-    - {id: chapatsu, weight: sub, note: 'danbooru brown_hair 100%（共有 19% のため比重を下げた）', src: danbooru}
+    - {id: megane, weight: core, note: 'danbooru glasses 100%（作例 3 枚のみ）', src: danbooru}
+    - {id: chairo-no-me, weight: sub, note: 'danbooru brown_eyes 67%（作例 3 枚のみ）（共有 14% のため比重を下げた）', src: danbooru}
+    - {id: chapatsu, weight: sub, note: 'danbooru brown_hair 100%（作例 3 枚のみ）（共有 19% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: hachikuji-mayoi
@@ -5709,15 +5709,15 @@
     media: 一週間フレンズ。 / Isshuukan Friends. / 一週間フレンズ。香織の日記 / Isshuukan Friends. Kaori no Nikki / その後の一週間フレンズ / Sono Ato no Isshuukan Friends
   analysis:
     method: danbooru+auto
-    date: '2026-12-01'
+    date: '2026-12-04'
     作例: 1
   elements:
-    - {id: bukabuka, weight: core, note: 'danbooru sleeves_past_wrists 100%', src: danbooru}
-    - {id: odango, weight: core, note: 'danbooru hair_bun 100%', src: danbooru}
-    - {id: chairo-no-me, weight: sub, note: 'danbooru brown_eyes 100%（共有 14% のため比重を下げた）', src: danbooru}
-    - {id: chapatsu, weight: sub, note: 'danbooru brown_hair 100%（共有 19% のため比重を下げた）', src: danbooru}
-    - {id: seifuku, weight: sub, note: 'danbooru school_uniform 100%（共有 16% のため比重を下げた）', src: danbooru}
-    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 100%（共有 44% のため比重を下げた）', src: danbooru}
+    - {id: bukabuka, weight: core, note: 'danbooru sleeves_past_wrists 100%（作例 1 枚のみ）', src: danbooru}
+    - {id: odango, weight: core, note: 'danbooru hair_bun 100%（作例 1 枚のみ）', src: danbooru}
+    - {id: chairo-no-me, weight: sub, note: 'danbooru brown_eyes 100%（作例 1 枚のみ）（共有 14% のため比重を下げた）', src: danbooru}
+    - {id: chapatsu, weight: sub, note: 'danbooru brown_hair 100%（作例 1 枚のみ）（共有 19% のため比重を下げた）', src: danbooru}
+    - {id: seifuku, weight: sub, note: 'danbooru school_uniform 100%（作例 1 枚のみ）（共有 16% のため比重を下げた）', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 100%（作例 1 枚のみ）（共有 44% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: hashibira-inosuke
@@ -6280,13 +6280,13 @@
   summary: （要記入）
   analysis:
     method: danbooru+auto
-    date: '2026-12-01'
+    date: '2026-12-04'
     作例: 6
   elements:
-    - {id: bishounen, weight: core, note: 'danbooru bishounen 83%', src: danbooru}
-    - {id: buki, weight: sub, note: 'danbooru weapon 83%（共有 9% のため比重を下げた）', src: danbooru}
-    - {id: wasou, weight: sub, note: 'danbooru japanese_clothes 50%', src: danbooru}
-    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 50%（共有 44% のため比重を下げた）', src: danbooru}
+    - {id: bishounen, weight: core, note: 'danbooru bishounen 83%（作例 6 枚のみ）', src: danbooru}
+    - {id: buki, weight: sub, note: 'danbooru weapon 83%（作例 6 枚のみ）（共有 8% のため比重を下げた）', src: danbooru}
+    - {id: wasou, weight: sub, note: 'danbooru japanese_clothes 50%（作例 6 枚のみ）', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 50%（作例 6 枚のみ）（共有 44% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: hijikata-toushirou
@@ -6747,14 +6747,14 @@
     media: 天気の子 / Tenki no Ko
   analysis:
     method: danbooru+gemini+auto
-    date: '2026-12-01'
+    date: '2026-12-04'
     作例: 4
   elements:
-    - {id: chairo-no-me, weight: sub, note: 'danbooru brown_eyes 100%（共有 14% のため比重を下げた）', src: danbooru}
+    - {id: chairo-no-me, weight: sub, note: 'danbooru brown_eyes 100%（作例 4 枚のみ）（共有 14% のため比重を下げた）', src: danbooru}
     - {id: yosomono, weight: sub, note: '資料: 息苦しい生活から離れ、新しい生活を始めるため両親のもとを離れて単身で東京へ家出してきたため。', src: gemini}
     - {id: koushinchou, weight: spice, note: '資料: プロフィールに「身長は173cm超」との記述があるため。', src: gemini}
-    - {id: kurokami, weight: spice, note: 'danbooru black_hair 100%（共有 27% のため比重を下げた）', src: danbooru}
-    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 100%（共有 38% のため比重を下げた）', src: danbooru}
+    - {id: kurokami, weight: spice, note: 'danbooru black_hair 100%（作例 4 枚のみ）（共有 26% のため比重を下げた）', src: danbooru}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 100%（作例 4 枚のみ）（共有 38% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: holo
@@ -7096,16 +7096,16 @@
     media: '銀河鉄道９９９ / Ginga Tetsudou 999 / 銀河鉄道999 / Ginga Tetsudou 999 (Movie) / さよなら銀河鉄道999 -アンドロメダ終着駅- / Sayonara Ginga Tetsudou 999: Andromeda Shuuchakueki / 銀河鉄道９９９ エターナルファンタジー / Ginga Tetsudou 999: Eternal'
   analysis:
     method: danbooru+auto
-    date: '2026-12-03'
+    date: '2026-12-04'
     作例: 2
   elements:
-    - {id: chairo-no-me, weight: sub, note: 'danbooru brown_eyes 50%', src: danbooru}
-    - {id: chapatsu, weight: sub, note: 'danbooru brown_hair 50%', src: danbooru}
-    - {id: kinpatsu, weight: sub, note: 'danbooru blonde_hair 50%', src: danbooru}
-    - {id: kyonyuu, weight: sub, note: 'danbooru large_breasts 50%', src: danbooru}
-    - {id: mekakure, weight: sub, note: 'danbooru hair_over_one_eye 50%', src: danbooru}
-    - {id: aome, weight: spice, note: 'danbooru blue_eyes 50%（共有 23% のため比重を下げた）', src: danbooru}
-    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 50%（共有 44% のため比重を下げた）', src: danbooru}
+    - {id: chairo-no-me, weight: sub, note: 'danbooru brown_eyes 50%（作例 2 枚のみ）', src: danbooru}
+    - {id: chapatsu, weight: sub, note: 'danbooru brown_hair 50%（作例 2 枚のみ）', src: danbooru}
+    - {id: kinpatsu, weight: sub, note: 'danbooru blonde_hair 50%（作例 2 枚のみ）', src: danbooru}
+    - {id: kyonyuu, weight: sub, note: 'danbooru large_breasts 50%（作例 2 枚のみ）', src: danbooru}
+    - {id: mekakure, weight: sub, note: 'danbooru hair_over_one_eye 50%（作例 2 枚のみ）', src: danbooru}
+    - {id: aome, weight: spice, note: 'danbooru blue_eyes 50%（作例 2 枚のみ）（共有 23% のため比重を下げた）', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 50%（作例 2 枚のみ）（共有 44% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: hoshizora-rin
@@ -7752,13 +7752,13 @@
     media: '弱虫ペダル / Yowamushi Pedal / 弱虫ペダルGRANDE ROAD / Yowamushi Pedal: GRANDE ROAD / 弱虫ペダルNEW GENERATION / Yowamushi Pedal: NEW GENERATION / 弱虫ペダルGLORY LINE / Yowamushi Pedal: GLORY LINE / 弱虫ペダル (劇場版) / Yowamu'
   analysis:
     method: danbooru+auto
-    date: '2026-12-01'
+    date: '2026-12-04'
     作例: 4
   elements:
-    - {id: tebukuro, weight: sub, note: 'danbooru gloves 75%（共有 14% のため比重を下げた）', src: danbooru}
-    - {id: uniform, weight: sub, note: 'danbooru cycling_uniform 50%', src: danbooru}
-    - {id: kurokami, weight: spice, note: 'danbooru black_hair 50%（共有 27% のため比重を下げた）', src: danbooru}
-    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 50%（共有 38% のため比重を下げた）', src: danbooru}
+    - {id: tebukuro, weight: sub, note: 'danbooru gloves 75%（作例 4 枚のみ）（共有 14% のため比重を下げた）', src: danbooru}
+    - {id: uniform, weight: sub, note: 'danbooru cycling_uniform 50%（作例 4 枚のみ）', src: danbooru}
+    - {id: kurokami, weight: spice, note: 'danbooru black_hair 50%（作例 4 枚のみ）（共有 26% のため比重を下げた）', src: danbooru}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 50%（作例 4 枚のみ）（共有 38% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: index
@@ -7817,14 +7817,14 @@
     media: アオのハコ / Ao no Hako / アオのハコ Season２ / Ao no Hako Season 2 / ウィッチウォッチ / Witch Watch
   analysis:
     method: danbooru+auto
-    date: '2026-12-01'
+    date: '2026-12-04'
     作例: 1
   elements:
-    - {id: sakadachi-gami, weight: core, note: 'danbooru spiked_hair 100%', src: danbooru}
-    - {id: chairo-no-me, weight: sub, note: 'danbooru brown_eyes 100%（共有 14% のため比重を下げた）', src: danbooru}
-    - {id: seifuku, weight: sub, note: 'danbooru school_uniform 100%（共有 16% のため比重を下げた）', src: danbooru}
-    - {id: kurokami, weight: spice, note: 'danbooru black_hair 100%（共有 27% のため比重を下げた）', src: danbooru}
-    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 100%（共有 38% のため比重を下げた）', src: danbooru}
+    - {id: sakadachi-gami, weight: core, note: 'danbooru spiked_hair 100%（作例 1 枚のみ）', src: danbooru}
+    - {id: chairo-no-me, weight: sub, note: 'danbooru brown_eyes 100%（作例 1 枚のみ）（共有 14% のため比重を下げた）', src: danbooru}
+    - {id: seifuku, weight: sub, note: 'danbooru school_uniform 100%（作例 1 枚のみ）（共有 16% のため比重を下げた）', src: danbooru}
+    - {id: kurokami, weight: spice, note: 'danbooru black_hair 100%（作例 1 枚のみ）（共有 26% のため比重を下げた）', src: danbooru}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 100%（作例 1 枚のみ）（共有 38% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: inoue-orihime
@@ -8924,13 +8924,13 @@
     media: 'マジンガーＺ / Mazinger Z / 真マジンガー 衝撃！Z編 / Shin Mazinger Shougeki! Z-hen / マジンカイザー / Mazinkaiser / ＵＦＯロボグレンダイザー / UFO Robo Grendizer / グレンダイザーU / Grendizer U'
   analysis:
     method: danbooru+auto
-    date: '2026-12-02'
+    date: '2026-12-04'
     作例: 5
   elements:
-    - {id: sakadachi-gami, weight: sub, note: 'danbooru spiked_hair 40%', src: danbooru}
-    - {id: seifuku, weight: sub, note: 'danbooru school_uniform 40%', src: danbooru}
-    - {id: kurokami, weight: spice, note: 'danbooru black_hair 80%（共有 27% のため比重を下げた）', src: danbooru}
-    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 80%（共有 38% のため比重を下げた）', src: danbooru}
+    - {id: sakadachi-gami, weight: sub, note: 'danbooru spiked_hair 40%（作例 5 枚のみ）', src: danbooru}
+    - {id: seifuku, weight: sub, note: 'danbooru school_uniform 40%（作例 5 枚のみ）', src: danbooru}
+    - {id: kurokami, weight: spice, note: 'danbooru black_hair 80%（作例 5 枚のみ）（共有 26% のため比重を下げた）', src: danbooru}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 80%（作例 5 枚のみ）（共有 38% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: kaedehara-kazuha
@@ -9317,14 +9317,14 @@
     media: '斉木楠雄のΨ難 / Saiki Kusuo no Ψ-nan / 斉木楠雄のΨ難 2 / Saiki Kusuo no Ψ-nan 2 / 斉木楠雄のΨ難 Ψ始動編 / Saiki Kusuo no Ψ-nan: Ψ-shidou-hen / 斉木楠雄のΨ難 完結編 / Saiki Kusuo no Ψ-nan: Kanketsu-hen'
   analysis:
     method: danbooru+auto
-    date: '2026-12-01'
+    date: '2026-12-04'
     作例: 6
   elements:
-    - {id: aogami, weight: core, note: 'danbooru blue_hair 83%', src: danbooru}
-    - {id: houtai, weight: core, note: 'danbooru bandages 67%', src: danbooru}
-    - {id: akame, weight: sub, note: 'danbooru red_eyes 50%', src: danbooru}
-    - {id: seifuku, weight: sub, note: 'danbooru school_uniform 83%（共有 16% のため比重を下げた）', src: danbooru}
-    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 67%（共有 38% のため比重を下げた）', src: danbooru}
+    - {id: aogami, weight: core, note: 'danbooru blue_hair 83%（作例 6 枚のみ）', src: danbooru}
+    - {id: houtai, weight: core, note: 'danbooru bandages 67%（作例 6 枚のみ）', src: danbooru}
+    - {id: akame, weight: sub, note: 'danbooru red_eyes 50%（作例 6 枚のみ）', src: danbooru}
+    - {id: seifuku, weight: sub, note: 'danbooru school_uniform 83%（作例 6 枚のみ）（共有 16% のため比重を下げた）', src: danbooru}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 67%（作例 6 枚のみ）（共有 38% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: kaine
@@ -9383,13 +9383,13 @@
     media: 'ReLIFE / ReLIFE 完結編 / ReLIFE: Kanketsu-hen / 社外秘 リライフ研究所 サポート課 / Shagahai ReLIFE Kenkyuujo Support-ka / ブルー・ハーツ / Blue Hearts'
   analysis:
     method: danbooru+auto
-    date: '2026-12-01'
+    date: '2026-12-04'
     作例: 1
   elements:
-    - {id: haiiro-no-me, weight: core, note: 'danbooru grey_eyes 100%', src: danbooru}
-    - {id: kodomo, weight: core, note: 'danbooru aged_down 100%', src: danbooru}
-    - {id: sakadachi-gami, weight: core, note: 'danbooru spiked_hair 100%', src: danbooru}
-    - {id: kurokami, weight: spice, note: 'danbooru black_hair 100%（共有 27% のため比重を下げた）', src: danbooru}
+    - {id: haiiro-no-me, weight: core, note: 'danbooru grey_eyes 100%（作例 1 枚のみ）', src: danbooru}
+    - {id: kodomo, weight: core, note: 'danbooru aged_down 100%（作例 1 枚のみ）', src: danbooru}
+    - {id: sakadachi-gami, weight: core, note: 'danbooru spiked_hair 100%（作例 1 枚のみ）', src: danbooru}
+    - {id: kurokami, weight: spice, note: 'danbooru black_hair 100%（作例 1 枚のみ）（共有 26% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: kaltsit
@@ -9569,13 +9569,13 @@
     media: AIR / かぎなど / Kaginado / AIR (劇場版) / AIR (Movie)
   analysis:
     method: danbooru+auto
-    date: '2026-12-01'
+    date: '2026-12-04'
     作例: 7
   elements:
-    - {id: akagami, weight: sub, note: 'danbooru red_hair 71%（共有 9% のため比重を下げた）', src: danbooru}
-    - {id: yaeba, weight: sub, note: 'danbooru fang 43%', src: danbooru}
-    - {id: aome, weight: spice, note: 'danbooru blue_eyes 57%（共有 23% のため比重を下げた）', src: danbooru}
-    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 100%（共有 44% のため比重を下げた）', src: danbooru}
+    - {id: akagami, weight: sub, note: 'danbooru red_hair 71%（作例 7 枚のみ）（共有 8% のため比重を下げた）', src: danbooru}
+    - {id: yaeba, weight: sub, note: 'danbooru fang 43%（作例 7 枚のみ）', src: danbooru}
+    - {id: aome, weight: spice, note: 'danbooru blue_eyes 57%（作例 7 枚のみ）（共有 23% のため比重を下げた）', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 100%（作例 7 枚のみ）（共有 44% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: kamio-misuzu
@@ -10233,11 +10233,11 @@
     media: 君に届け / Kimi ni Todoke / 君に届け 2ND SEASON / Kimi ni Todoke 2ND SEASON / 君に届け 3RD SEASON / Kimi ni Todoke 3RD SEASON / 君に届け ミニトド劇場 / Kimi ni Todoke 2nd Season Specials
   analysis:
     method: danbooru+auto
-    date: '2026-12-01'
+    date: '2026-12-04'
     作例: 3
   elements:
-    - {id: kurokami, weight: spice, note: 'danbooru black_hair 100%（共有 27% のため比重を下げた）', src: danbooru}
-    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 100%（共有 38% のため比重を下げた）', src: danbooru}
+    - {id: kurokami, weight: spice, note: 'danbooru black_hair 100%（作例 3 枚のみ）（共有 26% のため比重を下げた）', src: danbooru}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 100%（作例 3 枚のみ）（共有 38% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: kel-omori
@@ -10431,13 +10431,13 @@
     media: 金田一少年の事件簿 (TV) / Kindaichi Shounen no Jikenbo (TV) / 金田一少年の事件簿Ｒ / Kindaichi Shounen no Jikenbo R / 金田一少年の事件簿R【リターンズ】 / Kindaichi Shounen no Jikenbo R 2 / 金田一少年の事件簿 / Kindaichi Shounen no Jikenbo
   analysis:
     method: danbooru+auto
-    date: '2026-12-01'
+    date: '2026-12-04'
     作例: 3
   elements:
-    - {id: chairo-no-me, weight: sub, note: 'danbooru brown_eyes 67%（共有 14% のため比重を下げた）', src: danbooru}
-    - {id: ponytail, weight: sub, note: 'danbooru ponytail 67%（共有 9% のため比重を下げた）', src: danbooru}
-    - {id: seifuku, weight: sub, note: 'danbooru blazer 67%（共有 16% のため比重を下げた）', src: danbooru}
-    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 67%（共有 44% のため比重を下げた）', src: danbooru}
+    - {id: chairo-no-me, weight: sub, note: 'danbooru brown_eyes 67%（作例 3 枚のみ）（共有 14% のため比重を下げた）', src: danbooru}
+    - {id: ponytail, weight: sub, note: 'danbooru ponytail 67%（作例 3 枚のみ）（共有 8% のため比重を下げた）', src: danbooru}
+    - {id: seifuku, weight: sub, note: 'danbooru blazer 67%（作例 3 枚のみ）（共有 16% のため比重を下げた）', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 67%（作例 3 枚のみ）（共有 44% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: kinnikuman
@@ -14783,13 +14783,13 @@
   summary: （要記入）
   analysis:
     method: danbooru+auto
-    date: '2026-12-01'
+    date: '2026-12-04'
     作例: 5
   elements:
-    - {id: kinniku, weight: core, note: 'danbooru muscular 80%', src: danbooru}
-    - {id: tebukuro, weight: sub, note: 'danbooru boxing_gloves 60%（共有 14% のため比重を下げた）', src: danbooru}
-    - {id: kurokami, weight: spice, note: 'danbooru black_hair 80%（共有 27% のため比重を下げた）', src: danbooru}
-    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 40%（共有 38% のため比重を下げた）', src: danbooru}
+    - {id: kinniku, weight: core, note: 'danbooru muscular 80%（作例 5 枚のみ）', src: danbooru}
+    - {id: tebukuro, weight: sub, note: 'danbooru boxing_gloves 60%（作例 5 枚のみ）（共有 14% のため比重を下げた）', src: danbooru}
+    - {id: kurokami, weight: spice, note: 'danbooru black_hair 80%（作例 5 枚のみ）（共有 26% のため比重を下げた）', src: danbooru}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 40%（作例 5 枚のみ）（共有 38% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: miyauchi-renge
@@ -14991,12 +14991,12 @@
     media: ヲタクに恋は難しい / Wotaku ni Koi wa Muzukashii / ヲタクに恋は難しい OVA / Wotaku ni Koi wa Muzukashii OVA / ヲタクに恋は難しい コミックアンソロジー / Wotaku ni Koi wa Muzukashii Comic Anthology
   analysis:
     method: danbooru+auto
-    date: '2026-12-01'
+    date: '2026-12-04'
     作例: 4
   elements:
-    - {id: pinku-gami, weight: core, note: 'danbooru pink_hair 75%', src: danbooru}
-    - {id: chairo-no-me, weight: sub, note: 'danbooru brown_eyes 50%', src: danbooru}
-    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 100%（共有 44% のため比重を下げた）', src: danbooru}
+    - {id: pinku-gami, weight: core, note: 'danbooru pink_hair 75%（作例 4 枚のみ）', src: danbooru}
+    - {id: chairo-no-me, weight: sub, note: 'danbooru brown_eyes 50%（作例 4 枚のみ）', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 100%（作例 4 枚のみ）（共有 44% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: mona-genshin
@@ -16083,13 +16083,13 @@
     media: 夏目友人帳 / Natsume Yuujinchou / 続 夏目友人帳 / Zoku Natsume Yuujinchou / 夏目友人帳 参 / Natsume Yuujinchou San / 夏目友人帳 肆 / Natsume Yuujinchou Shi / 夏目友人帳 陸 / Natsume Yuujinchou Roku
   analysis:
     method: danbooru+auto
-    date: '2026-12-01'
+    date: '2026-12-04'
     作例: 2
   elements:
-    - {id: chairo-no-me, weight: sub, note: 'danbooru brown_eyes 100%（共有 14% のため比重を下げた）', src: danbooru}
-    - {id: chapatsu, weight: sub, note: 'danbooru brown_hair 100%（共有 19% のため比重を下げた）', src: danbooru}
-    - {id: seifuku, weight: sub, note: 'danbooru school_uniform 50%', src: danbooru}
-    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 100%（共有 44% のため比重を下げた）', src: danbooru}
+    - {id: chairo-no-me, weight: sub, note: 'danbooru brown_eyes 100%（作例 2 枚のみ）（共有 14% のため比重を下げた）', src: danbooru}
+    - {id: chapatsu, weight: sub, note: 'danbooru brown_hair 100%（作例 2 枚のみ）（共有 19% のため比重を下げた）', src: danbooru}
+    - {id: seifuku, weight: sub, note: 'danbooru school_uniform 50%（作例 2 枚のみ）', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 100%（作例 2 枚のみ）（共有 44% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: natsume-rin
@@ -16389,12 +16389,12 @@
     media: MONSTER
   analysis:
     method: danbooru+auto
-    date: '2026-12-01'
+    date: '2026-12-04'
     作例: 9
   elements:
-    - {id: kinpatsu, weight: sub, note: 'danbooru blonde_hair 100%（共有 15% のため比重を下げた）', src: danbooru}
-    - {id: aome, weight: spice, note: 'danbooru blue_eyes 67%（共有 23% のため比重を下げた）', src: danbooru}
-    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 67%（共有 44% のため比重を下げた）', src: danbooru}
+    - {id: kinpatsu, weight: sub, note: 'danbooru blonde_hair 100%（作例 9 枚のみ）（共有 15% のため比重を下げた）', src: danbooru}
+    - {id: aome, weight: spice, note: 'danbooru blue_eyes 67%（作例 9 枚のみ）（共有 23% のため比重を下げた）', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 67%（作例 9 枚のみ）（共有 44% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: ninomae-inanis
@@ -16436,16 +16436,16 @@
     media: 'からかい上手の高木さん / Karakai Jouzu no Takagi-san / からかい上手の高木さん 2 / Karakai Jouzu no Takagi-san 2 / からかい上手の高木さん３ / Karakai Jouzu no Takagi-san 3 / 劇場版 からかい上手の高木さん / Karakai Jouzu no Takagi-san Movie'
   analysis:
     method: danbooru+gemini+auto
-    date: '2026-12-01'
+    date: '2026-12-04'
     作例: 5
   elements:
-    - {id: chairo-no-me, weight: sub, note: 'danbooru brown_eyes 60%（共有 14% のため比重を下げた）', src: danbooru}
-    - {id: chapatsu, weight: sub, note: 'danbooru brown_hair 60%（共有 19% のため比重を下げた）', src: danbooru}
-    - {id: furiru, weight: sub, note: 'danbooru frills 40%', src: danbooru}
+    - {id: chairo-no-me, weight: sub, note: 'danbooru brown_eyes 60%（作例 5 枚のみ）（共有 14% のため比重を下げた）', src: danbooru}
+    - {id: chapatsu, weight: sub, note: 'danbooru brown_hair 60%（作例 5 枚のみ）（共有 19% のため比重を下げた）', src: danbooru}
+    - {id: furiru, weight: sub, note: 'danbooru frills 40%（作例 5 枚のみ）', src: danbooru}
     - {id: otaku, weight: sub, note: '資料: 「100%片思い」というタイトルの恋愛作品を密かに観たり読んだりしている。', src: gemini}
-    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 60%（共有 44% のため比重を下げた）', src: danbooru}
-    - {id: kurokami, weight: spice, note: 'danbooru black_hair 80%（共有 27% のため比重を下げた）', src: danbooru}
-    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 40%（共有 38% のため比重を下げた）', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 60%（作例 5 枚のみ）（共有 44% のため比重を下げた）', src: danbooru}
+    - {id: kurokami, weight: spice, note: 'danbooru black_hair 80%（作例 5 枚のみ）（共有 26% のため比重を下げた）', src: danbooru}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 40%（作例 5 枚のみ）（共有 38% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: nishikigi-chisato
@@ -16637,14 +16637,14 @@
     media: 'のだめカンタービレ / Nodame Cantabile / のだめカンタービレ フィナーレ / Nodame Cantabile Finale / のだめカンタービレ 巴里編 / Nodame Cantabile: Paris-hen / Nodame Cantabile Finale Special'
   analysis:
     method: danbooru+gemini+auto
-    date: '2026-12-01'
+    date: '2026-12-04'
     作例: 6
   elements:
-    - {id: chairo-no-me, weight: sub, note: 'danbooru brown_eyes 50%', src: danbooru}
-    - {id: chapatsu, weight: sub, note: 'danbooru brown_hair 83%（共有 19% のため比重を下げた）', src: danbooru}
+    - {id: chairo-no-me, weight: sub, note: 'danbooru brown_eyes 50%（作例 6 枚のみ）', src: danbooru}
+    - {id: chapatsu, weight: sub, note: 'danbooru brown_hair 83%（作例 6 枚のみ）（共有 19% のため比重を下げた）', src: danbooru}
     - {id: kataomoi, weight: sub, note: '資料: 千秋に恋をしており、常に彼について回り、彼の「妻」であると主張している。', src: gemini}
     - {id: surechigai, weight: sub, note: '資料: 音楽に対する姿勢が千秋とすれ違う原因になると気づき、自身のために音楽を追求する意欲を身につけた。', src: gemini}
-    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 67%（共有 38% のため比重を下げた）', src: danbooru}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 67%（作例 6 枚のみ）（共有 38% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: nohara-shinnosuke
@@ -16701,14 +16701,14 @@
     media: 'ドラゴンボール / Dragon Ball / ドラゴンボール超 / Dragon Ball Super / ドラゴンボール 摩訶不思議大冒険 / Dragon Ball: Makafushigi Daibouken / ドクタースランプ / Dr. Slump'
   analysis:
     method: danbooru+auto
-    date: '2026-12-03'
+    date: '2026-12-04'
     作例: 2
   elements:
-    - {id: bushouhige, weight: sub, note: 'danbooru facial_hair 50%', src: danbooru}
-    - {id: hakui, weight: sub, note: 'danbooru lab_coat 50%', src: danbooru}
-    - {id: pattsun, weight: sub, note: 'danbooru blunt_bangs 50%', src: danbooru}
-    - {id: pocchari, weight: sub, note: 'danbooru fat 50%', src: danbooru}
-    - {id: kurokami, weight: spice, note: 'danbooru black_hair 50%（共有 26% のため比重を下げた）', src: danbooru}
+    - {id: bushouhige, weight: sub, note: 'danbooru facial_hair 50%（作例 2 枚のみ）', src: danbooru}
+    - {id: hakui, weight: sub, note: 'danbooru lab_coat 50%（作例 2 枚のみ）', src: danbooru}
+    - {id: pattsun, weight: sub, note: 'danbooru blunt_bangs 50%（作例 2 枚のみ）', src: danbooru}
+    - {id: pocchari, weight: sub, note: 'danbooru fat 50%（作例 2 枚のみ）', src: danbooru}
+    - {id: kurokami, weight: spice, note: 'danbooru black_hair 50%（作例 2 枚のみ）（共有 26% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: norman-yakusoku
@@ -17162,13 +17162,13 @@
     media: '弱虫ペダル / Yowamushi Pedal / 弱虫ペダルGRANDE ROAD / Yowamushi Pedal: GRANDE ROAD / 弱虫ペダルNEW GENERATION / Yowamushi Pedal: NEW GENERATION / 弱虫ペダルGLORY LINE / Yowamushi Pedal: GLORY LINE / 弱虫ペダル (劇場版) / Yowamu'
   analysis:
     method: danbooru+gemini+auto
-    date: '2026-12-01'
+    date: '2026-12-04'
     作例: 3
   elements:
     - {id: otaku, weight: core, note: '資料: アニメオタクであり、一番好きなアニメ『ラブ★ヒメ』のグッズを得るための熱意によって競技自転車選手に必要な能力を身につけた。', src: gemini}
-    - {id: uniform, weight: core, note: 'danbooru cycling_uniform 67%', src: danbooru}
+    - {id: uniform, weight: core, note: 'danbooru cycling_uniform 67%（作例 3 枚のみ）', src: danbooru}
     - {id: gishiki, weight: sub, note: '資料: クライミング（登坂）中に『ラブ★ヒメ』のテーマソングを歌う。', src: gemini}
-    - {id: seifuku, weight: sub, note: 'danbooru school_uniform 33%', src: danbooru}
+    - {id: seifuku, weight: sub, note: 'danbooru school_uniform 33%（作例 3 枚のみ）', src: danbooru}
   patterns: []
 
 - id: onodera-kosaki
@@ -17246,11 +17246,11 @@
   summary: （要記入）
   analysis:
     method: danbooru+auto
-    date: '2026-12-01'
+    date: '2026-12-04'
     作例: 4
   elements:
-    - {id: uniform, weight: core, note: 'danbooru soccer_uniform 100%', src: danbooru}
-    - {id: chapatsu, weight: sub, note: 'danbooru brown_hair 50%', src: danbooru}
+    - {id: uniform, weight: core, note: 'danbooru soccer_uniform 100%（作例 4 枚のみ）', src: danbooru}
+    - {id: chapatsu, weight: sub, note: 'danbooru brown_hair 50%（作例 4 枚のみ）', src: danbooru}
   patterns: []
 
 - id: oreki-houtarou
@@ -17585,11 +17585,11 @@
     media: 天空の城ラピュタ / Tenkuu no Shiro Laputa
   analysis:
     method: danbooru+auto
-    date: '2026-12-01'
+    date: '2026-12-04'
     作例: 4
   elements:
-    - {id: chapatsu, weight: sub, note: 'danbooru brown_hair 75%（共有 19% のため比重を下げた）', src: danbooru}
-    - {id: gakki, weight: sub, note: 'danbooru instrument 50%', src: danbooru}
+    - {id: chapatsu, weight: sub, note: 'danbooru brown_hair 75%（作例 4 枚のみ）（共有 19% のため比重を下げた）', src: danbooru}
+    - {id: gakki, weight: sub, note: 'danbooru instrument 50%（作例 4 枚のみ）', src: danbooru}
   patterns: []
 
 - id: pecorine
@@ -18456,12 +18456,15 @@
   summary: （要記入）
   analysis:
     method: danbooru+auto
-    date: '2026-12-01'
-    作例: 3
+    date: '2026-12-04'
+    作例: 4
   elements:
-    - {id: gaitou, weight: core, note: 'danbooru cape 67%', src: danbooru}
-    - {id: tebukuro, weight: sub, note: 'danbooru boxing_gloves 67%（共有 14% のため比重を下げた）', src: danbooru}
-    - {id: kurokami, weight: spice, note: 'danbooru black_hair 67%（共有 27% のため比重を下げた）', src: danbooru}
+    - {id: gaitou, weight: sub, note: 'danbooru cape 50%（作例 4 枚のみ）', src: danbooru}
+    - {id: kinniku, weight: sub, note: 'danbooru muscular 50%（作例 4 枚のみ）', src: danbooru}
+    - {id: tebukuro, weight: sub, note: 'danbooru boxing_gloves 75%（作例 4 枚のみ）（共有 14% のため比重を下げた）', src: danbooru}
+    - {id: uniform, weight: sub, note: 'danbooru boxing_shorts 50%（作例 4 枚のみ）', src: danbooru}
+    - {id: kurokami, weight: spice, note: 'danbooru black_hair 75%（作例 4 枚のみ）（共有 26% のため比重を下げた）', src: danbooru}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 50%（作例 4 枚のみ）（共有 38% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: riko
@@ -18582,17 +18585,17 @@
   summary: （要記入）
   analysis:
     method: danbooru+auto
-    date: '2026-12-01'
+    date: '2026-12-04'
     作例: 1
   elements:
-    - {id: erufu, weight: core, note: 'danbooru pointy_ears 100%', src: danbooru}
-    - {id: gaitou, weight: core, note: 'danbooru hooded_coat 100%', src: danbooru}
-    - {id: midorigami, weight: core, note: 'danbooru green_hair 100%', src: danbooru}
-    - {id: paakaa, weight: core, note: 'danbooru hood 100%', src: danbooru}
-    - {id: kyonyuu, weight: sub, note: 'danbooru large_breasts 100%（共有 8% のため比重を下げた）', src: danbooru}
-    - {id: midori-no-me, weight: sub, note: 'danbooru green_eyes 100%（共有 8% のため比重を下げた）', src: danbooru}
-    - {id: ponytail, weight: sub, note: 'danbooru ponytail 100%（共有 9% のため比重を下げた）', src: danbooru}
-    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 100%（共有 44% のため比重を下げた）', src: danbooru}
+    - {id: erufu, weight: core, note: 'danbooru pointy_ears 100%（作例 1 枚のみ）', src: danbooru}
+    - {id: gaitou, weight: core, note: 'danbooru hooded_coat 100%（作例 1 枚のみ）', src: danbooru}
+    - {id: midori-no-me, weight: core, note: 'danbooru green_eyes 100%（作例 1 枚のみ）', src: danbooru}
+    - {id: midorigami, weight: core, note: 'danbooru green_hair 100%（作例 1 枚のみ）', src: danbooru}
+    - {id: paakaa, weight: core, note: 'danbooru hood 100%（作例 1 枚のみ）', src: danbooru}
+    - {id: kyonyuu, weight: sub, note: 'danbooru large_breasts 100%（作例 1 枚のみ）（共有 8% のため比重を下げた）', src: danbooru}
+    - {id: ponytail, weight: sub, note: 'danbooru ponytail 100%（作例 1 枚のみ）（共有 8% のため比重を下げた）', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 100%（作例 1 枚のみ）（共有 44% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: roronoa-zoro
@@ -18920,13 +18923,13 @@
     media: 'テニスの王子様 / Tennis no Ouji-sama / 新テニスの王子様 / Shin Tennis no Ouji-sama / 新テニスの王子様 U-17 WORLD CUP / Shin Tennis no Ouji-sama: U-17 WORLD CUP / 新テニスの王子様 OVA vs Genius10 / Shin Tennis no Ouji-sama OVA vs. G'
   analysis:
     method: danbooru+auto
-    date: '2026-12-01'
+    date: '2026-12-04'
     作例: 7
   elements:
-    - {id: mitsuami, weight: core, note: 'danbooru braid 100%', src: danbooru}
-    - {id: chapatsu, weight: sub, note: 'danbooru brown_hair 57%', src: danbooru}
-    - {id: seifuku, weight: sub, note: 'danbooru school_uniform 57%', src: danbooru}
-    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 57%（共有 44% のため比重を下げた）', src: danbooru}
+    - {id: mitsuami, weight: core, note: 'danbooru braid 100%（作例 7 枚のみ）', src: danbooru}
+    - {id: chapatsu, weight: sub, note: 'danbooru brown_hair 57%（作例 7 枚のみ）', src: danbooru}
+    - {id: seifuku, weight: sub, note: 'danbooru school_uniform 57%（作例 7 枚のみ）', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 57%（作例 7 枚のみ）（共有 44% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: ryuuzaki-umi
@@ -20637,16 +20640,16 @@
     media: 'るろうに剣心 -明治剣客浪漫譚- / Rurouni Kenshin: Meiji Kenkaku Romantan / るろうに剣心 －明治剣客浪漫譚－(2023) / Rurouni Kenshin: Meiji Kenkaku Romantan (2023) / るろうに剣心 －明治剣客浪漫譚－京都動乱 / Rurouni Kenshin: Meiji Kenkaku Romantan -'
   analysis:
     method: danbooru+auto
-    date: '2026-12-01'
+    date: '2026-12-04'
     作例: 4
   elements:
-    - {id: buki, weight: sub, note: 'danbooru holding_weapon 100%（共有 9% のため比重を下げた）', src: danbooru}
-    - {id: gaitou, weight: sub, note: 'danbooru coat 50%', src: danbooru}
-    - {id: hakui, weight: sub, note: 'danbooru white_coat 50%', src: danbooru}
-    - {id: tebukuro, weight: sub, note: 'danbooru gloves 50%', src: danbooru}
-    - {id: aome, weight: spice, note: 'danbooru blue_eyes 50%（共有 23% のため比重を下げた）', src: danbooru}
-    - {id: kurokami, weight: spice, note: 'danbooru black_hair 75%（共有 27% のため比重を下げた）', src: danbooru}
-    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 75%（共有 38% のため比重を下げた）', src: danbooru}
+    - {id: buki, weight: sub, note: 'danbooru holding_weapon 100%（作例 4 枚のみ）（共有 8% のため比重を下げた）', src: danbooru}
+    - {id: gaitou, weight: sub, note: 'danbooru coat 50%（作例 4 枚のみ）', src: danbooru}
+    - {id: hakui, weight: sub, note: 'danbooru white_coat 50%（作例 4 枚のみ）', src: danbooru}
+    - {id: tebukuro, weight: sub, note: 'danbooru gloves 50%（作例 4 枚のみ）', src: danbooru}
+    - {id: aome, weight: spice, note: 'danbooru blue_eyes 50%（作例 4 枚のみ）（共有 23% のため比重を下げた）', src: danbooru}
+    - {id: kurokami, weight: spice, note: 'danbooru black_hair 75%（作例 4 枚のみ）（共有 26% のため比重を下げた）', src: danbooru}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 75%（作例 4 枚のみ）（共有 38% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: shinonome-nano
@@ -22416,10 +22419,10 @@
     media: '俺物語!! / Ore Monogatari!! / 暗殺教室 / Ansatsu Kyoushitsu / 俺ライド!! / Ore Ride!! / 俺コイ!! 俺物語×ニセコイ!! / Ore Koi!!'
   analysis:
     method: danbooru+auto
-    date: '2026-12-01'
+    date: '2026-12-04'
     作例: 1
   elements:
-    - {id: seifuku, weight: sub, note: 'danbooru school_uniform 100%（共有 16% のため比重を下げた）', src: danbooru}
+    - {id: seifuku, weight: sub, note: 'danbooru school_uniform 100%（作例 1 枚のみ）（共有 16% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: tamura-yuri
@@ -22815,10 +22818,10 @@
     media: '弱虫ペダル / Yowamushi Pedal / 弱虫ペダルGRANDE ROAD / Yowamushi Pedal: GRANDE ROAD / 弱虫ペダルNEW GENERATION / Yowamushi Pedal: NEW GENERATION / 弱虫ペダルGLORY LINE / Yowamushi Pedal: GLORY LINE / 弱虫ペダル LIMIT BREAK /'
   analysis:
     method: danbooru+auto
-    date: '2026-12-01'
+    date: '2026-12-04'
     作例: 3
   elements:
-    - {id: uniform, weight: core, note: 'danbooru cycling_uniform 67%', src: danbooru}
+    - {id: uniform, weight: core, note: 'danbooru cycling_uniform 67%（作例 3 枚のみ）', src: danbooru}
   patterns: []
 
 - id: tezuka-kunimitsu
@@ -22834,15 +22837,13 @@
     media: 'テニスの王子様 / Tennis no Ouji-sama / 新テニスの王子様 / Shin Tennis no Ouji-sama / テニスの王子様 全国大会篇 / Tennis no Ouji-sama: Zenkoku Taikai-hen / テニスの王子様 全国大会篇 Semifinal / Tennis no Ouji-sama: Zenkoku Taikai-hen Semifi'
   analysis:
     method: danbooru+auto
-    date: '2026-12-01'
-    作例: 5
+    date: '2026-12-04'
+    作例: 6
   elements:
-    - {id: megane, weight: core, note: 'danbooru glasses 100%', src: danbooru}
-    - {id: ahoge, weight: sub, note: 'danbooru ahoge 40%', src: danbooru}
-    - {id: chairo-no-me, weight: sub, note: 'danbooru brown_eyes 60%（共有 14% のため比重を下げた）', src: danbooru}
-    - {id: chapatsu, weight: sub, note: 'danbooru brown_hair 100%（共有 19% のため比重を下げた）', src: danbooru}
-    - {id: uniform, weight: sub, note: 'danbooru track_suit 40%', src: danbooru}
-    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 80%（共有 38% のため比重を下げた）', src: danbooru}
+    - {id: megane, weight: core, note: 'danbooru glasses 100%（作例 6 枚のみ）', src: danbooru}
+    - {id: chairo-no-me, weight: sub, note: 'danbooru brown_eyes 50%（作例 6 枚のみ）', src: danbooru}
+    - {id: chapatsu, weight: sub, note: 'danbooru brown_hair 100%（作例 6 枚のみ）（共有 19% のため比重を下げた）', src: danbooru}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 83%（作例 6 枚のみ）（共有 38% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: theresa-apocalypse
@@ -23325,12 +23326,13 @@
     media: 'BLEACH / BLEACH 千年血戦篇 / BLEACH: Sennen Kessen-hen / BLEACH The Sealed Sword Frenzy / BLEACH: The Sealed Sword Frenzy / BLEACH Can''t Fear Your Own World / Bleach: Can''t Fear Your Own World'
   analysis:
     method: danbooru+auto
-    date: '2026-12-01'
-    作例: 7
+    date: '2026-12-04'
+    作例: 8
   elements:
-    - {id: kasshoku, weight: core, note: 'danbooru dark_skin 71%', src: danbooru}
-    - {id: buki, weight: sub, note: 'danbooru weapon 43%', src: danbooru}
-    - {id: tebukuro, weight: sub, note: 'danbooru gloves 43%', src: danbooru}
+    - {id: kasshoku, weight: core, note: 'danbooru dark_skin 75%（作例 8 枚のみ）', src: danbooru}
+    - {id: buki, weight: sub, note: 'danbooru weapon 50%（作例 8 枚のみ）', src: danbooru}
+    - {id: tebukuro, weight: sub, note: 'danbooru gloves 38%（作例 8 枚のみ）', src: danbooru}
+    - {id: wasou, weight: sub, note: 'danbooru japanese_clothes 38%（作例 8 枚のみ）', src: danbooru}
   patterns: []
 
 - id: touya-akira
@@ -23813,16 +23815,16 @@
     media: タッチ / Touch
   analysis:
     method: danbooru+auto
-    date: '2026-12-03'
+    date: '2026-12-04'
     作例: 2
   elements:
-    - {id: uniform, weight: core, note: 'danbooru baseball_uniform 100%', src: danbooru}
-    - {id: kamen, weight: sub, note: 'danbooru mask 50%', src: danbooru}
-    - {id: kurome, weight: sub, note: 'danbooru black_eyes 50%', src: danbooru}
-    - {id: murasaki-gami, weight: sub, note: 'danbooru purple_hair 50%', src: danbooru}
-    - {id: tebukuro, weight: sub, note: 'danbooru gloves 50%', src: danbooru}
-    - {id: yaeba, weight: sub, note: 'danbooru fang 50%', src: danbooru}
-    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 100%（共有 38% のため比重を下げた）', src: danbooru}
+    - {id: uniform, weight: core, note: 'danbooru baseball_uniform 100%（作例 2 枚のみ）', src: danbooru}
+    - {id: kamen, weight: sub, note: 'danbooru mask 50%（作例 2 枚のみ）', src: danbooru}
+    - {id: kurome, weight: sub, note: 'danbooru black_eyes 50%（作例 2 枚のみ）', src: danbooru}
+    - {id: murasaki-gami, weight: sub, note: 'danbooru purple_hair 50%（作例 2 枚のみ）', src: danbooru}
+    - {id: tebukuro, weight: sub, note: 'danbooru gloves 50%（作例 2 枚のみ）', src: danbooru}
+    - {id: yaeba, weight: sub, note: 'danbooru fang 50%（作例 2 枚のみ）', src: danbooru}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 100%（作例 2 枚のみ）（共有 38% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: undyne
@@ -23900,17 +23902,17 @@
     media: '幽☆遊☆白書 / Yuu☆Yuu☆Hakusho / 幽☆遊☆白書 「TWO SHOTS」「のるかそるか」 / Yuu☆Yuu☆Hakusho: TWO SHOTS / Noru ka Soru ka / 幽☆遊☆白書 冥界死闘篇 炎の絆 / Yuu☆Yuu☆Hakusho: Meikai Shitou-hen - Honoo no Kizuna / 幽☆遊☆白書Ⅱ: 幽助、蔵魔、飛影、桑原 /'
   analysis:
     method: danbooru+auto
-    date: '2026-12-01'
+    date: '2026-12-04'
     作例: 5
   elements:
-    - {id: buki, weight: sub, note: 'danbooru weapon 40%', src: danbooru}
-    - {id: chairo-no-me, weight: sub, note: 'danbooru brown_eyes 80%（共有 14% のため比重を下げた）', src: danbooru}
-    - {id: chapatsu, weight: sub, note: 'danbooru brown_hair 80%（共有 19% のため比重を下げた）', src: danbooru}
-    - {id: kishi, weight: sub, note: 'danbooru armor 40%', src: danbooru}
-    - {id: seifuku, weight: sub, note: 'danbooru school_uniform 40%', src: danbooru}
-    - {id: tebukuro, weight: sub, note: 'danbooru gloves 40%', src: danbooru}
-    - {id: yoroi, weight: sub, note: 'danbooru armor 40%', src: danbooru}
-    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 60%（共有 38% のため比重を下げた）', src: danbooru}
+    - {id: buki, weight: sub, note: 'danbooru weapon 40%（作例 5 枚のみ）', src: danbooru}
+    - {id: chairo-no-me, weight: sub, note: 'danbooru brown_eyes 80%（作例 5 枚のみ）（共有 14% のため比重を下げた）', src: danbooru}
+    - {id: chapatsu, weight: sub, note: 'danbooru brown_hair 80%（作例 5 枚のみ）（共有 19% のため比重を下げた）', src: danbooru}
+    - {id: kishi, weight: sub, note: 'danbooru armor 40%（作例 5 枚のみ）', src: danbooru}
+    - {id: seifuku, weight: sub, note: 'danbooru school_uniform 40%（作例 5 枚のみ）', src: danbooru}
+    - {id: tebukuro, weight: sub, note: 'danbooru gloves 40%（作例 5 枚のみ）', src: danbooru}
+    - {id: yoroi, weight: sub, note: 'danbooru armor 40%（作例 5 枚のみ）', src: danbooru}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 60%（作例 5 枚のみ）（共有 38% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: urameshi-yuusuke
@@ -24440,12 +24442,12 @@
     media: 'ちはやふる / Chihayafuru / ちはやふる 2 / Chihayafuru 2 / ちはやふる 3 / Chihayafuru 3 / ちはやふる２　わがみよにふるながめせしまに / Chihayafuru 2: Waga Mi Yo ni Furu Nagame Seshi Ma ni'
   analysis:
     method: danbooru+auto
-    date: '2026-12-01'
+    date: '2026-12-04'
     作例: 8
   elements:
-    - {id: megane, weight: core, note: 'danbooru glasses 75%', src: danbooru}
-    - {id: aome, weight: spice, note: 'danbooru blue_eyes 50%（共有 23% のため比重を下げた）', src: danbooru}
-    - {id: kurokami, weight: spice, note: 'danbooru black_hair 88%（共有 27% のため比重を下げた）', src: danbooru}
+    - {id: megane, weight: core, note: 'danbooru glasses 75%（作例 8 枚のみ）', src: danbooru}
+    - {id: aome, weight: spice, note: 'danbooru blue_eyes 50%（作例 8 枚のみ）（共有 23% のため比重を下げた）', src: danbooru}
+    - {id: kurokami, weight: spice, note: 'danbooru black_hair 88%（作例 8 枚のみ）（共有 26% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: wei-wuxian
@@ -24718,14 +24720,14 @@
     media: DEATH NOTE / DEATH NOTE リライト / DEATH NOTE Rewrite
   analysis:
     method: danbooru+auto
-    date: '2026-12-01'
+    date: '2026-12-04'
     作例: 1
   elements:
-    - {id: hikari-nashi, weight: core, note: 'danbooru empty_eyes 100%', src: danbooru}
-    - {id: buki, weight: sub, note: 'danbooru weapon 100%（共有 9% のため比重を下げた）', src: danbooru}
-    - {id: chairo-no-me, weight: sub, note: 'danbooru brown_eyes 100%（共有 14% のため比重を下げた）', src: danbooru}
-    - {id: chapatsu, weight: sub, note: 'danbooru brown_hair 100%（共有 19% のため比重を下げた）', src: danbooru}
-    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 100%（共有 44% のため比重を下げた）', src: danbooru}
+    - {id: hikari-nashi, weight: core, note: 'danbooru empty_eyes 100%（作例 1 枚のみ）', src: danbooru}
+    - {id: buki, weight: sub, note: 'danbooru weapon 100%（作例 1 枚のみ）（共有 8% のため比重を下げた）', src: danbooru}
+    - {id: chairo-no-me, weight: sub, note: 'danbooru brown_eyes 100%（作例 1 枚のみ）（共有 14% のため比重を下げた）', src: danbooru}
+    - {id: chapatsu, weight: sub, note: 'danbooru brown_hair 100%（作例 1 枚のみ）（共有 19% のため比重を下げた）', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 100%（作例 1 枚のみ）（共有 44% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: yagami-taichi
@@ -24943,19 +24945,19 @@
     media: '俺物語!! / Ore Monogatari!! / 俺コイ!! 俺物語×ニセコイ!! / Ore Koi!! / 俺物語! 雪山ミステリー!?の巻 / Ore Monogatari!! Yukiyama Mystery!? no Maki'
   analysis:
     method: danbooru+auto
-    date: '2026-12-01'
+    date: '2026-12-04'
     作例: 2
   elements:
-    - {id: chairo-no-me, weight: sub, note: 'danbooru brown_eyes 50%', src: danbooru}
-    - {id: chapatsu, weight: sub, note: 'danbooru brown_hair 100%（共有 19% のため比重を下げた）', src: danbooru}
-    - {id: jitome, weight: sub, note: 'danbooru half-closed_eyes 50%', src: danbooru}
-    - {id: kin-no-me, weight: sub, note: 'danbooru yellow_eyes 50%', src: danbooru}
-    - {id: kusekke, weight: sub, note: 'danbooru wavy_hair 50%', src: danbooru}
-    - {id: pattsun, weight: sub, note: 'danbooru blunt_bangs 50%', src: danbooru}
-    - {id: seifuku, weight: sub, note: 'danbooru school_uniform 100%（共有 16% のため比重を下げた）', src: danbooru}
-    - {id: semi-long, weight: sub, note: 'danbooru medium_hair 50%', src: danbooru}
-    - {id: tareme, weight: sub, note: 'danbooru tareme 50%', src: danbooru}
-    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 50%（共有 44% のため比重を下げた）', src: danbooru}
+    - {id: chairo-no-me, weight: sub, note: 'danbooru brown_eyes 50%（作例 2 枚のみ）', src: danbooru}
+    - {id: chapatsu, weight: sub, note: 'danbooru brown_hair 100%（作例 2 枚のみ）（共有 19% のため比重を下げた）', src: danbooru}
+    - {id: jitome, weight: sub, note: 'danbooru half-closed_eyes 50%（作例 2 枚のみ）', src: danbooru}
+    - {id: kin-no-me, weight: sub, note: 'danbooru yellow_eyes 50%（作例 2 枚のみ）', src: danbooru}
+    - {id: kusekke, weight: sub, note: 'danbooru wavy_hair 50%（作例 2 枚のみ）', src: danbooru}
+    - {id: pattsun, weight: sub, note: 'danbooru blunt_bangs 50%（作例 2 枚のみ）', src: danbooru}
+    - {id: seifuku, weight: sub, note: 'danbooru school_uniform 100%（作例 2 枚のみ）（共有 16% のため比重を下げた）', src: danbooru}
+    - {id: semi-long, weight: sub, note: 'danbooru medium_hair 50%（作例 2 枚のみ）', src: danbooru}
+    - {id: tareme, weight: sub, note: 'danbooru tareme 50%（作例 2 枚のみ）', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 50%（作例 2 枚のみ）（共有 44% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: yang-wen-li
@@ -25242,16 +25244,16 @@
     media: 'となりの怪物くん / Tonari no Kaibutsu-kun / となりの極道くん / Tonari no Kaibutsu-kun: Tonari no Gokudou-kun'
   analysis:
     method: danbooru+auto
-    date: '2026-12-01'
+    date: '2026-12-04'
     作例: 2
   elements:
-    - {id: choker, weight: sub, note: 'danbooru collar 50%', src: danbooru}
-    - {id: hikari-nashi, weight: sub, note: 'danbooru empty_eyes 50%', src: danbooru}
-    - {id: kuma, weight: sub, note: 'danbooru bags_under_eyes 50%', src: danbooru}
-    - {id: namida-bokuro, weight: sub, note: 'danbooru mole_under_mouth 50%', src: danbooru}
-    - {id: seifuku, weight: sub, note: 'danbooru school_uniform 100%（共有 16% のため比重を下げた）', src: danbooru}
-    - {id: kurokami, weight: spice, note: 'danbooru black_hair 100%（共有 27% のため比重を下げた）', src: danbooru}
-    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 50%（共有 38% のため比重を下げた）', src: danbooru}
+    - {id: choker, weight: sub, note: 'danbooru collar 50%（作例 2 枚のみ）', src: danbooru}
+    - {id: hikari-nashi, weight: sub, note: 'danbooru empty_eyes 50%（作例 2 枚のみ）', src: danbooru}
+    - {id: kuma, weight: sub, note: 'danbooru bags_under_eyes 50%（作例 2 枚のみ）', src: danbooru}
+    - {id: namida-bokuro, weight: sub, note: 'danbooru mole_under_mouth 50%（作例 2 枚のみ）', src: danbooru}
+    - {id: seifuku, weight: sub, note: 'danbooru school_uniform 100%（作例 2 枚のみ）（共有 16% のため比重を下げた）', src: danbooru}
+    - {id: kurokami, weight: spice, note: 'danbooru black_hair 100%（作例 2 枚のみ）（共有 26% のため比重を下げた）', src: danbooru}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 50%（作例 2 枚のみ）（共有 38% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: yoshioka-futaba
@@ -25267,15 +25269,15 @@
     media: 'アオハライド / Ao Haru Ride / アオハライド unwritten / Ao Haru Ride: unwritten / アオハライド PAGE.13 / Ao Haru Ride PAGE.13'
   analysis:
     method: danbooru+auto
-    date: '2026-12-01'
+    date: '2026-12-04'
     作例: 2
   elements:
-    - {id: chairo-no-me, weight: sub, note: 'danbooru brown_eyes 100%（共有 14% のため比重を下げた）', src: danbooru}
-    - {id: chapatsu, weight: sub, note: 'danbooru brown_hair 100%（共有 19% のため比重を下げた）', src: danbooru}
-    - {id: sakotsu, weight: sub, note: 'danbooru collarbone 50%', src: danbooru}
-    - {id: seifuku, weight: sub, note: 'danbooru school_uniform 50%', src: danbooru}
-    - {id: semi-long, weight: sub, note: 'danbooru medium_hair 50%', src: danbooru}
-    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 50%（共有 44% のため比重を下げた）', src: danbooru}
+    - {id: chairo-no-me, weight: sub, note: 'danbooru brown_eyes 100%（作例 2 枚のみ）（共有 14% のため比重を下げた）', src: danbooru}
+    - {id: chapatsu, weight: sub, note: 'danbooru brown_hair 100%（作例 2 枚のみ）（共有 19% のため比重を下げた）', src: danbooru}
+    - {id: sakotsu, weight: sub, note: 'danbooru collarbone 50%（作例 2 枚のみ）', src: danbooru}
+    - {id: seifuku, weight: sub, note: 'danbooru school_uniform 50%（作例 2 枚のみ）', src: danbooru}
+    - {id: semi-long, weight: sub, note: 'danbooru medium_hair 50%（作例 2 枚のみ）', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 50%（作例 2 枚のみ）（共有 44% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: yubel
@@ -25568,12 +25570,12 @@
   summary: （要記入）
   analysis:
     method: danbooru+auto
-    date: '2026-12-03'
+    date: '2026-12-04'
     作例: 7
   elements:
-    - {id: chapatsu, weight: sub, note: 'danbooru brown_hair 43%', src: danbooru}
-    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 100%（共有 44% のため比重を下げた）', src: danbooru}
-    - {id: kurokami, weight: spice, note: 'danbooru black_hair 43%（共有 26% のため比重を下げた）', src: danbooru}
+    - {id: chapatsu, weight: sub, note: 'danbooru brown_hair 43%（作例 7 枚のみ）', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 100%（作例 7 枚のみ）（共有 44% のため比重を下げた）', src: danbooru}
+    - {id: kurokami, weight: spice, note: 'danbooru black_hair 43%（作例 7 枚のみ）（共有 26% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: yuuka-blue-archive
