@@ -311,7 +311,15 @@ def danbooru_sample_size(path: Path) -> int | None:
     return count if isinstance(count, int) else None
 
 
-def from_danbooru(path: Path) -> list[dict]:
+# この枚数を下回ると、頻度が割合として意味を持たなくなる。母数が 1 枚なら
+# その絵に写っているタグは全部 100% になり、どんな閾値も越える。10 枚を
+# 下回ると 1 枚で頻度が 10 ポイント以上動くので、0.35 の線は 4 枚以下で
+# 越えられてしまう。87巡目に実測して入れた。消すのではなく、記録に母数を
+# 書いて信頼度を下げる（公開済みの 46 件から要素を落とす判断は人に諮る）。
+SMALL_SAMPLE = 10
+
+
+def from_danbooru(path: Path, sample: int | None = None) -> list[dict]:
     """Danbooru の関連タグ頻度（群衆合意）を見出し語へ翻訳する。
 
     frequency は「そのキャラのタグが付いた投稿のうち、このタグも付いている割合」なので、
@@ -343,13 +351,19 @@ def from_danbooru(path: Path) -> list[dict]:
                      "threshold": threshold}
                 )
             continue
+        note = f"danbooru {best_tag} {best_freq:.0%}"
+        confidence = common.confidence_of(best_freq)
+        if isinstance(sample, int) and sample < SMALL_SAMPLE:
+            # 群衆合意ではなく数枚の絵なので、そう読めるように書き残す。
+            note += f"（作例 {sample} 枚のみ）"
+            confidence = "low"
         results.append(
             {
                 "id": element_id,
                 "weight": common.decide_weight(best_freq, best_freq),
-                "confidence": common.confidence_of(best_freq),
+                "confidence": confidence,
                 "source": "danbooru",
-                "note": f"danbooru {best_tag} {best_freq:.0%}",
+                "note": note,
                 "_coverage": round(best_freq, 2),
             }
         )
@@ -508,7 +522,9 @@ def main() -> int:
         tag_items, frames = from_tags(args.tags)
         items += tag_items
     if args.danbooru:
-        danbooru_items, unmapped, near_miss = from_danbooru(args.danbooru)
+        danbooru_items, unmapped, near_miss = from_danbooru(
+            args.danbooru, danbooru_sample_size(args.danbooru)
+        )
         items += danbooru_items
     if args.vision:
         vision_items, vision_payload = from_vision(args.vision)

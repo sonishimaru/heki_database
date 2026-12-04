@@ -8755,7 +8755,7 @@ characters:
     kana: きりこきゅーびぃー
     work: 装甲騎兵ボトムズ
     year: 1983
-    danbooru: kiriko_cuvie
+    danbooru: chirico_cuvie
     anilist: Chirico Cuvie
   - id: norimaki-senbei
     name: 則巻千兵衛
@@ -8770,7 +8770,8 @@ characters:
     work: 北斗の拳
     year: 1983
     danbooru: yuria_(hokuto_no_ken)
-    anilist: Yuria
+    # anilist は外した（87巡目）。Yuria でグリザイアの果実の同名キャラが
+    # 返っていた。report.py images が検出。
   - id: morisawa-yuu
     name: 森沢優
     kana: もりさわゆう

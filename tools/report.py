@@ -157,6 +157,46 @@ def report_orphans() -> None:
         print("  なし")
 
 
+def report_thin_sample(db: dict) -> None:
+    """母数が小さすぎて閾値が意味を失っている記録を洗い出す。
+
+    87巡目に見つけた。Danbooru の頻度は「その人物のタグが付いた solo 投稿の
+    うち、このタグも付いている割合」なので、母数が 1 枚ならその 1 枚に写って
+    いるタグは全部 100% になり、どんな閾値も越える。群衆合意を見ているつもりで、
+    1 人の絵描きの 1 枚を見ていることになる。
+
+    実測（1111 名）。母数ごとの 1人あたり要素数は、
+      1-2枚 … 5.80（danbooru 由来 5.33）
+      3-5枚 … 3.94
+      6-10枚 … 4.46
+      11-20枚 … 4.19
+      21-50枚 … 4.24
+      101枚以上 … 6.07（danbooru 由来 5.02）
+    1-2 枚の帯が 101 枚以上の帯と並ぶのは、証拠が多いからではなく閾値が
+    効いていないから。ルフレは 1 枚から 8 要素、上杉達也と星野鉄郎は 2 枚から
+    7 要素を取っている。
+
+    merge.py に下限を入れるかどうかは、公開済みの記録から要素を落とす判断に
+    なるので人に諮る。ここでは見えるようにするだけ。
+    """
+    rows = []
+    for c in db["characters"]:
+        n = (c.get("analysis") or {}).get("作例")
+        if not isinstance(n, int) or n > 10:
+            continue
+        dan = [e for e in (c.get("elements") or []) if e.get("src") == "danbooru"]
+        if dan:
+            rows.append((n, len(dan), c))
+    rows.sort(key=lambda x: (x[0], -x[1]))
+    print(f"\n■ 母数が 10 枚以下なのに danbooru 由来の要素を持つ記録: {len(rows)} 件")
+    print("  母数 1 枚ならその絵のタグは全部 100% になり、閾値が効かない。")
+    print("  群衆合意ではなく 1 枚の絵を見ていることになる。")
+    for n, dn, c in rows[:30]:
+        print(f"  {n:3d}枚 {dn:2d}語  {c.get('name')}（{c.get('work')}）")
+    if not rows:
+        print("  なし")
+
+
 def report_images(db: dict) -> None:
     """肖像が別作品の同名キャラのものになっていないか見る。
 
@@ -560,6 +600,8 @@ def main() -> None:
         report_orphans()
     if which in ("all", "images"):
         report_images(db)
+    if which in ("all", "thin"):
+        report_thin_sample(db)
     if which in ("all", "identity"):
         report_identity(db)
     if which in ("all", "chars"):
