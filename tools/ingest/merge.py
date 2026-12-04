@@ -560,8 +560,19 @@ def main() -> int:
             "date": args.date,
             "作例": danbooru_sample_size(args.danbooru) if args.danbooru else None,
         },
+        # 88巡目に confidence を足した。ここは 4 つめの固定列だった。
+        # merge.py が confidence を付け、merge() も保っていたのに、記録を
+        # 組み立てるこの行で id/weight/note の 3 つに作り直していたので
+        # 落ちていた。両端（merge.py の算出と common.py の書き出し）を
+        # 別々に試して、繋ぎ目を試していなかった。
         "elements": [
-            {"id": i["id"], "weight": i["weight"], "note": i["note"]} for i in merged
+            {
+                "id": i["id"],
+                "weight": i["weight"],
+                "note": i["note"],
+                **({"confidence": i["confidence"]} if i.get("confidence") == "low" else {}),
+            }
+            for i in merged
         ],
         "patterns": [],
     }
