@@ -1147,11 +1147,11 @@
     date: '2026-12-04'
     作例: 8
   elements:
-    - {id: mekakure, weight: core, note: 'danbooru hair_over_one_eye 75%（作例 8 枚のみ）', src: danbooru}
-    - {id: chairo-no-me, weight: sub, note: 'danbooru brown_eyes 38%（作例 8 枚のみ）', src: danbooru}
-    - {id: chapatsu, weight: sub, note: 'danbooru brown_hair 50%（作例 8 枚のみ）', src: danbooru}
-    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 38%（作例 8 枚のみ）（共有 44% のため比重を下げた）', src: danbooru}
-    - {id: kurokami, weight: spice, note: 'danbooru black_hair 62%（作例 8 枚のみ）（共有 26% のため比重を下げた）', src: danbooru}
+    - {id: mekakure, weight: core, note: 'danbooru hair_over_one_eye 75%（作例 8 枚のみ）', src: danbooru, confidence: low}
+    - {id: chairo-no-me, weight: sub, note: 'danbooru brown_eyes 38%（作例 8 枚のみ）', src: danbooru, confidence: low}
+    - {id: chapatsu, weight: sub, note: 'danbooru brown_hair 50%（作例 8 枚のみ）', src: danbooru, confidence: low}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 38%（作例 8 枚のみ）（共有 44% のため比重を下げた）', src: danbooru, confidence: low}
+    - {id: kurokami, weight: spice, note: 'danbooru black_hair 62%（作例 8 枚のみ）（共有 26% のため比重を下げた）', src: danbooru, confidence: low}
   patterns: []
 
 - id: android-18
@@ -1325,8 +1325,8 @@
     date: '2026-12-04'
     作例: 4
   elements:
-    - {id: akame, weight: sub, note: 'danbooru red_eyes 50%（作例 4 枚のみ）', src: danbooru}
-    - {id: chapatsu, weight: sub, note: 'danbooru brown_hair 50%（作例 4 枚のみ）', src: danbooru}
+    - {id: akame, weight: sub, note: 'danbooru red_eyes 50%（作例 4 枚のみ）', src: danbooru, confidence: low}
+    - {id: chapatsu, weight: sub, note: 'danbooru brown_hair 50%（作例 4 枚のみ）', src: danbooru, confidence: low}
   patterns: []
 
 - id: aozaki-aoko
@@ -1465,15 +1465,15 @@
     作例: 8
   elements:
     - {id: kyuusai, weight: core, note: '通説: 自由奔放なヴァイオリニストに引っ張られ、再び音楽と向き合うことでモノトーンの景色が色付き始める。', src: knowledge}
-    - {id: megane, weight: core, note: 'danbooru glasses 88%（作例 8 枚のみ）', src: danbooru}
+    - {id: megane, weight: core, note: 'danbooru glasses 88%（作例 8 枚のみ）', src: danbooru, confidence: low}
     - {id: zaiakukan, weight: core, note: '通説: 母に放った最期の言葉への後悔が呪いとなり、彼を深い海の底に沈めている。', src: knowledge}
-    - {id: gakki, weight: sub, note: 'danbooru instrument 38%（作例 8 枚のみ）', src: danbooru}
+    - {id: gakki, weight: sub, note: 'danbooru instrument 38%（作例 8 枚のみ）', src: danbooru, confidence: low}
     - {id: osananajimi, weight: sub, note: '通説: 隣の家に住む椿が、ずっと彼の世話を焼き、心配し続けている。', src: knowledge}
-    - {id: seifuku, weight: sub, note: 'danbooru school_uniform 50%（作例 8 枚のみ）', src: danbooru}
+    - {id: seifuku, weight: sub, note: 'danbooru school_uniform 50%（作例 8 枚のみ）', src: danbooru, confidence: low}
     - {id: shukuteki, weight: sub, note: '通説: 同世代のピアニストたちから長年目標とされ、彼らの人生を狂わせた張本人。', src: knowledge}
-    - {id: aome, weight: spice, note: 'danbooru blue_eyes 50%（作例 8 枚のみ）（共有 23% のため比重を下げた）', src: danbooru}
-    - {id: kurokami, weight: spice, note: 'danbooru black_hair 50%（作例 8 枚のみ）（共有 26% のため比重を下げた）', src: danbooru}
-    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 38%（作例 8 枚のみ）（共有 38% のため比重を下げた）', src: danbooru}
+    - {id: aome, weight: spice, note: 'danbooru blue_eyes 50%（作例 8 枚のみ）（共有 23% のため比重を下げた）', src: danbooru, confidence: low}
+    - {id: kurokami, weight: spice, note: 'danbooru black_hair 50%（作例 8 枚のみ）（共有 26% のため比重を下げた）', src: danbooru, confidence: low}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 38%（作例 8 枚のみ）（共有 38% のため比重を下げた）', src: danbooru, confidence: low}
   patterns: []
 
 - id: armin-arlert
@@ -2824,7 +2824,7 @@
     - {id: kyouizon, weight: sub, note: '資料: のだめの隠された才能に共感し、後に彼女のサポートなしでは前に進めないと実感していること。', src: gemini}
     - {id: kyuusai, weight: sub, note: '資料: のだめの催眠術によって飛行機と海に対する恐怖症を克服したこと。', src: gemini}
     - {id: reijou, weight: sub, note: '資料: 裕福で名のある家庭の出身であること。', src: gemini}
-    - {id: shirogami, weight: sub, note: 'danbooru grey_hair 100%（作例 1 枚のみ）（共有 9% のため比重を下げた）', src: danbooru}
+    - {id: shirogami, weight: sub, note: 'danbooru grey_hair 100%（作例 1 枚のみ）（共有 9% のため比重を下げた）', src: danbooru, confidence: low}
     - {id: shitei, weight: sub, note: '資料: セバスチャーノ・ヴィエラをメンター（師）としていること。', src: gemini}
   patterns: []
 
@@ -3560,13 +3560,13 @@
     date: '2026-12-04'
     作例: 8
   elements:
-    - {id: kishi, weight: core, note: 'danbooru armor 62%（作例 8 枚のみ）', src: danbooru}
-    - {id: yoroi, weight: core, note: 'danbooru armor 62%（作例 8 枚のみ）', src: danbooru}
-    - {id: bishounen, weight: sub, note: 'danbooru bishounen 38%（作例 8 枚のみ）', src: danbooru}
-    - {id: buki, weight: sub, note: 'danbooru arm_shield 50%（作例 8 枚のみ）', src: danbooru}
-    - {id: midori-no-me, weight: sub, note: 'danbooru green_eyes 38%（作例 8 枚のみ）', src: danbooru}
-    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 100%（作例 8 枚のみ）（共有 44% のため比重を下げた）', src: danbooru}
-    - {id: kurokami, weight: spice, note: 'danbooru black_hair 75%（作例 8 枚のみ）（共有 26% のため比重を下げた）', src: danbooru}
+    - {id: kishi, weight: core, note: 'danbooru armor 62%（作例 8 枚のみ）', src: danbooru, confidence: low}
+    - {id: yoroi, weight: core, note: 'danbooru armor 62%（作例 8 枚のみ）', src: danbooru, confidence: low}
+    - {id: bishounen, weight: sub, note: 'danbooru bishounen 38%（作例 8 枚のみ）', src: danbooru, confidence: low}
+    - {id: buki, weight: sub, note: 'danbooru arm_shield 50%（作例 8 枚のみ）', src: danbooru, confidence: low}
+    - {id: midori-no-me, weight: sub, note: 'danbooru green_eyes 38%（作例 8 枚のみ）', src: danbooru, confidence: low}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 100%（作例 8 枚のみ）（共有 44% のため比重を下げた）', src: danbooru, confidence: low}
+    - {id: kurokami, weight: spice, note: 'danbooru black_hair 75%（作例 8 枚のみ）（共有 26% のため比重を下げた）', src: danbooru, confidence: low}
   patterns: []
 
 - id: durin
@@ -4474,7 +4474,7 @@
     作例: 10
   elements:
     - {id: chapatsu, weight: sub, note: 'danbooru brown_hair 90%（共有 19% のため比重を下げた）', src: danbooru}
-    - {id: aome, weight: spice, note: 'danbooru blue_eyes 40%（共有 23% のため比重を下げた）', src: danbooru}
+    - {id: aome, weight: spice, note: 'danbooru blue_eyes 40%（共有 23% のため比重を下げた）', src: danbooru, confidence: low}
   patterns: []
 
 - id: fujibayashi-kyou
@@ -4768,10 +4768,10 @@
     date: '2026-12-04'
     作例: 1
   elements:
-    - {id: sakadachi-gami, weight: core, note: 'danbooru spiked_hair 100%（作例 1 枚のみ）', src: danbooru}
-    - {id: tsubasa, weight: core, note: 'danbooru wings 100%（作例 1 枚のみ）', src: danbooru}
-    - {id: aome, weight: spice, note: 'danbooru blue_eyes 100%（作例 1 枚のみ）（共有 23% のため比重を下げた）', src: danbooru}
-    - {id: kurokami, weight: spice, note: 'danbooru black_hair 100%（作例 1 枚のみ）（共有 26% のため比重を下げた）', src: danbooru}
+    - {id: sakadachi-gami, weight: core, note: 'danbooru spiked_hair 100%（作例 1 枚のみ）', src: danbooru, confidence: low}
+    - {id: tsubasa, weight: core, note: 'danbooru wings 100%（作例 1 枚のみ）', src: danbooru, confidence: low}
+    - {id: aome, weight: spice, note: 'danbooru blue_eyes 100%（作例 1 枚のみ）（共有 23% のため比重を下げた）', src: danbooru, confidence: low}
+    - {id: kurokami, weight: spice, note: 'danbooru black_hair 100%（作例 1 枚のみ）（共有 26% のため比重を下げた）', src: danbooru, confidence: low}
   patterns: []
 
 - id: gaara
@@ -5409,9 +5409,9 @@
     date: '2026-12-04'
     作例: 3
   elements:
-    - {id: megane, weight: core, note: 'danbooru glasses 100%（作例 3 枚のみ）', src: danbooru}
-    - {id: chairo-no-me, weight: sub, note: 'danbooru brown_eyes 67%（作例 3 枚のみ）（共有 14% のため比重を下げた）', src: danbooru}
-    - {id: chapatsu, weight: sub, note: 'danbooru brown_hair 100%（作例 3 枚のみ）（共有 19% のため比重を下げた）', src: danbooru}
+    - {id: megane, weight: core, note: 'danbooru glasses 100%（作例 3 枚のみ）', src: danbooru, confidence: low}
+    - {id: chairo-no-me, weight: sub, note: 'danbooru brown_eyes 67%（作例 3 枚のみ）（共有 14% のため比重を下げた）', src: danbooru, confidence: low}
+    - {id: chapatsu, weight: sub, note: 'danbooru brown_hair 100%（作例 3 枚のみ）（共有 19% のため比重を下げた）', src: danbooru, confidence: low}
   patterns: []
 
 - id: hachikuji-mayoi
@@ -5712,12 +5712,12 @@
     date: '2026-12-04'
     作例: 1
   elements:
-    - {id: bukabuka, weight: core, note: 'danbooru sleeves_past_wrists 100%（作例 1 枚のみ）', src: danbooru}
-    - {id: odango, weight: core, note: 'danbooru hair_bun 100%（作例 1 枚のみ）', src: danbooru}
-    - {id: chairo-no-me, weight: sub, note: 'danbooru brown_eyes 100%（作例 1 枚のみ）（共有 14% のため比重を下げた）', src: danbooru}
-    - {id: chapatsu, weight: sub, note: 'danbooru brown_hair 100%（作例 1 枚のみ）（共有 19% のため比重を下げた）', src: danbooru}
-    - {id: seifuku, weight: sub, note: 'danbooru school_uniform 100%（作例 1 枚のみ）（共有 16% のため比重を下げた）', src: danbooru}
-    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 100%（作例 1 枚のみ）（共有 44% のため比重を下げた）', src: danbooru}
+    - {id: bukabuka, weight: core, note: 'danbooru sleeves_past_wrists 100%（作例 1 枚のみ）', src: danbooru, confidence: low}
+    - {id: odango, weight: core, note: 'danbooru hair_bun 100%（作例 1 枚のみ）', src: danbooru, confidence: low}
+    - {id: chairo-no-me, weight: sub, note: 'danbooru brown_eyes 100%（作例 1 枚のみ）（共有 14% のため比重を下げた）', src: danbooru, confidence: low}
+    - {id: chapatsu, weight: sub, note: 'danbooru brown_hair 100%（作例 1 枚のみ）（共有 19% のため比重を下げた）', src: danbooru, confidence: low}
+    - {id: seifuku, weight: sub, note: 'danbooru school_uniform 100%（作例 1 枚のみ）（共有 16% のため比重を下げた）', src: danbooru, confidence: low}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 100%（作例 1 枚のみ）（共有 44% のため比重を下げた）', src: danbooru, confidence: low}
   patterns: []
 
 - id: hashibira-inosuke
@@ -6283,10 +6283,10 @@
     date: '2026-12-04'
     作例: 6
   elements:
-    - {id: bishounen, weight: core, note: 'danbooru bishounen 83%（作例 6 枚のみ）', src: danbooru}
-    - {id: buki, weight: sub, note: 'danbooru weapon 83%（作例 6 枚のみ）（共有 8% のため比重を下げた）', src: danbooru}
-    - {id: wasou, weight: sub, note: 'danbooru japanese_clothes 50%（作例 6 枚のみ）', src: danbooru}
-    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 50%（作例 6 枚のみ）（共有 44% のため比重を下げた）', src: danbooru}
+    - {id: bishounen, weight: core, note: 'danbooru bishounen 83%（作例 6 枚のみ）', src: danbooru, confidence: low}
+    - {id: buki, weight: sub, note: 'danbooru weapon 83%（作例 6 枚のみ）（共有 8% のため比重を下げた）', src: danbooru, confidence: low}
+    - {id: wasou, weight: sub, note: 'danbooru japanese_clothes 50%（作例 6 枚のみ）', src: danbooru, confidence: low}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 50%（作例 6 枚のみ）（共有 44% のため比重を下げた）', src: danbooru, confidence: low}
   patterns: []
 
 - id: hijikata-toushirou
@@ -6750,11 +6750,11 @@
     date: '2026-12-04'
     作例: 4
   elements:
-    - {id: chairo-no-me, weight: sub, note: 'danbooru brown_eyes 100%（作例 4 枚のみ）（共有 14% のため比重を下げた）', src: danbooru}
+    - {id: chairo-no-me, weight: sub, note: 'danbooru brown_eyes 100%（作例 4 枚のみ）（共有 14% のため比重を下げた）', src: danbooru, confidence: low}
     - {id: yosomono, weight: sub, note: '資料: 息苦しい生活から離れ、新しい生活を始めるため両親のもとを離れて単身で東京へ家出してきたため。', src: gemini}
     - {id: koushinchou, weight: spice, note: '資料: プロフィールに「身長は173cm超」との記述があるため。', src: gemini}
-    - {id: kurokami, weight: spice, note: 'danbooru black_hair 100%（作例 4 枚のみ）（共有 26% のため比重を下げた）', src: danbooru}
-    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 100%（作例 4 枚のみ）（共有 38% のため比重を下げた）', src: danbooru}
+    - {id: kurokami, weight: spice, note: 'danbooru black_hair 100%（作例 4 枚のみ）（共有 26% のため比重を下げた）', src: danbooru, confidence: low}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 100%（作例 4 枚のみ）（共有 38% のため比重を下げた）', src: danbooru, confidence: low}
   patterns: []
 
 - id: holo
@@ -7099,13 +7099,13 @@
     date: '2026-12-04'
     作例: 2
   elements:
-    - {id: chairo-no-me, weight: sub, note: 'danbooru brown_eyes 50%（作例 2 枚のみ）', src: danbooru}
-    - {id: chapatsu, weight: sub, note: 'danbooru brown_hair 50%（作例 2 枚のみ）', src: danbooru}
-    - {id: kinpatsu, weight: sub, note: 'danbooru blonde_hair 50%（作例 2 枚のみ）', src: danbooru}
-    - {id: kyonyuu, weight: sub, note: 'danbooru large_breasts 50%（作例 2 枚のみ）', src: danbooru}
-    - {id: mekakure, weight: sub, note: 'danbooru hair_over_one_eye 50%（作例 2 枚のみ）', src: danbooru}
-    - {id: aome, weight: spice, note: 'danbooru blue_eyes 50%（作例 2 枚のみ）（共有 23% のため比重を下げた）', src: danbooru}
-    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 50%（作例 2 枚のみ）（共有 44% のため比重を下げた）', src: danbooru}
+    - {id: chairo-no-me, weight: sub, note: 'danbooru brown_eyes 50%（作例 2 枚のみ）', src: danbooru, confidence: low}
+    - {id: chapatsu, weight: sub, note: 'danbooru brown_hair 50%（作例 2 枚のみ）', src: danbooru, confidence: low}
+    - {id: kinpatsu, weight: sub, note: 'danbooru blonde_hair 50%（作例 2 枚のみ）', src: danbooru, confidence: low}
+    - {id: kyonyuu, weight: sub, note: 'danbooru large_breasts 50%（作例 2 枚のみ）', src: danbooru, confidence: low}
+    - {id: mekakure, weight: sub, note: 'danbooru hair_over_one_eye 50%（作例 2 枚のみ）', src: danbooru, confidence: low}
+    - {id: aome, weight: spice, note: 'danbooru blue_eyes 50%（作例 2 枚のみ）（共有 23% のため比重を下げた）', src: danbooru, confidence: low}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 50%（作例 2 枚のみ）（共有 44% のため比重を下げた）', src: danbooru, confidence: low}
   patterns: []
 
 - id: hoshizora-rin
@@ -7755,10 +7755,10 @@
     date: '2026-12-04'
     作例: 4
   elements:
-    - {id: tebukuro, weight: sub, note: 'danbooru gloves 75%（作例 4 枚のみ）（共有 14% のため比重を下げた）', src: danbooru}
-    - {id: uniform, weight: sub, note: 'danbooru cycling_uniform 50%（作例 4 枚のみ）', src: danbooru}
-    - {id: kurokami, weight: spice, note: 'danbooru black_hair 50%（作例 4 枚のみ）（共有 26% のため比重を下げた）', src: danbooru}
-    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 50%（作例 4 枚のみ）（共有 38% のため比重を下げた）', src: danbooru}
+    - {id: tebukuro, weight: sub, note: 'danbooru gloves 75%（作例 4 枚のみ）（共有 14% のため比重を下げた）', src: danbooru, confidence: low}
+    - {id: uniform, weight: sub, note: 'danbooru cycling_uniform 50%（作例 4 枚のみ）', src: danbooru, confidence: low}
+    - {id: kurokami, weight: spice, note: 'danbooru black_hair 50%（作例 4 枚のみ）（共有 26% のため比重を下げた）', src: danbooru, confidence: low}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 50%（作例 4 枚のみ）（共有 38% のため比重を下げた）', src: danbooru, confidence: low}
   patterns: []
 
 - id: index
@@ -7820,11 +7820,11 @@
     date: '2026-12-04'
     作例: 1
   elements:
-    - {id: sakadachi-gami, weight: core, note: 'danbooru spiked_hair 100%（作例 1 枚のみ）', src: danbooru}
-    - {id: chairo-no-me, weight: sub, note: 'danbooru brown_eyes 100%（作例 1 枚のみ）（共有 14% のため比重を下げた）', src: danbooru}
-    - {id: seifuku, weight: sub, note: 'danbooru school_uniform 100%（作例 1 枚のみ）（共有 16% のため比重を下げた）', src: danbooru}
-    - {id: kurokami, weight: spice, note: 'danbooru black_hair 100%（作例 1 枚のみ）（共有 26% のため比重を下げた）', src: danbooru}
-    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 100%（作例 1 枚のみ）（共有 38% のため比重を下げた）', src: danbooru}
+    - {id: sakadachi-gami, weight: core, note: 'danbooru spiked_hair 100%（作例 1 枚のみ）', src: danbooru, confidence: low}
+    - {id: chairo-no-me, weight: sub, note: 'danbooru brown_eyes 100%（作例 1 枚のみ）（共有 14% のため比重を下げた）', src: danbooru, confidence: low}
+    - {id: seifuku, weight: sub, note: 'danbooru school_uniform 100%（作例 1 枚のみ）（共有 16% のため比重を下げた）', src: danbooru, confidence: low}
+    - {id: kurokami, weight: spice, note: 'danbooru black_hair 100%（作例 1 枚のみ）（共有 26% のため比重を下げた）', src: danbooru, confidence: low}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 100%（作例 1 枚のみ）（共有 38% のため比重を下げた）', src: danbooru, confidence: low}
   patterns: []
 
 - id: inoue-orihime
@@ -8927,10 +8927,10 @@
     date: '2026-12-04'
     作例: 5
   elements:
-    - {id: sakadachi-gami, weight: sub, note: 'danbooru spiked_hair 40%（作例 5 枚のみ）', src: danbooru}
-    - {id: seifuku, weight: sub, note: 'danbooru school_uniform 40%（作例 5 枚のみ）', src: danbooru}
-    - {id: kurokami, weight: spice, note: 'danbooru black_hair 80%（作例 5 枚のみ）（共有 26% のため比重を下げた）', src: danbooru}
-    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 80%（作例 5 枚のみ）（共有 38% のため比重を下げた）', src: danbooru}
+    - {id: sakadachi-gami, weight: sub, note: 'danbooru spiked_hair 40%（作例 5 枚のみ）', src: danbooru, confidence: low}
+    - {id: seifuku, weight: sub, note: 'danbooru school_uniform 40%（作例 5 枚のみ）', src: danbooru, confidence: low}
+    - {id: kurokami, weight: spice, note: 'danbooru black_hair 80%（作例 5 枚のみ）（共有 26% のため比重を下げた）', src: danbooru, confidence: low}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 80%（作例 5 枚のみ）（共有 38% のため比重を下げた）', src: danbooru, confidence: low}
   patterns: []
 
 - id: kaedehara-kazuha
@@ -9320,11 +9320,11 @@
     date: '2026-12-04'
     作例: 6
   elements:
-    - {id: aogami, weight: core, note: 'danbooru blue_hair 83%（作例 6 枚のみ）', src: danbooru}
-    - {id: houtai, weight: core, note: 'danbooru bandages 67%（作例 6 枚のみ）', src: danbooru}
-    - {id: akame, weight: sub, note: 'danbooru red_eyes 50%（作例 6 枚のみ）', src: danbooru}
-    - {id: seifuku, weight: sub, note: 'danbooru school_uniform 83%（作例 6 枚のみ）（共有 16% のため比重を下げた）', src: danbooru}
-    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 67%（作例 6 枚のみ）（共有 38% のため比重を下げた）', src: danbooru}
+    - {id: aogami, weight: core, note: 'danbooru blue_hair 83%（作例 6 枚のみ）', src: danbooru, confidence: low}
+    - {id: houtai, weight: core, note: 'danbooru bandages 67%（作例 6 枚のみ）', src: danbooru, confidence: low}
+    - {id: akame, weight: sub, note: 'danbooru red_eyes 50%（作例 6 枚のみ）', src: danbooru, confidence: low}
+    - {id: seifuku, weight: sub, note: 'danbooru school_uniform 83%（作例 6 枚のみ）（共有 16% のため比重を下げた）', src: danbooru, confidence: low}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 67%（作例 6 枚のみ）（共有 38% のため比重を下げた）', src: danbooru, confidence: low}
   patterns: []
 
 - id: kaine
@@ -9386,10 +9386,10 @@
     date: '2026-12-04'
     作例: 1
   elements:
-    - {id: haiiro-no-me, weight: core, note: 'danbooru grey_eyes 100%（作例 1 枚のみ）', src: danbooru}
-    - {id: kodomo, weight: core, note: 'danbooru aged_down 100%（作例 1 枚のみ）', src: danbooru}
-    - {id: sakadachi-gami, weight: core, note: 'danbooru spiked_hair 100%（作例 1 枚のみ）', src: danbooru}
-    - {id: kurokami, weight: spice, note: 'danbooru black_hair 100%（作例 1 枚のみ）（共有 26% のため比重を下げた）', src: danbooru}
+    - {id: haiiro-no-me, weight: core, note: 'danbooru grey_eyes 100%（作例 1 枚のみ）', src: danbooru, confidence: low}
+    - {id: kodomo, weight: core, note: 'danbooru aged_down 100%（作例 1 枚のみ）', src: danbooru, confidence: low}
+    - {id: sakadachi-gami, weight: core, note: 'danbooru spiked_hair 100%（作例 1 枚のみ）', src: danbooru, confidence: low}
+    - {id: kurokami, weight: spice, note: 'danbooru black_hair 100%（作例 1 枚のみ）（共有 26% のため比重を下げた）', src: danbooru, confidence: low}
   patterns: []
 
 - id: kaltsit
@@ -9572,10 +9572,10 @@
     date: '2026-12-04'
     作例: 7
   elements:
-    - {id: akagami, weight: sub, note: 'danbooru red_hair 71%（作例 7 枚のみ）（共有 8% のため比重を下げた）', src: danbooru}
-    - {id: yaeba, weight: sub, note: 'danbooru fang 43%（作例 7 枚のみ）', src: danbooru}
-    - {id: aome, weight: spice, note: 'danbooru blue_eyes 57%（作例 7 枚のみ）（共有 23% のため比重を下げた）', src: danbooru}
-    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 100%（作例 7 枚のみ）（共有 44% のため比重を下げた）', src: danbooru}
+    - {id: akagami, weight: sub, note: 'danbooru red_hair 71%（作例 7 枚のみ）（共有 8% のため比重を下げた）', src: danbooru, confidence: low}
+    - {id: yaeba, weight: sub, note: 'danbooru fang 43%（作例 7 枚のみ）', src: danbooru, confidence: low}
+    - {id: aome, weight: spice, note: 'danbooru blue_eyes 57%（作例 7 枚のみ）（共有 23% のため比重を下げた）', src: danbooru, confidence: low}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 100%（作例 7 枚のみ）（共有 44% のため比重を下げた）', src: danbooru, confidence: low}
   patterns: []
 
 - id: kamio-misuzu
@@ -10236,8 +10236,8 @@
     date: '2026-12-04'
     作例: 3
   elements:
-    - {id: kurokami, weight: spice, note: 'danbooru black_hair 100%（作例 3 枚のみ）（共有 26% のため比重を下げた）', src: danbooru}
-    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 100%（作例 3 枚のみ）（共有 38% のため比重を下げた）', src: danbooru}
+    - {id: kurokami, weight: spice, note: 'danbooru black_hair 100%（作例 3 枚のみ）（共有 26% のため比重を下げた）', src: danbooru, confidence: low}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 100%（作例 3 枚のみ）（共有 38% のため比重を下げた）', src: danbooru, confidence: low}
   patterns: []
 
 - id: kel-omori
@@ -10434,10 +10434,10 @@
     date: '2026-12-04'
     作例: 3
   elements:
-    - {id: chairo-no-me, weight: sub, note: 'danbooru brown_eyes 67%（作例 3 枚のみ）（共有 14% のため比重を下げた）', src: danbooru}
-    - {id: ponytail, weight: sub, note: 'danbooru ponytail 67%（作例 3 枚のみ）（共有 8% のため比重を下げた）', src: danbooru}
-    - {id: seifuku, weight: sub, note: 'danbooru blazer 67%（作例 3 枚のみ）（共有 16% のため比重を下げた）', src: danbooru}
-    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 67%（作例 3 枚のみ）（共有 44% のため比重を下げた）', src: danbooru}
+    - {id: chairo-no-me, weight: sub, note: 'danbooru brown_eyes 67%（作例 3 枚のみ）（共有 14% のため比重を下げた）', src: danbooru, confidence: low}
+    - {id: ponytail, weight: sub, note: 'danbooru ponytail 67%（作例 3 枚のみ）（共有 8% のため比重を下げた）', src: danbooru, confidence: low}
+    - {id: seifuku, weight: sub, note: 'danbooru blazer 67%（作例 3 枚のみ）（共有 16% のため比重を下げた）', src: danbooru, confidence: low}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 67%（作例 3 枚のみ）（共有 44% のため比重を下げた）', src: danbooru, confidence: low}
   patterns: []
 
 - id: kinnikuman
@@ -14786,10 +14786,10 @@
     date: '2026-12-04'
     作例: 5
   elements:
-    - {id: kinniku, weight: core, note: 'danbooru muscular 80%（作例 5 枚のみ）', src: danbooru}
-    - {id: tebukuro, weight: sub, note: 'danbooru boxing_gloves 60%（作例 5 枚のみ）（共有 14% のため比重を下げた）', src: danbooru}
-    - {id: kurokami, weight: spice, note: 'danbooru black_hair 80%（作例 5 枚のみ）（共有 26% のため比重を下げた）', src: danbooru}
-    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 40%（作例 5 枚のみ）（共有 38% のため比重を下げた）', src: danbooru}
+    - {id: kinniku, weight: core, note: 'danbooru muscular 80%（作例 5 枚のみ）', src: danbooru, confidence: low}
+    - {id: tebukuro, weight: sub, note: 'danbooru boxing_gloves 60%（作例 5 枚のみ）（共有 14% のため比重を下げた）', src: danbooru, confidence: low}
+    - {id: kurokami, weight: spice, note: 'danbooru black_hair 80%（作例 5 枚のみ）（共有 26% のため比重を下げた）', src: danbooru, confidence: low}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 40%（作例 5 枚のみ）（共有 38% のため比重を下げた）', src: danbooru, confidence: low}
   patterns: []
 
 - id: miyauchi-renge
@@ -14994,9 +14994,9 @@
     date: '2026-12-04'
     作例: 4
   elements:
-    - {id: pinku-gami, weight: core, note: 'danbooru pink_hair 75%（作例 4 枚のみ）', src: danbooru}
-    - {id: chairo-no-me, weight: sub, note: 'danbooru brown_eyes 50%（作例 4 枚のみ）', src: danbooru}
-    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 100%（作例 4 枚のみ）（共有 44% のため比重を下げた）', src: danbooru}
+    - {id: pinku-gami, weight: core, note: 'danbooru pink_hair 75%（作例 4 枚のみ）', src: danbooru, confidence: low}
+    - {id: chairo-no-me, weight: sub, note: 'danbooru brown_eyes 50%（作例 4 枚のみ）', src: danbooru, confidence: low}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 100%（作例 4 枚のみ）（共有 44% のため比重を下げた）', src: danbooru, confidence: low}
   patterns: []
 
 - id: mona-genshin
@@ -16086,10 +16086,10 @@
     date: '2026-12-04'
     作例: 2
   elements:
-    - {id: chairo-no-me, weight: sub, note: 'danbooru brown_eyes 100%（作例 2 枚のみ）（共有 14% のため比重を下げた）', src: danbooru}
-    - {id: chapatsu, weight: sub, note: 'danbooru brown_hair 100%（作例 2 枚のみ）（共有 19% のため比重を下げた）', src: danbooru}
-    - {id: seifuku, weight: sub, note: 'danbooru school_uniform 50%（作例 2 枚のみ）', src: danbooru}
-    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 100%（作例 2 枚のみ）（共有 44% のため比重を下げた）', src: danbooru}
+    - {id: chairo-no-me, weight: sub, note: 'danbooru brown_eyes 100%（作例 2 枚のみ）（共有 14% のため比重を下げた）', src: danbooru, confidence: low}
+    - {id: chapatsu, weight: sub, note: 'danbooru brown_hair 100%（作例 2 枚のみ）（共有 19% のため比重を下げた）', src: danbooru, confidence: low}
+    - {id: seifuku, weight: sub, note: 'danbooru school_uniform 50%（作例 2 枚のみ）', src: danbooru, confidence: low}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 100%（作例 2 枚のみ）（共有 44% のため比重を下げた）', src: danbooru, confidence: low}
   patterns: []
 
 - id: natsume-rin
@@ -16392,9 +16392,9 @@
     date: '2026-12-04'
     作例: 9
   elements:
-    - {id: kinpatsu, weight: sub, note: 'danbooru blonde_hair 100%（作例 9 枚のみ）（共有 15% のため比重を下げた）', src: danbooru}
-    - {id: aome, weight: spice, note: 'danbooru blue_eyes 67%（作例 9 枚のみ）（共有 23% のため比重を下げた）', src: danbooru}
-    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 67%（作例 9 枚のみ）（共有 44% のため比重を下げた）', src: danbooru}
+    - {id: kinpatsu, weight: sub, note: 'danbooru blonde_hair 100%（作例 9 枚のみ）（共有 15% のため比重を下げた）', src: danbooru, confidence: low}
+    - {id: aome, weight: spice, note: 'danbooru blue_eyes 67%（作例 9 枚のみ）（共有 23% のため比重を下げた）', src: danbooru, confidence: low}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 67%（作例 9 枚のみ）（共有 44% のため比重を下げた）', src: danbooru, confidence: low}
   patterns: []
 
 - id: ninomae-inanis
@@ -16439,13 +16439,13 @@
     date: '2026-12-04'
     作例: 5
   elements:
-    - {id: chairo-no-me, weight: sub, note: 'danbooru brown_eyes 60%（作例 5 枚のみ）（共有 14% のため比重を下げた）', src: danbooru}
-    - {id: chapatsu, weight: sub, note: 'danbooru brown_hair 60%（作例 5 枚のみ）（共有 19% のため比重を下げた）', src: danbooru}
-    - {id: furiru, weight: sub, note: 'danbooru frills 40%（作例 5 枚のみ）', src: danbooru}
+    - {id: chairo-no-me, weight: sub, note: 'danbooru brown_eyes 60%（作例 5 枚のみ）（共有 14% のため比重を下げた）', src: danbooru, confidence: low}
+    - {id: chapatsu, weight: sub, note: 'danbooru brown_hair 60%（作例 5 枚のみ）（共有 19% のため比重を下げた）', src: danbooru, confidence: low}
+    - {id: furiru, weight: sub, note: 'danbooru frills 40%（作例 5 枚のみ）', src: danbooru, confidence: low}
     - {id: otaku, weight: sub, note: '資料: 「100%片思い」というタイトルの恋愛作品を密かに観たり読んだりしている。', src: gemini}
-    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 60%（作例 5 枚のみ）（共有 44% のため比重を下げた）', src: danbooru}
-    - {id: kurokami, weight: spice, note: 'danbooru black_hair 80%（作例 5 枚のみ）（共有 26% のため比重を下げた）', src: danbooru}
-    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 40%（作例 5 枚のみ）（共有 38% のため比重を下げた）', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 60%（作例 5 枚のみ）（共有 44% のため比重を下げた）', src: danbooru, confidence: low}
+    - {id: kurokami, weight: spice, note: 'danbooru black_hair 80%（作例 5 枚のみ）（共有 26% のため比重を下げた）', src: danbooru, confidence: low}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 40%（作例 5 枚のみ）（共有 38% のため比重を下げた）', src: danbooru, confidence: low}
   patterns: []
 
 - id: nishikigi-chisato
@@ -16640,11 +16640,11 @@
     date: '2026-12-04'
     作例: 6
   elements:
-    - {id: chairo-no-me, weight: sub, note: 'danbooru brown_eyes 50%（作例 6 枚のみ）', src: danbooru}
-    - {id: chapatsu, weight: sub, note: 'danbooru brown_hair 83%（作例 6 枚のみ）（共有 19% のため比重を下げた）', src: danbooru}
+    - {id: chairo-no-me, weight: sub, note: 'danbooru brown_eyes 50%（作例 6 枚のみ）', src: danbooru, confidence: low}
+    - {id: chapatsu, weight: sub, note: 'danbooru brown_hair 83%（作例 6 枚のみ）（共有 19% のため比重を下げた）', src: danbooru, confidence: low}
     - {id: kataomoi, weight: sub, note: '資料: 千秋に恋をしており、常に彼について回り、彼の「妻」であると主張している。', src: gemini}
     - {id: surechigai, weight: sub, note: '資料: 音楽に対する姿勢が千秋とすれ違う原因になると気づき、自身のために音楽を追求する意欲を身につけた。', src: gemini}
-    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 67%（作例 6 枚のみ）（共有 38% のため比重を下げた）', src: danbooru}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 67%（作例 6 枚のみ）（共有 38% のため比重を下げた）', src: danbooru, confidence: low}
   patterns: []
 
 - id: nohara-shinnosuke
@@ -16704,11 +16704,11 @@
     date: '2026-12-04'
     作例: 2
   elements:
-    - {id: bushouhige, weight: sub, note: 'danbooru facial_hair 50%（作例 2 枚のみ）', src: danbooru}
-    - {id: hakui, weight: sub, note: 'danbooru lab_coat 50%（作例 2 枚のみ）', src: danbooru}
-    - {id: pattsun, weight: sub, note: 'danbooru blunt_bangs 50%（作例 2 枚のみ）', src: danbooru}
-    - {id: pocchari, weight: sub, note: 'danbooru fat 50%（作例 2 枚のみ）', src: danbooru}
-    - {id: kurokami, weight: spice, note: 'danbooru black_hair 50%（作例 2 枚のみ）（共有 26% のため比重を下げた）', src: danbooru}
+    - {id: bushouhige, weight: sub, note: 'danbooru facial_hair 50%（作例 2 枚のみ）', src: danbooru, confidence: low}
+    - {id: hakui, weight: sub, note: 'danbooru lab_coat 50%（作例 2 枚のみ）', src: danbooru, confidence: low}
+    - {id: pattsun, weight: sub, note: 'danbooru blunt_bangs 50%（作例 2 枚のみ）', src: danbooru, confidence: low}
+    - {id: pocchari, weight: sub, note: 'danbooru fat 50%（作例 2 枚のみ）', src: danbooru, confidence: low}
+    - {id: kurokami, weight: spice, note: 'danbooru black_hair 50%（作例 2 枚のみ）（共有 26% のため比重を下げた）', src: danbooru, confidence: low}
   patterns: []
 
 - id: norman-yakusoku
@@ -17166,9 +17166,9 @@
     作例: 3
   elements:
     - {id: otaku, weight: core, note: '資料: アニメオタクであり、一番好きなアニメ『ラブ★ヒメ』のグッズを得るための熱意によって競技自転車選手に必要な能力を身につけた。', src: gemini}
-    - {id: uniform, weight: core, note: 'danbooru cycling_uniform 67%（作例 3 枚のみ）', src: danbooru}
+    - {id: uniform, weight: core, note: 'danbooru cycling_uniform 67%（作例 3 枚のみ）', src: danbooru, confidence: low}
     - {id: gishiki, weight: sub, note: '資料: クライミング（登坂）中に『ラブ★ヒメ』のテーマソングを歌う。', src: gemini}
-    - {id: seifuku, weight: sub, note: 'danbooru school_uniform 33%（作例 3 枚のみ）', src: danbooru}
+    - {id: seifuku, weight: sub, note: 'danbooru school_uniform 33%（作例 3 枚のみ）', src: danbooru, confidence: low}
   patterns: []
 
 - id: onodera-kosaki
@@ -17249,8 +17249,8 @@
     date: '2026-12-04'
     作例: 4
   elements:
-    - {id: uniform, weight: core, note: 'danbooru soccer_uniform 100%（作例 4 枚のみ）', src: danbooru}
-    - {id: chapatsu, weight: sub, note: 'danbooru brown_hair 50%（作例 4 枚のみ）', src: danbooru}
+    - {id: uniform, weight: core, note: 'danbooru soccer_uniform 100%（作例 4 枚のみ）', src: danbooru, confidence: low}
+    - {id: chapatsu, weight: sub, note: 'danbooru brown_hair 50%（作例 4 枚のみ）', src: danbooru, confidence: low}
   patterns: []
 
 - id: oreki-houtarou
@@ -17588,8 +17588,8 @@
     date: '2026-12-04'
     作例: 4
   elements:
-    - {id: chapatsu, weight: sub, note: 'danbooru brown_hair 75%（作例 4 枚のみ）（共有 19% のため比重を下げた）', src: danbooru}
-    - {id: gakki, weight: sub, note: 'danbooru instrument 50%（作例 4 枚のみ）', src: danbooru}
+    - {id: chapatsu, weight: sub, note: 'danbooru brown_hair 75%（作例 4 枚のみ）（共有 19% のため比重を下げた）', src: danbooru, confidence: low}
+    - {id: gakki, weight: sub, note: 'danbooru instrument 50%（作例 4 枚のみ）', src: danbooru, confidence: low}
   patterns: []
 
 - id: pecorine
@@ -18459,12 +18459,12 @@
     date: '2026-12-04'
     作例: 4
   elements:
-    - {id: gaitou, weight: sub, note: 'danbooru cape 50%（作例 4 枚のみ）', src: danbooru}
-    - {id: kinniku, weight: sub, note: 'danbooru muscular 50%（作例 4 枚のみ）', src: danbooru}
-    - {id: tebukuro, weight: sub, note: 'danbooru boxing_gloves 75%（作例 4 枚のみ）（共有 14% のため比重を下げた）', src: danbooru}
-    - {id: uniform, weight: sub, note: 'danbooru boxing_shorts 50%（作例 4 枚のみ）', src: danbooru}
-    - {id: kurokami, weight: spice, note: 'danbooru black_hair 75%（作例 4 枚のみ）（共有 26% のため比重を下げた）', src: danbooru}
-    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 50%（作例 4 枚のみ）（共有 38% のため比重を下げた）', src: danbooru}
+    - {id: gaitou, weight: sub, note: 'danbooru cape 50%（作例 4 枚のみ）', src: danbooru, confidence: low}
+    - {id: kinniku, weight: sub, note: 'danbooru muscular 50%（作例 4 枚のみ）', src: danbooru, confidence: low}
+    - {id: tebukuro, weight: sub, note: 'danbooru boxing_gloves 75%（作例 4 枚のみ）（共有 14% のため比重を下げた）', src: danbooru, confidence: low}
+    - {id: uniform, weight: sub, note: 'danbooru boxing_shorts 50%（作例 4 枚のみ）', src: danbooru, confidence: low}
+    - {id: kurokami, weight: spice, note: 'danbooru black_hair 75%（作例 4 枚のみ）（共有 26% のため比重を下げた）', src: danbooru, confidence: low}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 50%（作例 4 枚のみ）（共有 38% のため比重を下げた）', src: danbooru, confidence: low}
   patterns: []
 
 - id: riko
@@ -18588,14 +18588,14 @@
     date: '2026-12-04'
     作例: 1
   elements:
-    - {id: erufu, weight: core, note: 'danbooru pointy_ears 100%（作例 1 枚のみ）', src: danbooru}
-    - {id: gaitou, weight: core, note: 'danbooru hooded_coat 100%（作例 1 枚のみ）', src: danbooru}
-    - {id: midori-no-me, weight: core, note: 'danbooru green_eyes 100%（作例 1 枚のみ）', src: danbooru}
-    - {id: midorigami, weight: core, note: 'danbooru green_hair 100%（作例 1 枚のみ）', src: danbooru}
-    - {id: paakaa, weight: core, note: 'danbooru hood 100%（作例 1 枚のみ）', src: danbooru}
-    - {id: kyonyuu, weight: sub, note: 'danbooru large_breasts 100%（作例 1 枚のみ）（共有 8% のため比重を下げた）', src: danbooru}
-    - {id: ponytail, weight: sub, note: 'danbooru ponytail 100%（作例 1 枚のみ）（共有 8% のため比重を下げた）', src: danbooru}
-    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 100%（作例 1 枚のみ）（共有 44% のため比重を下げた）', src: danbooru}
+    - {id: erufu, weight: core, note: 'danbooru pointy_ears 100%（作例 1 枚のみ）', src: danbooru, confidence: low}
+    - {id: gaitou, weight: core, note: 'danbooru hooded_coat 100%（作例 1 枚のみ）', src: danbooru, confidence: low}
+    - {id: midori-no-me, weight: core, note: 'danbooru green_eyes 100%（作例 1 枚のみ）', src: danbooru, confidence: low}
+    - {id: midorigami, weight: core, note: 'danbooru green_hair 100%（作例 1 枚のみ）', src: danbooru, confidence: low}
+    - {id: paakaa, weight: core, note: 'danbooru hood 100%（作例 1 枚のみ）', src: danbooru, confidence: low}
+    - {id: kyonyuu, weight: sub, note: 'danbooru large_breasts 100%（作例 1 枚のみ）（共有 8% のため比重を下げた）', src: danbooru, confidence: low}
+    - {id: ponytail, weight: sub, note: 'danbooru ponytail 100%（作例 1 枚のみ）（共有 8% のため比重を下げた）', src: danbooru, confidence: low}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 100%（作例 1 枚のみ）（共有 44% のため比重を下げた）', src: danbooru, confidence: low}
   patterns: []
 
 - id: roronoa-zoro
@@ -18926,10 +18926,10 @@
     date: '2026-12-04'
     作例: 7
   elements:
-    - {id: mitsuami, weight: core, note: 'danbooru braid 100%（作例 7 枚のみ）', src: danbooru}
-    - {id: chapatsu, weight: sub, note: 'danbooru brown_hair 57%（作例 7 枚のみ）', src: danbooru}
-    - {id: seifuku, weight: sub, note: 'danbooru school_uniform 57%（作例 7 枚のみ）', src: danbooru}
-    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 57%（作例 7 枚のみ）（共有 44% のため比重を下げた）', src: danbooru}
+    - {id: mitsuami, weight: core, note: 'danbooru braid 100%（作例 7 枚のみ）', src: danbooru, confidence: low}
+    - {id: chapatsu, weight: sub, note: 'danbooru brown_hair 57%（作例 7 枚のみ）', src: danbooru, confidence: low}
+    - {id: seifuku, weight: sub, note: 'danbooru school_uniform 57%（作例 7 枚のみ）', src: danbooru, confidence: low}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 57%（作例 7 枚のみ）（共有 44% のため比重を下げた）', src: danbooru, confidence: low}
   patterns: []
 
 - id: ryuuzaki-umi
@@ -20643,13 +20643,13 @@
     date: '2026-12-04'
     作例: 4
   elements:
-    - {id: buki, weight: sub, note: 'danbooru holding_weapon 100%（作例 4 枚のみ）（共有 8% のため比重を下げた）', src: danbooru}
-    - {id: gaitou, weight: sub, note: 'danbooru coat 50%（作例 4 枚のみ）', src: danbooru}
-    - {id: hakui, weight: sub, note: 'danbooru white_coat 50%（作例 4 枚のみ）', src: danbooru}
-    - {id: tebukuro, weight: sub, note: 'danbooru gloves 50%（作例 4 枚のみ）', src: danbooru}
-    - {id: aome, weight: spice, note: 'danbooru blue_eyes 50%（作例 4 枚のみ）（共有 23% のため比重を下げた）', src: danbooru}
-    - {id: kurokami, weight: spice, note: 'danbooru black_hair 75%（作例 4 枚のみ）（共有 26% のため比重を下げた）', src: danbooru}
-    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 75%（作例 4 枚のみ）（共有 38% のため比重を下げた）', src: danbooru}
+    - {id: buki, weight: sub, note: 'danbooru holding_weapon 100%（作例 4 枚のみ）（共有 8% のため比重を下げた）', src: danbooru, confidence: low}
+    - {id: gaitou, weight: sub, note: 'danbooru coat 50%（作例 4 枚のみ）', src: danbooru, confidence: low}
+    - {id: hakui, weight: sub, note: 'danbooru white_coat 50%（作例 4 枚のみ）', src: danbooru, confidence: low}
+    - {id: tebukuro, weight: sub, note: 'danbooru gloves 50%（作例 4 枚のみ）', src: danbooru, confidence: low}
+    - {id: aome, weight: spice, note: 'danbooru blue_eyes 50%（作例 4 枚のみ）（共有 23% のため比重を下げた）', src: danbooru, confidence: low}
+    - {id: kurokami, weight: spice, note: 'danbooru black_hair 75%（作例 4 枚のみ）（共有 26% のため比重を下げた）', src: danbooru, confidence: low}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 75%（作例 4 枚のみ）（共有 38% のため比重を下げた）', src: danbooru, confidence: low}
   patterns: []
 
 - id: shinonome-nano
@@ -22422,7 +22422,7 @@
     date: '2026-12-04'
     作例: 1
   elements:
-    - {id: seifuku, weight: sub, note: 'danbooru school_uniform 100%（作例 1 枚のみ）（共有 16% のため比重を下げた）', src: danbooru}
+    - {id: seifuku, weight: sub, note: 'danbooru school_uniform 100%（作例 1 枚のみ）（共有 16% のため比重を下げた）', src: danbooru, confidence: low}
   patterns: []
 
 - id: tamura-yuri
@@ -22821,7 +22821,7 @@
     date: '2026-12-04'
     作例: 3
   elements:
-    - {id: uniform, weight: core, note: 'danbooru cycling_uniform 67%（作例 3 枚のみ）', src: danbooru}
+    - {id: uniform, weight: core, note: 'danbooru cycling_uniform 67%（作例 3 枚のみ）', src: danbooru, confidence: low}
   patterns: []
 
 - id: tezuka-kunimitsu
@@ -22840,10 +22840,10 @@
     date: '2026-12-04'
     作例: 6
   elements:
-    - {id: megane, weight: core, note: 'danbooru glasses 100%（作例 6 枚のみ）', src: danbooru}
-    - {id: chairo-no-me, weight: sub, note: 'danbooru brown_eyes 50%（作例 6 枚のみ）', src: danbooru}
-    - {id: chapatsu, weight: sub, note: 'danbooru brown_hair 100%（作例 6 枚のみ）（共有 19% のため比重を下げた）', src: danbooru}
-    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 83%（作例 6 枚のみ）（共有 38% のため比重を下げた）', src: danbooru}
+    - {id: megane, weight: core, note: 'danbooru glasses 100%（作例 6 枚のみ）', src: danbooru, confidence: low}
+    - {id: chairo-no-me, weight: sub, note: 'danbooru brown_eyes 50%（作例 6 枚のみ）', src: danbooru, confidence: low}
+    - {id: chapatsu, weight: sub, note: 'danbooru brown_hair 100%（作例 6 枚のみ）（共有 19% のため比重を下げた）', src: danbooru, confidence: low}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 83%（作例 6 枚のみ）（共有 38% のため比重を下げた）', src: danbooru, confidence: low}
   patterns: []
 
 - id: theresa-apocalypse
@@ -23329,10 +23329,10 @@
     date: '2026-12-04'
     作例: 8
   elements:
-    - {id: kasshoku, weight: core, note: 'danbooru dark_skin 75%（作例 8 枚のみ）', src: danbooru}
-    - {id: buki, weight: sub, note: 'danbooru weapon 50%（作例 8 枚のみ）', src: danbooru}
-    - {id: tebukuro, weight: sub, note: 'danbooru gloves 38%（作例 8 枚のみ）', src: danbooru}
-    - {id: wasou, weight: sub, note: 'danbooru japanese_clothes 38%（作例 8 枚のみ）', src: danbooru}
+    - {id: kasshoku, weight: core, note: 'danbooru dark_skin 75%（作例 8 枚のみ）', src: danbooru, confidence: low}
+    - {id: buki, weight: sub, note: 'danbooru weapon 50%（作例 8 枚のみ）', src: danbooru, confidence: low}
+    - {id: tebukuro, weight: sub, note: 'danbooru gloves 38%（作例 8 枚のみ）', src: danbooru, confidence: low}
+    - {id: wasou, weight: sub, note: 'danbooru japanese_clothes 38%（作例 8 枚のみ）', src: danbooru, confidence: low}
   patterns: []
 
 - id: touya-akira
@@ -23818,13 +23818,13 @@
     date: '2026-12-04'
     作例: 2
   elements:
-    - {id: uniform, weight: core, note: 'danbooru baseball_uniform 100%（作例 2 枚のみ）', src: danbooru}
-    - {id: kamen, weight: sub, note: 'danbooru mask 50%（作例 2 枚のみ）', src: danbooru}
-    - {id: kurome, weight: sub, note: 'danbooru black_eyes 50%（作例 2 枚のみ）', src: danbooru}
-    - {id: murasaki-gami, weight: sub, note: 'danbooru purple_hair 50%（作例 2 枚のみ）', src: danbooru}
-    - {id: tebukuro, weight: sub, note: 'danbooru gloves 50%（作例 2 枚のみ）', src: danbooru}
-    - {id: yaeba, weight: sub, note: 'danbooru fang 50%（作例 2 枚のみ）', src: danbooru}
-    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 100%（作例 2 枚のみ）（共有 38% のため比重を下げた）', src: danbooru}
+    - {id: uniform, weight: core, note: 'danbooru baseball_uniform 100%（作例 2 枚のみ）', src: danbooru, confidence: low}
+    - {id: kamen, weight: sub, note: 'danbooru mask 50%（作例 2 枚のみ）', src: danbooru, confidence: low}
+    - {id: kurome, weight: sub, note: 'danbooru black_eyes 50%（作例 2 枚のみ）', src: danbooru, confidence: low}
+    - {id: murasaki-gami, weight: sub, note: 'danbooru purple_hair 50%（作例 2 枚のみ）', src: danbooru, confidence: low}
+    - {id: tebukuro, weight: sub, note: 'danbooru gloves 50%（作例 2 枚のみ）', src: danbooru, confidence: low}
+    - {id: yaeba, weight: sub, note: 'danbooru fang 50%（作例 2 枚のみ）', src: danbooru, confidence: low}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 100%（作例 2 枚のみ）（共有 38% のため比重を下げた）', src: danbooru, confidence: low}
   patterns: []
 
 - id: undyne
@@ -23905,14 +23905,14 @@
     date: '2026-12-04'
     作例: 5
   elements:
-    - {id: buki, weight: sub, note: 'danbooru weapon 40%（作例 5 枚のみ）', src: danbooru}
-    - {id: chairo-no-me, weight: sub, note: 'danbooru brown_eyes 80%（作例 5 枚のみ）（共有 14% のため比重を下げた）', src: danbooru}
-    - {id: chapatsu, weight: sub, note: 'danbooru brown_hair 80%（作例 5 枚のみ）（共有 19% のため比重を下げた）', src: danbooru}
-    - {id: kishi, weight: sub, note: 'danbooru armor 40%（作例 5 枚のみ）', src: danbooru}
-    - {id: seifuku, weight: sub, note: 'danbooru school_uniform 40%（作例 5 枚のみ）', src: danbooru}
-    - {id: tebukuro, weight: sub, note: 'danbooru gloves 40%（作例 5 枚のみ）', src: danbooru}
-    - {id: yoroi, weight: sub, note: 'danbooru armor 40%（作例 5 枚のみ）', src: danbooru}
-    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 60%（作例 5 枚のみ）（共有 38% のため比重を下げた）', src: danbooru}
+    - {id: buki, weight: sub, note: 'danbooru weapon 40%（作例 5 枚のみ）', src: danbooru, confidence: low}
+    - {id: chairo-no-me, weight: sub, note: 'danbooru brown_eyes 80%（作例 5 枚のみ）（共有 14% のため比重を下げた）', src: danbooru, confidence: low}
+    - {id: chapatsu, weight: sub, note: 'danbooru brown_hair 80%（作例 5 枚のみ）（共有 19% のため比重を下げた）', src: danbooru, confidence: low}
+    - {id: kishi, weight: sub, note: 'danbooru armor 40%（作例 5 枚のみ）', src: danbooru, confidence: low}
+    - {id: seifuku, weight: sub, note: 'danbooru school_uniform 40%（作例 5 枚のみ）', src: danbooru, confidence: low}
+    - {id: tebukuro, weight: sub, note: 'danbooru gloves 40%（作例 5 枚のみ）', src: danbooru, confidence: low}
+    - {id: yoroi, weight: sub, note: 'danbooru armor 40%（作例 5 枚のみ）', src: danbooru, confidence: low}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 60%（作例 5 枚のみ）（共有 38% のため比重を下げた）', src: danbooru, confidence: low}
   patterns: []
 
 - id: urameshi-yuusuke
@@ -24445,9 +24445,9 @@
     date: '2026-12-04'
     作例: 8
   elements:
-    - {id: megane, weight: core, note: 'danbooru glasses 75%（作例 8 枚のみ）', src: danbooru}
-    - {id: aome, weight: spice, note: 'danbooru blue_eyes 50%（作例 8 枚のみ）（共有 23% のため比重を下げた）', src: danbooru}
-    - {id: kurokami, weight: spice, note: 'danbooru black_hair 88%（作例 8 枚のみ）（共有 26% のため比重を下げた）', src: danbooru}
+    - {id: megane, weight: core, note: 'danbooru glasses 75%（作例 8 枚のみ）', src: danbooru, confidence: low}
+    - {id: aome, weight: spice, note: 'danbooru blue_eyes 50%（作例 8 枚のみ）（共有 23% のため比重を下げた）', src: danbooru, confidence: low}
+    - {id: kurokami, weight: spice, note: 'danbooru black_hair 88%（作例 8 枚のみ）（共有 26% のため比重を下げた）', src: danbooru, confidence: low}
   patterns: []
 
 - id: wei-wuxian
@@ -24723,11 +24723,11 @@
     date: '2026-12-04'
     作例: 1
   elements:
-    - {id: hikari-nashi, weight: core, note: 'danbooru empty_eyes 100%（作例 1 枚のみ）', src: danbooru}
-    - {id: buki, weight: sub, note: 'danbooru weapon 100%（作例 1 枚のみ）（共有 8% のため比重を下げた）', src: danbooru}
-    - {id: chairo-no-me, weight: sub, note: 'danbooru brown_eyes 100%（作例 1 枚のみ）（共有 14% のため比重を下げた）', src: danbooru}
-    - {id: chapatsu, weight: sub, note: 'danbooru brown_hair 100%（作例 1 枚のみ）（共有 19% のため比重を下げた）', src: danbooru}
-    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 100%（作例 1 枚のみ）（共有 44% のため比重を下げた）', src: danbooru}
+    - {id: hikari-nashi, weight: core, note: 'danbooru empty_eyes 100%（作例 1 枚のみ）', src: danbooru, confidence: low}
+    - {id: buki, weight: sub, note: 'danbooru weapon 100%（作例 1 枚のみ）（共有 8% のため比重を下げた）', src: danbooru, confidence: low}
+    - {id: chairo-no-me, weight: sub, note: 'danbooru brown_eyes 100%（作例 1 枚のみ）（共有 14% のため比重を下げた）', src: danbooru, confidence: low}
+    - {id: chapatsu, weight: sub, note: 'danbooru brown_hair 100%（作例 1 枚のみ）（共有 19% のため比重を下げた）', src: danbooru, confidence: low}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 100%（作例 1 枚のみ）（共有 44% のため比重を下げた）', src: danbooru, confidence: low}
   patterns: []
 
 - id: yagami-taichi
@@ -24948,16 +24948,16 @@
     date: '2026-12-04'
     作例: 2
   elements:
-    - {id: chairo-no-me, weight: sub, note: 'danbooru brown_eyes 50%（作例 2 枚のみ）', src: danbooru}
-    - {id: chapatsu, weight: sub, note: 'danbooru brown_hair 100%（作例 2 枚のみ）（共有 19% のため比重を下げた）', src: danbooru}
-    - {id: jitome, weight: sub, note: 'danbooru half-closed_eyes 50%（作例 2 枚のみ）', src: danbooru}
-    - {id: kin-no-me, weight: sub, note: 'danbooru yellow_eyes 50%（作例 2 枚のみ）', src: danbooru}
-    - {id: kusekke, weight: sub, note: 'danbooru wavy_hair 50%（作例 2 枚のみ）', src: danbooru}
-    - {id: pattsun, weight: sub, note: 'danbooru blunt_bangs 50%（作例 2 枚のみ）', src: danbooru}
-    - {id: seifuku, weight: sub, note: 'danbooru school_uniform 100%（作例 2 枚のみ）（共有 16% のため比重を下げた）', src: danbooru}
-    - {id: semi-long, weight: sub, note: 'danbooru medium_hair 50%（作例 2 枚のみ）', src: danbooru}
-    - {id: tareme, weight: sub, note: 'danbooru tareme 50%（作例 2 枚のみ）', src: danbooru}
-    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 50%（作例 2 枚のみ）（共有 44% のため比重を下げた）', src: danbooru}
+    - {id: chairo-no-me, weight: sub, note: 'danbooru brown_eyes 50%（作例 2 枚のみ）', src: danbooru, confidence: low}
+    - {id: chapatsu, weight: sub, note: 'danbooru brown_hair 100%（作例 2 枚のみ）（共有 19% のため比重を下げた）', src: danbooru, confidence: low}
+    - {id: jitome, weight: sub, note: 'danbooru half-closed_eyes 50%（作例 2 枚のみ）', src: danbooru, confidence: low}
+    - {id: kin-no-me, weight: sub, note: 'danbooru yellow_eyes 50%（作例 2 枚のみ）', src: danbooru, confidence: low}
+    - {id: kusekke, weight: sub, note: 'danbooru wavy_hair 50%（作例 2 枚のみ）', src: danbooru, confidence: low}
+    - {id: pattsun, weight: sub, note: 'danbooru blunt_bangs 50%（作例 2 枚のみ）', src: danbooru, confidence: low}
+    - {id: seifuku, weight: sub, note: 'danbooru school_uniform 100%（作例 2 枚のみ）（共有 16% のため比重を下げた）', src: danbooru, confidence: low}
+    - {id: semi-long, weight: sub, note: 'danbooru medium_hair 50%（作例 2 枚のみ）', src: danbooru, confidence: low}
+    - {id: tareme, weight: sub, note: 'danbooru tareme 50%（作例 2 枚のみ）', src: danbooru, confidence: low}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 50%（作例 2 枚のみ）（共有 44% のため比重を下げた）', src: danbooru, confidence: low}
   patterns: []
 
 - id: yang-wen-li
@@ -25247,13 +25247,13 @@
     date: '2026-12-04'
     作例: 2
   elements:
-    - {id: choker, weight: sub, note: 'danbooru collar 50%（作例 2 枚のみ）', src: danbooru}
-    - {id: hikari-nashi, weight: sub, note: 'danbooru empty_eyes 50%（作例 2 枚のみ）', src: danbooru}
-    - {id: kuma, weight: sub, note: 'danbooru bags_under_eyes 50%（作例 2 枚のみ）', src: danbooru}
-    - {id: namida-bokuro, weight: sub, note: 'danbooru mole_under_mouth 50%（作例 2 枚のみ）', src: danbooru}
-    - {id: seifuku, weight: sub, note: 'danbooru school_uniform 100%（作例 2 枚のみ）（共有 16% のため比重を下げた）', src: danbooru}
-    - {id: kurokami, weight: spice, note: 'danbooru black_hair 100%（作例 2 枚のみ）（共有 26% のため比重を下げた）', src: danbooru}
-    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 50%（作例 2 枚のみ）（共有 38% のため比重を下げた）', src: danbooru}
+    - {id: choker, weight: sub, note: 'danbooru collar 50%（作例 2 枚のみ）', src: danbooru, confidence: low}
+    - {id: hikari-nashi, weight: sub, note: 'danbooru empty_eyes 50%（作例 2 枚のみ）', src: danbooru, confidence: low}
+    - {id: kuma, weight: sub, note: 'danbooru bags_under_eyes 50%（作例 2 枚のみ）', src: danbooru, confidence: low}
+    - {id: namida-bokuro, weight: sub, note: 'danbooru mole_under_mouth 50%（作例 2 枚のみ）', src: danbooru, confidence: low}
+    - {id: seifuku, weight: sub, note: 'danbooru school_uniform 100%（作例 2 枚のみ）（共有 16% のため比重を下げた）', src: danbooru, confidence: low}
+    - {id: kurokami, weight: spice, note: 'danbooru black_hair 100%（作例 2 枚のみ）（共有 26% のため比重を下げた）', src: danbooru, confidence: low}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 50%（作例 2 枚のみ）（共有 38% のため比重を下げた）', src: danbooru, confidence: low}
   patterns: []
 
 - id: yoshioka-futaba
@@ -25272,12 +25272,12 @@
     date: '2026-12-04'
     作例: 2
   elements:
-    - {id: chairo-no-me, weight: sub, note: 'danbooru brown_eyes 100%（作例 2 枚のみ）（共有 14% のため比重を下げた）', src: danbooru}
-    - {id: chapatsu, weight: sub, note: 'danbooru brown_hair 100%（作例 2 枚のみ）（共有 19% のため比重を下げた）', src: danbooru}
-    - {id: sakotsu, weight: sub, note: 'danbooru collarbone 50%（作例 2 枚のみ）', src: danbooru}
-    - {id: seifuku, weight: sub, note: 'danbooru school_uniform 50%（作例 2 枚のみ）', src: danbooru}
-    - {id: semi-long, weight: sub, note: 'danbooru medium_hair 50%（作例 2 枚のみ）', src: danbooru}
-    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 50%（作例 2 枚のみ）（共有 44% のため比重を下げた）', src: danbooru}
+    - {id: chairo-no-me, weight: sub, note: 'danbooru brown_eyes 100%（作例 2 枚のみ）（共有 14% のため比重を下げた）', src: danbooru, confidence: low}
+    - {id: chapatsu, weight: sub, note: 'danbooru brown_hair 100%（作例 2 枚のみ）（共有 19% のため比重を下げた）', src: danbooru, confidence: low}
+    - {id: sakotsu, weight: sub, note: 'danbooru collarbone 50%（作例 2 枚のみ）', src: danbooru, confidence: low}
+    - {id: seifuku, weight: sub, note: 'danbooru school_uniform 50%（作例 2 枚のみ）', src: danbooru, confidence: low}
+    - {id: semi-long, weight: sub, note: 'danbooru medium_hair 50%（作例 2 枚のみ）', src: danbooru, confidence: low}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 50%（作例 2 枚のみ）（共有 44% のため比重を下げた）', src: danbooru, confidence: low}
   patterns: []
 
 - id: yubel
@@ -25573,9 +25573,9 @@
     date: '2026-12-04'
     作例: 7
   elements:
-    - {id: chapatsu, weight: sub, note: 'danbooru brown_hair 43%（作例 7 枚のみ）', src: danbooru}
-    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 100%（作例 7 枚のみ）（共有 44% のため比重を下げた）', src: danbooru}
-    - {id: kurokami, weight: spice, note: 'danbooru black_hair 43%（作例 7 枚のみ）（共有 26% のため比重を下げた）', src: danbooru}
+    - {id: chapatsu, weight: sub, note: 'danbooru brown_hair 43%（作例 7 枚のみ）', src: danbooru, confidence: low}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 100%（作例 7 枚のみ）（共有 44% のため比重を下げた）', src: danbooru, confidence: low}
+    - {id: kurokami, weight: spice, note: 'danbooru black_hair 43%（作例 7 枚のみ）（共有 26% のため比重を下げた）', src: danbooru, confidence: low}
   patterns: []
 
 - id: yuuka-blue-archive
