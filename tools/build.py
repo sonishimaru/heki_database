@@ -358,6 +358,8 @@ def build(elements: dict, patterns: dict, characters: dict, groups: list, axis_i
                         "weight": item.get("weight", "sub"),
                         "note": item.get("note", ""),
                         "src": item.get("src", ""),
+                        # 88巡目に足した。母数 10 枚未満の要素が low になる。
+                        "confidence": item.get("confidence", ""),
                     }
                     for item in items
                 ],

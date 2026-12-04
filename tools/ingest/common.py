@@ -137,7 +137,15 @@ def emit_character_yaml(entry: dict) -> str:
     for item in sorted(entry["elements"], key=lambda x: (WEIGHT_ORDER[x["weight"]], x["id"])):
         note = f", note: {yaml_quote(item['note'])}" if item.get("note") else ""
         src = f", src: {item['src']}" if item.get("src") else ""
-        out.append(f"    - {{id: {item['id']}, weight: {item['weight']}{note}{src}}}")
+        # confidence は 88巡目に足した。87巡目に merge.py で母数 10 枚未満の
+        # 要素を low に落としたつもりだったが、ここが id/weight/note/src の
+        # 4 つしか書いていなかったので記録に 1 件も出ていなかった。
+        # analysis（74巡目）と image.media（80巡目）と同じ罠で 3 度目。
+        # low 以外は既定なので書かない（既存の記録を無駄に膨らませない）。
+        conf = ", confidence: low" if item.get("confidence") == "low" else ""
+        out.append(
+            f"    - {{id: {item['id']}, weight: {item['weight']}{note}{src}{conf}}}"
+        )
 
     patterns = entry.get("patterns") or []
     out.append(f"  patterns: [{', '.join(patterns)}]")
