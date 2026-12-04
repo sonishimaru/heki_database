@@ -157,6 +157,61 @@ def report_orphans() -> None:
         print("  なし")
 
 
+def report_thresholds(suggestions: list[dict]) -> None:
+    """既定より高く設定した閾値が、何を弾いているかを見る。
+
+    89巡目に、66巡目から使ってきた規則（0.30〜閾値の帯に 2 名以上居るときだけ
+    下げる）が機能しなくなっているのに気付いた。収録が 1126 名まで増えた今、
+    286 語のうち 68 語がその条件を満たす。黒髪 18 名・長髪 29 名・青い目 24 名
+    のような基本の語まで並ぶ。11巡目に測った通り「閾値に届かなかった側は
+    0.30〜0.35 に密集していて境界に谷が無い」ので、母数が増えれば全ての語が
+    条件を満たしてしまう。286 語の 4 分の 1 で発火する条件は規則ではない。
+
+    82巡目にゴーグルを 0.30 へ下げたとき、この規則を根拠にした。実測は
+    ウソップ 0.3455・銀狼 0.3064 で、どちらも既定 0.35 のすぐ下、つまり
+    ただの裾だった。付いた 2 名は目で見て正しかったので戻さないが、
+    判断の根拠としては弱かった。
+
+    代わりに出すのはこれ。既定より高く設定した閾値について、既定（0.35）と
+    その閾値の間に居る実測を数える。高く設定したのは「そのタグは該当率が
+    高いから」という意図なので、間に人が居るのは想定通りでもある。だから
+    これは規則ではなく診断で、下げるかどうかは人が決める。
+    """
+    import yaml as _yaml
+
+    wd = _yaml.safe_load((ROOT / "tools" / "ingest" / "wd_map.yaml").read_text(encoding="utf-8"))
+    default = (wd.get("defaults") or {}).get("threshold", 0.35)
+    names = {}
+    for path in sorted((ROOT / "data" / "elements").glob("*.yaml")):
+        for item in _yaml.safe_load(path.read_text(encoding="utf-8")) or []:
+            names[item["id"]] = item.get("name")
+
+    seen: dict[str, list[tuple[float, str, float]]] = {}
+    for entry in suggestions:
+        for miss in entry.get("near_miss") or []:
+            seen.setdefault(miss["id"], []).append(
+                (miss["frequency"], entry.get("name"), miss["threshold"])
+            )
+
+    rows = []
+    for wid, values in seen.items():
+        threshold = values[0][2]
+        if threshold <= default:
+            continue
+        above = sorted((v for v in values if v[0] > default), reverse=True)
+        if len(above) >= 2:
+            rows.append((len(above), threshold, wid, above[:4]))
+    rows.sort(key=lambda x: -x[0])
+
+    print(f"\n■ 既定（{default}）より高い閾値が弾いている実測: {len(rows)} 語")
+    print("  高くしたのは意図なので、居ること自体は異常ではない。下げるかは人が決める。")
+    for count, threshold, wid, top in rows:
+        head = "・".join(f"{name} {freq:.3f}" for freq, name, _ in top)
+        print(f"  {names.get(wid, wid)}（閾値 {threshold}）… {count} 名が間に居る: {head}")
+    if not rows:
+        print("  なし")
+
+
 def report_thin_sample(db: dict) -> None:
     """母数が小さすぎて閾値が意味を失っている記録を洗い出す。
 
@@ -602,6 +657,8 @@ def main() -> None:
         report_images(db)
     if which in ("all", "thin"):
         report_thin_sample(db)
+    if which in ("all", "thresholds"):
+        report_thresholds(suggestions)
     if which in ("all", "identity"):
         report_identity(db)
     if which in ("all", "chars"):
