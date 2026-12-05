@@ -319,6 +319,27 @@ def danbooru_sample_size(path: Path) -> int | None:
 SMALL_SAMPLE = 10
 
 
+def danbooru_figure_tag(path: Path) -> str | None:
+    """その人物の solo 絵に付く 1girl / 1boy の割合。
+
+    90巡目に足した。日次の手順は「作品・年代・性別が偏らないように」と
+    言っているのに、性別だけ一度も測れていなかった。AniList の gender は
+    記録に残しておらず、取得率も 9 割なので当てにならない。
+    Danbooru の 1girl / 1boy は related_tags に必ず出ていて、GENERIC_TAGS に
+    入れて捨てていただけなので、割合だけ拾って記録に残す。
+
+    これは「その人物がどう描かれているか」のタグであって、人物の属性を
+    こちらで決めるものではない。収録の偏りを数えるためだけに置く。
+    """
+    payload = json.loads(path.read_text(encoding="utf-8"))
+    freq = {row["name"]: row["frequency"] for row in payload.get("related_tags") or [] if row.get("name")}
+    girl, boy = freq.get("1girl", 0.0), freq.get("1boy", 0.0)
+    if max(girl, boy) < 0.5:
+        return None
+    tag = "1girl" if girl >= boy else "1boy"
+    return f"{tag} {max(girl, boy):.0%}"
+
+
 def from_danbooru(path: Path, sample: int | None = None) -> list[dict]:
     """Danbooru の関連タグ頻度（群衆合意）を見出し語へ翻訳する。
 
@@ -559,6 +580,7 @@ def main() -> int:
             "cuts": args.cuts,
             "date": args.date,
             "作例": danbooru_sample_size(args.danbooru) if args.danbooru else None,
+            "作画": danbooru_figure_tag(args.danbooru) if args.danbooru else None,
         },
         # 88巡目に confidence を足した。ここは 4 つめの固定列だった。
         # merge.py が confidence を付け、merge() も保っていたのに、記録を

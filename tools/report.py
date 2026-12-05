@@ -157,6 +157,49 @@ def report_orphans() -> None:
         print("  なし")
 
 
+def report_balance(db: dict) -> None:
+    """収録の偏りを数える。作品・年代・作画タグの 3 つ。
+
+    日次の手順は「作品・年代・性別が偏らないように」と言っているのに、
+    性別だけ数える手が無かった。90巡目に、Danbooru の 1girl / 1boy の
+    割合を記録へ残すようにした（analysis.作画）。これは「その人物がどう
+    描かれているか」のタグで、人物の属性をこちらで決めるものではない。
+    偏りを数えるためだけに置いてある。全件を取り直すまで埋まらない。
+    """
+    chars = db["characters"]
+    print(f"\n■ 収録の偏り（{len(chars)} 名）")
+
+    # 1950 年より前は手で書いた古典（竹取物語 900 年・ホームズ 1887 年など）で、
+    # 年は正しく刊行年。10 年刻みにすると 1 件ずつ並んで読めないので束ねる。
+    decades: Counter = Counter()
+    for c in chars:
+        year = c.get("year")
+        if not isinstance(year, int):
+            decades[0] += 1
+        elif year < 1950:
+            decades[1] += 1
+        else:
+            decades[year // 10 * 10] += 1
+    print("  年代:")
+    for dec in sorted(decades):
+        label = {0: "年不明", 1: "1950年以前"}.get(dec, f"{dec}年代")
+        n = decades[dec]
+        print(f"    {label:>10}  {n:4d} 名 ({n / len(chars) * 100:4.1f}%)")
+
+    works = Counter(c.get("work") for c in chars)
+    print(f"  作品: {len(works)} 作品。上位 5 件は")
+    for work, n in works.most_common(5):
+        print(f"    {n:3d} 名  {work}")
+
+    figure: Counter = Counter()
+    for c in chars:
+        tag = ((c.get("analysis") or {}).get("作画") or "").split(" ")[0]
+        figure[tag or "（未取得）"] += 1
+    print("  作画タグ（Danbooru の 1girl / 1boy。偏りを数えるためだけの指標）:")
+    for tag, n in figure.most_common():
+        print(f"    {tag:>10}  {n:4d} 名 ({n / len(chars) * 100:4.1f}%)")
+
+
 def report_thresholds(suggestions: list[dict]) -> None:
     """既定より高く設定した閾値が、何を弾いているかを見る。
 
@@ -659,6 +702,8 @@ def main() -> None:
         report_thin_sample(db)
     if which in ("all", "thresholds"):
         report_thresholds(suggestions)
+    if which in ("all", "balance"):
+        report_balance(db)
     if which in ("all", "identity"):
         report_identity(db)
     if which in ("all", "chars"):

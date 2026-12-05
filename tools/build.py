@@ -31,7 +31,7 @@ WEIGHTS = ("core", "sub", "spice")
 # 通したつもりで、肝心の最後の関門を素通りさせていた。
 # 項目を増やすときは 3 箇所すべて（merge.py で入れる・common.py で書く・
 # ここで許す）を直し、その項目が入ったファイルで build.py を走らせる。
-ANALYSIS_KEYS = ("method", "model", "frames", "cuts", "date", "作例")
+ANALYSIS_KEYS = ("method", "model", "frames", "cuts", "date", "作例", "作画")
 FORMULA_KEYS = ("subject", "delta", "trigger", "condition", "observer")
 
 
