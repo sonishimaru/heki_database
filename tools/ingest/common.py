@@ -80,6 +80,16 @@ def decide_weight(coverage: float, score: float) -> str:
 
 
 def confidence_of(score: float) -> str:
+    """頻度の帯から信頼度を決める。
+
+    記録に書かれる confidence: low には原因が 2 つある。90巡目に数えると
+    1090 語のうち 198 語が「作例が少ない」（merge.py が母数 10 枚未満で
+    low に落とした分。note に「（作例 N 枚のみ）」が付く）で、残り 892 語は
+    ここで決まる「頻度が 0.45 未満」である。どちらも信頼度は低いが理由が
+    違うので、区別したいときは note を見る。
+    88巡目に confidence を記録へ書き始めたとき、low はすべて作例の少なさ
+    だと思って報告したが、それは誤りだった。
+    """
     if score >= 0.75:
         return "high"
     if score >= 0.45:

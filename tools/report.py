@@ -286,7 +286,19 @@ def report_thin_sample(db: dict) -> None:
         if dan:
             rows.append((n, len(dan), c))
     rows.sort(key=lambda x: (x[0], -x[1]))
+    # confidence: low は原因が 2 つある。ここで内訳も出して、取り違えないようにする。
+    thin_low = freq_low = 0
+    for c in db["characters"]:
+        for e in c.get("elements") or []:
+            if e.get("confidence") != "low":
+                continue
+            if "枚のみ" in (e.get("note") or ""):
+                thin_low += 1
+            else:
+                freq_low += 1
     print(f"\n■ 母数が 10 枚以下なのに danbooru 由来の要素を持つ記録: {len(rows)} 件")
+    print(f"  confidence: low の内訳 … 作例が少ない {thin_low} 語 ／ "
+          f"頻度が 0.45 未満 {freq_low} 語（原因が 2 つあるので note で区別する）")
     print("  母数 1 枚ならその絵のタグは全部 100% になり、閾値が効かない。")
     print("  群衆合意ではなく 1 枚の絵を見ていることになる。")
     for n, dn, c in rows[:30]:
