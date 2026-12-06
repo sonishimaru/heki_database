@@ -1629,7 +1629,7 @@
   near_miss:
   - id: kusekke
     tag: hair_between_eyes
-    frequency: 0.2952
+    frequency: 0.2954
     threshold: 0.5
   - id: seifuku
     tag: school_uniform
@@ -4247,16 +4247,20 @@
   near_miss:
   - id: twintail
     tag: twintails
-    frequency: 0.3158
+    frequency: 0.3152
     threshold: 0.35
   - id: akame
     tag: red_eyes
-    frequency: 0.3105
+    frequency: 0.3117
     threshold: 0.35
   - id: buki
     tag: knife
-    frequency: 0.2281
+    frequency: 0.2277
     threshold: 0.35
+  - id: kusekke
+    tag: hair_between_eyes
+    frequency: 0.1506
+    threshold: 0.5
   new_tag_proposals: []
 - id: gastly
   name: ゴース
@@ -4804,6 +4808,36 @@
   - id: semi-long
     tag: medium_hair
     frequency: 0.2134
+    threshold: 0.35
+  new_tag_proposals: []
+- id: hanma-baki
+  name: 範馬刃牙
+  date: '2026-12-06'
+  unmapped_danbooru:
+  - tag: mole_above_mouth
+    frequency: 0.5
+  - tag: scar_on_arm
+    frequency: 0.4
+  near_miss:
+  - id: sakotsu
+    tag: collarbone
+    frequency: 0.2
+    threshold: 0.35
+  - id: kurokami
+    tag: black_hair
+    frequency: 0.2
+    threshold: 0.35
+  - id: akame
+    tag: red_eyes
+    frequency: 0.2
+    threshold: 0.35
+  - id: kin-no-me
+    tag: orange_eyes
+    frequency: 0.2
+    threshold: 0.35
+  - id: chairo-no-me
+    tag: brown_eyes
+    frequency: 0.2
     threshold: 0.35
   new_tag_proposals: []
 - id: harlock
@@ -9736,6 +9770,40 @@
     frequency: 0.1861
     threshold: 0.5
   new_tag_proposals: []
+- id: kodai-susumu
+  name: 古代進
+  date: '2026-12-06'
+  unmapped_danbooru:
+  - tag: spacecraft
+    frequency: 0.5
+  - tag: yamato_(uchuu_senkan_yamato)
+    frequency: 0.5
+  near_miss:
+  - id: buki
+    tag: weapon
+    frequency: 0.3333
+    threshold: 0.35
+  - id: chairo-no-me
+    tag: brown_eyes
+    frequency: 0.3333
+    threshold: 0.35
+  - id: kinpatsu
+    tag: blonde_hair
+    frequency: 0.1667
+    threshold: 0.35
+  - id: midori-no-me
+    tag: green_eyes
+    frequency: 0.1667
+    threshold: 0.35
+  - id: kishi
+    tag: armor
+    frequency: 0.1667
+    threshold: 0.4
+  - id: yoroi
+    tag: armor
+    frequency: 0.1667
+    threshold: 0.35
+  new_tag_proposals: []
 - id: koito-yuu
   name: 小糸侑
   date: '2026-12-05'
@@ -12542,7 +12610,7 @@
   near_miss:
   - id: hinnyuu
     tag: small_breasts
-    frequency: 0.2674
+    frequency: 0.2676
     threshold: 0.5
   new_tag_proposals: []
 - id: misaki-mei
@@ -14720,6 +14788,28 @@
   - name: noroi
     axis: 物語役割 / 状態
     reason: ターボババアという妖怪に呪われており、元の姿に戻ろうとしているため。
+- id: okita-juuzou
+  name: 沖田十三
+  date: '2026-12-06'
+  unmapped_danbooru:
+  - tag: old
+    frequency: 0.5
+  - tag: old_man
+    frequency: 0.5
+  - tag: anchor_symbol
+    frequency: 0.375
+  - tag: full_beard
+    frequency: 0.375
+  near_miss:
+  - id: shirogami
+    tag: white_hair
+    frequency: 0.25
+    threshold: 0.35
+  - id: kinniku
+    tag: large_pectorals
+    frequency: 0.25
+    threshold: 0.35
+  new_tag_proposals: []
 - id: okita-sougo
   name: 沖田総悟
   date: '2026-12-05'
@@ -19984,6 +20074,24 @@
     tag: large_breasts
     frequency: 0.172
     threshold: 0.5
+  new_tag_proposals: []
+- id: toki-hokuto
+  name: トキ
+  date: '2026-12-06'
+  unmapped_danbooru: []
+  near_miss:
+  - id: shirogami
+    tag: grey_hair
+    frequency: 0.2889
+    threshold: 0.35
+  - id: kinniku
+    tag: muscular
+    frequency: 0.2667
+    threshold: 0.35
+  - id: aome
+    tag: blue_eyes
+    frequency: 0.2
+    threshold: 0.35
   new_tag_proposals: []
 - id: tokitou-muichirou
   name: 時透無一郎

@@ -2002,7 +2002,7 @@
   analysis:
     method: danbooru+auto
     date: '2026-12-06'
-    作例: 5730
+    作例: 5731
     作画: '1girl 100%'
   elements:
     - {id: aogami, weight: core, note: 'danbooru blue_hair 84%', src: danbooru}
@@ -5185,7 +5185,7 @@
   analysis:
     method: danbooru+auto
     date: '2026-12-06'
-    作例: 570
+    作例: 571
     作画: '1girl 100%'
   elements:
     - {id: pinku-gami, weight: core, note: 'danbooru pink_hair 90%', src: danbooru}
@@ -5826,6 +5826,30 @@
     - {id: chapatsu, weight: sub, note: 'danbooru brown_hair 74%（共有 19% のため比重を下げた）', src: danbooru}
     - {id: gantai, weight: sub, note: 'danbooru eyepatch 38%', src: danbooru, confidence: low}
     - {id: ponytail, weight: sub, note: 'danbooru ponytail 54%', src: danbooru}
+  patterns: []
+
+- id: hanma-baki
+  name: 範馬刃牙
+  kana: はんまばき
+  work: グラップラー刃牙
+  year: 1991
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b10498-Ep1aY2liGmIA.png'
+    page: 'https://anilist.co/character/10498'
+    credit: AniList
+    media: 'バキ / Baki / 範馬刃牙 / Hanma Baki / バキ 大擂台賽編 / Baki: Dai Raitaisai-hen / 範馬刃牙 シーズン２ / Hanma Baki Season 2 / グラップラー刃牙 (TV) / Grappler Baki (TV)'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-06'
+    作例: 10
+    作画: '1boy 90%'
+  elements:
+    - {id: kinniku, weight: core, note: 'danbooru muscular 70%', src: danbooru}
+    - {id: chapatsu, weight: sub, note: 'danbooru brown_hair 40%', src: danbooru, confidence: low}
+    - {id: houtai, weight: sub, note: 'danbooru bandages 40%', src: danbooru, confidence: low}
+    - {id: kizuato, weight: sub, note: 'danbooru scar 50%', src: danbooru}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 50%（共有 38% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: haramura-nodoka
@@ -11829,6 +11853,29 @@
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 47%（共有 38% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: kodai-susumu
+  name: 古代進
+  kana: こだいすすむ
+  work: 宇宙戦艦ヤマト
+  year: 1974
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b6769-wHmmNM8L5sob.jpg'
+    page: 'https://anilist.co/character/6769'
+    credit: AniList
+    media: '宇宙戦艦ヤマト2199 / Uchuu Senkan Yamato 2199 / 宇宙戦艦ヤマト / Uchuu Senkan Yamato / 宇宙戦艦ヤマト2202 愛の戦士たち / Uchuu Senkan Yamato 2202: Ai no Senshi-tachi / 宇宙戦艦ヤマト2199 星巡る方舟 / Uchuu Senkan Yamato 2199 Hoshi-Meguru H'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-06'
+    作例: 6
+    作画: '1boy 100%'
+  elements:
+    - {id: gunpuku, weight: core, note: 'danbooru military_uniform 83%（作例 6 枚のみ）', src: danbooru, confidence: low}
+    - {id: chapatsu, weight: sub, note: 'danbooru brown_hair 83%（作例 6 枚のみ）（共有 19% のため比重を下げた）', src: danbooru, confidence: low}
+    - {id: kusekke, weight: sub, note: 'danbooru hair_between_eyes 50%（作例 6 枚のみ）', src: danbooru, confidence: low}
+    - {id: tebukuro, weight: sub, note: 'danbooru gloves 50%（作例 6 枚のみ）', src: danbooru, confidence: low}
+  patterns: []
+
 - id: koito-yuu
   name: 小糸侑
   kana: こいとゆう
@@ -15118,7 +15165,7 @@
   analysis:
     method: danbooru+auto
     date: '2026-12-06'
-    作例: 4809
+    作例: 4810
     作画: '1girl 100%'
   elements:
     - {id: chairo-no-me, weight: sub, note: 'danbooru brown_eyes 84%（共有 14% のため比重を下げた）', src: danbooru}
@@ -17688,6 +17735,22 @@
     date: '2026-08-30'
   elements:
     - {id: otaku, weight: core, note: '資料: UFOや宇宙人が存在することを強く信じている。', src: gemini}
+  patterns: []
+
+- id: okita-juuzou
+  name: 沖田十三
+  kana: おきたじゅうぞう
+  work: 宇宙戦艦ヤマト
+  year: 1974
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-06'
+    作例: 8
+    作画: '1boy 100%'
+  elements:
+    - {id: bushouhige, weight: core, note: 'danbooru facial_hair 88%（作例 8 枚のみ）', src: danbooru, confidence: low}
+    - {id: gunpuku, weight: core, note: 'danbooru military_uniform 75%（作例 8 枚のみ）', src: danbooru, confidence: low}
   patterns: []
 
 - id: okita-sougo
@@ -24135,6 +24198,26 @@
     - {id: mitsuami, weight: sub, note: 'danbooru braid 41%', src: danbooru, confidence: low}
     - {id: aome, weight: spice, note: 'danbooru blue_eyes 92%（共有 23% のため比重を下げた）', src: danbooru}
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 76%（共有 44% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: toki-hokuto
+  name: トキ
+  kana: とき
+  work: 北斗の拳
+  year: 1983
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b672-cP5VPriN67xJ.png'
+    page: 'https://anilist.co/character/672'
+    credit: AniList
+    media: '銀魂 / Gintama / 斉木楠雄のΨ難 2 / Saiki Kusuo no Ψ-nan 2 / 銀魂゜ / Gintama° / 銀魂’ / Gintama'' / 銀魂’延長戦 / Gintama'': Enchousen'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-06'
+    作例: 45
+  elements:
+    - {id: bushouhige, weight: sub, note: 'danbooru facial_hair 42%', src: danbooru, confidence: low}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 71%（共有 44% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: tokitou-muichirou
