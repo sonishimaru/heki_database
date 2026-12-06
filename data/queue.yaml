@@ -8786,3 +8786,71 @@ characters:
     year: 1977
     danbooru: hoshino_tetsurou
     anilist: Tetsurou Hoshino
+
+  # --- 48期目。年代と作画タグの偏りを同時に狙う。
+  #
+  # 90巡目に作画タグ（Danbooru の 1girl / 1boy）を全件へ入れたので、
+  # 手順④の「性別が偏らないように」を初めて数字で見られるようになった。
+  #   1girl 697 名（60.8%）／ 1boy 412 名（36.0%）／ 未取得 37 名（3.2%）
+  # 年代は 1960〜80年代が合わせて 8.6%。古い作品の男性を採れば両方に効く。
+  #
+  # ただし母数の代償がある。男性の人物は solo 投稿が少なく（ベル・クラネル
+  # 72 枚に対して同じ作品のヘスティアは 3165 枚）、古い作品も少ない
+  # （44期目の母数中央値 74 枚・47期目は 14 枚）。記録は薄くなる見込み。
+  # 86巡目に決めた通り、濃さは狙わず結果として見る。
+  #
+  # 作画タグは二次創作での描かれ方であって収録方針の偏りそのものではない。
+  # それでも「誰を入れたか」が反映されるので、寄せ戻す材料として使う。
+  #
+  # 大空翼・野比のび太・諸星あたる・アムロ・レイ・ブラック・ジャック・
+  # 力石徹・緋村剣心は既に収録済みだった。トキは名前がブルーアーカイブの
+  # トキと重なるが、別人として入れる（ラム・アクアと同じ扱い）。
+  - id: kodai-susumu
+    name: 古代進
+    kana: こだいすすむ
+    work: 宇宙戦艦ヤマト
+    year: 1974
+    danbooru: kodai_susumu
+    anilist: Susumu Kodai
+  - id: okita-juuzou
+    name: 沖田十三
+    kana: おきたじゅうぞう
+    work: 宇宙戦艦ヤマト
+    year: 1974
+    danbooru: okita_juuzou
+    anilist: Juuzou Okita
+  - id: hyuuga-kojirou
+    name: 日向小次郎
+    kana: ひゅうがこじろう
+    work: キャプテン翼
+    year: 1981
+    danbooru: hyuuga_kojirou
+    anilist: Kojirou Hyuuga
+  - id: doraemon
+    name: ドラえもん
+    kana: どらえもん
+    work: ドラえもん
+    year: 1969
+    danbooru: doraemon
+    anilist: Doraemon
+  - id: mendou-shutarou
+    name: 面堂終太郎
+    kana: めんどうしゅうたろう
+    work: うる星やつら
+    year: 1978
+    danbooru: mendou_shutarou
+    anilist: Shuutarou Mendou
+  - id: toki-hokuto
+    name: トキ
+    kana: とき
+    work: 北斗の拳
+    year: 1983
+    danbooru: toki_(hokuto_no_ken)
+    anilist: Toki
+  - id: hanma-baki
+    name: 範馬刃牙
+    kana: はんまばき
+    work: グラップラー刃牙
+    year: 1991
+    danbooru: hanma_baki
+    anilist: Baki Hanma
