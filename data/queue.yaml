@@ -8866,3 +8866,98 @@ characters:
     year: 1991
     danbooru: hanma_baki
     anilist: Baki Hanma
+
+  # --- 49期目。人選の方法を変えた。
+  #
+  # これまで自分の記憶で人物を挙げてタグを書いていたので、毎期 3〜4 件が
+  # 落ちていた。48期目は 7 名のうち 3 名が落ち、原因は 3 通りだった。
+  #   作例が少なくて solo の集計ができない（日向小次郎 16 件）
+  #   綴り違い（mendou_shutarou → mendou_shuutarou）
+  #   作品タグをキャラクタータグと間違える（doraemon）
+  # 逆引き（lookup）の出力には人物ごとの作例が載っているので、そこから
+  # 採れば 3 つとも消える。タグは Danbooru が返した実在のもので、作例も
+  # 分かっている。今回は katana / necktie / apron / scar_on_face /
+  # twintails / glasses / bandages / crown を引いて、未収録かつ作例
+  # 200 枚以上の 121 件から、作品名・読み・年に確信が持てるものを採った。
+  #
+  # サンジ・轟焦凍は既に収録済みだった。
+  # anilist は AniList にその作品の項目があり、かつ名前が他作品と
+  # 重ならないものにだけ書いた（マリオ・織田信長・源頼光・テキサス・
+  # ヨル・ベアトリスは重なるので書かない）。
+  - id: endeavor
+    name: エンデヴァー
+    kana: えんでゔぁー
+    work: 僕のヒーローアカデミア
+    year: 2014
+    danbooru: endeavor_(boku_no_hero_academia)
+    anilist: Endeavor
+  - id: mario
+    name: マリオ
+    kana: まりお
+    work: スーパーマリオ
+    year: 1985
+    danbooru: mario
+  - id: luigi
+    name: ルイージ
+    kana: るいーじ
+    work: スーパーマリオ
+    year: 1985
+    danbooru: luigi
+  - id: oda-nobunaga-fate
+    name: 織田信長
+    kana: おだのぶなが
+    work: Fate/Grand Order
+    year: 2015
+    danbooru: oda_nobunaga_(fate)
+  - id: minamoto-no-raikou
+    name: 源頼光
+    kana: みなもとのらいこう
+    work: Fate/Grand Order
+    year: 2015
+    danbooru: minamoto_no_raikou_(fate)
+  - id: texas-arknights
+    name: テキサス
+    kana: てきさす
+    work: アークナイツ
+    year: 2019
+    danbooru: texas_(arknights)
+  - id: lappland-arknights
+    name: ラップランド
+    kana: らっぷらんど
+    work: アークナイツ
+    year: 2019
+    danbooru: lappland_(arknights)
+    anilist: Lappland
+  - id: keqing
+    name: 刻晴
+    kana: こくせい
+    work: 原神
+    year: 2020
+    danbooru: keqing_(genshin_impact)
+    anilist: Keqing
+  - id: yoru-chainsaw-man
+    name: ヨル
+    kana: よる
+    work: チェンソーマン
+    year: 2018
+    danbooru: yoru_(chainsaw_man)
+  - id: beatrice-rezero
+    name: ベアトリス
+    kana: べあとりす
+    work: Re:ゼロから始める異世界生活
+    year: 2012
+    danbooru: beatrice_(re:zero)
+  - id: weiss-schnee
+    name: ワイス・シュニー
+    kana: わいすしゅにー
+    work: RWBY
+    year: 2013
+    danbooru: weiss_schnee
+    anilist: Weiss Schnee
+  - id: narmaya
+    name: ナルメア
+    kana: なるめあ
+    work: グランブルーファンタジー
+    year: 2014
+    danbooru: narmaya_(granblue_fantasy)
+    anilist: Narmaya
