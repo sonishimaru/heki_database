@@ -2352,6 +2352,25 @@
     - {id: kurokami, weight: spice, note: 'danbooru black_hair 78%（共有 26% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: beatrice-rezero
+  name: ベアトリス
+  kana: べあとりす
+  work: 'Re:ゼロから始める異世界生活'
+  year: 2012
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-06'
+    作例: 625
+    作画: '1girl 99%'
+  elements:
+    - {id: tate-rooru, weight: core, note: 'danbooru drill_hair 83%', src: danbooru}
+    - {id: kinpatsu, weight: sub, note: 'danbooru blonde_hair 92%（共有 15% のため比重を下げた）', src: danbooru}
+    - {id: oukan, weight: sub, note: 'danbooru crown 59%', src: danbooru}
+    - {id: aome, weight: spice, note: 'danbooru blue_eyes 81%（共有 23% のため比重を下げた）', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 78%（共有 43% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: beatrice-umineko
   name: ベアトリーチェ
   kana: べあとりーちぇ
@@ -4126,6 +4145,32 @@
     - {id: akagami, weight: sub, note: 'danbooru orange_hair 69%（共有 8% のため比重を下げた）', src: danbooru}
     - {id: kodomo, weight: sub, note: '資料: 年齢が11〜15歳、身長が145cmと記録されている。', src: gemini}
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 78%（共有 38% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: endeavor
+  name: エンデヴァー
+  kana: えんでゔぁー
+  work: 僕のヒーローアカデミア
+  year: 2014
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b126158-Wix9rh7unTDQ.png'
+    page: 'https://anilist.co/character/126158'
+    credit: AniList
+    media: 僕のヒーローアカデミア２ / Boku no Hero Academia 2 / 僕のヒーローアカデミア３ / Boku no Hero Academia 3 / 僕のヒーローアカデミア４ / Boku no Hero Academia 4 / 僕のヒーローアカデミア５ / Boku no Hero Academia 5 / 僕のヒーローアカデミア６ / Boku no Hero Academia
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-06'
+    作例: 951
+    作画: '1boy 100%'
+  elements:
+    - {id: bushouhige, weight: core, note: 'danbooru facial_hair 81%', src: danbooru}
+    - {id: kinniku, weight: core, note: 'danbooru muscular 87%', src: danbooru}
+    - {id: kizuato, weight: core, note: 'danbooru scar 65%', src: danbooru}
+    - {id: sakadachi-gami, weight: core, note: 'danbooru spiked_hair 73%', src: danbooru}
+    - {id: akagami, weight: sub, note: 'danbooru red_hair 54%', src: danbooru}
+    - {id: aome, weight: spice, note: 'danbooru blue_eyes 39%（共有 23% のため比重を下げた）', src: danbooru, confidence: low}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 94%（共有 38% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: endou-mamoru
@@ -10739,6 +10784,30 @@
     - {id: kizuato, weight: sub, note: 'danbooru scar 37%', src: danbooru, confidence: low}
   patterns: []
 
+- id: keqing
+  name: 刻晴
+  kana: こくせい
+  work: 原神
+  year: 2020
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b233896-8J1SVpVQulVY.jpg'
+    page: 'https://anilist.co/character/233896'
+    credit: AniList
+    media: 原神 コミックアンソロジー / Genshin Comic Anthology
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-06'
+    作例: 4447
+    作画: '1girl 100%'
+  elements:
+    - {id: murasaki-gami, weight: core, note: 'danbooru purple_hair 91%', src: danbooru}
+    - {id: murasaki-no-me, weight: core, note: 'danbooru purple_eyes 72%', src: danbooru}
+    - {id: odango, weight: core, note: 'danbooru hair_bun 87%', src: danbooru}
+    - {id: twintail, weight: core, note: 'danbooru twintails 78%', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 85%（共有 43% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: kibutsuji-muzan
   name: 鬼舞辻無惨
   kana: きぶつじむざん
@@ -13219,6 +13288,32 @@
     - {id: kurokami, weight: spice, note: 'danbooru black_hair 93%（共有 26% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: lappland-arknights
+  name: ラップランド
+  kana: らっぷらんど
+  work: アークナイツ
+  year: 2019
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b212042-FJx8rssBsldF.png'
+    page: 'https://anilist.co/character/212042'
+    credit: AniList
+    media: 'アークナイツ アニメPVs / Arknights Anime PVs / テラライブ / Terra Live / アークナイツ コミックアンソロジー / Arknights Comic Anthology / クロージャの機密ファイル / Closure no Kimitsu File / 序言组曲：旧创 / Xuyan Zuqu: Jiu Chuang'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-06'
+    作例: 3669
+    作画: '1girl 100%'
+  elements:
+    - {id: kemomimi, weight: core, note: 'danbooru animal_ears 94%', src: danbooru}
+    - {id: kizuato, weight: core, note: 'danbooru scar 70%', src: danbooru}
+    - {id: haiiro-no-me, weight: sub, note: 'danbooru grey_eyes 47%', src: danbooru}
+    - {id: kusekke, weight: sub, note: 'danbooru hair_between_eyes 57%', src: danbooru}
+    - {id: shirogami, weight: sub, note: 'danbooru grey_hair 57%', src: danbooru}
+    - {id: tebukuro, weight: sub, note: 'danbooru gloves 41%', src: danbooru, confidence: low}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 87%（共有 43% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: lelouch-lamperouge
   name: ルルーシュ・ランペルージ
   kana: るるーしゅらんぺるーじ
@@ -13632,6 +13727,25 @@
     - {id: kinpatsu, weight: sub, note: 'danbooru blonde_hair 90%（共有 15% のため比重を下げた）', src: danbooru}
     - {id: kyonyuu, weight: sub, note: 'danbooru large_breasts 69%（共有 8% のため比重を下げた）', src: danbooru}
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 60%（共有 44% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: luigi
+  name: ルイージ
+  kana: るいーじ
+  work: スーパーマリオ
+  year: 1985
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-06'
+    作例: 279
+    作画: '1boy 70%'
+  elements:
+    - {id: bushouhige, weight: core, note: 'danbooru facial_hair 68%', src: danbooru}
+    - {id: chapatsu, weight: sub, note: 'danbooru brown_hair 67%（共有 19% のため比重を下げた）', src: danbooru}
+    - {id: tebukuro, weight: sub, note: 'danbooru gloves 65%（共有 14% のため比重を下げた）', src: danbooru}
+    - {id: aome, weight: spice, note: 'danbooru blue_eyes 41%（共有 23% のため比重を下げた）', src: danbooru, confidence: low}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 55%（共有 38% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: lum
@@ -14195,6 +14309,24 @@
   elements:
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 80%（共有 44% のため比重を下げた）', src: danbooru}
     - {id: kurokami, weight: spice, note: 'danbooru black_hair 45%（共有 26% のため比重を下げた）', src: danbooru, confidence: low}
+  patterns: []
+
+- id: mario
+  name: マリオ
+  kana: まりお
+  work: スーパーマリオ
+  year: 1985
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-06'
+    作例: 770
+    作画: '1boy 56%'
+  elements:
+    - {id: bushouhige, weight: sub, note: 'danbooru facial_hair 49%', src: danbooru}
+    - {id: chapatsu, weight: sub, note: 'danbooru brown_hair 42%', src: danbooru, confidence: low}
+    - {id: tebukuro, weight: sub, note: 'danbooru gloves 54%', src: danbooru}
+    - {id: aome, weight: spice, note: 'danbooru blue_eyes 42%（共有 23% のため比重を下げた）', src: danbooru, confidence: low}
   patterns: []
 
 - id: mash-kyrielight
@@ -14924,6 +15056,24 @@
     - {id: ponytail, weight: sub, note: 'danbooru one_side_up 56%', src: danbooru}
     - {id: sewayaki, weight: sub, note: '資料: 高坂穂乃果が園田海未に叱られている際に、穂乃果をフォローする立ち回りを見せているため。', src: gemini}
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 97%（共有 44% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: minamoto-no-raikou
+  name: 源頼光
+  kana: みなもとのらいこう
+  work: Fate/Grand Order
+  year: 2015
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-06'
+    作例: 3544
+    作画: '1girl 100%'
+  elements:
+    - {id: murasaki-gami, weight: core, note: 'danbooru purple_hair 85%', src: danbooru}
+    - {id: murasaki-no-me, weight: core, note: 'danbooru purple_eyes 81%', src: danbooru}
+    - {id: kyonyuu, weight: sub, note: 'danbooru large_breasts 61%（共有 8% のため比重を下げた）', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 96%（共有 43% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: minamoto-sakura
@@ -16709,6 +16859,35 @@
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 78%（共有 38% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: narmaya
+  name: ナルメア
+  kana: なるめあ
+  work: グランブルーファンタジー
+  year: 2014
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b127654-3zhsg8JrKn9l.png'
+    page: 'https://anilist.co/character/127654'
+    credit: AniList
+    media: 'GRANBLUE FANTASY The Animation / ぐらぶるっ！ / Guraburu!'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-06'
+    作例: 2595
+    作画: '1girl 100%'
+  elements:
+    - {id: erufu, weight: core, note: 'danbooru pointy_ears 87%', src: danbooru}
+    - {id: jingai, weight: core, note: 'danbooru horns 97%', src: danbooru}
+    - {id: mekakure, weight: core, note: 'danbooru hair_over_one_eye 91%', src: danbooru}
+    - {id: pinku-gami, weight: core, note: 'danbooru pink_hair 61%', src: danbooru}
+    - {id: tsuno, weight: core, note: 'danbooru horns 97%', src: danbooru}
+    - {id: kyonyuu, weight: sub, note: 'danbooru large_breasts 79%（共有 8% のため比重を下げた）', src: danbooru}
+    - {id: mitsuami, weight: sub, note: 'danbooru braid 51%', src: danbooru}
+    - {id: tebukuro, weight: sub, note: 'danbooru gloves 45%', src: danbooru}
+    - {id: aome, weight: spice, note: 'danbooru blue_eyes 74%（共有 23% のため比重を下げた）', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 90%（共有 43% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: naruhodou-ryuuichi
   name: 成歩堂龍一
   kana: なるほどうりゅういち
@@ -17585,6 +17764,26 @@
     - {id: naasu, weight: core, note: 'danbooru nurse_cap 66%', src: danbooru}
     - {id: pinku-gami, weight: core, note: 'danbooru pink_hair 69%', src: danbooru}
     - {id: aome, weight: spice, note: 'danbooru blue_eyes 42%（共有 23% のため比重を下げた）', src: danbooru, confidence: low}
+  patterns: []
+
+- id: oda-nobunaga-fate
+  name: 織田信長
+  kana: おだのぶなが
+  work: Fate/Grand Order
+  year: 2015
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-06'
+    作例: 1626
+    作画: '1girl 97%'
+  elements:
+    - {id: akame, weight: sub, note: 'danbooru red_eyes 84%（共有 14% のため比重を下げた）', src: danbooru}
+    - {id: gaitou, weight: sub, note: 'danbooru cape 45%', src: danbooru}
+    - {id: gunpuku, weight: sub, note: 'danbooru peaked_cap 42%', src: danbooru, confidence: low}
+    - {id: tebukuro, weight: sub, note: 'danbooru gloves 35%', src: danbooru, confidence: low}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 86%（共有 43% のため比重を下げた）', src: danbooru}
+    - {id: kurokami, weight: spice, note: 'danbooru black_hair 55%（共有 26% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: officer-jenny
@@ -23889,6 +24088,25 @@
     - {id: uniform, weight: core, note: 'danbooru cycling_uniform 67%（作例 3 枚のみ）', src: danbooru, confidence: low}
   patterns: []
 
+- id: texas-arknights
+  name: テキサス
+  kana: てきさす
+  work: アークナイツ
+  year: 2019
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-06'
+    作例: 3892
+    作画: '1girl 100%'
+  elements:
+    - {id: kemomimi, weight: core, note: 'danbooru animal_ears 98%', src: danbooru}
+    - {id: shippo, weight: sub, note: 'danbooru tail 36%', src: danbooru, confidence: low}
+    - {id: tebukuro, weight: sub, note: 'danbooru gloves 54%', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 84%（共有 43% のため比重を下げた）', src: danbooru}
+    - {id: kurokami, weight: spice, note: 'danbooru black_hair 85%（共有 26% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: tezuka-kunimitsu
   name: 手塚国光
   kana: てづかくにみつ
@@ -25626,6 +25844,30 @@
     - {id: kurokami, weight: spice, note: 'danbooru black_hair 87%（共有 26% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: weiss-schnee
+  name: ワイス・シュニー
+  kana: わいすしゅにー
+  work: RWBY
+  year: 2013
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b126143-z2Kf4M0wksdY.png'
+    page: 'https://anilist.co/character/126143'
+    credit: AniList
+    media: 'RWBY 氷雪帝国 / RWBY: Hyousetsu Teikoku / RWBY / RWBY: Official Manga Anthology / RWBY: The Official Manga / RWBY 氷雪帝国 THE COMIC / RWBY: Hyousetsu Teikoku THE COMIC'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-06'
+    作例: 1318
+    作画: '1girl 100%'
+  elements:
+    - {id: kizuato, weight: core, note: 'danbooru scar 75%', src: danbooru}
+    - {id: ponytail, weight: sub, note: 'danbooru ponytail 41%', src: danbooru, confidence: low}
+    - {id: shirogami, weight: sub, note: 'danbooru white_hair 80%（共有 9% のため比重を下げた）', src: danbooru}
+    - {id: aome, weight: spice, note: 'danbooru blue_eyes 83%（共有 23% のため比重を下げた）', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 92%（共有 43% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: whisper-youkai-watch
   name: ウィスパー
   kana: うぃすぱー
@@ -26387,6 +26629,24 @@
     - {id: shirogami, weight: sub, note: 'danbooru white_hair 70%（共有 9% のため比重を下げた）', src: danbooru}
     - {id: tebukuro, weight: sub, note: 'danbooru gloves 53%', src: danbooru}
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 75%（共有 38% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: yoru-chainsaw-man
+  name: ヨル
+  kana: よる
+  work: チェンソーマン
+  year: 2018
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-06'
+    作例: 1627
+    作画: '1girl 99%'
+  elements:
+    - {id: kizuato, weight: core, note: 'danbooru scar 93%', src: danbooru}
+    - {id: seifuku, weight: sub, note: 'danbooru school_uniform 42%', src: danbooru, confidence: low}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 80%（共有 43% のため比重を下げた）', src: danbooru}
+    - {id: kurokami, weight: spice, note: 'danbooru black_hair 75%（共有 26% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: yoruichi-shihouin
