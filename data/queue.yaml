@@ -8826,6 +8826,10 @@ characters:
     year: 1981
     danbooru: hyuuga_kojirou
     anilist: Kojirou Hyuuga
+    # 91巡目に見送りにした。綴りは正しいが作例が 16 件しかなく、solo の
+    # 関連タグが集計できない（星飛雄馬と同じ型）。資料レーンが戻れば取れる
+    # 見込みがあるので消さずに置く。そのときは pages を足して skip を外す。
+    skip: 作例 16 件で solo の集計ができない。資料レーンの復帰待ち
   - id: doraemon
     name: ドラえもん
     kana: どらえもん
@@ -8833,12 +8837,19 @@ characters:
     year: 1969
     danbooru: doraemon
     anilist: Doraemon
+    # 91巡目に見送りにした。doraemon はキャラクタータグではなく作品タグ
+    # だった。solo 643 件の上位が 1girl 69%・black_hair 31%・breasts 26% で、
+    # 猫型ロボットではなく作品に出てくる人物や二次創作が混ざっている。
+    # merge.py は「採用できる要素がありませんでした」で正しく止まった。
+    # 正しいタグは doraemon_(character) かもしれないが、この環境から
+    # Danbooru を引けないので確かめられない。確かめてから直すこと。
+    skip: doraemon は作品タグでキャラクタータグではない。正しいタグの確認待ち
   - id: mendou-shutarou
     name: 面堂終太郎
     kana: めんどうしゅうたろう
     work: うる星やつら
     year: 1978
-    danbooru: mendou_shutarou
+    danbooru: mendou_shuutarou
     anilist: Shuutarou Mendou
   - id: toki-hokuto
     name: トキ
@@ -8846,7 +8857,8 @@ characters:
     work: 北斗の拳
     year: 1983
     danbooru: toki_(hokuto_no_ken)
-    anilist: Toki
+    # anilist は外した（91巡目）。Toki で銀魂の同名キャラが返っていた。
+    # report.py images が検出。
   - id: hanma-baki
     name: 範馬刃牙
     kana: はんまばき
