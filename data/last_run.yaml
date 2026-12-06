@@ -3,191 +3,20 @@
 # 掘らずに分かる。tools/report.py run で整形して表示できる。
 
 date: '2026-12-06'
-処理した id: anya-forger frieren gojo-satoru yor-forger makima rem rengoku-kyojuro zero-two
-  misaka-mikoto tohru kamado-nezuko power oshino-shinobu holo kikyou index kagari-atsuko
-  artoria-pendragon tohsaka-rin sebastian-michaelis hoshino-ai gasai-yuno miyazono-kaori
-  kasuga-ayumu nagato-yuki ayanami-rei emilia kamado-tanjirou yagami-light l-lawliet
-  violet-evergarden takanashi-rikka nagatoro-hayase todoroki-shouto hestia edward-elric
-  hyuuga-hinata kagura tsukino-usagi akemi-homura kaneki-ken mikasa-ackerman levi
-  yunohana-yuuna nami inuyasha himura-kenshin guts lelouch-lamperouge cc saitama okabe-rintarou
-  makise-kurisu hakurei-reimu kirisame-marisa edogawa-conan araragi-koyomi senjougahara-hitagi
-  hatake-kakashi uzumaki-naruto uchiha-sasuke son-goku vegeta midoriya-izuku bakugou-katsuki
-  tomioka-giyuu agatsuma-zenitsu fushiguro-megumi itadori-yuuji kugisaki-nobara loid-forger
-  hayakawa-aki denji mine-fujiko char-aznable amuro-ray souryuu-asuka-langley ikari-shinji
-  kusanagi-motoko suzumiya-haruhi hirasawa-yui shinomiya-kaguya fujiwara-chika miyamizu-mitsuha
-  kiki ogino-chihiro san lum eren-yeager sakurajima-mai yukinoshita-yukino chitanda-eru
-  ram-re-zero roronoa-zoro hatsune-miku gotou-hitori ijichi-nijika kita-ikuyo kitagawa-marin
-  remilia-scarlet flandre-scarlet izayoi-sakuya konpaku-youmu yuuki-asuna kirigaya-kazuto
-  emiya-shirou gilgamesh-fate rias-gremory kuroko-tetsuya hinata-shouyou kageyama-tobio
-  kurosaki-ichigo kuchiki-rukia hitsugaya-toushirou roy-mustang riza-hawkeye alphonse-elric
-  spike-spiegel faye-valentine vash-the-stampede kaname-madoka miki-sayaka tomoe-mami
-  sakura-kyouko shirai-kuroko accelerator kochou-shinobu kanroji-mitsuri dio-brando
-  kuujou-joutarou joseph-joestar giorno-giovanna bruno-bucciarati katsuragi-misato
-  nagisa-kaworu ryuuguu-rena nakano-miku yato-noragami kagamine-rin aisaka-taiga kushieda-minori
-  takasu-ryuuji katsura-kotonoha sonozaki-mion onodera-kosaki kirisaki-chitoge nishikino-maki
-  kousaka-honoka yazawa-nico sonoda-umi minami-kotori amami-haruka shibuya-rin kaga-kancolle
-  shimakaze-kancolle belfast-azur-lane atago-azur-lane ganyu raiden-shogun hu-tao
-  klee zhongli matoi-ryuuko kiryuuin-satsuki jabami-yumeko komi-shouko kageyama-shigeo
-  saiki-kusuo sakata-gintoki black-jack pinoko gabriel-tenma-white yugi-amane yashiro-nene
-  ishigami-senku asta-black-clover tanya-degurechaff natsuki-subaru ainz-ooal-gown
-  albedo-overlord shalltear-bloodfallen megumin aqua-konosuba darkness-konosuba florence-nightingale
-  ichimaru-gin kotobuki-tsumugi akiyama-mio tainaka-ritsu nakano-azusa toujou-nozomi
-  ayase-eli koizumi-hanayo hoshizora-rin tachibana-kanade hikigaya-hachiman yuigahama-yui
-  isshiki-iroha shirogane-miyuki hayasaka-ai ishigami-yuu arima-kana hoshino-ruby
-  hoshino-aquamarine kurokawa-akane nishikigi-chisato inoue-takina mizuhara-chizuru
-  fern stark nakano-ichika nakano-nino nakano-yotsuba nakano-itsuki shishio-makoto
-  saitou-hajime sagara-sanosuke kamiya-kaoru yukishiro-tomoe bulma android-18 piccolo
-  frieza trunks son-gohan kuririn matou-sakura emiya-kiritsugu shiina-mahiru gon-freecss
-  killua-zoldyck kurapika hisoka-morow urameshi-yuusuke kurama-yyh hiei sakuragi-hanamichi
-  rukawa-kaede echizen-ryoma kinomoto-sakura daidouji-tomoyo li-syaoran mutou-yuugi
-  kaiba-seto souma-kyou honda-tooru noda-megumi chiaki-shinichi komatsu-nana kiriyama-rei
-  ayase-chihaya onoda-sakamichi katsuki-yuuri victor-nikiforov hanagaki-takemichi
-  sano-manjirou ryuuguuji-ken ayase-momo maomao jinshi rimuru-tempest shion-tensura
-  milim-nava iwatani-naofumi raphtalia rudeus-greyrat roxy-migurdia eris-boreas-greyrat
-  okkotsu-yuuta zenin-maki inumaki-toge satoshi-pokemon ayuzawa-misaki sawada-tsunayoshi
-  hibari-kyoya natsume-takashi ginko ryuugazaki-rei nanase-haruka kirishima-touka
-  inoue-orihime tsukishima-kei aomine-daiki akashi-seijuurou hachiken-yuugo takakura-himari
-  kanbaru-suruga shirogane-noel sakura-miko kaine yorha-2b aerith-gainsborough tifa-lockhart
-  link zelda suzume-iwato hodaka-morishima howl shizuku-tsukishima anzu-hinazuki takagi-san
-  nishikata tanaka-gundam kirigiri-kyouko komaeda-nagito shima-rin kagamihara-nadeshiko
-  kougami-shinya tsunemori-akane honma-meiko furukawa-nagisa thorfinn emma-neverland
-  kobuchizawa-shirase hino-rei mouri-ran haibara-ai maka-albarn kamio-misuzu asakura-yoh
-  tsukimiya-ayu ranka-lee sheryl-nome eureka yoko-littner iwakura-lain takamachi-nanoha
-  fate-testarossa belldandy saotome-ranma tendou-akane kenshirou riko reg dazai-osamu
-  nakahara-chuuya mikazuki-munechika special-week tokai-teio shiroko amiya amamiya-ren
-  narukami-yuu serval toyama-kasumi phosphophyllite sugimoto-saichi asirpa revy oumae-kumiko
-  kousaka-reina izumi-konata yukihira-souma meliodas natsu-dragneel lucy-heartfilia
-  gojou-wakana otonashi-kyouko fujiwara-takumi yagami-taichi fujioka-haruhi enma-ai
-  ryougi-shiki arcueid-brunestud okumura-rin nobi-nobita nohara-shinnosuke kuronuma-sawako
-  sakura-chiyo monkey-d-luffy casca mizuno-ami sesshoumaru reigen-arataka fujibayashi-kyou
-  naegi-makoto shinonome-nano taneshima-popura tenjou-utena lina-inverse johan-liebert
-  hanamoto-hagumi ichihara-yuuko tachibana-hibiki nishizumi-miho minamoto-sakura miyauchi-renge
-  natsume-rin konjiki-no-yami louise shana kousaka-kirino shiro-ngnl red-blood-cell
-  uzaki-hana shiba-miyuki alucard allen-walker matsumae-ohana lucy-elfen iwakura-mitsumi
-  koiwai-yotsuba mizunashi-akari tsukamoto-tenma kagurazaka-asuna konno-makoto shinohara-natsuki
-  nishimiya-shouko lacus-clyne setsuna-f-seiei yuzuriha-inori miyafuji-yoshika shizue
-  princess-peach samus-aran lucina kiryu-kazuma leon-s-kennedy chun-li oscar-de-jarjayes
-  yabuki-joe oozora-tsubasa makunouchi-ippo kobayakawa-sena takami-chika laios-touden
-  marcille-donato hatori-chise itou-kaiji miyanaga-saki onizuka-eikichi mizutani-shizuku
-  hori-kyouko orihara-izaya aladdin miyamori-aoi shirayuki yona shidou-hikaru mugen
-  saeba-ryou kindaichi-hajime nico-robin haruno-sakura kinomoto-touya urameshi-keiko
-  momose-narumi izumo-fuuko yoshioka-futaba horikita-suzune sheeta kirijo-mitsuru
-  yuna-ff10 terra-branford sora-kh malenia dva ahri sanji tezuka-kunimitsu makishima-yuusuke
-  hiruma-youichi takamura-mamoru rikiishi-tooru nakajima-atsushi alibaba-saluja heiwajima-shizuo
-  haramura-nodoka senshi elias-ainsworth miyamura-izumi yoshida-haru ryuuzaki-umi
-  makimura-kaori kira-yamato ichijou-hotaru lala-deviluke white-blood-cell aioi-yuuko
-  himemiya-anthy tenma-kenzou watanuki-kimihiro seras-victoria ishida-shouya matsuno-osomatsu
-  beatrice-umineko saihara-shuuichi naruhodou-ryuuichi kirby shulk tsukino-mito bowser
-  mash-kyrielight usada-pekora genos haru-beastars nanachi akutagawa-ryuunosuke okumura-yukio
-  kagami-taiga fuji-shuusuke imaizumi-shunsuke okita-sougo trafalgar-law kishibe-rohan
-  kuwabara-kazuma hououji-fuu andre-grandier miyata-ichirou nina-fortner integra-hellsing
-  kanda-yuu izumi-sagiri alastor higashikata-jousuke kuroba-kaito armin-arlert oikawa-tooru
-  naruko-shoukichi shimura-shinpachi jiraiya abarai-renji usopp leorio sango kino-makoto
-  fennec kataoka-yuuki naganohara-mio koshigaya-natsumi takebe-saori kazanari-tsubasa
-  chilchuck diamond-hnk ogata-hyakunosuke shima-sousuke lenalee-lee ayasato-mayoi
-  ushiromiya-battler matsuno-karamatsu meta-knight kikuchi-makoto ushiromiya-maria
-  kaminari-denki hiiragi-kagami yamada-anna kisaragi-chihaya tendou-arisu sakamata-chloe
-  saotome-alto renton-thurston simon kamina mankanshoku-mako sousuke-aizen nijima-makoto
-  satonaka-chie barret-wallace auron ganondorf ridley robin-fe majima-goro jill-valentine
-  ryu-sf uzui-tengen nanami-kento ayanokouji-kiyotaka tadano-hitohito otonashi-yuzuru
-  yamada-ryo suou-tamaki ootori-kyouya kujou-karen alice-cartelet miyazaki-nodoka
-  kaizaki-arata nitta-minami hoshii-miki minase-iori usami-renko furude-rika hashida-itaru
-  shiina-mayuri kawashima-ami asakura-ryoko asahina-mikuru koizumi-itsuki tsumura-tokiko
-  yukimura-chizuru hijikata-toshizou fujiwara-no-sai shindou-hikaru yagami-sayu amane-misa
-  near midorima-shintarou nishinoya-yuu akaashi-keiji mitsui-hisashi miyagi-ryouta
-  akagi-takenori atobe-keigo yukimura-seiichi toudou-jinpachi minase-nayuki sawatari-makoto
-  kamio-haruko ichinose-kotomi sakagami-tomoyo naoe-riki kurugaya-yuiko nakamura-yuri
-  sonozaki-shion houjou-satoko maebara-keiichi hattori-heiji kaitou-kid ciel-phantomhive
-  tony-tony-chopper akimichi-chouji tokitou-muichirou sasha-blouse maetel jigen-daisuke
-  arima-kousei hyuuga-neji gaara higurashi-kagome miroku-inuyasha hashibira-inosuke
-  hachikuji-mayoi hijikata-toushirou ash-lynx okumura-eiji korosensei akabane-karma
-  shiota-nagisa hibino-kafka shinomiya-kikoru takarada-rikka shinjou-akane gabimaru
-  pecorine march-7th lloyd-irving boa-hancock uraraka-ochako hange-zoe chibiusa pegasus-seiya
-  dragon-shiryu tachibana-makoto endou-mamoru shinomori-aoshi kudou-shinichi suzuki-sonoko
-  togami-byakuya maizono-sayaka hinata-hajime mioda-ibuki sakurauchi-riko himmel higuruma-hiromi
-  itoshiki-nozomu mikazuki-augus heero-yuy relena-peacecraft mihashi-ren misaki-mei
-  aozaki-aoko zidane-tribal garnet-til-alexandros squall-leonhart rinoa-heartilly
-  solid-snake kyo-kusanagi sol-badguy sans-undertale toriko shinguuji-sakura uchiha-itachi
-  winry-rockbell urahara-kisuke yoruichi-shihouin takasugi-shinsuke sakamoto-tatsuma
-  kyoraku-shunsui genkai gokudera-hayato aono-tsukune akashiya-moka tsurumi-tokushirou
-  fushiguro-tsumiki nanami-chiaki ouma-kokichi mitsurugi-reiji shiranui-mai terry-bogard
-  kasugano-sakura mishima-kazuya kazama-jin hinata-hideki kawasaki-saki ryuuzaki-sakuno
-  natsume-reiko nanami-touko koito-yuu kirima-syaro tedeza-rize kafuu-chino shinonono-houki
-  makinami-mari tsunade-naruto nara-shikamaru yamanaka-ino shin-sakamoto-days inomata-taiki
-  chinatsu-kano shinei-nouzen ichikawa-kyoutarou yaoyorozu-momo asui-tsuyu mirko iguro-obanai
-  shinazugawa-sanemi kibutsuji-muzan todo-aoi mahito ryomen-sukuna reze-chainsaw-man
-  kobeni-higashiyama fiona-frost becky-blackbell damian-desmond kujo-sara yae-miko
-  furina kafka-honkai silver-wolf hoshino-blue-archive yuuka-blue-archive hina-blue-archive
-  uesugi-fuutarou sengoku-nadeko hanekawa-tsubasa kaidou-shun fujimiya-kaori hase-yuuki
-  oreki-houtarou tsukimi-kurashita kotoko-iwanaga matsuoka-rin kise-ryouta yukinoshita-haruno
-  hikigaya-komachi hiratsuka-shizuka shirakami-fubuki houshou-marine gawr-gura mori-calliope
-  kurokami-medaka zenigata-koichi ishikawa-goemon aino-minako chiba-mamoru nakiri-erina
-  teshima-junta akagi-haruko touya-akira wataya-arata kawamoto-hinata takeo-gouda
-  yamato-rinko kazehaya-shouta kochiya-sanae shameimaru-aya reiuji-utsuho ayasaki-hayate
-  sanzenin-nagi eda balalaika ieiri-shouko yamaguchi-tadashi tanaka-ryuunosuke aizawa-shouta
-  tokoyami-fumikage gokou-ruri tachibana-taki amuro-tooru orga-itsuka illyasviel-von-einzbern
-  kraft-lawrence tanaka-asuka chidori-kaname sagara-sousuke tousen-kaname komeiji-koishi
-  yakumo-yukari saigyouji-yuyuko sora-ngnl norman-yakusoku ray-yakusoku jeanne-d-arc-fate
-  okita-souji-fate shiranui-flare minato-aqua matsumoto-rangiku takanashi-kiara ninomae-inanis
-  yagokoro-eirin urushibara-luka senko amayadori-machi tsumiki-mikan morichika-rinnosuke
-  hong-meiling patchouli-knowledge rosaria-genshin portgas-d-ace ymir-shingeki krista-lenz
-  koizumi-mahiru ikusaba-mukuro kuroki-tomoko toga-himiko katou-asuka tamura-yuri
-  mithrun kabru scaramouche-genshin nahida-genshin mona-genshin hata-no-kokoro komeiji-satori
-  meltryllis bedivere medusa-rider geto-suguru sword-maiden nurse-joy bridget-guilty-gear
-  shirasaka-koume jeanne-alter kashima-kancolle von-lycaon jakob-fire-emblem 9s a2
-  jingliu columbina tenryuu-kancolle himeno-chainsaw-man dimitri-blaiddyd fischl kaeya
-  beidou diluc sakamoto-mio baiken quanxi ghislaine-dedoldia nilou black-swan elysia
-  nero-claudius azura-fire-emblem acheron aventurine suletta-mercury miorine-rembran
-  kaltsit omori kisaki-blue-archive toki-blue-archive morgan-le-fay baobhan-sith sessyoin-kiara
-  altera koleda-belobog nu-13 m16a1 kanna-kamui wei-wuxian lan-wangji enkidu harry-potter
-  elaina anchovy kanzaki-ranko celestia-ludenberg kasane-teto wakasagihime mika-blue-archive
-  angel-devil pit-kid-icarus dizzy-guilty-gear jibril amane-kanata kamisato-ayaka
-  shiver-splatoon yakumo-ran kujo-jolyne bayonetta urbosa iono oyama-mahiro hanako-blue-archive
-  nanashi-mumei abigail-williams sucy-manbavaran oshino-ougi karna ashido-mina android-21
-  kamoi-kancolle nakoruru eruruu sitonai jougasaki-mika miyashita-ai houraisan-kaguya
-  silence-suzuka fujiwara-no-mokou hatsuyuki-kancolle ikaruga-senran-kagura muten-roushi
-  tenshinhan tatsumaki venti horikawa-raiko mimura-kanako melony ibuki-suika shuten-douji
-  nakiri-ayame hoshiguma-yuugi ibaraki-douji soukaku perona kaenbyou-rin onozuka-komachi
-  soga-no-tojiko akagi-kancolle zuikaku-kancolle houshou-kancolle hieda-no-akyuu kagamine-len
-  momoi-blue-archive midori-blue-archive megurine-luka super-sonico sakura-futaba
-  elesa nijimura-okuyasu owada-mondo ishimaru-kiyotaka rebecca-cyberpunk midna susie-deltarune
-  kris-deltarune princess-bubblegum shu-arknights dusk-arknights kiyohime nian-arknights
-  kicchou-yachie ilulu lucoa kiryu-coco dan-heng chongyue durin malleus-draconia shirogane-naoto
-  rika-pokemon astolfo lio-fotia kino cinnabar cloud-strife fujisaki-chihiro hua-cheng
-  xie-lian xiao kaedehara-kazuha houjou-tokiyuki zero-mega-man kaban x-mega-man agnes-tachyon
-  tatara-kogasa moroboshi-ataru lalah-sune kamille-bidan raoh asakura-minami minamoto-shizuka
-  lynn-minmay pazu kinnikuman jonathan-joestar fudou-akira clarisse-de-cagliostro
-  norimaki-arale reinhard-von-lohengramm yang-wen-li shima-tetsuo cirno alice-margatroid
-  koakuma reisen-udongein-inaba matara-okina ciel-tsukihime hisui-tsukihime ada-wong
-  erica-hartmann gertrud-barkhorn jean-pierre-polnareff nunnally-vi-britannia takemi-tae
-  iroha-samurai-spirits judy-hopps nick-wilde caitlyn-league vi-league sayla-mass
-  johnny-joestar zack-fair kamijou-touma morrigan-aensland zhu-yuan belle-zzz wise-zzz
-  ellen-joe nishizumi-maho itsumi-erika darjeeling-gup kongou-kancolle daiwa-scarlet
-  exusiai-arknights specter-arknights mostima-arknights theresa-apocalypse qingyi-zzz
-  jane-doe-zzz kanna-blue-archive fubuki-blue-archive mari-blue-archive hinata-blue-archive
-  sakurako-blue-archive sister-claire valentine-skullgirls serina-blue-archive perseus-azur-lane
-  sukoya-kana hero-omori kel-omori aubrey-omori mari-omori tsujimoto-natsumi officer-jenny
-  kirino-blue-archive galko sagisawa-fumika hiiragi-tsukasa unryuu-kancolle narita-taishin
-  biwa-hayahide winning-ticket oguri-cap cammy-white rosalina gardevoir kobayakawa-miyuki
-  kaai-yuki emil-nier whisper-youkai-watch haunter gastly rimururu inkarmat kiroranke
-  aruruu yubel charlotte-pudding ryotsu-kankichi kisaragi-honey mori-yuki kabuto-kouji
-  yumi-sayaka nausicaa kitarou nekomusume shimamura-joe doronjo harlock oyama-mihari
-  bell-cranel ais-wallenstein asagami-fujino nibutani-shinka dekomori-sanae kokkoro
-  tracer-overwatch mei-overwatch lilith-aensland yamada-elf jinbe undyne blue-pikmin
-  alcina-dimitrescu tingyun hayase-misa ichijou-hikaru kisugi-hitomi uesugi-tatsuya
-  izumi-noa kiriko-cuvie norimaki-senbei yuria-hokuto morisawa-yuu hoshino-tetsurou
-対象: 1123
-完了: 1123
+処理した id: rengoku-kyojuro misaka-mikoto gasai-yuno nagato-yuki ayanami-rei emilia nagatoro-hayase
+  kagura kaname-madoka tomoe-mami sakura-kyouko shirai-kuroko
+対象: 12
+完了: 12
 失敗: []
 レーン:
-  資料: 0 / 962
-  識別: 0 / 1123
+  資料: 0 / 11
+  識別: 0 / 12
 レーンの理由:
   資料: Gemini の残高が尽きています。AI Studio（https://ai.studio/projects）で課金を確認してください。
   識別: Gemini の残高が尽きています。AI Studio（https://ai.studio/projects）で課金を確認してください。
 取得元:
-  danbooru: 1123 / 1123
-  anilist: 962 / 1030
+  danbooru: 12 / 12
+  anilist: 11 / 12
 再試行: 0
 取得元の理由:
   anilist: 'HTTP 404: https://graphql.anilist.co'
