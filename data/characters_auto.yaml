@@ -4043,14 +4043,14 @@
   analysis:
     method: danbooru+auto
     date: '2026-12-06'
-    作例: 3003
+    作例: 3009
     作画: '1girl 100%'
   elements:
     - {id: erufu, weight: core, note: 'danbooru pointy_ears 71%', src: danbooru}
     - {id: mitsuami, weight: core, note: 'danbooru braid 60%', src: danbooru}
     - {id: murasaki-no-me, weight: core, note: 'danbooru purple_eyes 87%', src: danbooru}
     - {id: shirogami, weight: sub, note: 'danbooru white_hair 54%', src: danbooru}
-    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 92%（共有 44% のため比重を下げた）', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 92%（共有 43% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: emiya-kiritsugu
@@ -5191,7 +5191,7 @@
     - {id: pinku-gami, weight: core, note: 'danbooru pink_hair 90%', src: danbooru}
     - {id: momoiro-no-me, weight: sub, note: 'danbooru pink_eyes 53%', src: danbooru}
     - {id: seifuku, weight: sub, note: 'danbooru school_uniform 38%', src: danbooru, confidence: low}
-    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 80%（共有 44% のため比重を下げた）', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 80%（共有 43% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: gastly
@@ -10119,7 +10119,7 @@
   analysis:
     method: danbooru+auto
     date: '2026-12-06'
-    作例: 7871
+    作例: 7869
     作画: '1girl 99%'
   elements:
     - {id: pinku-gami, weight: core, note: 'danbooru pink_hair 86%', src: danbooru}
@@ -14567,6 +14567,27 @@
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 96%（共有 44% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: mendou-shutarou
+  name: 面堂終太郎
+  kana: めんどうしゅうたろう
+  work: うる星やつら
+  year: 1978
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b4836-trBkldOOOaIx.jpg'
+    page: 'https://anilist.co/character/4836'
+    credit: AniList
+    media: 'うる星やつら (2022) / Urusei Yatsura (2022) / うる星やつら / Urusei Yatsura / うる星やつら (2022) 第2期 / Urusei Yatsura (2022) 2nd Season / うる星やつら2 ビューティフル・ドリーマー / Urusei Yatsura 2: Beautiful Dreamer'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-06'
+    作例: 12
+    作画: '1boy 83%'
+  elements:
+    - {id: buki, weight: sub, note: 'danbooru weapon 58%', src: danbooru}
+    - {id: kurokami, weight: spice, note: 'danbooru black_hair 58%（共有 26% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: meta-knight
   name: メタナイト
   kana: めたないと
@@ -16107,7 +16128,7 @@
   elements:
     - {id: kasshoku, weight: core, note: 'danbooru tan 86%', src: danbooru}
     - {id: chairo-no-me, weight: sub, note: 'danbooru brown_eyes 70%（共有 14% のため比重を下げた）', src: danbooru}
-    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 85%（共有 44% のため比重を下げた）', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 85%（共有 43% のため比重を下げた）', src: danbooru}
     - {id: kurokami, weight: spice, note: 'danbooru black_hair 84%（共有 26% のため比重を下げた）', src: danbooru}
   patterns: []
 
@@ -19153,7 +19174,7 @@
     - {id: buki, weight: sub, note: 'danbooru weapon 50%', src: danbooru}
     - {id: gaitou, weight: sub, note: 'danbooru cape 43%', src: danbooru, confidence: low}
     - {id: kinpatsu, weight: sub, note: 'danbooru blonde_hair 78%（共有 15% のため比重を下げた）', src: danbooru}
-    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 62%（共有 44% のため比重を下げた）', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 62%（共有 43% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: renton-thurston
@@ -20221,14 +20242,14 @@
   analysis:
     method: danbooru+auto
     date: '2026-12-06'
-    作例: 3717
+    作例: 3715
     作画: '1girl 99%'
   elements:
     - {id: akagami, weight: sub, note: 'danbooru red_hair 83%（共有 8% のため比重を下げた）', src: danbooru}
     - {id: akame, weight: sub, note: 'danbooru red_eyes 71%（共有 14% のため比重を下げた）', src: danbooru}
     - {id: mahou-shoujo, weight: sub, note: 'danbooru magical_girl 38%', src: danbooru, confidence: low}
     - {id: ponytail, weight: sub, note: 'danbooru ponytail 69%（共有 8% のため比重を下げた）', src: danbooru}
-    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 94%（共有 44% のため比重を下げた）', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 94%（共有 43% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: sakura-miko
@@ -24296,7 +24317,7 @@
   analysis:
     method: danbooru+auto
     date: '2026-12-06'
-    作例: 5391
+    作例: 5392
     作画: '1girl 99%'
   elements:
     - {id: kin-no-me, weight: core, note: 'danbooru yellow_eyes 71%', src: danbooru}

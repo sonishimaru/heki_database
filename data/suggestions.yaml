@@ -3397,11 +3397,11 @@
   near_miss:
   - id: kyonyuu
     tag: large_breasts
-    frequency: 0.2331
+    frequency: 0.234
     threshold: 0.5
   - id: pattsun
     tag: blunt_bangs
-    frequency: 0.2118
+    frequency: 0.2114
     threshold: 0.4
   new_tag_proposals: []
 - id: emiya-kiritsugu
@@ -8275,7 +8275,7 @@
   near_miss:
   - id: furiru
     tag: frills
-    frequency: 0.273
+    frequency: 0.2728
     threshold: 0.35
   - id: chouhatsu
     tag: long_hair
@@ -12141,6 +12141,44 @@
   - id: yoroi
     tag: armor
     frequency: 0.18
+    threshold: 0.35
+  new_tag_proposals: []
+- id: mendou-shutarou
+  name: 面堂終太郎
+  date: '2026-12-06'
+  unmapped_danbooru: []
+  near_miss:
+  - id: tanpatsu
+    tag: short_hair
+    frequency: 0.25
+    threshold: 0.35
+  - id: seifuku
+    tag: school_uniform
+    frequency: 0.25
+    threshold: 0.3
+  - id: aome
+    tag: blue_eyes
+    frequency: 0.25
+    threshold: 0.35
+  - id: chouhatsu
+    tag: long_hair
+    frequency: 0.1667
+    threshold: 0.35
+  - id: wasou
+    tag: japanese_clothes
+    frequency: 0.1667
+    threshold: 0.35
+  - id: chapatsu
+    tag: brown_hair
+    frequency: 0.1667
+    threshold: 0.35
+  - id: irojiro
+    tag: pale_skin
+    frequency: 0.1667
+    threshold: 0.35
+  - id: kurome
+    tag: black_eyes
+    frequency: 0.1667
     threshold: 0.35
   new_tag_proposals: []
 - id: midna
@@ -16791,11 +16829,11 @@
   near_miss:
   - id: buki
     tag: weapon
-    frequency: 0.2766
+    frequency: 0.2762
     threshold: 0.35
   - id: yaeba
     tag: fang
-    frequency: 0.1948
+    frequency: 0.1949
     threshold: 0.35
   new_tag_proposals: []
 - id: sakura-miko
