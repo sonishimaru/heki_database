@@ -8961,3 +8961,100 @@ characters:
     year: 2014
     danbooru: narmaya_(granblue_fantasy)
     anilist: Narmaya
+
+  # 50期目（93巡目）。49期目で変えた人選の方法をそのまま続ける。
+  # 逆引き（lookup.yml）に hoodie headphones earrings flower sword armor hat tail を
+  # 引かせ、未収録かつ作例 200 枚以上の 83 件から、作品名に確信が持てるものだけを採った。
+  #
+  # 49期目の結果: 落ちた件数 0（48期目は 7 名のうち 3 名）。1 人あたり 5.58 要素、
+  # 母数の中央値 1,626 枚（48期目は 3.25 要素 / 9 枚）。方法は効いている。
+  #
+  # ただし今回、候補 83 件のうち 4 件（虎杖悠仁・鳴上悠・佐倉杏子・2B）は
+  # 綴りの違う別タグで既に収録済みだった。逆引きは Danbooru の正式名を返すが、
+  # こちらのキューには別名（itadori_yuuji / narukami_yuu / sakura_kyouko /
+  # yorha_no._2_type_b）で入っている。タグ一致だけでは重複を弾けないので、
+  # 日本語名でも照合してから採る。
+  #
+  # 作画タグは 1girl 60.7% / 1boy 36.0% のままなので、今回も男性を多めに
+  # 8 名入れた（49期目は 6 名入れるつもりが、Fate の織田信長・源頼光が
+  # 女性だったので実際には 3 名だった。タグの性別は引いてからしか分からない）。
+  - id: sephiroth
+    name: セフィロス
+    kana: せふぃろす
+    work: ファイナルファンタジーVII
+    year: 1997
+    danbooru: sephiroth
+    anilist: Sephiroth
+  - id: hanamura-yousuke
+    name: 花村陽介
+    kana: はなむらようすけ
+    work: ペルソナ4
+    year: 2008
+    danbooru: hanamura_yousuke
+    anilist: Yosuke Hanamura
+  - id: yuuki-makoto
+    name: 結城理
+    kana: ゆうきまこと
+    work: ペルソナ3
+    year: 2006
+    danbooru: yuuki_makoto_(persona_3)
+    anilist: Makoto Yuki
+  - id: cu-chulainn
+    name: クー・フーリン
+    kana: くーふーりん
+    work: Fate/stay night
+    year: 2004
+    danbooru: cu_chulainn_(fate)
+  - id: kaito-vocaloid
+    name: KAITO
+    kana: かいと
+    work: VOCALOID
+    year: 2006
+    danbooru: kaito_(vocaloid)
+  - id: raihan
+    name: キバナ
+    kana: きばな
+    work: ポケットモンスター ソード・シールド
+    year: 2019
+    danbooru: raihan_(pokemon)
+    anilist: Raihan
+  - id: gladion
+    name: グラジオ
+    kana: ぐらじお
+    work: ポケットモンスター サン・ムーン
+    year: 2016
+    danbooru: gladion_(pokemon)
+    anilist: Gladion
+  - id: basil-omori
+    name: バジル
+    kana: ばじる
+    work: OMORI
+    year: 2020
+    danbooru: basil_(omori)
+  - id: marnie
+    name: マリィ
+    kana: まりぃ
+    work: ポケットモンスター ソード・シールド
+    year: 2019
+    danbooru: marnie_(pokemon)
+    anilist: Marnie
+  - id: rice-shower
+    name: ライスシャワー
+    kana: らいすしゃわー
+    work: ウマ娘プリティーダービー
+    year: 2021
+    danbooru: rice_shower_(umamusume)
+    anilist: Rice Shower
+  - id: mejiro-mcqueen
+    name: メジロマックイーン
+    kana: めじろまっくいーん
+    work: ウマ娘プリティーダービー
+    year: 2021
+    danbooru: mejiro_mcqueen_(umamusume)
+    anilist: Mejiro McQueen
+  - id: pyra
+    name: ホムラ
+    kana: ほむら
+    work: ゼノブレイド2
+    year: 2017
+    danbooru: pyra_(xenoblade)
