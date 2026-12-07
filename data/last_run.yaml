@@ -3,21 +3,20 @@
 # 掘らずに分かる。tools/report.py run で整形して表示できる。
 
 date: '2026-12-07'
-処理した id: yoo-joonghyuk king-dedede archie-pokemon brendan-pokemon hibiki-ryouga
-対象: 5
-完了: 4
-失敗:
-- king-dedede
+処理した id: rumia chen may-pokemon cynthia-pokemon akari-pokemon yuudachi-kancolle sendai-kancolle
+  arlecchino manhattan-cafe angelina-arknights chloe-von-einzbern jinx-league
+対象: 12
+完了: 12
+失敗: []
 レーン:
-  資料: 0 / 2
-  識別: 0 / 5
+  資料: 0 / 3
+  識別: 0 / 12
 レーンの理由:
   資料: Gemini の残高が尽きています。AI Studio（https://ai.studio/projects）で課金を確認してください。
   識別: Gemini の残高が尽きています。AI Studio（https://ai.studio/projects）で課金を確認してください。
 取得元:
-  danbooru: 5 / 5
-  anilist: 2 / 3
+  danbooru: 12 / 12
+  anilist: 3 / 3
 再試行: 0
-取得元の理由:
-  anilist: 'HTTP 404: https://graphql.anilist.co'
+取得元の理由: {}
 失敗の理由: {}

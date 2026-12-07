@@ -462,6 +462,28 @@
     frequency: 0.1597
     threshold: 0.5
   new_tag_proposals: []
+- id: akari-pokemon
+  name: アカリ
+  date: '2026-12-07'
+  unmapped_danbooru:
+  - tag: headscarf
+    frequency: 0.8178
+  - tag: white_headscarf
+    frequency: 0.7301
+  - tag: eyelashes
+    frequency: 0.4062
+  - tag: galaxy_team_survey_corps_uniform
+    frequency: 0.3941
+  near_miss:
+  - id: wasou
+    tag: japanese_clothes
+    frequency: 0.2065
+    threshold: 0.35
+  - id: aome
+    tag: blue_eyes
+    frequency: 0.1795
+    threshold: 0.35
+  new_tag_proposals: []
 - id: akashi-seijuurou
   name: 赤司征十郎
   date: '2026-12-05'
@@ -1024,6 +1046,46 @@
     frequency: 0.1602
     threshold: 0.35
   new_tag_proposals: []
+- id: angelina-arknights
+  name: アンジェリーナ
+  date: '2026-12-07'
+  unmapped_danbooru:
+  - tag: infection_monitor_(arknights)
+    frequency: 0.4641
+  near_miss:
+  - id: kusekke
+    tag: hair_between_eyes
+    frequency: 0.3624
+    threshold: 0.5
+  - id: gaitou
+    tag: coat
+    frequency: 0.3413
+    threshold: 0.35
+  - id: choker
+    tag: collar
+    frequency: 0.2988
+    threshold: 0.35
+  - id: shippo
+    tag: tail
+    frequency: 0.1987
+    threshold: 0.35
+  - id: kyonyuu
+    tag: large_breasts
+    frequency: 0.1762
+    threshold: 0.5
+  - id: buki
+    tag: staff
+    frequency: 0.1691
+    threshold: 0.35
+  - id: kin-no-me
+    tag: orange_eyes
+    frequency: 0.1666
+    threshold: 0.35
+  - id: chairo-no-me
+    tag: brown_eyes
+    frequency: 0.1617
+    threshold: 0.35
+  new_tag_proposals: []
 - id: anya-forger
   name: アーニャ・フォージャー
   date: '2026-12-05'
@@ -1218,6 +1280,44 @@
   - id: heddohon
     tag: earphones
     frequency: 0.25
+    threshold: 0.35
+  new_tag_proposals: []
+- id: arlecchino
+  name: アルレッキーノ
+  date: '2026-12-07'
+  unmapped_danbooru:
+  - tag: x-shaped_pupils
+    frequency: 0.6403
+  - tag: red_pupils
+    frequency: 0.4899
+  near_miss:
+  - id: kusekke
+    tag: hair_between_eyes
+    frequency: 0.4295
+    threshold: 0.5
+  - id: gaitou
+    tag: coat
+    frequency: 0.3214
+    threshold: 0.35
+  - id: kyonyuu
+    tag: large_breasts
+    frequency: 0.3203
+    threshold: 0.5
+  - id: tanpatsu
+    tag: short_hair
+    frequency: 0.2666
+    threshold: 0.35
+  - id: tebukuro
+    tag: gloves
+    frequency: 0.1685
+    threshold: 0.35
+  - id: hakui
+    tag: white_coat
+    frequency: 0.1574
+    threshold: 0.35
+  - id: ponytail
+    tag: ponytail
+    frequency: 0.1535
     threshold: 0.35
   new_tag_proposals: []
 - id: armin-arlert
@@ -2622,6 +2722,36 @@
     frequency: 0.1651
     threshold: 0.5
   new_tag_proposals: []
+- id: chen
+  name: 橙
+  date: '2026-12-07'
+  unmapped_danbooru:
+  - tag: nekomata
+    frequency: 0.679
+  - tag: two_tails
+    frequency: 0.4714
+  near_miss:
+  - id: piasu
+    tag: earrings
+    frequency: 0.497
+    threshold: 0.5
+  - id: yaeba
+    tag: fang
+    frequency: 0.2736
+    threshold: 0.35
+  - id: furiru
+    tag: frills
+    frequency: 0.1918
+    threshold: 0.35
+  - id: akame
+    tag: red_eyes
+    frequency: 0.1766
+    threshold: 0.35
+  - id: kusekke
+    tag: hair_between_eyes
+    frequency: 0.1524
+    threshold: 0.5
+  new_tag_proposals: []
 - id: chiaki-shinichi
   name: 千秋真一
   date: '2026-12-05'
@@ -2735,6 +2865,28 @@
     tag: school_uniform
     frequency: 0.1864
     threshold: 0.3
+  new_tag_proposals: []
+- id: chloe-von-einzbern
+  name: クロエ・フォン・アインツベルン
+  date: '2026-12-07'
+  unmapped_danbooru: []
+  near_miss:
+  - id: kokuin
+    tag: tattoo
+    frequency: 0.339
+    threshold: 0.35
+  - id: kusekke
+    tag: hair_between_eyes
+    frequency: 0.3276
+    threshold: 0.5
+  - id: ponytail
+    tag: one_side_up
+    frequency: 0.2597
+    threshold: 0.35
+  - id: sakotsu
+    tag: collarbone
+    frequency: 0.2027
+    threshold: 0.35
   new_tag_proposals: []
 - id: chongyue
   name: 重岳
@@ -2988,6 +3140,20 @@
   - id: kinniku
     tag: muscular
     frequency: 0.1848
+    threshold: 0.35
+  new_tag_proposals: []
+- id: cynthia-pokemon
+  name: シロナ
+  date: '2026-12-07'
+  unmapped_danbooru: []
+  near_miss:
+  - id: kyonyuu
+    tag: large_breasts
+    frequency: 0.4937
+    threshold: 0.5
+  - id: gaitou
+    tag: coat
+    frequency: 0.2089
     threshold: 0.35
   new_tag_proposals: []
 - id: daidouji-tomoyo
@@ -8028,6 +8194,28 @@
     frequency: 0.2759
     threshold: 0.35
   new_tag_proposals: []
+- id: jinx-league
+  name: ジンクス
+  date: '2026-12-07'
+  unmapped_danbooru: []
+  near_miss:
+  - id: hinnyuu
+    tag: small_breasts
+    frequency: 0.2458
+    threshold: 0.5
+  - id: buki
+    tag: weapon
+    frequency: 0.2227
+    threshold: 0.35
+  - id: twintail
+    tag: twintails
+    frequency: 0.2014
+    threshold: 0.35
+  - id: choker
+    tag: choker
+    frequency: 0.1525
+    threshold: 0.35
+  new_tag_proposals: []
 - id: jiraiya
   name: 自来也
   date: '2026-12-05'
@@ -12455,6 +12643,34 @@
     frequency: 0.1842
     threshold: 0.35
   new_tag_proposals: []
+- id: manhattan-cafe
+  name: マンハッタンカフェ
+  date: '2026-12-07'
+  unmapped_danbooru:
+  - tag: long_hair_between_eyes
+    frequency: 0.5032
+  - tag: long_bangs
+    frequency: 0.4448
+  - tag: ear_tag
+    frequency: 0.394
+  near_miss:
+  - id: tebukuro
+    tag: gloves
+    frequency: 0.2618
+    threshold: 0.35
+  - id: gaitou
+    tag: coat
+    frequency: 0.212
+    threshold: 0.35
+  - id: choker
+    tag: choker
+    frequency: 0.1892
+    threshold: 0.35
+  - id: hinnyuu
+    tag: small_breasts
+    frequency: 0.171
+    threshold: 0.5
+  new_tag_proposals: []
 - id: mankanshoku-mako
   name: 満艦飾マコ
   date: '2026-12-05'
@@ -12823,6 +13039,38 @@
   - id: gizaba
     tag: sharp_teeth
     frequency: 0.229
+    threshold: 0.35
+  new_tag_proposals: []
+- id: may-pokemon
+  name: ハルカ
+  date: '2026-12-07'
+  unmapped_danbooru:
+  - tag: bike_shorts
+    frequency: 0.3781
+  near_miss:
+  - id: tebukuro
+    tag: gloves
+    frequency: 0.3124
+    threshold: 0.35
+  - id: sakotsu
+    tag: collarbone
+    frequency: 0.2158
+    threshold: 0.35
+  - id: semi-long
+    tag: medium_hair
+    frequency: 0.2057
+    threshold: 0.35
+  - id: chouhatsu
+    tag: long_hair
+    frequency: 0.1955
+    threshold: 0.35
+  - id: kyonyuu
+    tag: large_breasts
+    frequency: 0.1899
+    threshold: 0.5
+  - id: tanpatsu
+    tag: short_hair
+    frequency: 0.1505
     threshold: 0.35
   new_tag_proposals: []
 - id: medusa-rider
@@ -17486,6 +17734,16 @@
     frequency: 0.1879
     threshold: 0.35
   new_tag_proposals: []
+- id: rumia
+  name: ルーミア
+  date: '2026-12-07'
+  unmapped_danbooru: []
+  near_miss:
+  - id: yaeba
+    tag: fang
+    frequency: 0.2106
+    threshold: 0.35
+  new_tag_proposals: []
 - id: ryomen-sukuna
   name: 両面宿儺
   date: '2026-12-05'
@@ -18359,6 +18617,16 @@
     tag: butler
     frequency: 0.2381
     threshold: 0.35
+  new_tag_proposals: []
+- id: sendai-kancolle
+  name: 川内
+  date: '2026-12-07'
+  unmapped_danbooru: []
+  near_miss:
+  - id: kusekke
+    tag: hair_between_eyes
+    frequency: 0.2668
+    threshold: 0.5
   new_tag_proposals: []
 - id: sengoku-nadeko
   name: 千石撫子
@@ -23885,6 +24153,26 @@
   - id: yoroi
     tag: armor
     frequency: 0.2857
+    threshold: 0.35
+  new_tag_proposals: []
+- id: yuudachi-kancolle
+  name: 夕立
+  date: '2026-12-07'
+  unmapped_danbooru:
+  - tag: hair_flaps
+    frequency: 0.7866
+  near_miss:
+  - id: tebukuro
+    tag: gloves
+    frequency: 0.3223
+    threshold: 0.35
+  - id: yaeba
+    tag: fang
+    frequency: 0.1547
+    threshold: 0.35
+  - id: messhu
+    tag: multicolored_hair
+    frequency: 0.1545
     threshold: 0.35
   new_tag_proposals: []
 - id: yuuka-blue-archive
