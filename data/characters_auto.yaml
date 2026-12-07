@@ -3542,6 +3542,25 @@
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 89%（共有 44% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: dawn-pokemon
+  name: ヒカリ
+  kana: ひかり
+  work: ポケットモンスター ダイヤモンド・パール
+  year: 2006
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-07'
+    作例: 2645
+    作画: '1girl 99%'
+  elements:
+    - {id: aogami, weight: sub, note: 'danbooru blue_hair 47%', src: danbooru}
+    - {id: mafuraa, weight: sub, note: 'danbooru scarf 53%', src: danbooru}
+    - {id: aome, weight: spice, note: 'danbooru blue_eyes 50%（共有 23% のため比重を下げた）', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 83%（共有 43% のため比重を下げた）', src: danbooru}
+    - {id: kurokami, weight: spice, note: 'danbooru black_hair 36%（共有 26% のため比重を下げた）', src: danbooru, confidence: low}
+  patterns: []
+
 - id: dazai-osamu
   name: 太宰治
   kana: だざいおさむ
@@ -3954,6 +3973,30 @@
     - {id: kinpatsu, weight: sub, note: 'danbooru blonde_hair 65%（共有 15% のため比重を下げた）', src: danbooru}
     - {id: aome, weight: spice, note: 'danbooru blue_eyes 55%（共有 23% のため比重を下げた）', src: danbooru}
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 52%（共有 44% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: edelgard
+  name: エーデルガルト
+  kana: えーでるがると
+  work: ファイアーエムブレム風花雪月
+  year: 2019
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b162912-x7xZtE8MDd2Q.png'
+    page: 'https://anilist.co/character/162912'
+    credit: AniList
+    media: 'ファイアーエムブレム ヒーローズ 英雄たちの日常 / Fire Emblem Heroes: Eiyuutachi no Nichijou'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-07'
+    作例: 1936
+    作画: '1girl 99%'
+  elements:
+    - {id: murasaki-no-me, weight: core, note: 'danbooru purple_eyes 70%', src: danbooru}
+    - {id: gaitou, weight: sub, note: 'danbooru cape 55%', src: danbooru}
+    - {id: shirogami, weight: sub, note: 'danbooru white_hair 62%（共有 9% のため比重を下げた）', src: danbooru}
+    - {id: tebukuro, weight: sub, note: 'danbooru gloves 47%', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 79%（共有 43% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: edogawa-conan
@@ -4775,6 +4818,24 @@
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 46%（共有 44% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: fubuki-kancolle
+  name: 吹雪
+  kana: ふぶき
+  work: 艦隊これくしょん
+  year: 2013
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-07'
+    作例: 5381
+    作画: '1girl 100%'
+  elements:
+    - {id: midori-no-me, weight: sub, note: 'danbooru green_eyes 42%', src: danbooru, confidence: low}
+    - {id: ponytail, weight: sub, note: 'danbooru ponytail 79%（共有 8% のため比重を下げた）', src: danbooru}
+    - {id: seifuku, weight: sub, note: 'danbooru school_uniform 55%', src: danbooru}
+    - {id: kurokami, weight: spice, note: 'danbooru black_hair 60%（共有 26% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: fudou-akira
   name: 不動明
   kana: ふどうあきら
@@ -4834,6 +4895,30 @@
     - {id: murasaki-no-me, weight: core, note: 'danbooru purple_eyes 77%', src: danbooru}
     - {id: seifuku, weight: sub, note: 'danbooru school_uniform 43%', src: danbooru, confidence: low}
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 91%（共有 44% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: fujimaru-ritsuka
+  name: 藤丸立香
+  kana: ふじまるりつか
+  work: Fate/Grand Order
+  year: 2015
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b120734-c6G802LzxRNG.jpg'
+    page: 'https://anilist.co/character/120734'
+    credit: AniList
+    media: 'Fate/Grand Order -絶対魔獣戦線バビロニア- / Fate/Grand Order: Zettai Majuu Sensen Babylonia / Fate/Grand Order -First Order- / Fate/Grand Order: First Order / 劇場版 Fate/Grand Order -神聖円卓領域キャメロット- 前編 Wandering; Ag'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-07'
+    作例: 2802
+    作画: '1girl 99%'
+  elements:
+    - {id: ahoge, weight: sub, note: 'danbooru ahoge 57%', src: danbooru}
+    - {id: akagami, weight: sub, note: 'danbooru orange_hair 71%（共有 9% のため比重を下げた）', src: danbooru}
+    - {id: kin-no-me, weight: sub, note: 'danbooru orange_eyes 42%', src: danbooru, confidence: low}
+    - {id: ponytail, weight: sub, note: 'danbooru one_side_up 42%', src: danbooru, confidence: low}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 37%（共有 38% のため比重を下げた）', src: danbooru, confidence: low}
   patterns: []
 
 - id: fujimiya-kaori
@@ -6887,6 +6972,24 @@
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 85%（共有 38% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: hilda-pokemon
+  name: トウコ
+  kana: とうこ
+  work: ポケットモンスター ブラック・ホワイト
+  year: 2010
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-07'
+    作例: 2124
+    作画: '1girl 99%'
+  elements:
+    - {id: chapatsu, weight: sub, note: 'danbooru brown_hair 88%（共有 19% のため比重を下げた）', src: danbooru}
+    - {id: ponytail, weight: sub, note: 'danbooru ponytail 72%（共有 8% のため比重を下げた）', src: danbooru}
+    - {id: aome, weight: spice, note: 'danbooru blue_eyes 71%（共有 23% のため比重を下げた）', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 78%（共有 43% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: himemiya-anthy
   name: 姫宮アンシー
   kana: ひめみやあんしー
@@ -7015,6 +7118,23 @@
     - {id: shirogami, weight: sub, note: 'danbooru white_hair 74%（共有 9% のため比重を下げた）', src: danbooru}
     - {id: tsubasa, weight: sub, note: 'danbooru wings 57%', src: danbooru}
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 91%（共有 44% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: hinanawi-tenshi
+  name: 比那名居天子
+  kana: ひなないてんし
+  work: 東方Project
+  year: 2008
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-07'
+    作例: 10359
+    作画: '1girl 100%'
+  elements:
+    - {id: aogami, weight: core, note: 'danbooru blue_hair 92%', src: danbooru}
+    - {id: akame, weight: sub, note: 'danbooru red_eyes 77%（共有 14% のため比重を下げた）', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 93%（共有 43% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: hinata-blue-archive
@@ -10928,6 +11048,24 @@
     - {id: murasaki-no-me, weight: sub, note: 'danbooru purple_eyes 43%', src: danbooru, confidence: low}
     - {id: seifuku, weight: sub, note: 'danbooru school_uniform 38%', src: danbooru, confidence: low}
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 77%（共有 44% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: kawashiro-nitori
+  name: 河城にとり
+  kana: かわしろにとり
+  work: 東方Project
+  year: 2005
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-07'
+    作例: 8894
+    作画: '1girl 100%'
+  elements:
+    - {id: aogami, weight: core, note: 'danbooru blue_hair 86%', src: danbooru}
+    - {id: twintail, weight: core, note: 'danbooru two_side_up 80%', src: danbooru}
+    - {id: aome, weight: spice, note: 'danbooru blue_eyes 72%（共有 23% のため比重を下げた）', src: danbooru}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 47%（共有 38% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: kazama-jin
@@ -16267,6 +16405,30 @@
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 64%（共有 38% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: mordred
+  name: モルドレッド
+  kana: もるどれっど
+  work: Fate/Apocrypha
+  year: 2015
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b55977-wqiEfiJUuEFw.png'
+    page: 'https://anilist.co/character/55977'
+    credit: AniList
+    media: 'Fate/Zero / Fate/stay night / Fate/Apocrypha / Fate/Grand Order -絶対魔獣戦線バビロニア- / Fate/Grand Order: Zettai Majuu Sensen Babylonia / 劇場版 Fate/Grand Order -神聖円卓領域キャメロット- 前編 Wandering; Agateram / Fate/Gran'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-07'
+    作例: 3486
+    作画: '1girl 99%'
+  elements:
+    - {id: midori-no-me, weight: core, note: 'danbooru green_eyes 78%', src: danbooru}
+    - {id: kinpatsu, weight: sub, note: 'danbooru blonde_hair 92%（共有 15% のため比重を下げた）', src: danbooru}
+    - {id: mitsuami, weight: sub, note: 'danbooru braid 42%', src: danbooru, confidence: low}
+    - {id: ponytail, weight: sub, note: 'danbooru ponytail 79%（共有 8% のため比重を下げた）', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 63%（共有 43% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: morgan-le-fay
   name: モルガン
   kana: もるがん
@@ -16485,6 +16647,33 @@
     - {id: chapatsu, weight: sub, note: 'danbooru brown_hair 55%', src: danbooru}
     - {id: aome, weight: spice, note: 'danbooru blue_eyes 49%（共有 23% のため比重を下げた）', src: danbooru}
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 87%（共有 44% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: mudrock
+  name: マドロック
+  kana: まどろっく
+  work: アークナイツ
+  year: 2020
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b300461-yt3CCUGn0i1V.jpg'
+    page: 'https://anilist.co/character/300461'
+    credit: AniList
+    media: アークナイツ アニメPVs / Arknights Anime PVs / 罗德岛学院 / Luode Dao Xueyuan
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-07'
+    作例: 3296
+    作画: '1girl 100%'
+  elements:
+    - {id: erufu, weight: core, note: 'danbooru pointy_ears 87%', src: danbooru}
+    - {id: jingai, weight: core, note: 'danbooru horns 96%', src: danbooru}
+    - {id: tsuno, weight: core, note: 'danbooru horns 96%', src: danbooru}
+    - {id: akame, weight: sub, note: 'danbooru red_eyes 90%（共有 14% のため比重を下げた）', src: danbooru}
+    - {id: kyonyuu, weight: sub, note: 'danbooru large_breasts 58%', src: danbooru}
+    - {id: shirogami, weight: sub, note: 'danbooru white_hair 53%', src: danbooru}
+    - {id: tebukuro, weight: sub, note: 'danbooru gloves 35%', src: danbooru, confidence: low}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 88%（共有 43% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: mugen
@@ -20113,6 +20302,25 @@
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 100%（作例 1 枚のみ）（共有 44% のため比重を下げた）', src: danbooru, confidence: low}
   patterns: []
 
+- id: robin-hsr
+  name: ロビン
+  kana: ろびん
+  work: 崩壊：スターレイル
+  year: 2024
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-07'
+    作例: 3381
+    作画: '1girl 99%'
+  elements:
+    - {id: tsubasa, weight: core, note: 'danbooru wings 89%', src: danbooru}
+    - {id: aogami, weight: sub, note: 'danbooru blue_hair 57%', src: danbooru}
+    - {id: midori-no-me, weight: sub, note: 'danbooru green_eyes 36%', src: danbooru, confidence: low}
+    - {id: tebukuro, weight: sub, note: 'danbooru gloves 46%', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 89%（共有 43% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: roronoa-zoro
   name: ロロノア・ゾロ
   kana: ろろのあぞろ
@@ -20240,6 +20448,31 @@
     - {id: tebukuro, weight: sub, note: 'danbooru gloves 64%（共有 14% のため比重を下げた）', src: danbooru}
     - {id: kurokami, weight: spice, note: 'danbooru black_hair 80%（共有 26% のため比重を下げた）', src: danbooru}
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 40%（共有 38% のため比重を下げた）', src: danbooru, confidence: low}
+  patterns: []
+
+- id: ruby-rose
+  name: ルビー・ローズ
+  kana: るびーろーず
+  work: RWBY
+  year: 2013
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b126569-0BUT2Wnk0DSm.png'
+    page: 'https://anilist.co/character/126569'
+    credit: AniList
+    media: 'RWBY 氷雪帝国 / RWBY: Hyousetsu Teikoku / RWBY / RWBY: Official Manga Anthology / RWBY: The Official Manga / RWBY 氷雪帝国 THE COMIC / RWBY: Hyousetsu Teikoku THE COMIC'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-07'
+    作例: 1479
+    作画: '1girl 100%'
+  elements:
+    - {id: haiiro-no-me, weight: core, note: 'danbooru grey_eyes 64%', src: danbooru}
+    - {id: akagami, weight: sub, note: 'danbooru red_hair 60%（共有 9% のため比重を下げた）', src: danbooru}
+    - {id: gaitou, weight: sub, note: 'danbooru cape 47%', src: danbooru}
+    - {id: messhu, weight: sub, note: 'danbooru multicolored_hair 52%', src: danbooru}
+    - {id: kurokami, weight: spice, note: 'danbooru black_hair 61%（共有 26% のため比重を下げた）', src: danbooru}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 72%（共有 38% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: rudeus-greyrat
@@ -23553,6 +23786,31 @@
     - {id: kyonyuu, weight: sub, note: 'danbooru large_breasts 82%（共有 8% のため比重を下げた）', src: danbooru}
     - {id: momoiro-no-me, weight: sub, note: 'danbooru pink_eyes 42%', src: danbooru, confidence: low}
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 84%（共有 44% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: surtr
+  name: スルト
+  kana: すると
+  work: アークナイツ
+  year: 2019
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b214615-yLxVhLg5jJCU.png'
+    page: 'https://anilist.co/character/214615'
+    credit: AniList
+    media: 'アークナイツ アニメPVs / Arknights Anime PVs / 罗德厨房——回甘 / Luode Chufang: Huigan / 罗德岛闲逛部 / Luode Dao Xianguang Bu'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-07'
+    作例: 4216
+    作画: '1girl 100%'
+  elements:
+    - {id: jingai, weight: core, note: 'danbooru horns 96%', src: danbooru}
+    - {id: murasaki-no-me, weight: core, note: 'danbooru purple_eyes 85%', src: danbooru}
+    - {id: tsuno, weight: core, note: 'danbooru horns 96%', src: danbooru}
+    - {id: akagami, weight: sub, note: 'danbooru red_hair 95%（共有 9% のため比重を下げた）', src: danbooru}
+    - {id: akuma, weight: sub, note: 'danbooru demon_horns 44%', src: danbooru, confidence: low}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 86%（共有 43% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: susie-deltarune
