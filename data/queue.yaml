@@ -9964,3 +9964,141 @@ characters:
     year: 2018
     danbooru: natsuiro_matsuri
     anilist: Matsuri Natsuiro
+
+  # 61期目・62期目（102巡目）。引いたのは tall_male thick_eyebrows fang sideburns
+  # dark-skinned_male v-shaped_eyebrows hair_bun apron。候補 85 件から 19 名を
+  # 測って全員 50 枚以上だったのでそのまま採った。
+  #
+  # 既収録の照合を data/queue.yaml だけで見ていたのが間違いだった。
+  # db.json（characters.yaml の手入れ分 20 名を含む）で照合し直したら、
+  # ルパン三世（手入れ分に既にある）・アリス（不思議の国のアリス）・
+  # ヒースクリフ（id が衝突）の 3 名が追加で引っ掛かった。
+  # キューに無くても収録済みの人物が居るので、照合は db.json に対して行う。
+  #
+  # シャンプー（らんま1/2）は Danbooru のタグが shampoo_(ranma_1/2) で、
+  # 作品名のスラッシュが lookup.yml の字種チェックを通らないので測れなかった。
+  # ワークフローの入力に / を許すか、この型は手元で判断するかは保留。
+
+  # --- 61期目（男性 10 名）
+  - id: tighnari
+    name: ティナリ
+    kana: てぃなり
+    work: 原神
+    year: 2022
+    danbooru: tighnari_(genshin_impact)
+    anilist: Tighnari
+  - id: sunny-omori
+    name: サニー
+    kana: さにー
+    work: OMORI
+    year: 2020
+    danbooru: sunny_(omori)
+  - id: arjuna
+    name: アルジュナ
+    kana: あるじゅな
+    work: Fate/Grand Order
+    year: 2015
+    danbooru: arjuna_(fate)
+  - id: smoker
+    name: スモーカー
+    kana: すもーかー
+    work: ONE PIECE
+    year: 1997
+    danbooru: smoker_(one_piece)
+  - id: miquella
+    name: ミケラ
+    kana: みけら
+    work: ELDEN RING
+    year: 2022
+    danbooru: miquella_(elden_ring)
+    anilist: Miquella
+  - id: hop-pokemon
+    name: ホップ
+    kana: ほっぷ
+    work: ポケットモンスター ソード・シールド
+    year: 2019
+    danbooru: hop_(pokemon)
+  - id: franky
+    name: フランキー
+    kana: ふらんきー
+    work: ONE PIECE
+    year: 1997
+    danbooru: franky_(one_piece)
+  - id: hau-pokemon
+    name: ハウ
+    kana: はう
+    work: ポケットモンスター サン・ムーン
+    year: 2016
+    danbooru: hau_(pokemon)
+  - id: aikawa-dorohedoro
+    name: アイカワ
+    kana: あいかわ
+    work: ドロヘドロ
+    year: 2000
+    danbooru: aikawa_(dorohedoro)
+  - id: asriel
+    name: アズリエル
+    kana: あずりえる
+    work: UNDERTALE
+    year: 2015
+    danbooru: asriel_dreemurr
+    anilist: Asriel Dreemurr
+
+  # --- 62期目（女性 9 名）
+  - id: tamamo-no-mae
+    name: 玉藻の前
+    kana: たまものまえ
+    work: Fate/EXTRA
+    year: 2010
+    danbooru: tamamo_no_mae_(fate)
+  - id: imaizumi-kagerou
+    name: 今泉影狼
+    kana: いまいずみかげろう
+    work: 東方Project
+    year: 2011
+    danbooru: imaizumi_kagerou
+  - id: rosa-pokemon
+    name: ロサ
+    kana: ろさ
+    work: ポケットモンスター ブラック2・ホワイト2
+    year: 2012
+    danbooru: rosa_(pokemon)
+  - id: ibaraki-kasen
+    name: 茨木華扇
+    kana: いばらきかせん
+    work: 東方Project
+    year: 2011
+    danbooru: ibaraki_kasen
+  - id: tsushima-yoshiko
+    name: 津島善子
+    kana: つしまよしこ
+    work: ラブライブ!サンシャイン!!
+    year: 2016
+    danbooru: tsushima_yoshiko
+    anilist: Yoshiko Tsushima
+  - id: naka-kancolle
+    name: 那珂
+    kana: なか
+    work: 艦隊これくしょん
+    year: 2013
+    danbooru: naka_(kancolle)
+  - id: anila
+    name: アニラ
+    kana: あにら
+    work: グランブルーファンタジー
+    year: 2014
+    danbooru: anila_(granblue_fantasy)
+  - id: inuyama-aoi
+    name: 犬山あおい
+    kana: いぬやまあおい
+    work: ゆるキャン△
+    year: 2015
+    danbooru: inuyama_aoi
+    anilist: Aoi Inuyama
+  - id: ononoki-yotsugi
+    name: 斧乃木余接
+    kana: おののきよつぎ
+    work: 物語シリーズ
+    year: 2010
+    danbooru: ononoki_yotsugi
+    anilist: Yotsugi Ononoki
