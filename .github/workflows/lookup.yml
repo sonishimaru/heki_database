@@ -13,7 +13,10 @@ on:
     inputs:
       tags:
         description: "一般タグを空白区切りで（例: miko nurse butler freckles）"
-        required: true
+        required: false
+      solo:
+        description: "人物タグを空白区切り。その solo 作例数（母数）だけを数える"
+        required: false
       limit:
         description: "タグごとに出す人物の数"
         required: false
@@ -37,6 +40,7 @@ jobs:
       - name: 一般タグから人物を逆引きする
         env:
           TAGS: ${{ inputs.tags }}
+          SOLO: ${{ inputs.solo }}
           LIMIT: ${{ inputs.limit }}
         run: |
           # 入力を run の中へ直接展開すると、記号を混ぜられたときにそのまま
@@ -51,5 +55,24 @@ jobs:
                 echo "::error::タグ名に使えない字が入っています: $t"; exit 1;;
             esac
           done
+          for t in $SOLO; do
+            case "$t" in
+              *[!a-zA-Z0-9_.\'\(\)-]*)
+                echo "::error::タグ名に使えない字が入っています: $t"; exit 1;;
+            esac
+          done
+          if [ -z "$TAGS" ] && [ -z "$SOLO" ]; then
+            echo "::error::tags か solo のどちらかは指定してください"; exit 1
+          fi
           # shellcheck disable=SC2086  # 空白区切りで複数タグを渡したいので展開する
-          python3 tools/ingest/fetch.py --sleep 2.0 who --limit "$LIMIT" $TAGS
+          if [ -n "$TAGS" ]; then
+            python3 tools/ingest/fetch.py --sleep 2.0 who --limit "$LIMIT" $TAGS
+          fi
+          # 96巡目。who の「作例」は総数で、取り込みが使う母数（solo）とは
+          # 人物ごとに 13%〜51% も比が違う。選ぶ前に本当の母数を数えるために
+          # 分けた。who の出力から名前を絞ってからこちらへ渡す。
+          if [ -n "$SOLO" ]; then
+            echo ""
+            echo "■ solo 作例数（母数）"
+            python3 tools/ingest/fetch.py --sleep 2.0 solo $SOLO
+          fi

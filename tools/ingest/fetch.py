@@ -414,6 +414,41 @@ def cmd_who(args) -> int:
     return 0
 
 
+def cmd_solo(args) -> int:
+    """人物タグの solo 作例数（＝取り込み後の母数）を先に数える。
+
+    96 巡目に足した。who が出す「作例」は post_count、つまりそのタグの
+    投稿数すべてである。ところが取り込みが使うのは solo に絞った数で、
+    記録に残る母数も頻度の分母もそちらになる。両者の比は人物ごとにまるで
+    違っていて、53期目の 11 名では 13%〜51% に散っていた（ナポレオン
+    2,386→1,229、グズマ 1,141→145）。そのため who の総数に下限を引いても
+    母数は動かない（200 枚→1,000 枚に上げて中央値 555→583 枚）。
+
+    ここは related_tag を limit=1 で引き、応答の top-level post_count だけを
+    見る。merge.py が母数として読むのと同じ値なので、選ぶ前に本当の母数が
+    分かる。1 件 1 リクエストなので、who の出力から名前を絞ってから渡す。
+    """
+    for tag in args.tags:
+        time.sleep(args.sleep)
+        url = (
+            "https://danbooru.donmai.us/related_tag.json?"
+            + urllib.parse.urlencode(
+                {"query": f"{tag} solo", "category": "Character", "limit": 1}
+            )
+        )
+        try:
+            raw = json.loads(http(url))
+        except SystemExit as err:
+            print(f"  {tag:48s} 引けません: {str(err).splitlines()[0]}")
+            continue
+        count = raw.get("post_count")
+        if not isinstance(count, int):
+            print(f"  {tag:48s} 母数が取れません（応答に post_count が無い）")
+            continue
+        print(f"  {tag:48s} 母数 {count:7d}")
+    return 0
+
+
 def cmd_page(args) -> int:
     raw = http(iri_to_uri(args.url)).decode("utf-8", "replace")
     text = TAG_STRIP_RE.sub(" ", raw)
@@ -453,6 +488,10 @@ def main() -> int:
     p.add_argument("tags", nargs="+", help="一般タグ（例: miko nurse butler freckles）")
     p.add_argument("--limit", type=int, default=25)
     p.set_defaults(func=cmd_who)
+
+    p = sub.add_parser("solo", help="人物タグの solo 作例数（母数）を数える")
+    p.add_argument("tags", nargs="+", help="人物タグ（例: guzma_(pokemon) napoleon_bonaparte_(fate)）")
+    p.set_defaults(func=cmd_solo)
 
     p = sub.add_parser("page", help="任意の 1 ページを取得してテキスト化する")
     p.add_argument("url")
