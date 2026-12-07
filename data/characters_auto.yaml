@@ -1350,19 +1350,19 @@
     media: SPY×FAMILY / SPY×FAMILY 第2クール / SPY×FAMILY Part 2 / SPY×FAMILY Season 2 / SPY×FAMILY Season 3
   analysis:
     method: danbooru+gemini+auto
-    date: '2026-12-05'
+    date: '2026-12-07'
     作例: 1397
     作画: '1girl 99%'
   elements:
     - {id: fuguu, weight: core, note: '資料: 不明の組織の元被験者であり、実験室からの脱走や孤児院での生活という不遇な生い立ちを持つ。', src: gemini}
     - {id: kodomo, weight: core, note: 'danbooru child 63%', src: danbooru}
-    - {id: midori-no-me, weight: core, note: 'danbooru green_eyes 76%', src: danbooru}
     - {id: nouryokusha, weight: core, note: '資料: 心を読める超能力者（エスパー）である。', src: gemini}
     - {id: pinku-gami, weight: core, note: 'danbooru pink_hair 90%', src: danbooru}
     - {id: ahoge, weight: sub, note: 'danbooru ahoge 48%', src: danbooru}
     - {id: himitsu-kyouyuu, weight: sub, note: '資料: 養父がスパイ、養母が殺し屋という互いの正体や自らの能力の秘密を自分の中に留めている。', src: gemini}
     - {id: hogosha, weight: sub, note: '資料: 養父ロイドと養母ヨルという保護者に引き取られて生活している。', src: gemini}
     - {id: kako, weight: sub, note: '資料: 不明の組織に所属し実験を受けていたという過去を持つ。', src: gemini}
+    - {id: midori-no-me, weight: sub, note: 'danbooru green_eyes 76%（共有 8% のため比重を下げた）', src: danbooru}
     - {id: seifuku, weight: sub, note: 'danbooru school_uniform 35%', src: danbooru, confidence: low}
     - {id: semi-long, weight: sub, note: 'danbooru medium_hair 37%', src: danbooru, confidence: low}
     - {id: shoutai, weight: sub, note: '資料: 自分が心を読める超能力者であることを周囲に隠している。', src: gemini}
@@ -1677,8 +1677,8 @@
     media: 'Fate/Zero / Fate/stay night [Unlimited Blade Works] / Fate/stay night: Unlimited Blade Works / Fate/Zero 2ndシーズン / Fate/Zero 2nd Season / Fate/stay night [Unlimited Blade Works] 2ndシーズン / Fate/stay ni'
   analysis:
     method: danbooru+gemini+auto
-    date: '2026-12-05'
-    作例: 23217
+    date: '2026-12-07'
+    作例: 23223
     作画: '1girl 99%'
   elements:
     - {id: joushi, weight: core, note: '資料: 「騎士王」、「過去にして未来の王」と称され上に立つ者である記述。', src: gemini}
@@ -2106,8 +2106,8 @@
     media: '新世紀エヴァンゲリオン / Shin Seiki Evangelion / 新世紀エヴァンゲリオン劇場版 Air/まごころを、君に / Shin Seiki Evangelion Movie: Air / Magokoro wo, Kimi ni / ヱヴァンゲリヲン新劇場版:序 / Evangelion Shin Movie: Jo / ヱヴァンゲリヲン新劇場版:破 / Evangelion S'
   analysis:
     method: danbooru+auto
-    date: '2026-12-06'
-    作例: 5731
+    date: '2026-12-07'
+    作例: 5734
     作画: '1girl 100%'
   elements:
     - {id: aogami, weight: core, note: 'danbooru blue_hair 84%', src: danbooru}
@@ -2517,6 +2517,26 @@
     - {id: tebukuro, weight: sub, note: 'danbooru gloves 45%', src: danbooru}
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 56%（共有 44% のため比重を下げた）', src: danbooru}
     - {id: kurokami, weight: spice, note: 'danbooru black_hair 78%（共有 26% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: bea-pokemon
+  name: サイトウ
+  kana: さいとう
+  work: ポケットモンスター ソード・シールド
+  year: 2019
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-07'
+    作例: 1912
+    作画: '1girl 100%'
+  elements:
+    - {id: kasshoku, weight: core, note: 'danbooru dark_skin 78%', src: danbooru}
+    - {id: haiiro-no-me, weight: sub, note: 'danbooru grey_eyes 53%', src: danbooru}
+    - {id: kusekke, weight: sub, note: 'danbooru hair_between_eyes 57%', src: danbooru}
+    - {id: shirogami, weight: sub, note: 'danbooru grey_hair 74%（共有 10% のため比重を下げた）', src: danbooru}
+    - {id: tebukuro, weight: sub, note: 'danbooru gloves 46%', src: danbooru}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 80%（共有 38% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: beatrice-rezero
@@ -3137,6 +3157,30 @@
     - {id: akame, weight: sub, note: 'danbooru red_eyes 90%（共有 14% のため比重を下げた）', src: danbooru}
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 86%（共有 44% のため比重を下げた）', src: danbooru}
     - {id: kurokami, weight: spice, note: 'danbooru black_hair 86%（共有 26% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: changli
+  name: 長離
+  kana: ちゃんりー
+  work: 鳴潮
+  year: 2024
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-07'
+    作例: 2526
+    作画: '1girl 100%'
+  elements:
+    - {id: messhu, weight: core, note: 'danbooru multicolored_hair 76%', src: danbooru}
+    - {id: mitsuami, weight: core, note: 'danbooru braid 70%', src: danbooru}
+    - {id: pinku-gami, weight: core, note: 'danbooru pink_hair 89%', src: danbooru}
+    - {id: ahoge, weight: sub, note: 'danbooru ahoge 38%', src: danbooru, confidence: low}
+    - {id: choker, weight: sub, note: 'danbooru collar 46%', src: danbooru}
+    - {id: kin-no-me, weight: sub, note: 'danbooru yellow_eyes 58%', src: danbooru}
+    - {id: kusekke, weight: sub, note: 'danbooru hair_between_eyes 58%', src: danbooru}
+    - {id: kyonyuu, weight: sub, note: 'danbooru large_breasts 77%（共有 8% のため比重を下げた）', src: danbooru}
+    - {id: shirogami, weight: sub, note: 'danbooru white_hair 78%（共有 10% のため比重を下げた）', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 74%（共有 44% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: char-aznable
@@ -4424,7 +4468,7 @@
     media: '鋼の錬金術師 FULLMETAL ALCHEMIST / Hagane no Renkinjutsushi: FULLMETAL ALCHEMIST / 鋼の錬金術師 / Hagane no Renkinjutsushi / 黄泉のツガイ / Yomi no Tsugai / 鋼の錬金術師 シャンバラを征く者 / Hagane no Renkinjutsushi: Shamballa wo Yuk'
   analysis:
     method: danbooru+gemini+auto
-    date: '2026-12-05'
+    date: '2026-12-07'
     作例: 813
     作画: '1boy 96%'
   elements:
@@ -4591,15 +4635,15 @@
     media: 'Re:ゼロから始める異世界生活 / Re:Zero kara Hajimeru Isekai Seikatsu / Re:ゼロから始める異世界生活 2nd Season / Re:Zero kara Hajimeru Isekai Seikatsu 2nd Season / Re:ゼロから始める異世界生活 2nd Season Part 2 / Re:Zero kara Hajimeru Isek'
   analysis:
     method: danbooru+auto
-    date: '2026-12-06'
-    作例: 3009
+    date: '2026-12-07'
+    作例: 3012
     作画: '1girl 100%'
   elements:
     - {id: erufu, weight: core, note: 'danbooru pointy_ears 71%', src: danbooru}
     - {id: mitsuami, weight: core, note: 'danbooru braid 60%', src: danbooru}
     - {id: murasaki-no-me, weight: core, note: 'danbooru purple_eyes 87%', src: danbooru}
     - {id: shirogami, weight: sub, note: 'danbooru white_hair 54%', src: danbooru}
-    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 92%（共有 43% のため比重を下げた）', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 92%（共有 44% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: emiya-archer
@@ -4930,6 +4974,30 @@
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 66%（共有 38% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: falin-touden
+  name: ファリン・トーデン
+  kana: ふぁりんとーでん
+  work: ダンジョン飯
+  year: 2014
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b130508-ZaP30snJccry.png'
+    page: 'https://anilist.co/character/130508'
+    credit: AniList
+    media: ダンジョン飯 / Dungeon Meshi / ダンジョン飯 CM / Dungeon Meshi CM / ダンジョン飯 ワールドガイド 冒険者バイブル / Dungeon Meshi World Guide Boukensha Bible
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-07'
+    作例: 924
+    作画: '1girl 98%'
+  elements:
+    - {id: jingai, weight: sub, note: 'danbooru monster_girl 50%', src: danbooru}
+    - {id: kin-no-me, weight: sub, note: 'danbooru yellow_eyes 46%', src: danbooru}
+    - {id: kinpatsu, weight: sub, note: 'danbooru blonde_hair 67%（共有 15% のため比重を下げた）', src: danbooru}
+    - {id: tsubasa, weight: sub, note: 'danbooru wings 44%', src: danbooru, confidence: low}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 69%（共有 38% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: fate-testarossa
   name: フェイト・テスタロッサ
   kana: ふぇいとてすたろっさ
@@ -5173,17 +5241,17 @@
     media: '葬送のフリーレン / Sousou no Frieren / 葬送のフリーレン 第2期 / Sousou no Frieren 2nd Season / 葬送のフリーレン ～●●の魔法～ / Sousou no Frieren: ●● no Mahou / 勇者 / Yuusha'
   analysis:
     method: danbooru+gemini+auto
-    date: '2026-12-05'
-    作例: 7384
+    date: '2026-12-07'
+    作例: 7391
     作画: '1girl 99%'
   elements:
     - {id: erufu, weight: core, note: 'danbooru pointy_ears 97%', src: danbooru}
     - {id: furou, weight: core, note: '資料: 年齢は1000歳以上（1000+）である。', src: gemini}
     - {id: majo, weight: core, note: '資料: 勇者パーティの魔法使いであった。', src: gemini}
-    - {id: midori-no-me, weight: core, note: 'danbooru green_eyes 67%', src: danbooru}
     - {id: piasu, weight: core, note: 'danbooru earrings 79%', src: danbooru}
     - {id: shitei, weight: core, note: '資料: フェルンの師匠であり、自身も人間の魔法使いフランメに弟子として師事していた。', src: gemini}
     - {id: twintail, weight: core, note: 'danbooru twintails 76%', src: danbooru}
+    - {id: midori-no-me, weight: sub, note: 'danbooru green_eyes 67%（共有 8% のため比重を下げた）', src: danbooru}
     - {id: nagaremono, weight: sub, note: '資料: 勇者ヒンメル、戦士アイゼン、僧侶ハイターと共に10年間の旅をして魔王を討伐した。', src: gemini}
     - {id: shirogami, weight: sub, note: 'danbooru white_hair 57%', src: danbooru}
     - {id: shuushuuheki, weight: sub, note: '資料: どんなに些細な魔法知識であっても収集し続けている。', src: gemini}
@@ -5861,14 +5929,14 @@
     media: '未来日記 / Mirai Nikki / 未来日記リダイヤル / Mirai Nikki: Redial / Mirai Nikki OVA / 未来日記 裏未来日記 / Mirai Nikki: Ura Mirai Nikki'
   analysis:
     method: danbooru+auto
-    date: '2026-12-06'
+    date: '2026-12-07'
     作例: 571
     作画: '1girl 100%'
   elements:
     - {id: pinku-gami, weight: core, note: 'danbooru pink_hair 90%', src: danbooru}
     - {id: momoiro-no-me, weight: sub, note: 'danbooru pink_eyes 53%', src: danbooru}
     - {id: seifuku, weight: sub, note: 'danbooru school_uniform 38%', src: danbooru, confidence: low}
-    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 80%（共有 43% のため比重を下げた）', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 80%（共有 44% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: gastly
@@ -6174,8 +6242,8 @@
     media: '呪術廻戦 / Jujutsu Kaisen / 呪術廻戦 第2期 / Jujutsu Kaisen 2nd Season / 呪術廻戦 0 / Jujutsu Kaisen 0 / 呪術廻戦 死滅回游 前編 / Jujutsu Kaisen: Shimetsu Kaiyuu - Zenpen'
   analysis:
     method: danbooru+gemini+auto
-    date: '2026-12-05'
-    作例: 2068
+    date: '2026-12-07'
+    作例: 2073
     作画: '1boy 96%'
   elements:
     - {id: kyoushi, weight: core, note: '資料: 職業は呪術師および教師である。東京都立呪術高等専門学校の教師として、自身の影響力を使って強い若い味方を保護し訓練している。', src: gemini}
@@ -6183,8 +6251,8 @@
     - {id: hogosha, weight: sub, note: '資料: 自身の影響力を使って強い若い味方を保護し訓練している。', src: gemini}
     - {id: keishou, weight: sub, note: '資料: 400年ぶりに「無下限」と「六眼」の両方を継承した五条家の誇りである。', src: gemini}
     - {id: koushinchou, weight: sub, note: '資料: 身長は190cmである。', src: gemini}
-    - {id: shirogami, weight: sub, note: 'danbooru white_hair 73%（共有 9% のため比重を下げた）', src: danbooru}
-    - {id: aome, weight: spice, note: 'danbooru blue_eyes 70%（共有 23% のため比重を下げた）', src: danbooru}
+    - {id: shirogami, weight: sub, note: 'danbooru white_hair 73%（共有 10% のため比重を下げた）', src: danbooru}
+    - {id: aome, weight: spice, note: 'danbooru blue_eyes 71%（共有 23% のため比重を下げた）', src: danbooru}
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 86%（共有 38% のため比重を下げた）', src: danbooru}
   patterns: []
 
@@ -7220,7 +7288,7 @@
     media: ダンジョンに出会いを求めるのは間違っているだろうか / Dungeon ni Deai wo Motomeru no wa Machigatteiru Darou ka / ダンジョンに出会いを求めるのは間違っているだろうかⅡ / Dungeon ni Deai wo Motomeru no wa Machigatteiru Darou ka II / ダンジョンに出会いを求めるのは間違っているだ
   analysis:
     method: danbooru+gemini+auto
-    date: '2026-12-05'
+    date: '2026-12-07'
     作例: 3165
     作画: '1girl 100%'
   elements:
@@ -7229,7 +7297,7 @@
     - {id: kataomoi, weight: sub, note: '資料: ベルに深く好意を抱いており、他の女性が彼に興味を示した際に嫉妬を見せている。', src: gemini}
     - {id: kyonyuu, weight: sub, note: 'danbooru large_breasts 74%（共有 8% のため比重を下げた）', src: danbooru}
     - {id: shujuu, weight: sub, note: '資料: ベルを見つけてファルナを授け、自身のファミリアの最初の眷属にしている。', src: gemini}
-    - {id: tebukuro, weight: sub, note: 'danbooru gloves 77%（共有 14% のため比重を下げた）', src: danbooru}
+    - {id: tebukuro, weight: sub, note: 'danbooru gloves 77%（共有 16% のため比重を下げた）', src: danbooru}
     - {id: teishinchou, weight: sub, note: '資料: プロフィールに身長140cmと記載されている。', src: gemini}
     - {id: aome, weight: spice, note: 'danbooru blue_eyes 81%（共有 23% のため比重を下げた）', src: danbooru}
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 93%（共有 44% のため比重を下げた）', src: danbooru}
@@ -8015,8 +8083,8 @@
     media: 'エロマンガ先生 / Eromanga Sensei / 狼と香辛料 / Ookami to Koushinryou / 狼と香辛料 MERCHANT MEETS THE WISE WOLF / Ookami to Koushinryou: MERCHANT MEETS THE WISE WOLF / 狼と香辛料II / Ookami to Koushinryou II / 狼と香辛料II 狼と琥珀'
   analysis:
     method: danbooru+gemini+auto
-    date: '2026-12-05'
-    作例: 3227
+    date: '2026-12-07'
+    作例: 3228
     作画: '1girl 100%'
   elements:
     - {id: jingai, weight: core, note: '資料: 正体は巨大な狼であり、人間を超えた神格の存在である。', src: gemini}
@@ -8248,7 +8316,7 @@
     media: '【推しの子】 / [Oshi no Ko] / 【推しの子】第2期 / [Oshi no Ko] 2nd Season / 【推しの子】第3期 / [Oshi no Ko] 3rd Season / 【推しの子】第4期 Final Season / [Oshi no Ko] Final Season'
   analysis:
     method: danbooru+gemini+auto
-    date: '2026-12-05'
+    date: '2026-12-07'
     作例: 1677
     作画: '1girl 99%'
   elements:
@@ -8633,7 +8701,7 @@
     media: 'NARUTO -ナルト- / NARUTO / NARUTO -ナルト- 疾風伝 / NARUTO: Shippuuden / BORUTO-ボルト- NARUTO NEXT GENERATIONS / BORUTO: NARUTO NEXT GENERATIONS / THE LAST -NARUTO THE MOVIE- / THE LAST: NARUTO THE MOVIE'
   analysis:
     method: danbooru+gemini+auto
-    date: '2026-12-05'
+    date: '2026-12-07'
     作例: 1586
     作画: '1girl 100%'
   elements:
@@ -9094,14 +9162,14 @@
   summary: 東京卍會の創設メンバーであり、壱番隊隊長として組織の上に立つ人物。
   analysis:
     method: danbooru+gemini+auto
-    date: '2026-12-05'
+    date: '2026-12-07'
     作例: 849
     作画: '1girl 100%'
   elements:
-    - {id: midori-no-me, weight: core, note: 'danbooru green_eyes 70%', src: danbooru}
     - {id: shisutaa, weight: core, note: 'danbooru nun 71%', src: danbooru}
     - {id: aogami, weight: sub, note: 'danbooru blue_hair 45%', src: danbooru}
     - {id: joushi, weight: sub, note: '資料: 東京卍會の壱番隊隊長であり、創設メンバーのひとりである。', src: gemini}
+    - {id: midori-no-me, weight: sub, note: 'danbooru green_eyes 70%（共有 8% のため比重を下げた）', src: danbooru}
     - {id: roobu, weight: sub, note: 'danbooru robe 42%', src: danbooru, confidence: low}
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 81%（共有 44% のため比重を下げた）', src: danbooru}
   patterns: []
@@ -10708,8 +10776,8 @@
     media: 'リトルウィッチアカデミア (TV) / Little Witch Academia (TV) / リトルウィッチアカデミア / Little Witch Academia / リトルウィッチアカデミア 魔法仕掛けのパレード / Little Witch Academia: Mahou-jikake no Parade / 宇宙パトロールルル子 / Uchuu Patrol Luluco'
   analysis:
     method: danbooru+gemini+auto
-    date: '2026-12-05'
-    作例: 621
+    date: '2026-12-07'
+    作例: 622
     作画: '1girl 100%'
   elements:
     - {id: akogare, weight: core, note: '資料: 魔女シャイニィシャリオに感銘を受け、それに触発されて魔法学校に入学した。', src: gemini}
@@ -10783,7 +10851,7 @@
     media: '銀魂 / Gintama / 斉木楠雄のΨ難 2 / Saiki Kusuo no Ψ-nan 2 / 銀魂゜ / Gintama° / 銀魂’ / Gintama'' / 銀魂’延長戦 / Gintama'': Enchousen'
   analysis:
     method: danbooru+knowledge+auto
-    date: '2026-12-06'
+    date: '2026-12-07'
     作例: 491
     作画: '1girl 98%'
   elements:
@@ -11016,7 +11084,7 @@
     media: '鬼滅の刃 / Kimetsu no Yaiba / 鬼滅の刃 無限列車編 / Kimetsu no Yaiba: Mugen Ressha-hen / 鬼滅の刃 遊郭編 / Kimetsu no Yaiba: Yuukaku-hen / 鬼滅の刃 刀鍛冶の里編 / Kimetsu no Yaiba: Katanakaji no Sato-hen / 鬼滅の刃 無限列車編 (TV) / Kimets'
   analysis:
     method: danbooru+gemini+auto
-    date: '2026-12-05'
+    date: '2026-12-07'
     作例: 1657
     作画: '1girl 99%'
   elements:
@@ -11044,15 +11112,15 @@
     media: '鬼滅の刃 / Kimetsu no Yaiba / 鬼滅の刃 無限列車編 / Kimetsu no Yaiba: Mugen Ressha-hen / 鬼滅の刃 遊郭編 / Kimetsu no Yaiba: Yuukaku-hen / 鬼滅の刃 刀鍛冶の里編 / Kimetsu no Yaiba: Katanakaji no Sato-hen / 鬼滅の刃 無限列車編 (TV) / Kimets'
   analysis:
     method: danbooru+gemini+auto
-    date: '2026-12-05'
-    作例: 399
+    date: '2026-12-07'
+    作例: 400
     作画: '1boy 91%'
   elements:
-    - {id: kizuato, weight: core, note: 'danbooru scar 73%', src: danbooru}
-    - {id: piasu, weight: core, note: 'danbooru earrings 75%', src: danbooru}
+    - {id: kizuato, weight: core, note: 'danbooru scar 74%', src: danbooru}
+    - {id: piasu, weight: core, note: 'danbooru earrings 74%', src: danbooru}
     - {id: wasou, weight: core, note: 'danbooru japanese_clothes 66%', src: danbooru}
     - {id: akame, weight: sub, note: 'danbooru red_eyes 41%', src: danbooru, confidence: low}
-    - {id: buki, weight: sub, note: 'danbooru weapon 45%', src: danbooru}
+    - {id: buki, weight: sub, note: 'danbooru weapon 46%', src: danbooru}
     - {id: chapatsu, weight: sub, note: 'danbooru brown_hair 47%', src: danbooru}
     - {id: nouryokusha, weight: sub, note: '資料: 水の呼吸および日の呼吸を戦闘スタイルとし、伝説の日の呼吸の使い手である。', src: gemini}
     - {id: toshiue, weight: sub, note: '資料: 妹である禰豆子に対して兄（年上）の立場にある。', src: gemini}
@@ -11559,7 +11627,7 @@
     media: 'あずまんが大王 THE ANIMATION / Azumanga Daiou THE ANIMATION / よつばと！ / Yotsuba to! / あずまんが大王 / Azumanga Daiou / あずまんが大王（劇場短編） / Azumanga Daiou: Gekijou Tanpen / あずまんがWEB大王 / Azumanga WEB Daiou'
   analysis:
     method: danbooru+gemini+auto
-    date: '2026-12-05'
+    date: '2026-12-07'
     作例: 581
     作画: '1girl 100%'
   elements:
@@ -12105,7 +12173,7 @@
     media: '犬夜叉 / Inuyasha / 犬夜叉 完結編 / Inuyasha: Kanketsu-hen / 半妖の夜叉姫 / Hanyou no Yashahime / 犬夜叉 時代を越える想い / Inuyasha: Toki wo Koeru Omoi / 犬夜叉 鏡の中の夢幻城 / Inuyasha: Kagami no Naka no Mugenjo'
   analysis:
     method: danbooru+gemini+auto
-    date: '2026-12-05'
+    date: '2026-12-07'
     作例: 282
     作画: '1girl 100%'
   elements:
@@ -12954,6 +13022,25 @@
     - {id: tsuno, weight: core, note: 'danbooru horns 91%', src: danbooru}
     - {id: midorigami, weight: sub, note: 'danbooru green_hair 44%', src: danbooru, confidence: low}
     - {id: wasou, weight: sub, note: 'danbooru japanese_clothes 49%', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 91%（共有 44% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: kizuna-akari
+  name: 紲星あかり
+  kana: きずなあかり
+  work: VOICEROID
+  year: 2014
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-07'
+    作例: 2758
+    作画: '1girl 100%'
+  elements:
+    - {id: mitsuami, weight: core, note: 'danbooru braid 83%', src: danbooru}
+    - {id: ahoge, weight: sub, note: 'danbooru ahoge 51%', src: danbooru}
+    - {id: shirogami, weight: sub, note: 'danbooru grey_hair 57%', src: danbooru}
+    - {id: aome, weight: spice, note: 'danbooru blue_eyes 67%（共有 23% のため比重を下げた）', src: danbooru}
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 91%（共有 44% のため比重を下げた）', src: danbooru}
   patterns: []
 
@@ -14396,7 +14483,7 @@
     media: 'DEATH NOTE / DEATH NOTE リライト / DEATH NOTE Rewrite / L FILE No. 15 / DEATH NOTEにラクガキ4コマ / DEATH NOTE ni Rakugaki 4-koma'
   analysis:
     method: danbooru+gemini+auto
-    date: '2026-12-05'
+    date: '2026-12-07'
     作例: 393
     作画: '1boy 95%'
   elements:
@@ -14552,6 +14639,32 @@
     - {id: shirogami, weight: sub, note: 'danbooru grey_hair 57%', src: danbooru}
     - {id: tebukuro, weight: sub, note: 'danbooru gloves 41%', src: danbooru, confidence: low}
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 87%（共有 43% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: leafa
+  name: リーファ
+  kana: りーふぁ
+  work: ソードアート・オンライン
+  year: 2009
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b36831-JfyFU7gPPVmr.png'
+    page: 'https://anilist.co/character/36831'
+    credit: AniList
+    media: 'ソードアート・オンライン / Sword Art Online / ソードアート・オンライン II / Sword Art Online II / ソードアート・オンライン アリシゼーション / Sword Art Online: Alicization / ソードアート・オンライン アリシゼーション War of Underworld / Sword Art Online: Alicizatio'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-07'
+    作例: 1129
+    作画: '1girl 100%'
+  elements:
+    - {id: erufu, weight: core, note: 'danbooru pointy_ears 89%', src: danbooru}
+    - {id: mitsuami, weight: core, note: 'danbooru braid 60%', src: danbooru}
+    - {id: kinpatsu, weight: sub, note: 'danbooru blonde_hair 95%（共有 15% のため比重を下げた）', src: danbooru}
+    - {id: kyonyuu, weight: sub, note: 'danbooru large_breasts 66%（共有 8% のため比重を下げた）', src: danbooru}
+    - {id: midori-no-me, weight: sub, note: 'danbooru green_eyes 90%（共有 8% のため比重を下げた）', src: danbooru}
+    - {id: ponytail, weight: sub, note: 'danbooru ponytail 77%（共有 8% のため比重を下げた）', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 96%（共有 44% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: lelouch-lamperouge
@@ -15306,13 +15419,13 @@
     media: 'チェンソーマン / Chainsaw Man / チェンソーマン レゼ篇 / Chainsaw Man: Reze-hen / チェンソーマン 刺客篇 / Chainsaw Man: Shikaku-hen / チェンソーマン バディ・ストーリーズ / Chainsaw Man: Buddy Stories'
   analysis:
     method: danbooru+gemini+auto
-    date: '2026-12-05'
-    作例: 6613
+    date: '2026-12-07'
+    作例: 6618
     作画: '1girl 99%'
   elements:
     - {id: kin-no-me, weight: core, note: 'danbooru yellow_eyes 61%', src: danbooru}
     - {id: mitsuami, weight: core, note: 'danbooru braid 66%', src: danbooru}
-    - {id: akagami, weight: sub, note: 'danbooru red_hair 76%（共有 8% のため比重を下げた）', src: danbooru}
+    - {id: akagami, weight: sub, note: 'danbooru red_hair 76%（共有 9% のため比重を下げた）', src: danbooru}
     - {id: joushi, weight: sub, note: '資料: 日本の公安における指導的な人物の一人である。', src: gemini}
     - {id: petto-atsukai, weight: sub, note: '資料: デンジを人間のペットとして引き取り、扱っている。', src: gemini}
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 52%（共有 44% のため比重を下げた）', src: danbooru}
@@ -16762,11 +16875,11 @@
     media: とある魔術の禁書目録 / Toaru Majutsu no Index / とある科学の超電磁砲 / Toaru Kagaku no Railgun / とある魔術の禁書目録II / Toaru Majutsu no Index II / とある科学の超電磁砲S / Toaru Kagaku no Railgun S / とある魔術の禁書目録III / Toaru Majutsu no Index
   analysis:
     method: danbooru+auto
-    date: '2026-12-06'
-    作例: 4810
+    date: '2026-12-07'
+    作例: 4811
     作画: '1girl 100%'
   elements:
-    - {id: chairo-no-me, weight: sub, note: 'danbooru brown_eyes 84%（共有 14% のため比重を下げた）', src: danbooru}
+    - {id: chairo-no-me, weight: sub, note: 'danbooru brown_eyes 84%（共有 13% のため比重を下げた）', src: danbooru}
     - {id: chapatsu, weight: sub, note: 'danbooru brown_hair 90%（共有 19% のため比重を下げた）', src: danbooru}
     - {id: seifuku, weight: sub, note: 'danbooru school_uniform 49%', src: danbooru}
     - {id: semi-long, weight: sub, note: 'danbooru medium_hair 41%', src: danbooru, confidence: low}
@@ -17147,7 +17260,7 @@
     media: '四月は君の嘘 / Shigatsu wa Kimi no Uso / 四月は君の嘘 MOMENTS / Shigatsu wa Kimi no Uso: MOMENTS'
   analysis:
     method: danbooru+gemini+auto
-    date: '2026-12-05'
+    date: '2026-12-07'
     作例: 281
     作画: '1girl 100%'
   elements:
@@ -17847,13 +17960,13 @@
     media: '涼宮ハルヒの憂鬱 / Suzumiya Haruhi no Yuuutsu / 涼宮ハルヒの消失 / Suzumiya Haruhi no Shoushitsu / Suzumiya Haruhi no Yuuutsu (2009) / 長門有希ちゃんの消失 / Nagato Yuki-chan no Shoushitsu / 涼宮ハルヒちゃんの憂鬱 / Suzumiya Haruhi-chan'
   analysis:
     method: danbooru+auto
-    date: '2026-12-06'
+    date: '2026-12-07'
     作例: 4613
     作画: '1girl 100%'
   elements:
     - {id: chairo-no-me, weight: sub, note: 'danbooru brown_eyes 37%', src: danbooru, confidence: low}
     - {id: murasaki-gami, weight: sub, note: 'danbooru purple_hair 54%', src: danbooru}
-    - {id: seifuku, weight: sub, note: 'danbooru school_uniform 66%（共有 16% のため比重を下げた）', src: danbooru}
+    - {id: seifuku, weight: sub, note: 'danbooru school_uniform 66%（共有 15% のため比重を下げた）', src: danbooru}
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 90%（共有 38% のため比重を下げた）', src: danbooru}
   patterns: []
 
@@ -17870,13 +17983,13 @@
     media: 'イジらないで、長瀞さん / Ijiranaide, Nagatoro-san / イジらないで、長瀞さん 2nd Attack / Ijiranaide, Nagatoro-san 2nd Attack / 長瀞さんを、イジりたいっ！！ / Nagatoro-san wo, Ijiritai!! / イジらないで、長瀞さん 2nd Attack ミニアニメ / Ijiranaide, Nagato'
   analysis:
     method: danbooru+auto
-    date: '2026-12-06'
+    date: '2026-12-07'
     作例: 1279
     作画: '1girl 100%'
   elements:
     - {id: kasshoku, weight: core, note: 'danbooru tan 86%', src: danbooru}
-    - {id: chairo-no-me, weight: sub, note: 'danbooru brown_eyes 70%（共有 14% のため比重を下げた）', src: danbooru}
-    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 85%（共有 43% のため比重を下げた）', src: danbooru}
+    - {id: chairo-no-me, weight: sub, note: 'danbooru brown_eyes 70%（共有 13% のため比重を下げた）', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 85%（共有 44% のため比重を下げた）', src: danbooru}
     - {id: kurokami, weight: spice, note: 'danbooru black_hair 84%（共有 26% のため比重を下げた）', src: danbooru}
   patterns: []
 
@@ -18602,6 +18715,29 @@
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 43%（共有 38% のため比重を下げた）', src: danbooru, confidence: low}
   patterns: []
 
+- id: natsuiro-matsuri
+  name: 夏色まつり
+  kana: なついろまつり
+  work: ホロライブ
+  year: 2018
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b169485-GhkQ4RRIMATS.png'
+    page: 'https://anilist.co/character/169485'
+    credit: AniList
+    media: '探偵はもう、死んでいる。 / Tantei wa Mou, Shindeiru. / ホロのぐらふぃてぃ / Holo no Graffiti / 『ホロライブ・オルタナティブ』 ティザーPVs / HOLOLIVE ALTERNATIVE Teaser PVs / Shiny Smily Story / ホロライブ・サマー2022 / hololive Summer 2022'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-07'
+    作例: 2817
+    作画: '1girl 100%'
+  elements:
+    - {id: ahoge, weight: core, note: 'danbooru ahoge 76%', src: danbooru}
+    - {id: chapatsu, weight: sub, note: 'danbooru brown_hair 95%（共有 19% のため比重を下げた）', src: danbooru}
+    - {id: kusekke, weight: sub, note: 'danbooru hair_between_eyes 51%', src: danbooru}
+    - {id: ponytail, weight: sub, note: 'danbooru side_ponytail 61%（共有 8% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: natsuki-subaru
   name: ナツキ・スバル
   kana: なつきすばる
@@ -18769,6 +18905,35 @@
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 67%（共有 38% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: nemona
+  name: ネモ
+  kana: ねも
+  work: ポケットモンスター スカーレット・バイオレット
+  year: 2023
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b308648-cY1icUbWE9yw.png'
+    page: 'https://anilist.co/character/308648'
+    credit: AniList
+    media: 'ポケットモンスター (2023) / Pocket Monsters (2023) / 放課後のブレス / Houkago no Breath / Biri-Biri / クロスロード (Music) / Crossroad / ポケットモンスターSPECIAL スカーレット・バイオレット / Pokemon SPECIAL: Scarlet & Violet'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-07'
+    作例: 524
+    作画: '1girl 100%'
+  elements:
+    - {id: kasshoku, weight: core, note: 'danbooru dark_skin 68%', src: danbooru}
+    - {id: messhu, weight: core, note: 'danbooru multicolored_hair 90%', src: danbooru}
+    - {id: midorigami, weight: core, note: 'danbooru green_hair 81%', src: danbooru}
+    - {id: sobakasu, weight: core, note: 'danbooru freckles 64%', src: danbooru}
+    - {id: kin-no-me, weight: sub, note: 'danbooru orange_eyes 41%', src: danbooru, confidence: low}
+    - {id: ponytail, weight: sub, note: 'danbooru ponytail 71%（共有 8% のため比重を下げた）', src: danbooru}
+    - {id: seifuku, weight: sub, note: 'danbooru school_uniform 52%', src: danbooru}
+    - {id: tebukuro, weight: sub, note: 'danbooru gloves 40%', src: danbooru, confidence: low}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 52%（共有 44% のため比重を下げた）', src: danbooru}
+    - {id: kurokami, weight: spice, note: 'danbooru black_hair 88%（共有 26% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: nero-claudius
   name: ネロ・クラウディウス
   kana: ねろくらうでぃうす
@@ -18791,6 +18956,30 @@
     - {id: kinpatsu, weight: sub, note: 'danbooru blonde_hair 89%（共有 15% のため比重を下げた）', src: danbooru}
     - {id: kyonyuu, weight: sub, note: 'danbooru large_breasts 54%', src: danbooru}
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 38%（共有 44% のため比重を下げた）', src: danbooru, confidence: low}
+  patterns: []
+
+- id: nessa-pokemon
+  name: ルリナ
+  kana: るりな
+  work: ポケットモンスター ソード・シールド
+  year: 2019
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-07'
+    作例: 1907
+    作画: '1girl 100%'
+  elements:
+    - {id: aogami, weight: core, note: 'danbooru blue_hair 63%', src: danbooru}
+    - {id: kasshoku, weight: core, note: 'danbooru dark_skin 97%', src: danbooru}
+    - {id: messhu, weight: core, note: 'danbooru multicolored_hair 84%', src: danbooru}
+    - {id: piasu, weight: core, note: 'danbooru earrings 85%', src: danbooru}
+    - {id: keshou, weight: sub, note: 'danbooru makeup 55%', src: danbooru}
+    - {id: odango, weight: sub, note: 'danbooru hair_bun 49%', src: danbooru}
+    - {id: tebukuro, weight: sub, note: 'danbooru gloves 42%', src: danbooru, confidence: low}
+    - {id: aome, weight: spice, note: 'danbooru blue_eyes 72%（共有 23% のため比重を下げた）', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 89%（共有 44% のため比重を下げた）', src: danbooru}
+    - {id: kurokami, weight: spice, note: 'danbooru black_hair 77%（共有 26% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: nia-xenoblade
@@ -19186,6 +19375,27 @@
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 87%（共有 38% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: nitocris
+  name: ニトクリス
+  kana: にとくりす
+  work: Fate/Grand Order
+  year: 2016
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-07'
+    作例: 1832
+    作画: '1girl 99%'
+  elements:
+    - {id: kasshoku, weight: core, note: 'danbooru dark_skin 95%', src: danbooru}
+    - {id: kemomimi, weight: core, note: 'danbooru animal_ears 79%', src: danbooru}
+    - {id: kokuin, weight: core, note: 'danbooru facial_mark 71%', src: danbooru}
+    - {id: murasaki-gami, weight: core, note: 'danbooru purple_hair 79%', src: danbooru}
+    - {id: murasaki-no-me, weight: core, note: 'danbooru purple_eyes 73%', src: danbooru}
+    - {id: piasu, weight: core, note: 'danbooru earrings 62%', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 88%（共有 44% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: nitta-minami
   name: 新田美波
   kana: にったみなみ
@@ -19251,6 +19461,26 @@
     - {id: kataomoi, weight: sub, note: '資料: 千秋に恋をしており、常に彼について回り、彼の「妻」であると主張している。', src: gemini}
     - {id: surechigai, weight: sub, note: '資料: 音楽に対する姿勢が千秋とすれ違う原因になると気づき、自身のために音楽を追求する意欲を身につけた。', src: gemini}
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 67%（作例 6 枚のみ）（共有 38% のため比重を下げた）', src: danbooru, confidence: low}
+  patterns: []
+
+- id: noelle-holiday
+  name: ノエル・ホリデー
+  kana: のえるほりでー
+  work: デルタルーン
+  year: 2018
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-07'
+    作例: 506
+    作画: '1girl 98%'
+  elements:
+    - {id: jingai, weight: core, note: 'danbooru horns 92%', src: danbooru}
+    - {id: juujin, weight: core, note: 'danbooru furry 87%', src: danbooru}
+    - {id: kemomimi, weight: core, note: 'danbooru animal_ears 74%', src: danbooru}
+    - {id: tsuno, weight: core, note: 'danbooru horns 92%', src: danbooru}
+    - {id: kinpatsu, weight: sub, note: 'danbooru blonde_hair 79%（共有 15% のため比重を下げた）', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 73%（共有 44% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: nohara-shinnosuke
@@ -20072,8 +20302,8 @@
     media: '化物語 / Bakemonogatari / 偽物語 / Nisemonogatari / 〈物語〉シリーズ セカンドシーズン / Monogatari Series: Second Season / 傷物語〈Ⅰ鉄血篇〉 / Kizumonogatari I: Tekketsu-hen / 猫物語（黒） / Nekomonogatari (Kuro)'
   analysis:
     method: danbooru+gemini+auto
-    date: '2026-12-05'
-    作例: 4893
+    date: '2026-12-07'
+    作例: 4896
     作画: '1girl 100%'
   elements:
     - {id: jingai, weight: core, note: '資料: 人間の尺度から外れた500年以上の寿命を持つ吸血鬼であること。', src: gemini}
@@ -20566,8 +20796,8 @@
     media: 'チェンソーマン / Chainsaw Man / チェンソーマン レゼ篇 / Chainsaw Man: Reze-hen / チェンソーマン 刺客篇 / Chainsaw Man: Shikaku-hen / チェンソーマン バディ・ストーリーズ / Chainsaw Man: Buddy Stories'
   analysis:
     method: danbooru+gemini+auto
-    date: '2026-12-05'
-    作例: 2965
+    date: '2026-12-07'
+    作例: 2966
     作画: '1girl 99%'
   elements:
     - {id: jingai, weight: core, note: 'danbooru horns 95%', src: danbooru}
@@ -20793,6 +21023,30 @@
     - {id: meido, weight: sub, note: 'danbooru maid 47%', src: danbooru}
     - {id: momoiro-no-me, weight: sub, note: 'danbooru pink_eyes 37%', src: danbooru, confidence: low}
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 88%（共有 38% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: ramlethal
+  name: ラムレザル・ヴァレンタイン
+  kana: らむれざるばれんたいん
+  work: ギルティギア
+  year: 2014
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b227815-nl83f72VCteb.png'
+    page: 'https://anilist.co/character/227815'
+    credit: AniList
+    media: 'GUILTY GEAR STRIVE: DUAL RULERS / Find Your One Way / ギルティギアシリーズ ストーリーダイジェストコミックス / Guilty Gear Series Digest Comics'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-07'
+    作例: 1282
+    作画: '1girl 100%'
+  elements:
+    - {id: kasshoku, weight: core, note: 'danbooru dark_skin 95%', src: danbooru}
+    - {id: gaitou, weight: sub, note: 'danbooru cape 38%', src: danbooru, confidence: low}
+    - {id: kin-no-me, weight: sub, note: 'danbooru orange_eyes 42%', src: danbooru, confidence: low}
+    - {id: kinpatsu, weight: sub, note: 'danbooru blonde_hair 53%', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 60%（共有 44% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: ranka-lee
@@ -21090,8 +21344,8 @@
     media: 'Re:ゼロから始める異世界生活 / Re:Zero kara Hajimeru Isekai Seikatsu / Re:ゼロから始める異世界生活 2nd Season / Re:Zero kara Hajimeru Isekai Seikatsu 2nd Season / Re:ゼロから始める異世界生活 2nd Season Part 2 / Re:Zero kara Hajimeru Isek'
   analysis:
     method: danbooru+gemini+auto
-    date: '2026-12-05'
-    作例: 6707
+    date: '2026-12-07'
+    作例: 6710
     作画: '1girl 100%'
   elements:
     - {id: aogami, weight: core, note: 'danbooru blue_hair 96%', src: danbooru}
@@ -21100,7 +21354,7 @@
     - {id: furiru, weight: sub, note: 'danbooru frills 38%', src: danbooru, confidence: low}
     - {id: jikokoutei, weight: sub, note: '資料: 過去の出来事による姉への罪悪感と尊敬から、以前は自分自身を劣っていると考えていた。', src: gemini}
     - {id: keigo, weight: sub, note: '資料: 表面上は丁寧な口調で話す傾向がある。', src: gemini}
-    - {id: meido, weight: sub, note: 'danbooru maid 55%', src: danbooru}
+    - {id: meido, weight: sub, note: 'danbooru maid 56%', src: danbooru}
     - {id: shujuu, weight: sub, note: '資料: ロズワール・L・メイザースのもとでメイドとして働いている。', src: gemini}
     - {id: zaiakukan, weight: sub, note: '資料: 過去の出来事から、姉に対して崇拝に近いほどの尊敬と罪悪感を抱いている。', src: gemini}
     - {id: aome, weight: spice, note: 'danbooru blue_eyes 90%（共有 23% のため比重を下げた）', src: danbooru}
@@ -21144,16 +21398,16 @@
   summary: （要記入）
   analysis:
     method: danbooru+auto
-    date: '2026-12-06'
+    date: '2026-12-07'
     作例: 771
     作画: '1boy 97%'
   elements:
     - {id: messhu, weight: core, note: 'danbooru multicolored_hair 84%', src: danbooru}
-    - {id: akagami, weight: sub, note: 'danbooru red_hair 63%（共有 8% のため比重を下げた）', src: danbooru}
+    - {id: akagami, weight: sub, note: 'danbooru red_hair 63%（共有 9% のため比重を下げた）', src: danbooru}
     - {id: buki, weight: sub, note: 'danbooru weapon 50%', src: danbooru}
     - {id: gaitou, weight: sub, note: 'danbooru cape 43%', src: danbooru, confidence: low}
     - {id: kinpatsu, weight: sub, note: 'danbooru blonde_hair 78%（共有 15% のため比重を下げた）', src: danbooru}
-    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 62%（共有 43% のため比重を下げた）', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 62%（共有 44% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: renton-thurston
@@ -22864,7 +23118,7 @@
     media: '黒執事 / Kuroshitsuji / 黒執事II / Kuroshitsuji II / 黒執事 Book of Circus / Kuroshitsuji: Book of Circus / 黒執事 Book of the Atlantic / Kuroshitsuji: Book of the Atlantic / 黒執事 Book of Murder / Kuroshitsuji: Bo'
   analysis:
     method: danbooru+gemini+auto
-    date: '2026-12-05'
+    date: '2026-12-07'
     作例: 84
     作画: '1boy 98%'
   elements:
@@ -22876,7 +23130,7 @@
     - {id: akame, weight: sub, note: 'danbooru red_eyes 68%（共有 14% のため比重を下げた）', src: danbooru}
     - {id: jingai, weight: sub, note: '資料: 種族は悪魔（Demon）である。', src: gemini}
     - {id: koushinchou, weight: sub, note: '資料: 身長は185cm（6''1"）。', src: gemini}
-    - {id: tebukuro, weight: sub, note: 'danbooru gloves 65%（共有 14% のため比重を下げた）', src: danbooru}
+    - {id: tebukuro, weight: sub, note: 'danbooru gloves 65%（共有 16% のため比重を下げた）', src: danbooru}
     - {id: kurokami, weight: spice, note: 'danbooru black_hair 89%（共有 26% のため比重を下げた）', src: danbooru}
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 55%（共有 38% のため比重を下げた）', src: danbooru}
   patterns: []
@@ -25307,6 +25561,30 @@
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 99%（共有 44% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: sylphiette
+  name: シルフィエット
+  kana: しるふぃえっと
+  work: 無職転生
+  year: 2014
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b88346-h8kCL93AXj4n.png'
+    page: 'https://anilist.co/character/88346'
+    credit: AniList
+    media: '無職転生 ～異世界行ったら本気だす～ / Mushoku Tensei: Isekai Ittara Honki Dasu / 無職転生 ～異世界行ったら本気だす～ 第2クール / Mushoku Tensei: Isekai Ittara Honki Dasu Part 2 / 無職転生Ⅱ ～異世界行ったら本気だす～ / Mushoku Tensei II: Isekai Ittara Honk'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-07'
+    作例: 1105
+    作画: '1girl 100%'
+  elements:
+    - {id: ahoge, weight: core, note: 'danbooru ahoge 64%', src: danbooru}
+    - {id: erufu, weight: core, note: 'danbooru pointy_ears 99%', src: danbooru}
+    - {id: akame, weight: sub, note: 'danbooru red_eyes 69%（共有 14% のため比重を下げた）', src: danbooru}
+    - {id: shirogami, weight: sub, note: 'danbooru white_hair 58%', src: danbooru}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 63%（共有 38% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: tachibana-hibiki
   name: 立花響
   kana: たちばなひびき
@@ -25609,8 +25887,8 @@
     media: '中二病でも恋がしたい! / Chuunibyou demo Koi ga Shitai! / 中二病でも恋がしたい！戀 / Chuunibyou demo Koi ga Shitai! Ren / 映画 中二病でも恋がしたい！ -Take On Me- / Chuunibyou demo Koi ga Shitai!: Take On Me / 中二病でも恋がしたい! 煌めきの... 聖爆誕祭（ス'
   analysis:
     method: danbooru+gemini+auto
-    date: '2026-12-05'
-    作例: 1594
+    date: '2026-12-07'
+    作例: 1595
     作画: '1girl 100%'
   elements:
     - {id: ahoge, weight: core, note: 'danbooru ahoge 70%', src: danbooru}
@@ -26465,18 +26743,18 @@
     media: 僕のヒーローアカデミア / Boku no Hero Academia / 僕のヒーローアカデミア２ / Boku no Hero Academia 2 / 僕のヒーローアカデミア３ / Boku no Hero Academia 3 / 僕のヒーローアカデミア４ / Boku no Hero Academia 4 / 僕のヒーローアカデミア５ / Boku no Hero Academia 5
   analysis:
     method: danbooru+gemini+auto
-    date: '2026-12-05'
+    date: '2026-12-07'
     作例: 611
     作画: '1boy 96%'
   elements:
     - {id: kizuato, weight: core, note: 'danbooru scar 90%', src: danbooru}
     - {id: messhu, weight: core, note: 'danbooru multicolored_hair 96%', src: danbooru}
     - {id: nouryokusha, weight: core, note: '資料: 個性は「半冷半燃（Half-Cold Half-Hot）」で、身体の右側から氷を、左側から炎を発生させることができる。', src: gemini}
-    - {id: akagami, weight: sub, note: 'danbooru red_hair 82%（共有 8% のため比重を下げた）', src: danbooru}
+    - {id: akagami, weight: sub, note: 'danbooru red_hair 82%（共有 9% のため比重を下げた）', src: danbooru}
     - {id: fuguu, weight: sub, note: '資料: 体育祭の出来事を経て変化が生じているが、家庭環境や生い立ちの詳細は与えられた資料内では部分的にしか触れられていないため。', src: gemini}
     - {id: heterochromia, weight: sub, note: 'danbooru heterochromia 59%', src: danbooru}
     - {id: reijou, weight: sub, note: '資料: トップヒーローであるエンデヴァー（Endeavor）の末っ子。', src: gemini}
-    - {id: shirogami, weight: sub, note: 'danbooru white_hair 79%（共有 9% のため比重を下げた）', src: danbooru}
+    - {id: shirogami, weight: sub, note: 'danbooru white_hair 79%（共有 10% のため比重を下げた）', src: danbooru}
     - {id: aome, weight: spice, note: 'danbooru blue_eyes 53%（共有 23% のため比重を下げた）', src: danbooru}
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 82%（共有 38% のため比重を下げた）', src: danbooru}
   patterns: []
@@ -26542,7 +26820,7 @@
     media: '小林さんちのメイドラゴン / Kobayashi-san Chi no Maidragon / 小林さんちのメイドラゴンＳ / Kobayashi-san Chi no Maidragon S / 小林さんちのメイドラゴン バレンタイン, そして温泉! (あまり期待しないでください) / Kobayashi-san Chi no Maidragon: Valentine, Soshite Onse'
   analysis:
     method: danbooru+gemini+auto
-    date: '2026-12-05'
+    date: '2026-12-07'
     作例: 949
     作画: '1girl 100%'
   elements:
@@ -26577,8 +26855,8 @@
     media: 'Fate/Zero / Fate/stay night [Unlimited Blade Works] / Fate/stay night: Unlimited Blade Works / Fate/Zero 2ndシーズン / Fate/Zero 2nd Season / Fate/stay night [Unlimited Blade Works] 2ndシーズン / Fate/stay ni'
   analysis:
     method: danbooru+gemini+auto
-    date: '2026-12-05'
-    作例: 4290
+    date: '2026-12-07'
+    作例: 4297
     作画: '1girl 99%'
   elements:
     - {id: keishou, weight: core, note: '資料: 遠坂家の魔術の継承者として父から指導を受け継いでいる。', src: gemini}
@@ -27970,7 +28248,7 @@
     media: 'ヴァイオレット・エヴァーガーデン / Violet Evergarden / 劇場版 ヴァイオレット・エヴァーガーデン / Violet Evergarden Movie / ヴァイオレット・エヴァーガーデン 外伝~永遠と自動手記人形~ / Violet Evergarden Gaiden: Eien to Jidou Shuki Ningyou / ヴァイオレット・エヴァーガーデン きっと"愛"'
   analysis:
     method: danbooru+gemini+auto
-    date: '2026-12-05'
+    date: '2026-12-07'
     作例: 943
     作画: '1girl 100%'
   elements:
@@ -28427,7 +28705,7 @@
     media: 'DEATH NOTE / デス・パレード / Death Parade / DEATH NOTE リライト / DEATH NOTE Rewrite / DEATH NOTEにラクガキ4コマ / DEATH NOTE ni Rakugaki 4-koma'
   analysis:
     method: danbooru+gemini+auto
-    date: '2026-12-05'
+    date: '2026-12-07'
     作例: 275
     作画: '1boy 87%'
   elements:
@@ -28932,8 +29210,8 @@
     media: SPY×FAMILY / SPY×FAMILY 第2クール / SPY×FAMILY Part 2 / SPY×FAMILY Season 2 / SPY×FAMILY Season 3
   analysis:
     method: danbooru+gemini+auto
-    date: '2026-12-05'
-    作例: 4993
+    date: '2026-12-07'
+    作例: 4994
     作画: '1girl 100%'
   elements:
     - {id: ansatsusha, weight: core, note: '資料: 裏の顔は「いばら姫」と呼ばれるプロの殺し屋であり、暗殺組織「ガーデン」に所属している。', src: gemini}
@@ -29659,7 +29937,7 @@
     media: 'ダーリン・イン・ザ・フランキス / Darling in the Franxx / 道産子ギャルはなまらめんこい / Dosanko Gal wa Namara Menkoi / だーりん・いん・ざ・ふらんきす！ / Darling in the FranXX!'
   analysis:
     method: danbooru+gemini+auto
-    date: '2026-12-05'
+    date: '2026-12-07'
     作例: 2403
     作画: '1girl 100%'
   elements:
