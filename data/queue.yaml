@@ -10102,3 +10102,165 @@ characters:
     year: 2010
     danbooru: ononoki_yotsugi
     anilist: Yotsugi Ononoki
+
+  # 63期目・64期目（103巡目）。引いたのは lab_coat turtleneck fingerless_gloves
+  # bodysuit witch_hat pointy_ears heterochromia veil。候補 95 件から 22 名を
+  # 測って全員 50 枚以上（最小はノンナ 710 枚）だったのでそのまま採った。
+  #
+  # 字種チェックを広げたので、これまで測れなかった型が入れられた。
+  # ヘルタ（honkai:_star_rail）・シャンプー（ranma_1/2）・キャル
+  # （princess_connect!）の 3 名で、どれも : ! / を含むタグだった。
+  #
+  # 引いた 8 語がすべて女性寄りで、22 名全員が女性になった。作画タグは
+  # 1girl 60.0% / 1boy 37.1% なので、この回は偏りを広げる側に働く。
+  # 次に引くタグは男性寄りのものだけにする（mature_male old_man
+  # topless_male bishounen muscular pectorals male_focus が効いた）。
+  # 母数は候補が複数あるときは小さい方を採る方針にしたが、今回は
+  # 最小が 710 枚で、50〜200 の帯に入るものが 1 件も無かった。
+  # --- 63期目
+  - id: mizuhashi-parsee
+    name: 水橋パルスィ
+    kana: みずはしぱるすぃ
+    work: 東方Project
+    year: 2011
+    danbooru: mizuhashi_parsee
+  - id: shanghai-doll
+    name: 上海人形
+    kana: しゃんはいにんぎょう
+    work: 東方Project
+    year: 2002
+    danbooru: shanghai_doll
+  - id: herta
+    name: ヘルタ
+    kana: へるた
+    work: 崩壊：スターレイル
+    year: 2023
+    danbooru: herta_(honkai:_star_rail)
+  - id: lisa-genshin
+    name: リサ
+    kana: りさ
+    work: 原神
+    year: 2020
+    danbooru: lisa_(genshin_impact)
+  - id: ranni
+    name: ラニ
+    kana: らに
+    work: ELDEN RING
+    year: 2022
+    danbooru: ranni_the_witch
+  - id: tokisaki-kurumi
+    name: 時崎狂三
+    kana: ときさきくるみ
+    work: デート・ア・ライブ
+    year: 2011
+    danbooru: tokisaki_kurumi
+    anilist: Kurumi Tokisaki
+  - id: suiseiseki
+    name: 翠星石
+    kana: すいせいせき
+    work: ローゼンメイデン
+    year: 2002
+    danbooru: suiseiseki
+    anilist: Suiseiseki
+  - id: yuffie
+    name: ユフィ
+    kana: ゆふぃ
+    work: ファイナルファンタジーVII
+    year: 1997
+    danbooru: yuffie_kisaragi
+    anilist: Yuffie Kisaragi
+  - id: katyusha
+    name: カチューシャ
+    kana: かちゅーしゃ
+    work: ガールズ&パンツァー
+    year: 2012
+    danbooru: katyusha_(girls_und_panzer)
+  - id: nonna
+    name: ノンナ
+    kana: のんな
+    work: ガールズ&パンツァー
+    year: 2012
+    danbooru: nonna_(girls_und_panzer)
+  - id: takagaki-kaede
+    name: 高垣楓
+    kana: たかがきかえで
+    work: アイドルマスター シンデレラガールズ
+    year: 2011
+    danbooru: takagaki_kaede
+    anilist: Kaede Takagaki
+
+  # --- 64期目
+  - id: hakui-koyori
+    name: 博衣こより
+    kana: はくいこより
+    work: ホロライブ
+    year: 2021
+    danbooru: hakui_koyori
+    anilist: Koyori Hakui
+  - id: yuzuki-choco
+    name: 癒月ちょこ
+    kana: ゆずきちょこ
+    work: ホロライブ
+    year: 2019
+    danbooru: yuzuki_choco
+    anilist: Choco Yuzuki
+  - id: himemori-luna
+    name: 姫森ルーナ
+    kana: ひめもりるーな
+    work: ホロライブ
+    year: 2020
+    danbooru: himemori_luna
+    anilist: Luna Himemori
+  - id: hoshikawa-sara
+    name: 星川サラ
+    kana: ほしかわさら
+    work: にじさんじ
+    year: 2018
+    danbooru: hoshikawa_sara
+    anilist: Sara Hoshikawa
+  - id: inui-toko
+    name: 戌亥とこ
+    kana: いぬいとこ
+    work: にじさんじ
+    year: 2018
+    danbooru: inui_toko
+    anilist: Toko Inui
+  - id: angela-project-moon
+    name: アンジェラ
+    kana: あんじぇら
+    work: Lobotomy Corporation
+    year: 2018
+    danbooru: angela_(project_moon)
+  - id: shenhe
+    name: 申鶴
+    kana: しんかく
+    work: 原神
+    year: 2021
+    danbooru: shenhe_(genshin_impact)
+  - id: muelsyse
+    name: ミュルジス
+    kana: みゅるじす
+    work: アークナイツ
+    year: 2023
+    danbooru: muelsyse_(arknights)
+    anilist: Muelsyse
+  - id: kureiji-ollie
+    name: クレイジー・オリー
+    kana: くれいじーおりー
+    work: ホロライブ
+    year: 2020
+    danbooru: kureiji_ollie
+    anilist: Kureiji Ollie
+  - id: shampoo
+    name: シャンプー
+    kana: しゃんぷー
+    work: らんま1/2
+    year: 1987
+    danbooru: shampoo_(ranma_1/2)
+  - id: karyl
+    name: キャル
+    kana: きゃる
+    work: プリンセスコネクト！Re:Dive
+    year: 2018
+    danbooru: karyl_(princess_connect!)
+    anilist: Karyl
