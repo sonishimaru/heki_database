@@ -1457,6 +1457,27 @@
     - {id: kurokami, weight: spice, note: 'danbooru black_hair 41%（共有 26% のため比重を下げた）', src: danbooru, confidence: low}
   patterns: []
 
+- id: archie-pokemon
+  name: アオギリ
+  kana: あおぎり
+  work: ポケットモンスター ルビー・サファイア
+  year: 2002
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-07'
+    作例: 120
+    作画: '1boy 100%'
+  elements:
+    - {id: bushouhige, weight: core, note: 'danbooru facial_hair 98%', src: danbooru}
+    - {id: hachimaki, weight: core, note: 'danbooru bandana 87%', src: danbooru}
+    - {id: kasshoku, weight: core, note: 'danbooru dark_skin 78%', src: danbooru}
+    - {id: kinniku, weight: core, note: 'danbooru muscular 75%', src: danbooru}
+    - {id: chapatsu, weight: sub, note: 'danbooru brown_hair 35%', src: danbooru, confidence: low}
+    - {id: kurokami, weight: spice, note: 'danbooru black_hair 35%（共有 26% のため比重を下げた）', src: danbooru, confidence: low}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 65%（共有 38% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: arcueid-brunestud
   name: アルクェイド
   kana: あるくぇいど
@@ -2761,6 +2782,23 @@
     - {id: choker, weight: sub, note: 'danbooru collar 44%', src: danbooru, confidence: low}
     - {id: juujin, weight: sub, note: 'danbooru furry 52%', src: danbooru}
     - {id: kinniku, weight: sub, note: 'danbooru muscular 38%', src: danbooru, confidence: low}
+  patterns: []
+
+- id: brendan-pokemon
+  name: ユウキ
+  kana: ゆうき
+  work: ポケットモンスター ルビー・サファイア
+  year: 2002
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-07'
+    作例: 113
+    作画: '1boy 91%'
+  elements:
+    - {id: chapatsu, weight: sub, note: 'danbooru brown_hair 36%', src: danbooru, confidence: low}
+    - {id: kurokami, weight: spice, note: 'danbooru black_hair 38%（共有 26% のため比重を下げた）', src: danbooru, confidence: low}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 52%（共有 38% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: bridget-guilty-gear
@@ -6904,6 +6942,28 @@
     - {id: seifuku, weight: sub, note: 'danbooru school_uniform 31%', src: danbooru, confidence: low}
     - {id: kurokami, weight: spice, note: 'danbooru black_hair 71%（共有 26% のため比重を下げた）', src: danbooru}
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 41%（共有 38% のため比重を下げた）', src: danbooru, confidence: low}
+  patterns: []
+
+- id: hibiki-ryouga
+  name: 響良牙
+  kana: ひびきりょうが
+  work: らんま1/2
+  year: 1987
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b2369-Gok65en32hkE.png'
+    page: 'https://anilist.co/character/2369'
+    credit: AniList
+    media: らんま1/2 (2024) / Ranma 1/2 (2024) / らんま1/2 / Ranma 1/2 / らんま1/2 (2024) 第2期 / Ranma 1/2 (2024) 2nd Season / らんま1/2 (2024) 第3期 / Ranma 1/2 (2024) 3rd Season
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-07'
+    作例: 99
+    作画: '1boy 88%'
+  elements:
+    - {id: hachimaki, weight: sub, note: 'danbooru bandana 55%', src: danbooru}
+    - {id: kurokami, weight: spice, note: 'danbooru black_hair 58%（共有 26% のため比重を下げた）', src: danbooru}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 58%（共有 38% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: hibino-kafka
@@ -27859,6 +27919,24 @@
     - {id: kusekke, weight: sub, note: 'danbooru hair_between_eyes 53%', src: danbooru}
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 36%（共有 44% のため比重を下げた）', src: danbooru, confidence: low}
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 38%（共有 38% のため比重を下げた）', src: danbooru, confidence: low}
+  patterns: []
+
+- id: yoo-joonghyuk
+  name: ユ・ジュンヒョク
+  kana: ゆじゅんひょく
+  work: 全知的な読者の視点から
+  year: 2018
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-07'
+    作例: 800
+    作画: '1boy 92%'
+  elements:
+    - {id: gaitou, weight: sub, note: 'danbooru coat 53%', src: danbooru}
+    - {id: kurome, weight: sub, note: 'danbooru black_eyes 45%', src: danbooru}
+    - {id: kurokami, weight: spice, note: 'danbooru black_hair 81%（共有 26% のため比重を下げた）', src: danbooru}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 82%（共有 38% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: yor-forger

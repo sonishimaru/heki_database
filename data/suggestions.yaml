@@ -1154,6 +1154,26 @@
     frequency: 0.1528
     threshold: 0.35
   new_tag_proposals: []
+- id: archie-pokemon
+  name: アオギリ
+  date: '2026-12-07'
+  unmapped_danbooru:
+  - tag: blue_bandana
+    frequency: 0.5917
+  - tag: team_aqua
+    frequency: 0.4833
+  - tag: blue_bodysuit
+    frequency: 0.3833
+  - tag: diving_suit
+    frequency: 0.3583
+  - tag: wetsuit
+    frequency: 0.3583
+  near_miss:
+  - id: kurome
+    tag: black_eyes
+    frequency: 0.3333
+    threshold: 0.35
+  new_tag_proposals: []
 - id: arcueid-brunestud
   name: アルクェイド
   date: '2026-12-05'
@@ -2328,6 +2348,24 @@
   - id: chouhatsu
     tag: long_hair
     frequency: 0.1725
+    threshold: 0.35
+  new_tag_proposals: []
+- id: brendan-pokemon
+  name: ユウキ
+  date: '2026-12-07'
+  unmapped_danbooru: []
+  near_miss:
+  - id: tebukuro
+    tag: gloves
+    frequency: 0.3363
+    threshold: 0.35
+  - id: akame
+    tag: red_eyes
+    frequency: 0.3274
+    threshold: 0.35
+  - id: haiiro-no-me
+    tag: grey_eyes
+    frequency: 0.1858
     threshold: 0.35
   new_tag_proposals: []
 - id: bridget-guilty-gear
@@ -5685,6 +5723,26 @@
     tag: hair_between_eyes
     frequency: 0.2203
     threshold: 0.5
+  new_tag_proposals: []
+- id: hibiki-ryouga
+  name: 響良牙
+  date: '2026-12-07'
+  unmapped_danbooru:
+  - tag: yellow_bandana
+    frequency: 0.3737
+  near_miss:
+  - id: kasa
+    tag: umbrella
+    frequency: 0.2424
+    threshold: 0.3
+  - id: yaeba
+    tag: fang
+    frequency: 0.202
+    threshold: 0.35
+  - id: chairo-no-me
+    tag: brown_eyes
+    frequency: 0.1616
+    threshold: 0.35
   new_tag_proposals: []
 - id: hibino-kafka
   name: 日比野カフカ
@@ -23377,6 +23435,26 @@
   - id: gaitou
     tag: cape
     frequency: 0.1512
+    threshold: 0.35
+  new_tag_proposals: []
+- id: yoo-joonghyuk
+  name: ユ・ジュンヒョク
+  date: '2026-12-07'
+  unmapped_danbooru:
+  - tag: black_coat
+    frequency: 0.4037
+  near_miss:
+  - id: kizuato
+    tag: scar
+    frequency: 0.1862
+    threshold: 0.35
+  - id: kusekke
+    tag: hair_between_eyes
+    frequency: 0.1688
+    threshold: 0.5
+  - id: buki
+    tag: weapon
+    frequency: 0.1525
     threshold: 0.35
   new_tag_proposals: []
 - id: yor-forger
