@@ -8998,7 +8998,6 @@ characters:
     work: ペルソナ3
     year: 2006
     danbooru: yuuki_makoto_(persona_3)
-    anilist: Makoto Yuki
   - id: cu-chulainn
     name: クー・フーリン
     kana: くーふーりん
@@ -9037,7 +9036,6 @@ characters:
     work: ポケットモンスター ソード・シールド
     year: 2019
     danbooru: marnie_(pokemon)
-    anilist: Marnie
   - id: rice-shower
     name: ライスシャワー
     kana: らいすしゃわー
@@ -9058,3 +9056,188 @@ characters:
     work: ゼノブレイド2
     year: 2017
     danbooru: pyra_(xenoblade)
+
+  # 51期目・52期目（94巡目）。2 日分を一度に積んだ。
+  #
+  # 50期目の結果: 落ちた件数 0（49期目に続いて 2 回連続）。1 人あたり 5.92 要素、
+  # 母数の中央値 2,297 枚。狙った男性 8 名がそのまま 1boy 8 件で返った
+  # （49期目は 6 名狙って 3 件だった）。方法として確定でよい。
+  #
+  # ただし肖像で 2 件やられた。AniList の検索名が一語の西洋名だと、
+  # まったく別の作品の同名人物が返る。マリィ→思い出のマーニー、
+  # 結城理（Makoto Yuki）→しのびごと。どちらも肖像を外し anilist を消した。
+  # 以後 anilist に書くのは、姓名が揃っているか造語に近い名前だけにする
+  # （Dracule Mihawk・Waver Velvet・Gyro Zeppeli は書く、Leon・Robin・
+  # Dawn・Hawks・Fubuki は書かない）。作例 200 枚以上という条件は Danbooru
+  # 側の話で、AniList 側の取り違えには効かない。別の関門が要る。
+  #
+  # 逆引きは 2 回引いた。cape ponytail ahoge horns wings tie boots short_hair は
+  # 候補 73 件がほぼ女性だったので、beard facial_hair muscular_male
+  # military_uniform bald stubble suit necktie でもう一度引いた。
+  # 作画タグの偏り（1girl 60.4% / 1boy 36.3%）を動かすには、引く一般タグ自体を
+  # 男性寄りにする必要がある。人物を選ぶ段では動かせない。
+  #
+  # 候補のうち サンジ・相澤消太・吹雪（ブルアカの方）は綴り違い・同名で
+  # 既収録だった。同名でも作品が違えば別人なので、名前だけでなく作品でも照合する。
+
+  # --- 51期目（男性 12 名）
+  - id: dracule-mihawk
+    name: ジュラキュール・ミホーク
+    kana: じゅらきゅーるみほーく
+    work: ONE PIECE
+    year: 1997
+    danbooru: dracule_mihawk
+    anilist: Dracule Mihawk
+  - id: leon-pokemon
+    name: ダンデ
+    kana: だんで
+    work: ポケットモンスター ソード・シールド
+    year: 2019
+    danbooru: leon_(pokemon)
+  - id: lysandre
+    name: フラダリ
+    kana: ふらだり
+    work: ポケットモンスター X・Y
+    year: 2013
+    danbooru: lysandre_(pokemon)
+  - id: iskandar
+    name: イスカンダル
+    kana: いすかんだる
+    work: Fate/Zero
+    year: 2006
+    danbooru: iskandar_(fate)
+    anilist: Iskandar
+  - id: waver-velvet
+    name: ウェイバー・ベルベット
+    kana: うぇいばーべるべっと
+    work: Fate/Zero
+    year: 2006
+    danbooru: waver_velvet
+    anilist: Waver Velvet
+  - id: kaburagi-kotetsu
+    name: 鏑木・T・虎徹
+    kana: かぶらぎてぃーこてつ
+    work: TIGER & BUNNY
+    year: 2011
+    danbooru: kaburagi_t._kotetsu
+    anilist: Kotetsu T. Kaburagi
+  - id: barnaby-brooks-jr
+    name: バーナビー・ブルックス Jr.
+    kana: ばーなびーぶるっくすじゅにあ
+    work: TIGER & BUNNY
+    year: 2011
+    danbooru: barnaby_brooks_jr.
+    anilist: Barnaby Brooks Jr.
+  - id: hawks-mha
+    name: ホークス
+    kana: ほーくす
+    work: 僕のヒーローアカデミア
+    year: 2018
+    danbooru: hawks_(boku_no_hero_academia)
+  - id: gyro-zeppeli
+    name: ジャイロ・ツェペリ
+    kana: じゃいろつぇぺり
+    work: ジョジョの奇妙な冒険
+    year: 2004
+    danbooru: gyro_zeppeli
+    anilist: Gyro Zeppeli
+  - id: tanigaki-genjirou
+    name: 谷垣源次郎
+    kana: たにがきげんじろう
+    work: ゴールデンカムイ
+    year: 2014
+    danbooru: tanigaki_genjirou
+    anilist: Genjirou Tanigaki
+  - id: dr-eggman
+    name: ドクター・エッグマン
+    kana: どくたーえっぐまん
+    work: ソニック・ザ・ヘッジホッグ
+    year: 1991
+    danbooru: dr._eggman
+  - id: momota-kaito
+    name: 百田解斗
+    kana: ももたかいと
+    work: ニューダンガンロンパV3
+    year: 2017
+    danbooru: momota_kaito
+    anilist: Kaito Momota
+
+  # --- 52期目（女性 12 名）
+  - id: kawashiro-nitori
+    name: 河城にとり
+    kana: かわしろにとり
+    work: 東方Project
+    year: 2005
+    danbooru: kawashiro_nitori
+  - id: hinanawi-tenshi
+    name: 比那名居天子
+    kana: ひなないてんし
+    work: 東方Project
+    year: 2008
+    danbooru: hinanawi_tenshi
+  - id: fubuki-kancolle
+    name: 吹雪
+    kana: ふぶき
+    work: 艦隊これくしょん
+    year: 2013
+    danbooru: fubuki_(kancolle)
+  - id: dawn-pokemon
+    name: ヒカリ
+    kana: ひかり
+    work: ポケットモンスター ダイヤモンド・パール
+    year: 2006
+    danbooru: dawn_(pokemon)
+  - id: hilda-pokemon
+    name: トウコ
+    kana: とうこ
+    work: ポケットモンスター ブラック・ホワイト
+    year: 2010
+    danbooru: hilda_(pokemon)
+  - id: mordred
+    name: モルドレッド
+    kana: もるどれっど
+    work: Fate/Apocrypha
+    year: 2015
+    danbooru: mordred_(fate)
+    anilist: Mordred
+  - id: fujimaru-ritsuka
+    name: 藤丸立香
+    kana: ふじまるりつか
+    work: Fate/Grand Order
+    year: 2015
+    danbooru: fujimaru_ritsuka_(female)
+    anilist: Ritsuka Fujimaru
+  - id: edelgard
+    name: エーデルガルト
+    kana: えーでるがると
+    work: ファイアーエムブレム風花雪月
+    year: 2019
+    danbooru: edelgard_von_hresvelg
+    anilist: Edelgard von Hresvelg
+  - id: robin-hsr
+    name: ロビン
+    kana: ろびん
+    work: 崩壊：スターレイル
+    year: 2024
+    danbooru: robin_(honkai:_star_rail)
+  - id: surtr
+    name: スルト
+    kana: すると
+    work: アークナイツ
+    year: 2019
+    danbooru: surtr_(arknights)
+    anilist: Surtr
+  - id: mudrock
+    name: マドロック
+    kana: まどろっく
+    work: アークナイツ
+    year: 2020
+    danbooru: mudrock_(arknights)
+    anilist: Mudrock
+  - id: ruby-rose
+    name: ルビー・ローズ
+    kana: るびーろーず
+    work: RWBY
+    year: 2013
+    danbooru: ruby_rose
+    anilist: Ruby Rose
