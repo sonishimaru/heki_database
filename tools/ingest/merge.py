@@ -95,6 +95,11 @@ GENERIC_TAGS = {
     "capelet", "white_capelet", "black_necktie", "ringed_eyes", "forked_eyebrows",
     "roswaal_mansion_maid_uniform", "demon_slayer_uniform",
     "nude", "safety_pin", "forehead", "sash", "wide_sleeves", "sweater_vest",
+    # 101巡目。dress・sleeveless・bare_shoulders・jacket を既に捨てているので、
+    # 同じ系列の言い換えもここで捨てる。retro_artstyle は絵柄のタグで人物の
+    # 属性ではなく、gerudo はゼルダの種族名で作品固有。
+    "sleeveless_dress", "off_shoulder", "off-shoulder_shirt", "off-shoulder_dress",
+    "torn_clothes", "fur-trimmed_jacket", "retro_artstyle", "gerudo",
     "black_dress", "bamboo", "symbol-shaped_pupils", "cross-shaped_pupils",
     "slit_pupils", "summer_uniform",
     "pink_ribbon", "red_ribbon", "blue_ribbon",

@@ -199,7 +199,9 @@ elements:
     threshold: 0.5
     note: hair_between_eyes は該当率が高すぎるので閾値を上げている
   mekakure:
-    tags: [hair_over_eyes, hair_over_one_eye, bangs_over_eyes]
+    # 101巡目に one_eye_covered を足した。報告した 8 名のうち 4 名
+    # （ディミトリ 2 件・花城・京楽春水）が 目隠れ を持っていないので穴。
+    tags: [hair_over_eyes, hair_over_one_eye, bangs_over_eyes, one_eye_covered]
 
   # --- 目 ---
   jitome:
@@ -779,3 +781,18 @@ elements:
 # 角の綴りは広すぎなかった。実例 37 件すべてが種族の語（鬼・竜・悪魔・
 # 人外・獣耳・獣人・天使・エルフ）も持っていて、角だけが付いた人物は
 # 0 件。horn_ornament（角の飾り）は対応表に入れていないので拾っていない。
+
+  # --- 101巡目。suggestions.yaml から 2 作品以上で出ているものを昇格した ---
+  roujin:
+    # 子供 が build の軸に居るのに対になる語が無かった。
+    # ガープ・亀仙人・沖田十三・レイリー の 3 作品 4 件、最高 0.68。
+    tags: [old, old_man, old_woman]
+  oobaaooru:
+    # マリオ・ルイージ・ワリオ・バジル・則巻アラレ の 3 作品 5 件、最高 0.60。
+    tags: [overalls, overall_shorts]
+  sotohane:
+    # いろは・七海千秋・王馬小吉・ライスシャワー の 4 作品 4 件、最高 0.65。
+    tags: [flipped_hair]
+  hanekazari:
+    # シーザー・カーヴェ・七詩ムメイ の 3 作品 3 件、最高 0.61。
+    tags: [feather_hair_ornament, head_feathers]

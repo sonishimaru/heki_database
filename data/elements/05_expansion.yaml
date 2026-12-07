@@ -1610,3 +1610,69 @@
 # 辞書の語を持つ人物を集めてきたので、未対応タグは 1人あたり 0.39 件しか
 # 出ないが、辞書と無関係に選んだ 24 名では 1.21 件出る。語彙の穴は
 # 「尽きている」のではなく、穴の在りかがコーパスの選び方に隠されていた。
+
+- id: roujin
+  name: 老人
+  kana: ろうじん
+  aliases: [老爺, 翁, 年配]
+  axis: appearance.build
+  summary: 歳を重ねた体。若さではなく積み上げた時間を見せている。
+  effect: 教える側・託す側の位置を与える。残り時間の短さが言葉を重くする。
+  pairs_with: [shirogami, bushouhige, kizuato]
+  contrasts_with: [kodomo, bishounen]
+  tags: [応用]
+
+- id: oobaaooru
+  name: オーバーオール
+  kana: おーばーおーる
+  aliases: [サロペット, つなぎ]
+  axis: appearance.costume
+  summary: 肩から吊る作業着。働く身体をそのまま形にしている。
+  effect: 労働と無頓着さを同時に出す。飾らない人物だと一目で分かる。
+  pairs_with: [tebukuro, bouzu]
+  contrasts_with: [gunpuku, hakui]
+  tags: [応用]
+
+- id: sotohane
+  name: 外ハネ
+  kana: そとはね
+  aliases: [外巻き, はねた髪]
+  axis: appearance.hairstyle
+  summary: 毛先が外へ跳ねた髪。整えきっていない勢いが残っている。
+  effect: 落ち着きのなさを輪郭で見せる。元気さの記号として読まれる。
+  pairs_with: [ahoge, kusekke]
+  contrasts_with: [pattsun, tate-rooru]
+  tags: [応用]
+
+- id: hanekazari
+  name: 羽飾り
+  kana: はねかざり
+  aliases: [羽根飾り, フェザー]
+  axis: appearance.item
+  summary: 髪や帽子に差した羽。身に着けた一本が出自や格を示す。
+  effect: 由来のある装いだと示す。外せば身分を隠したことになる。
+  pairs_with: [oukan, hachimaki]
+  contrasts_with: []
+  tags: [応用]
+
+# 101巡目に昇格。suggestions.yaml に貯まった 527 種から、2 作品以上で
+# 独立に出ているものだけを採った（昇格の基準は件数ではなく作品数）。
+#
+# 一方で、採らなかったものの理由も残す。
+#   sleeveless_dress 6作品 / off_shoulder 3作品 / torn_clothes 3作品 /
+#   fur-trimmed_jacket 3作品 … dress・sleeveless・bare_shoulders・jacket は
+#     既に GENERIC_TAGS に入れて捨てている。同じ系列の言い換えなので、
+#     ここで見出し語にすると方針が二つに割れる。GENERIC_TAGS へ足した。
+#   retro_artstyle 4作品 … 絵柄のタグで、人物の属性ではない。GENERIC_TAGS へ。
+#   gerudo 2作品 … ゼルダの種族名で作品固有。GENERIC_TAGS へ。
+#   one_eye_covered 7作品 … 目隠れ と同じファセット。目隠れ のタグに足した。
+#     報告した 8 名のうち 4 名（ディミトリ 2 件・花城・京楽春水）が 目隠れ を
+#     持っていないので、足せば実例が増える。
+#   head_wings 4作品 / asymmetrical_wings 2作品 / eyeliner 3作品 /
+#   white_hanfu 2作品 … 一度 翼・化粧・中華服 のタグに足したが、報告した
+#     12 名全員が既にその見出し語を持っていた（wings・makeup・hanfu という
+#     広いタグの傘の下にある）ので取り消した。61巡目に white_wings などで
+#     同じことをやって実例が 1 件も増えなかったのと同じ型。足す前に
+#     「報告した人物がその見出し語を既に持っているか」を数えれば分かる。
+#   tentacle_hair 3作品 / big_hair 3作品 / jester_cap 2作品 / head_fins 2作品
+#     … 通り語と言えるか自信が持てない。件数が増えてから決める。
