@@ -9596,3 +9596,176 @@ characters:
     work: ドラゴンボール
     year: 1995
     danbooru: pan_(dragon_ball)
+
+  # 57期目・58期目（98巡目）。手順は 96巡目のまま（逆引き → 日本語名と作品で
+  # 既収録を照合 → 確信が持てる名前だけに絞って solo で母数を測る → 50 枚以上）。
+  # 引いたのは mature_male old_man topless_male bishounen armor crown wings cat_ears。
+  #
+  # 母数を測る効果がはっきり出た回。八宝斎（らんま1/2）は総数 151 枚に対して
+  # 母数 1 枚だった。星飛雄馬（作例 3 件）と同じ型で、測らずに入れていれば
+  # 毎日 1 枠を焼き続けていた。モンキー・D・ガープ 71 枚、モハメド・アヴドゥル
+  # 100 枚も、総数（289 枚 / 1,014 枚）からは読めない数字だった。
+  #
+  # 56期目の結果: 落ちた件数 0（7 回連続）。1 人あたり 5.42 要素。
+  # 母数の予測は 12 件のうち 10 件が完全一致、2 件が +1 枚だった
+  # （橙 7,242→7,243、シロナ 3,675→3,676）。測ってから取り込むまでの
+  # 4 時間に投稿が増えた分で、数え方の違いではない。通算 20 件中 18 件が
+  # 完全一致、2 件が +1 枚。
+  #
+  # ルーミアは母数 13,228 枚なのに 3 要素だった。母数が多ければ濃くなる
+  # わけではない（黒いワンピース・金髪・赤い目・リボンで、見出し語に
+  # 当たる特徴が少ない）。86巡目の「濃さは狙えない」の裏付けがまた出た。
+
+  # --- 57期目（男性 12 名）
+  - id: kakyoin-noriaki
+    name: 花京院典明
+    kana: かきょういんのりあき
+    work: ジョジョの奇妙な冒険
+    year: 1989
+    danbooru: kakyoin_noriaki
+    anilist: Noriaki Kakyoin
+  - id: mohammed-avdol
+    name: モハメド・アヴドゥル
+    kana: もはめどあぶどぅる
+    work: ジョジョの奇妙な冒険
+    year: 1989
+    danbooru: mohammed_avdol
+    anilist: Muhammad Avdol
+  - id: tartaglia
+    name: タルタリヤ
+    kana: たるたりや
+    work: 原神
+    year: 2020
+    danbooru: tartaglia_(genshin_impact)
+    anilist: Tartaglia
+  - id: kaveh
+    name: カーヴェ
+    kana: かーべ
+    work: 原神
+    year: 2022
+    danbooru: kaveh_(genshin_impact)
+  - id: silvers-rayleigh
+    name: シルバーズ・レイリー
+    kana: しるばーずれいりー
+    work: ONE PIECE
+    year: 1997
+    danbooru: silvers_rayleigh
+    anilist: Silvers Rayleigh
+  - id: monkey-d-garp
+    name: モンキー・D・ガープ
+    kana: もんきーでぃーがーぷ
+    work: ONE PIECE
+    year: 1997
+    danbooru: monkey_d._garp
+    anilist: Monkey D. Garp
+  - id: oberon-fate
+    name: オベロン
+    kana: おべろん
+    work: Fate/Grand Order
+    year: 2020
+    danbooru: oberon_(fate)
+  - id: merlin-fate
+    name: マーリン
+    kana: まーりん
+    work: Fate/Grand Order
+    year: 2016
+    danbooru: merlin_(fate)
+  - id: james-moriarty
+    name: ジェームズ・モリアーティ
+    kana: じぇーむずもりあーてぃ
+    work: Fate/Grand Order
+    year: 2016
+    danbooru: james_moriarty_(archer)_(fate)
+    anilist: James Moriarty
+  - id: galo-thymos
+    name: ガロ・ティモス
+    kana: がろてぃもす
+    work: プロメア
+    year: 2019
+    danbooru: galo_thymos
+    anilist: Galo Thymos
+  - id: broly
+    name: ブロリー
+    kana: ぶろりー
+    work: ドラゴンボール
+    year: 1993
+    danbooru: broly_(dragon_ball_super)
+    anilist: Broly
+  - id: akagi-shigeru
+    name: 赤木しげる
+    kana: あかぎしげる
+    work: アカギ
+    year: 1991
+    danbooru: akagi_shigeru
+    anilist: Shigeru Akagi
+
+  # --- 58期目（女性 11 名）
+  - id: houjuu-nue
+    name: 封獣ぬえ
+    kana: ほうじゅうぬえ
+    work: 東方Project
+    year: 2009
+    danbooru: houjuu_nue
+  - id: clownpiece
+    name: クラウンピース
+    kana: くらうんぴーす
+    work: 東方Project
+    year: 2015
+    danbooru: clownpiece
+  - id: scathach
+    name: スカサハ
+    kana: すかさは
+    work: Fate/Grand Order
+    year: 2015
+    danbooru: scathach_(fate)
+    anilist: Scathach
+  - id: ishtar-fate
+    name: イシュタル
+    kana: いしゅたる
+    work: Fate/Grand Order
+    year: 2016
+    danbooru: ishtar_(fate)
+  - id: jeanne-darc
+    name: ジャンヌ・ダルク
+    kana: じゃんぬだるく
+    work: Fate/Apocrypha
+    year: 2015
+    danbooru: jeanne_d'arc_(ruler)_(fate)
+  - id: princess-daisy
+    name: デイジー
+    kana: でいじー
+    work: スーパーマリオ
+    year: 1989
+    danbooru: princess_daisy
+    anilist: Princess Daisy
+  - id: nia-xenoblade
+    name: ニア
+    kana: にあ
+    work: ゼノブレイド2
+    year: 2017
+    danbooru: nia_(xenoblade)
+  - id: felicia
+    name: フェリシア
+    kana: ふぇりしあ
+    work: ヴァンパイア
+    year: 1994
+    danbooru: felicia_(darkstalkers)
+  - id: tm-opera-o
+    name: テイエムオペラオー
+    kana: ていえむおぺらおー
+    work: ウマ娘プリティーダービー
+    year: 2021
+    danbooru: t.m._opera_o_(umamusume)
+    anilist: T.M. Opera O
+  - id: warspite
+    name: ウォースパイト
+    kana: うぉーすぱいと
+    work: 艦隊これくしょん
+    year: 2013
+    danbooru: warspite_(kancolle)
+  - id: pearl-splatoon
+    name: パール
+    kana: ぱーる
+    work: スプラトゥーン2
+    year: 2017
+    danbooru: pearl_(splatoon)
