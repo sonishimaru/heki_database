@@ -1866,6 +1866,16 @@
     frequency: 0.158
     threshold: 0.35
   new_tag_proposals: []
+- id: barnaby-brooks-jr
+  name: バーナビー・ブルックス Jr.
+  date: '2026-12-07'
+  unmapped_danbooru: []
+  near_miss:
+  - id: aome
+    tag: blue_eyes
+    frequency: 0.1528
+    threshold: 0.35
+  new_tag_proposals: []
 - id: barret-wallace
   name: バレット・ウォーレス
   date: '2026-12-05'
@@ -3148,6 +3158,46 @@
   - id: keshou
     tag: makeup
     frequency: 0.1541
+    threshold: 0.35
+  new_tag_proposals: []
+- id: dr-eggman
+  name: ドクター・エッグマン
+  date: '2026-12-07'
+  unmapped_danbooru: []
+  near_miss:
+  - id: gaitou
+    tag: coat
+    frequency: 0.2258
+    threshold: 0.35
+  - id: chouhatsu
+    tag: long_hair
+    frequency: 0.2016
+    threshold: 0.35
+  - id: pocchari
+    tag: fat
+    frequency: 0.1855
+    threshold: 0.45
+  - id: chapatsu
+    tag: brown_hair
+    frequency: 0.1694
+    threshold: 0.35
+  - id: aome
+    tag: blue_eyes
+    frequency: 0.1532
+    threshold: 0.35
+  new_tag_proposals: []
+- id: dracule-mihawk
+  name: ジュラキュール・ミホーク
+  date: '2026-12-07'
+  unmapped_danbooru: []
+  near_miss:
+  - id: kinniku
+    tag: abs
+    frequency: 0.28
+    threshold: 0.35
+  - id: gaitou
+    tag: coat
+    frequency: 0.275
     threshold: 0.35
   new_tag_proposals: []
 - id: dragon-shiryu
@@ -4696,6 +4746,34 @@
     frequency: 0.191
     threshold: 0.35
   new_tag_proposals: []
+- id: gyro-zeppeli
+  name: ジャイロ・ツェペリ
+  date: '2026-12-07'
+  unmapped_danbooru:
+  - tag: green_lips
+    frequency: 0.3743
+  - tag: steel_ball_(jojo)
+    frequency: 0.3725
+  - tag: goggles_on_headwear
+    frequency: 0.3635
+  near_miss:
+  - id: midori-no-me
+    tag: green_eyes
+    frequency: 0.34
+    threshold: 0.35
+  - id: keshou
+    tag: makeup
+    frequency: 0.3165
+    threshold: 0.35
+  - id: aome
+    tag: blue_eyes
+    frequency: 0.1682
+    threshold: 0.35
+  - id: chapatsu
+    tag: brown_hair
+    frequency: 0.1573
+    threshold: 0.35
+  new_tag_proposals: []
 - id: hachiken-yuugo
   name: 八軒勇吾
   date: '2026-12-05'
@@ -5176,6 +5254,30 @@
   - id: murasaki-gami
     tag: purple_hair
     frequency: 0.15
+    threshold: 0.35
+  new_tag_proposals: []
+- id: hawks-mha
+  name: ホークス
+  date: '2026-12-07'
+  unmapped_danbooru:
+  - tag: red_wings
+    frequency: 0.5613
+  near_miss:
+  - id: piasu
+    tag: earrings
+    frequency: 0.3176
+    threshold: 0.5
+  - id: kokuin
+    tag: facial_mark
+    frequency: 0.3076
+    threshold: 0.35
+  - id: heddohon
+    tag: headphones
+    frequency: 0.2588
+    threshold: 0.35
+  - id: megane
+    tag: tinted_eyewear
+    frequency: 0.1782
     threshold: 0.35
   new_tag_proposals: []
 - id: hayakawa-aki
@@ -7040,6 +7142,28 @@
     frequency: 0.1944
     threshold: 0.3
   new_tag_proposals: []
+- id: iskandar
+  name: イスカンダル
+  date: '2026-12-07'
+  unmapped_danbooru: []
+  near_miss:
+  - id: kishi
+    tag: armor
+    frequency: 0.246
+    threshold: 0.4
+  - id: yoroi
+    tag: armor
+    frequency: 0.246
+    threshold: 0.35
+  - id: futomayu
+    tag: thick_eyebrows
+    frequency: 0.198
+    threshold: 0.35
+  - id: kasshoku
+    tag: dark_skin
+    frequency: 0.1907
+    threshold: 0.35
+  new_tag_proposals: []
 - id: isshiki-iroha
   name: 一色いろは
   date: '2026-12-05'
@@ -7707,6 +7831,14 @@
     tag: armor
     frequency: 0.2463
     threshold: 0.35
+  new_tag_proposals: []
+- id: kaburagi-kotetsu
+  name: 鏑木・T・虎徹
+  date: '2026-12-07'
+  unmapped_danbooru:
+  - tag: waistcoat
+    frequency: 0.3662
+  near_miss: []
   new_tag_proposals: []
 - id: kabuto-kouji
   name: 兜甲児
@@ -11040,6 +11172,22 @@
     frequency: 0.248
     threshold: 0.35
   new_tag_proposals: []
+- id: leon-pokemon
+  name: ダンデ
+  date: '2026-12-07'
+  unmapped_danbooru:
+  - tag: champion_uniform_(pokemon)
+    frequency: 0.4022
+  near_miss:
+  - id: tebukuro
+    tag: gloves
+    frequency: 0.3241
+    threshold: 0.35
+  - id: gaitou
+    tag: cape
+    frequency: 0.3037
+    threshold: 0.35
+  new_tag_proposals: []
 - id: leon-s-kennedy
   name: レオン・S・ケネディ
   date: '2026-12-05'
@@ -11461,6 +11609,28 @@
   - id: kurokami
     tag: black_hair
     frequency: 0.15
+    threshold: 0.35
+  new_tag_proposals: []
+- id: lysandre
+  name: フラダリ
+  date: '2026-12-07'
+  unmapped_danbooru: []
+  near_miss:
+  - id: aome
+    tag: blue_eyes
+    frequency: 0.3412
+    threshold: 0.35
+  - id: tanpatsu
+    tag: short_hair
+    frequency: 0.2353
+    threshold: 0.35
+  - id: paakaa
+    tag: hood
+    frequency: 0.2
+    threshold: 0.35
+  - id: haiiro-no-me
+    tag: grey_eyes
+    frequency: 0.1765
     threshold: 0.35
   new_tag_proposals: []
 - id: m16a1
@@ -13315,6 +13485,20 @@
   - id: momoiro-no-me
     tag: pink_eyes
     frequency: 0.25
+    threshold: 0.35
+  new_tag_proposals: []
+- id: momota-kaito
+  name: 百田解斗
+  date: '2026-12-07'
+  unmapped_danbooru: []
+  near_miss:
+  - id: kusekke
+    tag: hair_between_eyes
+    frequency: 0.3763
+    threshold: 0.5
+  - id: momoiro-no-me
+    tag: pink_eyes
+    frequency: 0.1882
     threshold: 0.35
   new_tag_proposals: []
 - id: mona-genshin
@@ -20001,6 +20185,18 @@
     frequency: 0.3504
     threshold: 0.5
   new_tag_proposals: []
+- id: tanigaki-genjirou
+  name: 谷垣源次郎
+  date: '2026-12-07'
+  unmapped_danbooru:
+  - tag: hairy
+    frequency: 0.3573
+  near_miss:
+  - id: kizuato
+    tag: scar
+    frequency: 0.2382
+    threshold: 0.35
+  new_tag_proposals: []
 - id: tanya-degurechaff
   name: ターニャ・デグレチャフ
   date: '2026-12-05'
@@ -21758,6 +21954,32 @@
     tag: hakama
     frequency: 0.25
     threshold: 0.3
+  new_tag_proposals: []
+- id: waver-velvet
+  name: ウェイバー・ベルベット
+  date: '2026-12-07'
+  unmapped_danbooru: []
+  near_miss:
+  - id: midorigami
+    tag: green_hair
+    frequency: 0.2507
+    threshold: 0.35
+  - id: chouhatsu
+    tag: long_hair
+    frequency: 0.2056
+    threshold: 0.35
+  - id: gaitou
+    tag: cape
+    frequency: 0.1901
+    threshold: 0.35
+  - id: kurome
+    tag: black_eyes
+    frequency: 0.1831
+    threshold: 0.35
+  - id: tanpatsu
+    tag: short_hair
+    frequency: 0.1648
+    threshold: 0.35
   new_tag_proposals: []
 - id: wei-wuxian
   name: 魏無羨
