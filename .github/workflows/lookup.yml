@@ -49,15 +49,19 @@ jobs:
           case "$LIMIT" in
             ""|*[!0-9]*) echo "::error::limit は数字で指定してください: $LIMIT"; exit 1;;
           esac
+          # 103巡目。字種を広げた。Danbooru の実タグには : ! / + が入っていて
+          # （honkai:_star_rail、princess_connect!、ranma_1/2、persona_3_portable+）、
+          # 元の許可集合では測れなかった。シャンプー・キャル・ヘルタで実際に
+          # 止まっている。* ? ; | $ ` 空白 は入れない（展開と glob を避ける）。
           for t in $TAGS; do
             case "$t" in
-              *[!a-zA-Z0-9_.\'\(\)-]*)
+              *[!a-zA-Z0-9_.\'\(\):!/+-]*)
                 echo "::error::タグ名に使えない字が入っています: $t"; exit 1;;
             esac
           done
           for t in $SOLO; do
             case "$t" in
-              *[!a-zA-Z0-9_.\'\(\)-]*)
+              *[!a-zA-Z0-9_.\'\(\):!/+-]*)
                 echo "::error::タグ名に使えない字が入っています: $t"; exit 1;;
             esac
           done
