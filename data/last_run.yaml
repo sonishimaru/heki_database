@@ -3,25 +3,22 @@
 # 掘らずに分かる。tools/report.py run で整形して表示できる。
 
 date: '2026-12-07'
-処理した id: kizuna-akari nessa-pokemon bea-pokemon nemona nitocris ramlethal sylphiette
-  leafa falin-touden changli noelle-holiday natsuiro-matsuri anya-forger frieren gojo-satoru
-  yor-forger makima rem rengoku-kyojuro zero-two misaka-mikoto tohru kamado-nezuko
-  power oshino-shinobu holo kikyou index kagari-atsuko artoria-pendragon tohsaka-rin
-  sebastian-michaelis hoshino-ai gasai-yuno miyazono-kaori kasuga-ayumu nagato-yuki
-  ayanami-rei emilia kamado-tanjirou yagami-light l-lawliet violet-evergarden takanashi-rikka
-  nagatoro-hayase todoroki-shouto hestia edward-elric hyuuga-hinata kagura
-対象: 50
-完了: 50
+処理した id: kyoraku-shunsui nanami-chiaki ouma-kokichi dimitri-blaiddyd nanashi-mumei
+  muten-roushi hua-cheng norimaki-arale iroha-samurai-spirits okita-juuzou mario luigi
+  basil-omori rice-shower dimitri caesar-zeppeli kaveh silvers-rayleigh monkey-d-garp
+  wario
+対象: 20
+完了: 20
 失敗: []
 レーン:
-  資料: 0 / 42
-  識別: 0 / 50
+  資料: 0 / 13
+  識別: 0 / 20
 レーンの理由:
   資料: Gemini の残高が尽きています。AI Studio（https://ai.studio/projects）で課金を確認してください。
   識別: Gemini の残高が尽きています。AI Studio（https://ai.studio/projects）で課金を確認してください。
 取得元:
-  danbooru: 50 / 50
-  anilist: 42 / 44
+  danbooru: 20 / 20
+  anilist: 13 / 15
 再試行: 0
 取得元の理由:
   anilist: 'HTTP 404: https://graphql.anilist.co'

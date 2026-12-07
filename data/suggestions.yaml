@@ -2076,22 +2076,22 @@
   new_tag_proposals: []
 - id: basil-omori
   name: バジル
-  date: '2026-12-06'
+  date: '2026-12-07'
   unmapped_danbooru:
   - tag: double-parted_bangs
-    frequency: 0.3957
+    frequency: 0.3954
   near_miss:
   - id: kusekke
     tag: hair_between_eyes
-    frequency: 0.4131
+    frequency: 0.4128
     threshold: 0.5
   - id: midorigami
     tag: green_hair
-    frequency: 0.2664
+    frequency: 0.2662
     threshold: 0.35
   - id: midori-no-me
     tag: green_eyes
-    frequency: 0.2025
+    frequency: 0.2024
     threshold: 0.35
   new_tag_proposals: []
 - id: bayonetta
@@ -3524,24 +3524,24 @@
   new_tag_proposals: []
 - id: dimitri-blaiddyd
   name: ディミトリ・アレクサンドル・ブレーダッド
-  date: '2026-12-06'
-  unmapped_danbooru: null
+  date: '2026-12-07'
+  unmapped_danbooru: []
   near_miss:
   - id: buki
     tag: weapon
-    frequency: 0.3188
+    frequency: 0.3185
     threshold: 0.35
   - id: tebukuro
     tag: gloves
-    frequency: 0.2084
+    frequency: 0.2083
     threshold: 0.35
   - id: semi-long
     tag: medium_hair
-    frequency: 0.1885
+    frequency: 0.1884
     threshold: 0.35
   - id: tanpatsu
     tag: short_hair
-    frequency: 0.1816
+    frequency: 0.1822
     threshold: 0.35
   new_tag_proposals: []
 - id: dio-brando
@@ -7196,7 +7196,7 @@
   new_tag_proposals: []
 - id: hua-cheng
   name: 花城
-  date: '2026-12-06'
+  date: '2026-12-07'
   unmapped_danbooru:
   - tag: red_hanfu
     frequency: 0.812
@@ -7224,10 +7224,6 @@
   - id: roobu
     tag: robe
     frequency: 0.236
-    threshold: 0.35
-  - id: mekakure
-    tag: hair_over_one_eye
-    frequency: 0.172
     threshold: 0.35
   - id: kurome
     tag: black_eyes
@@ -7870,7 +7866,7 @@
   new_tag_proposals: []
 - id: iroha-samurai-spirits
   name: いろは
-  date: '2026-12-06'
+  date: '2026-12-07'
   unmapped_danbooru:
   - tag: bandages_over_clothes
     frequency: 0.3545
@@ -9771,7 +9767,7 @@
 - id: kaveh
   name: カーヴェ
   date: '2026-12-07'
-  unmapped_danbooru: null
+  unmapped_danbooru: []
   near_miss:
   - id: gaitou
     tag: cape
@@ -12016,8 +12012,8 @@
   new_tag_proposals: []
 - id: kyoraku-shunsui
   name: 京楽春水
-  date: '2026-12-05'
-  unmapped_danbooru: null
+  date: '2026-12-07'
+  unmapped_danbooru: []
   near_miss:
   - id: chapatsu
     tag: brown_hair
@@ -12576,7 +12572,7 @@
   new_tag_proposals: []
 - id: luigi
   name: ルイージ
-  date: '2026-12-06'
+  date: '2026-12-07'
   unmapped_danbooru:
   - tag: blue_overalls
     frequency: 0.4552
@@ -13227,8 +13223,8 @@
   new_tag_proposals: []
 - id: mario
   name: マリオ
-  date: '2026-12-06'
-  unmapped_danbooru: null
+  date: '2026-12-07'
+  unmapped_danbooru: []
   near_miss:
   - id: tanpatsu
     tag: short_hair
@@ -15115,8 +15111,8 @@
   new_tag_proposals: []
 - id: muten-roushi
   name: 亀仙人
-  date: '2026-12-06'
-  unmapped_danbooru: null
+  date: '2026-12-07'
+  unmapped_danbooru: []
   near_miss:
   - id: kinniku
     tag: muscular
@@ -15551,16 +15547,16 @@
   new_tag_proposals: []
 - id: nanami-chiaki
   name: 七海千秋
-  date: '2026-12-05'
-  unmapped_danbooru: null
+  date: '2026-12-07'
+  unmapped_danbooru: []
   near_miss:
   - id: kyonyuu
     tag: large_breasts
-    frequency: 0.298
+    frequency: 0.2986
     threshold: 0.5
   - id: pinku-gami
     tag: pink_hair
-    frequency: 0.1792
+    frequency: 0.1786
     threshold: 0.35
   new_tag_proposals: []
 - id: nanami-kento
@@ -15603,8 +15599,8 @@
   new_tag_proposals: []
 - id: nanashi-mumei
   name: 七詩ムメイ
-  date: '2026-12-06'
-  unmapped_danbooru: null
+  date: '2026-12-07'
+  unmapped_danbooru: []
   near_miss:
   - id: ponytail
     tag: ponytail
@@ -16491,7 +16487,7 @@
   new_tag_proposals: []
 - id: norimaki-arale
   name: 則巻アラレ
-  date: '2026-12-06'
+  date: '2026-12-07'
   unmapped_danbooru:
   - tag: winged_hat
     frequency: 0.3614
@@ -16772,7 +16768,7 @@
     reason: ターボババアという妖怪に呪われており、元の姿に戻ろうとしているため。
 - id: okita-juuzou
   name: 沖田十三
-  date: '2026-12-06'
+  date: '2026-12-07'
   unmapped_danbooru:
   - tag: anchor_symbol
     frequency: 0.375
@@ -17140,8 +17136,8 @@
   new_tag_proposals: []
 - id: ouma-kokichi
   name: 王馬小吉
-  date: '2026-12-05'
-  unmapped_danbooru: null
+  date: '2026-12-07'
+  unmapped_danbooru: []
   near_miss:
   - id: semi-long
     tag: medium_hair
@@ -18084,7 +18080,7 @@
   new_tag_proposals: []
 - id: rice-shower
   name: ライスシャワー
-  date: '2026-12-06'
+  date: '2026-12-07'
   unmapped_danbooru:
   - tag: blue_flower
     frequency: 0.5248
@@ -18099,11 +18095,11 @@
     threshold: 0.5
   - id: kurokami
     tag: black_hair
-    frequency: 0.2218
+    frequency: 0.2216
     threshold: 0.35
   - id: buki
     tag: weapon
-    frequency: 0.1692
+    frequency: 0.169
     threshold: 0.35
   new_tag_proposals: []
 - id: ridley
@@ -20695,7 +20691,7 @@
 - id: silvers-rayleigh
   name: シルバーズ・レイリー
   date: '2026-12-07'
-  unmapped_danbooru: null
+  unmapped_danbooru: []
   near_miss:
   - id: gaitou
     tag: cape
