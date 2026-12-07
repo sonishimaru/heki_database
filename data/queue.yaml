@@ -9784,3 +9784,183 @@ characters:
     work: スプラトゥーン2
     year: 2017
     danbooru: pearl_(splatoon)
+
+  # 59期目・60期目（100巡目）。引いたのは elf dark_skin freckles twin_braids
+  # side_ponytail choker halo mustache。候補 88 件から 25 名に絞って母数を測り、
+  # 50 枚未満の 1 名（ゴルドルフ・ムジーク 28 枚）だけ落とした。
+  #
+  # mustache で出た上位はピカチュウ・ソニック・ヨッシーだった。人型でない
+  # 人物は見出し語の側に無いので最初から外した（デデデ大王が要素 0 で落ちた）。
+  # 逆引きの出力を人が見る工程は、この型を弾くのにも要る。
+  #
+  # 58期目の結果: 落ちた件数 0（9 回連続）。1 人あたり 5.50 要素。
+  # 母数の予測は 12 件すべて完全一致（通算 46 件中 44 件が完全一致、
+  # 2 件が +1 枚）。
+  #
+  # 99巡目に心配した「神話の名前」は スカサハ では起きなかった。肖像は
+  # Fate/Grand Orderのものが付いた。危ないのは神話名そのものではなく、
+  # 同じ名前を別の作品が翻案していて、そちらが AniList で目立つ場合
+  # （ジェームズ・モリアーティ → 憂国のモリアーティ）。ニトクリスは
+  # 実在の女王名なので今回は anilist を書かずに様子を見る。
+
+  # --- 59期目
+  - id: wario
+    name: ワリオ
+    kana: わりお
+    work: スーパーマリオ
+    year: 1992
+    danbooru: wario
+    anilist: Wario
+  - id: cyno
+    name: サイノ
+    kana: さいの
+    work: 原神
+    year: 2022
+    danbooru: cyno_(genshin_impact)
+  - id: gol-d-roger
+    name: ゴール・D・ロジャー
+    kana: ごーるでぃーろじゃー
+    work: ONE PIECE
+    year: 1997
+    danbooru: gol_d._roger
+    anilist: Gol D. Roger
+  - id: vinegar-doppio
+    name: ヴィネガー・ドッピオ
+    kana: びねがーどっぴお
+    work: ジョジョの奇妙な冒険
+    year: 1995
+    danbooru: vinegar_doppio
+    anilist: Vinegar Doppio
+  - id: emiya-archer
+    name: アーチャー
+    kana: あーちゃー
+    work: Fate/stay night
+    year: 2004
+    danbooru: archer_(fate)
+  - id: gotoh-hitori
+    name: 後藤ひとり
+    kana: ごとうひとり
+    work: ぼっち・ざ・ろっく！
+    year: 2017
+    danbooru: gotoh_hitori
+    anilist: Hitori Gotou
+  - id: yukihana-lamy
+    name: 雪花ラミィ
+    kana: ゆきはならみぃ
+    work: ホロライブ
+    year: 2020
+    danbooru: yukihana_lamy
+    anilist: Lamy Yukihana
+  - id: inugami-korone
+    name: 戌神ころね
+    kana: いぬがみころね
+    work: ホロライブ
+    year: 2019
+    danbooru: inugami_korone
+    anilist: Korone Inugami
+  - id: musashi-kancolle
+    name: 武蔵
+    kana: むさし
+    work: 艦隊これくしょん
+    year: 2013
+    danbooru: musashi_(kancolle)
+  - id: kasumi-kancolle
+    name: 霞
+    kana: かすみ
+    work: 艦隊これくしょん
+    year: 2013
+    danbooru: kasumi_(kancolle)
+  - id: sailor-moon
+    name: セーラームーン
+    kana: せーらーむーん
+    work: 美少女戦士セーラームーン
+    year: 1991
+    danbooru: sailor_moon
+    anilist: Sailor Moon
+  - id: misty-pokemon
+    name: カスミ
+    kana: かすみ
+    work: ポケットモンスター
+    year: 1996
+    danbooru: misty_(pokemon)
+
+  # --- 60期目
+  - id: kizuna-akari
+    name: 紲星あかり
+    kana: きずなあかり
+    work: VOICEROID
+    year: 2014
+    danbooru: kizuna_akari
+    anilist: Akari Kizuna
+  - id: nessa-pokemon
+    name: ルリナ
+    kana: るりな
+    work: ポケットモンスター ソード・シールド
+    year: 2019
+    danbooru: nessa_(pokemon)
+  - id: bea-pokemon
+    name: サイトウ
+    kana: さいとう
+    work: ポケットモンスター ソード・シールド
+    year: 2019
+    danbooru: bea_(pokemon)
+  - id: nemona
+    name: ネモ
+    kana: ねも
+    work: ポケットモンスター スカーレット・バイオレット
+    year: 2023
+    danbooru: nemona_(pokemon)
+    anilist: Nemona
+  - id: nitocris
+    name: ニトクリス
+    kana: にとくりす
+    work: Fate/Grand Order
+    year: 2016
+    danbooru: nitocris_(fate)
+  - id: ramlethal
+    name: ラムレザル・ヴァレンタイン
+    kana: らむれざるばれんたいん
+    work: ギルティギア
+    year: 2014
+    danbooru: ramlethal_valentine
+    anilist: Ramlethal Valentine
+  - id: sylphiette
+    name: シルフィエット
+    kana: しるふぃえっと
+    work: 無職転生
+    year: 2014
+    danbooru: sylphiette_(mushoku_tensei)
+    anilist: Sylphiette
+  - id: leafa
+    name: リーファ
+    kana: りーふぁ
+    work: ソードアート・オンライン
+    year: 2009
+    danbooru: leafa_(sao)
+    anilist: Leafa
+  - id: falin-touden
+    name: ファリン・トーデン
+    kana: ふぁりんとーでん
+    work: ダンジョン飯
+    year: 2014
+    danbooru: falin_touden
+    anilist: Falin Touden
+  - id: changli
+    name: 長離
+    kana: ちゃんりー
+    work: 鳴潮
+    year: 2024
+    danbooru: changli_(wuthering_waves)
+  - id: noelle-holiday
+    name: ノエル・ホリデー
+    kana: のえるほりでー
+    work: デルタルーン
+    year: 2018
+    danbooru: noelle_holiday
+  - id: natsuiro-matsuri
+    name: 夏色まつり
+    kana: なついろまつり
+    work: ホロライブ
+    year: 2018
+    danbooru: natsuiro_matsuri
+    anilist: Matsuri Natsuiro
