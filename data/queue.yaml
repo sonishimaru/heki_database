@@ -9418,3 +9418,153 @@ characters:
     work: VOICEROID
     year: 2015
     danbooru: touhoku_kiritan
+
+  # 55期目・56期目（96巡目）。初めて母数を測ってから選んだ回。
+  #
+  # 手順: 逆引き（hat ribbon dress coat bandana scarf tattoo apron）→ 日本語名に
+  # 確信が持てる 20 名へ絞る → lookup.yml の solo でその 20 名の母数を測る →
+  # 下限で切る。測ってみると、総数 500〜1,400 枚でも母数が 3 桁に届かない人物が
+  # 並んでいた。デデデ大王 52 枚、バンダナワドルディ 21 枚、アオギリ 120 枚、
+  # ユウキ 113 枚、響良牙 99 枚。従来の方法だとこの 5 名をそのまま入れていた。
+  #
+  # 下限は 50 枚にした。200 枚は根拠の無い自分の思い付きだったので、
+  # 1,211 件の実測で引き直した。母数と要素数の関係はこうなっている。
+  #     母数     0-50     件数 187   要素の中央 4.0  平均 4.31
+  #     母数    50-100    件数  84   要素の中央 4.0  平均 5.05
+  #     母数   100-200    件数 130   要素の中央 5.0  平均 5.12
+  #     母数   200-400    件数 146   要素の中央 5.0  平均 5.47
+  #     母数   400-800    件数 145   要素の中央 6.0  平均 6.36
+  #     母数   800 以上   件数 496   要素の中央 6.0  平均 6.1〜6.7
+  # 400 枚あたりで頭打ちになり、50 枚を切っても要素は 4 つ取れている。
+  # 要素数を増やすのは狙える目標ではない（86巡目）のに、200 枚という下限は
+  # そのために男性候補を落としていた。作画タグの偏りは狙える目標なので、
+  # 下限を下げてそちらを採る。ただし 21 枚では群衆合意と呼べないので、
+  # 要素が 4 つ保てている 50 枚を境にした。
+  #
+  # 男性と母数の関係は構造的で、人選では動かせない。今回の候補でも
+  # 男性 7 名のうち 5 名が 200 枚未満、女性 13 名は全員 200 枚以上だった。
+
+  # --- 55期目（男性 6 名）
+  - id: caesar-zeppeli
+    name: シーザー・アントニオ・ツェペリ
+    kana: しーざーあんとにおつぇぺり
+    work: ジョジョの奇妙な冒険
+    year: 1987
+    danbooru: caesar_anthonio_zeppeli
+    anilist: Caesar Anthonio Zeppeli
+  - id: yoo-joonghyuk
+    name: ユ・ジュンヒョク
+    kana: ゆじゅんひょく
+    work: 全知的な読者の視点から
+    year: 2018
+    danbooru: yoo_joonghyuk
+    anilist: Yoo Joonghyuk
+  - id: king-dedede
+    name: デデデ大王
+    kana: ででででおう
+    work: 星のカービィ
+    year: 1992
+    danbooru: king_dedede
+    anilist: King Dedede
+  - id: archie-pokemon
+    name: アオギリ
+    kana: あおぎり
+    work: ポケットモンスター ルビー・サファイア
+    year: 2002
+    danbooru: archie_(pokemon)
+  - id: brendan-pokemon
+    name: ユウキ
+    kana: ゆうき
+    work: ポケットモンスター ルビー・サファイア
+    year: 2002
+    danbooru: brendan_(pokemon)
+  - id: hibiki-ryouga
+    name: 響良牙
+    kana: ひびきりょうが
+    work: らんま1/2
+    year: 1987
+    danbooru: hibiki_ryouga
+    anilist: Ryouga Hibiki
+
+  # --- 56期目（女性 13 名）
+  - id: rumia
+    name: ルーミア
+    kana: るーみあ
+    work: 東方Project
+    year: 2002
+    danbooru: rumia
+  - id: chen
+    name: 橙
+    kana: ちぇん
+    work: 東方Project
+    year: 2002
+    danbooru: chen
+  - id: may-pokemon
+    name: ハルカ
+    kana: はるか
+    work: ポケットモンスター ルビー・サファイア
+    year: 2002
+    danbooru: may_(pokemon)
+  - id: cynthia-pokemon
+    name: シロナ
+    kana: しろな
+    work: ポケットモンスター ダイヤモンド・パール
+    year: 2006
+    danbooru: cynthia_(pokemon)
+  - id: akari-pokemon
+    name: アカリ
+    kana: あかり
+    work: Pokémon LEGENDS アルセウス
+    year: 2022
+    danbooru: akari_(pokemon)
+  - id: yuudachi-kancolle
+    name: 夕立
+    kana: ゆうだち
+    work: 艦隊これくしょん
+    year: 2013
+    danbooru: yuudachi_(kancolle)
+  - id: sendai-kancolle
+    name: 川内
+    kana: せんだい
+    work: 艦隊これくしょん
+    year: 2013
+    danbooru: sendai_(kancolle)
+  - id: arlecchino
+    name: アルレッキーノ
+    kana: あるれっきーの
+    work: 原神
+    year: 2024
+    danbooru: arlecchino_(genshin_impact)
+    anilist: Arlecchino
+  - id: manhattan-cafe
+    name: マンハッタンカフェ
+    kana: まんはったんかふぇ
+    work: ウマ娘プリティーダービー
+    year: 2021
+    danbooru: manhattan_cafe_(umamusume)
+    anilist: Manhattan Cafe
+  - id: angelina-arknights
+    name: アンジェリーナ
+    kana: あんじぇりーな
+    work: アークナイツ
+    year: 2019
+    danbooru: angelina_(arknights)
+  - id: chloe-von-einzbern
+    name: クロエ・フォン・アインツベルン
+    kana: くろえふぉんあいんつべるん
+    work: Fate/kaleid liner プリズマ☆イリヤ
+    year: 2012
+    danbooru: chloe_von_einzbern
+    anilist: Chloe von Einzbern
+  - id: jinx-league
+    name: ジンクス
+    kana: じんくす
+    work: リーグ・オブ・レジェンド
+    year: 2013
+    danbooru: jinx_(league)
+  - id: pan-dragonball
+    name: パン
+    kana: ぱん
+    work: ドラゴンボール
+    year: 1995
+    danbooru: pan_(dragon_ball)
