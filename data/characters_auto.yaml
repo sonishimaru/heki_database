@@ -20024,7 +20024,7 @@
     media: ゴールデンカムイ / Golden Kamuy / ゴールデンカムイ 第二期 / Golden Kamuy 2nd Season / ゴールデンカムイ 第三期 / Golden Kamuy 3rd Season / ゴールデンカムイ 第四期 / Golden Kamuy 4th Season
   analysis:
     method: danbooru+auto
-    date: '2026-12-05'
+    date: '2026-12-08'
     作例: 641
     作画: '1boy 99%'
   elements:
@@ -20032,8 +20032,9 @@
     - {id: kizuato, weight: core, note: 'danbooru scar 78%', src: danbooru}
     - {id: kurome, weight: core, note: 'danbooru black_eyes 66%', src: danbooru}
     - {id: gunpuku, weight: sub, note: 'danbooru military_uniform 36%', src: danbooru, confidence: low}
+    - {id: oorubakku, weight: sub, note: 'danbooru hair_slicked_back 57%', src: danbooru}
     - {id: kurokami, weight: spice, note: 'danbooru black_hair 77%（共有 26% のため比重を下げた）', src: danbooru}
-    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 83%（共有 38% のため比重を下げた）', src: danbooru}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 83%（共有 37% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: ogino-chihiro
@@ -22379,15 +22380,16 @@
   summary: （要記入）
   analysis:
     method: danbooru+auto
-    date: '2026-12-06'
-    作例: 26
+    date: '2026-12-08'
+    作例: 27
     作画: '1boy 96%'
   elements:
-    - {id: bushouhige, weight: core, note: 'danbooru stubble 92%', src: danbooru}
-    - {id: kinniku, weight: core, note: 'danbooru muscular 81%', src: danbooru}
-    - {id: keikan, weight: sub, note: 'danbooru police 42%', src: danbooru, confidence: low}
+    - {id: bushouhige, weight: core, note: 'danbooru stubble 93%', src: danbooru}
+    - {id: kebukai, weight: core, note: 'danbooru arm_hair 74%', src: danbooru}
+    - {id: kinniku, weight: core, note: 'danbooru muscular 78%', src: danbooru}
+    - {id: keikan, weight: sub, note: 'danbooru police 44%', src: danbooru, confidence: low}
     - {id: kurokami, weight: spice, note: 'danbooru black_hair 81%（共有 26% のため比重を下げた）', src: danbooru}
-    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 96%（共有 38% のため比重を下げた）', src: danbooru}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 96%（共有 37% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: ryougi-shiki
@@ -26631,15 +26633,16 @@
     media: ゴールデンカムイ / Golden Kamuy / ゴールデンカムイ 第二期 / Golden Kamuy 2nd Season / ゴールデンカムイ 第三期 / Golden Kamuy 3rd Season / ゴールデンカムイ 第四期 / Golden Kamuy 4th Season
   analysis:
     method: danbooru+auto
-    date: '2026-12-07'
+    date: '2026-12-08'
     作例: 445
     作画: '1boy 100%'
   elements:
     - {id: bushouhige, weight: core, note: 'danbooru facial_hair 93%', src: danbooru}
     - {id: futomayu, weight: core, note: 'danbooru thick_eyebrows 80%', src: danbooru}
     - {id: kinniku, weight: core, note: 'danbooru muscular 80%', src: danbooru}
+    - {id: kebukai, weight: sub, note: 'danbooru chest_hair 57%', src: danbooru}
     - {id: kurokami, weight: spice, note: 'danbooru black_hair 78%（共有 26% のため比重を下げた）', src: danbooru}
-    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 98%（共有 38% のため比重を下げた）', src: danbooru}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 98%（共有 37% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: tanino-gimlet
@@ -28033,7 +28036,7 @@
     media: ゴールデンカムイ / Golden Kamuy / ゴールデンカムイ 第二期 / Golden Kamuy 2nd Season / ゴールデンカムイ 第三期 / Golden Kamuy 3rd Season / ゴールデンカムイ 第四期 / Golden Kamuy 4th Season
   analysis:
     method: danbooru+auto
-    date: '2026-12-05'
+    date: '2026-12-08'
     作例: 137
     作画: '1boy 95%'
   elements:
@@ -28043,8 +28046,9 @@
     - {id: hachimaki, weight: sub, note: 'danbooru forehead_protector 57%', src: danbooru}
     - {id: kurome, weight: sub, note: 'danbooru black_eyes 48%', src: danbooru}
     - {id: ninja, weight: sub, note: 'danbooru forehead_protector 57%', src: danbooru}
+    - {id: oorubakku, weight: sub, note: 'danbooru hair_slicked_back 39%', src: danbooru, confidence: low}
     - {id: kurokami, weight: spice, note: 'danbooru black_hair 74%（共有 26% のため比重を下げた）', src: danbooru}
-    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 73%（共有 38% のため比重を下げた）', src: danbooru}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 73%（共有 37% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: tsushima-yoshiko
@@ -30312,7 +30316,7 @@
     media: 'ファイナルファンタジーVII アドベントチルドレン / Final Fantasy VII: Advent Children / ファイナルファンタジーVII アドベント チルドレン コンプリート / Final Fantasy VII: Advent Children Complete / ラストオーダー -ファイナルファンタジーVII- / Final Fantasy VII: Last Or'
   analysis:
     method: danbooru+auto
-    date: '2026-12-06'
+    date: '2026-12-08'
     作例: 419
     作画: '1boy 97%'
   elements:
@@ -30320,12 +30324,13 @@
     - {id: kishi, weight: sub, note: 'danbooru armor 54%', src: danbooru}
     - {id: kizuato, weight: sub, note: 'danbooru scar 42%', src: danbooru, confidence: low}
     - {id: knit, weight: sub, note: 'danbooru turtleneck 58%', src: danbooru}
+    - {id: oorubakku, weight: sub, note: 'danbooru hair_slicked_back 39%', src: danbooru, confidence: low}
     - {id: sakadachi-gami, weight: sub, note: 'danbooru spiked_hair 54%', src: danbooru}
     - {id: tebukuro, weight: sub, note: 'danbooru gloves 53%', src: danbooru}
     - {id: yoroi, weight: sub, note: 'danbooru armor 54%', src: danbooru}
     - {id: aome, weight: spice, note: 'danbooru blue_eyes 59%（共有 23% のため比重を下げた）', src: danbooru}
     - {id: kurokami, weight: spice, note: 'danbooru black_hair 84%（共有 26% のため比重を下げた）', src: danbooru}
-    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 41%（共有 38% のため比重を下げた）', src: danbooru, confidence: low}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 41%（共有 37% のため比重を下げた）', src: danbooru, confidence: low}
   patterns: []
 
 - id: zelda

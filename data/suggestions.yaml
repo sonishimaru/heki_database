@@ -1065,7 +1065,7 @@
 - id: angel-devil
   name: 天使の悪魔
   date: '2026-12-06'
-  unmapped_danbooru:
+  unmapped_danbooru: null
   near_miss:
   - id: akagami
     tag: red_hair
@@ -1793,7 +1793,7 @@
 - id: aubrey-omori
   name: オーブリー
   date: '2026-12-06'
-  unmapped_danbooru:
+  unmapped_danbooru: null
   near_miss:
   - id: sakotsu
     tag: collarbone
@@ -2087,7 +2087,7 @@
 - id: balalaika
   name: バラライカ
   date: '2026-12-05'
-  unmapped_danbooru:
+  unmapped_danbooru: null
   near_miss:
   - id: kyonyuu
     tag: large_breasts
@@ -2197,7 +2197,7 @@
 - id: basil-omori
   name: バジル
   date: '2026-12-07'
-  unmapped_danbooru:
+  unmapped_danbooru: null
   near_miss:
   - id: kusekke
     tag: hair_between_eyes
@@ -2645,7 +2645,7 @@
 - id: broly
   name: ブロリー
   date: '2026-12-07'
-  unmapped_danbooru:
+  unmapped_danbooru: null
   near_miss:
   - id: kurome
     tag: black_eyes
@@ -3467,7 +3467,7 @@
 - id: dan-heng
   name: 丹恒
   date: '2026-12-06'
-  unmapped_danbooru:
+  unmapped_danbooru: null
   near_miss:
   - id: chuukafuku
     tag: chinese_clothes
@@ -4203,7 +4203,7 @@
 - id: enkidu
   name: エルキドゥ
   date: '2026-12-06'
-  unmapped_danbooru:
+  unmapped_danbooru: null
   near_miss:
   - id: kusekke
     tag: hair_between_eyes
@@ -6109,7 +6109,7 @@
 - id: hawks-mha
   name: ホークス
   date: '2026-12-07'
-  unmapped_danbooru:
+  unmapped_danbooru: null
   near_miss:
   - id: piasu
     tag: earrings
@@ -6239,7 +6239,7 @@
 - id: herta
   name: ヘルタ
   date: '2026-12-07'
-  unmapped_danbooru:
+  unmapped_danbooru: null
   near_miss:
   - id: shirogami
     tag: grey_hair
@@ -6525,7 +6525,7 @@
 - id: himemiya-anthy
   name: 姫宮アンシー
   date: '2026-12-05'
-  unmapped_danbooru:
+  unmapped_danbooru: null
   near_miss:
   - id: tanpatsu
     tag: short_hair
@@ -6817,7 +6817,7 @@
 - id: hisui-tsukihime
   name: 翡翠
   date: '2026-12-06'
-  unmapped_danbooru:
+  unmapped_danbooru: null
   near_miss:
   - id: pinku-gami
     tag: pink_hair
@@ -7413,7 +7413,7 @@
 - id: ibaraki-douji
   name: 茨木童子
   date: '2026-12-06'
-  unmapped_danbooru:
+  unmapped_danbooru: null
   near_miss:
   - id: piasu
     tag: earrings
@@ -8563,7 +8563,7 @@
 - id: jeanne-d-arc-fate
   name: ジャンヌ・ダルク
   date: '2026-12-05'
-  unmapped_danbooru:
+  unmapped_danbooru: null
   near_miss:
   - id: kishi
     tag: armor
@@ -8671,7 +8671,7 @@
 - id: jingliu
   name: 鏡流
   date: '2026-12-06'
-  unmapped_danbooru:
+  unmapped_danbooru: null
   near_miss:
   - id: kusekke
     tag: hair_between_eyes
@@ -8747,7 +8747,7 @@
 - id: johnny-joestar
   name: ジョニィ・ジョースター
   date: '2026-12-06'
-  unmapped_danbooru:
+  unmapped_danbooru: null
   near_miss:
   - id: semi-long
     tag: medium_hair
@@ -9729,7 +9729,7 @@
 - id: kanna-kamui
   name: カンナカムイ
   date: '2026-12-06'
-  unmapped_danbooru:
+  unmapped_danbooru: null
   near_miss:
   - id: messhu
     tag: multicolored_hair
@@ -9867,7 +9867,7 @@
 - id: kasumi-kancolle
   name: 霞
   date: '2026-12-07'
-  unmapped_danbooru:
+  unmapped_danbooru: null
   near_miss:
   - id: seifuku
     tag: school_uniform
@@ -10229,7 +10229,7 @@
 - id: kieran
   name: スグリ
   date: '2026-12-07'
-  unmapped_danbooru:
+  unmapped_danbooru: null
   near_miss:
   - id: tanpatsu
     tag: short_hair
@@ -13708,7 +13708,7 @@
 - id: mei-overwatch
   name: メイ
   date: '2026-12-06'
-  unmapped_danbooru:
+  unmapped_danbooru: null
   near_miss:
   - id: tebukuro
     tag: gloves
@@ -13896,7 +13896,7 @@
 - id: merlin-fate
   name: マーリン
   date: '2026-12-07'
-  unmapped_danbooru:
+  unmapped_danbooru: null
   near_miss:
   - id: buki
     tag: staff
@@ -14374,7 +14374,7 @@
 - id: mirko
   name: ミルコ
   date: '2026-12-05'
-  unmapped_danbooru:
+  unmapped_danbooru: null
   near_miss:
   - id: knit
     tag: turtleneck
@@ -16236,7 +16236,7 @@
 - id: nick-wilde
   name: ニック・ワイルド
   date: '2026-12-06'
-  unmapped_danbooru:
+  unmapped_danbooru: null
   near_miss:
   - id: juujin
     tag: furry
@@ -16837,8 +16837,8 @@
   new_tag_proposals: []
 - id: ogata-hyakunosuke
   name: 尾形百之助
-  date: '2026-12-05'
-  unmapped_danbooru:
+  date: '2026-12-08'
+  unmapped_danbooru: []
   near_miss:
   - id: buki
     tag: weapon
@@ -17089,7 +17089,7 @@
 - id: omori
   name: オモリ
   date: '2026-12-06'
-  unmapped_danbooru:
+  unmapped_danbooru: null
   near_miss:
   - id: kusekke
     tag: hair_between_eyes
@@ -17711,7 +17711,7 @@
 - id: portgas-d-ace
   name: ポートガス・D・エース
   date: '2026-12-06'
-  unmapped_danbooru:
+  unmapped_danbooru: null
   near_miss:
   - id: kinniku
     tag: abs
@@ -17785,7 +17785,7 @@
 - id: pyra
   name: ホムラ
   date: '2026-12-06'
-  unmapped_danbooru:
+  unmapped_danbooru: null
   near_miss: []
   new_tag_proposals: []
 - id: qingyi-zzz
@@ -18169,7 +18169,7 @@
 - id: reiuji-utsuho
   name: 霊烏路空
   date: '2026-12-05'
-  unmapped_danbooru:
+  unmapped_danbooru: null
   near_miss:
   - id: kyonyuu
     tag: large_breasts
@@ -18375,7 +18375,7 @@
 - id: rika-pokemon
   name: チリ
   date: '2026-12-06'
-  unmapped_danbooru:
+  unmapped_danbooru: null
   near_miss:
   - id: chuuseiteki
     tag: reverse_trap
@@ -18746,28 +18746,32 @@
   new_tag_proposals: []
 - id: ryotsu-kankichi
   name: 両津勘吉
-  date: '2026-12-06'
+  date: '2026-12-08'
   unmapped_danbooru:
   - tag: mustache_stubble
-    frequency: 0.8846
+    frequency: 0.8889
   - tag: huge_eyebrows
-    frequency: 0.8846
+    frequency: 0.8889
   - tag: unibrow
-    frequency: 0.8846
+    frequency: 0.8889
   - tag: strongman_waist
-    frequency: 0.7692
+    frequency: 0.7407
   - tag: sparse_stubble
-    frequency: 0.7308
+    frequency: 0.7407
   - tag: hand_hair
-    frequency: 0.6154
+    frequency: 0.5926
   - tag: knuckle_hair
-    frequency: 0.5385
+    frequency: 0.5185
   - tag: crew_cut
-    frequency: 0.4615
+    frequency: 0.4444
+  - tag: thick_arm_hair
+    frequency: 0.4074
+  - tag: leg_hair
+    frequency: 0.3704
   near_miss:
   - id: buki
     tag: weapon
-    frequency: 0.1923
+    frequency: 0.1852
     threshold: 0.35
   new_tag_proposals: []
 - id: ryougi-shiki
@@ -19705,7 +19709,7 @@
 - id: sephiroth
   name: セフィロス
   date: '2026-12-06'
-  unmapped_danbooru:
+  unmapped_danbooru: null
   near_miss:
   - id: buki
     tag: weapon
@@ -20253,7 +20257,7 @@
 - id: shinazugawa-sanemi
   name: 不死川実弥
   date: '2026-12-05'
-  unmapped_danbooru:
+  unmapped_danbooru: null
   near_miss:
   - id: kusekke
     tag: hair_between_eyes
@@ -20829,7 +20833,7 @@
 - id: shu-arknights
   name: 煌
   date: '2026-12-06'
-  unmapped_danbooru:
+  unmapped_danbooru: null
   near_miss:
   - id: midori-no-me
     tag: green_eyes
@@ -20877,7 +20881,7 @@
 - id: shuten-douji
   name: 酒呑童子
   date: '2026-12-06'
-  unmapped_danbooru:
+  unmapped_danbooru: null
   near_miss:
   - id: sakotsu
     tag: collarbone
@@ -21007,7 +21011,7 @@
 - id: smoker
   name: スモーカー
   date: '2026-12-07'
-  unmapped_danbooru:
+  unmapped_danbooru: null
   near_miss:
   - id: tebukuro
     tag: gloves
@@ -22243,8 +22247,8 @@
   new_tag_proposals: []
 - id: tanigaki-genjirou
   name: 谷垣源次郎
-  date: '2026-12-07'
-  unmapped_danbooru:
+  date: '2026-12-08'
+  unmapped_danbooru: []
   near_miss:
   - id: kizuato
     tag: scar
@@ -22368,7 +22372,7 @@
 - id: tendou-arisu
   name: 天童アリス
   date: '2026-12-05'
-  unmapped_danbooru:
+  unmapped_danbooru: null
   near_miss:
   - id: meido
     tag: maid_headdress
@@ -22414,7 +22418,7 @@
 - id: tenryuu-kancolle
   name: 天龍
   date: '2026-12-06'
-  unmapped_danbooru:
+  unmapped_danbooru: null
   near_miss:
   - id: buki
     tag: weapon
@@ -23042,7 +23046,7 @@
 - id: touhoku-kiritan
   name: 東北きりたん
   date: '2026-12-07'
-  unmapped_danbooru:
+  unmapped_danbooru: null
   near_miss:
   - id: pattsun
     tag: blunt_bangs
@@ -23338,7 +23342,7 @@
 - id: tsumiki-mikan
   name: 罪木蜜柑
   date: '2026-12-06'
-  unmapped_danbooru:
+  unmapped_danbooru: null
   near_miss:
   - id: kyonyuu
     tag: large_breasts
@@ -23389,8 +23393,8 @@
   new_tag_proposals: []
 - id: tsurumi-tokushirou
   name: 鶴見篤四郎
-  date: '2026-12-05'
-  unmapped_danbooru:
+  date: '2026-12-08'
+  unmapped_danbooru: []
   near_miss:
   - id: buki
     tag: weapon
@@ -23702,7 +23706,7 @@
 - id: usada-pekora
   name: 兎田ぺこら
   date: '2026-12-05'
-  unmapped_danbooru:
+  unmapped_danbooru: null
   near_miss:
   - id: kin-no-me
     tag: orange_eyes
@@ -24660,7 +24664,7 @@
 - id: yamada-anna
   name: 山田杏奈
   date: '2026-12-05'
-  unmapped_danbooru:
+  unmapped_danbooru: null
   near_miss:
   - id: sakotsu
     tag: collarbone
@@ -24944,7 +24948,7 @@
 - id: yoo-joonghyuk
   name: ユ・ジュンヒョク
   date: '2026-12-07'
-  unmapped_danbooru:
+  unmapped_danbooru: null
   near_miss:
   - id: kizuato
     tag: scar
@@ -25346,7 +25350,7 @@
 - id: yumi-sayaka
   name: 弓さやか
   date: '2026-12-06'
-  unmapped_danbooru:
+  unmapped_danbooru: null
   near_miss:
   - id: kyonyuu
     tag: large_breasts
@@ -25501,7 +25505,7 @@
   new_tag_proposals: []
 - id: zack-fair
   name: ザック・フェア
-  date: '2026-12-06'
+  date: '2026-12-08'
   unmapped_danbooru:
   - tag: sleeveless_turtleneck
     frequency: 0.4845
@@ -25540,7 +25544,7 @@
 - id: zenigata-koichi
   name: 銭形幸一
   date: '2026-12-05'
-  unmapped_danbooru:
+  unmapped_danbooru: null
   near_miss:
   - id: kurome
     tag: black_eyes
