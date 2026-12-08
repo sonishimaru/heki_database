@@ -1735,3 +1735,47 @@
 # 保留（通り語と言えるか自信が持てない。件数が増えてから決める）:
 #   tentacle_hair 3作品 / big_hair 3作品 / jester_cap 2作品 / head_fins 2作品 /
 #   claws 2作品 / arm_warmers 2作品 / blue_bodysuit 2作品
+
+- id: zukin
+  name: 頭巾
+  kana: ずきん
+  aliases: [三角巾, 被り物の布]
+  axis: appearance.item
+  summary: 頭を覆う布。髪を隠して顔だけを出している。
+  effect: 働く身なりか素性を隠す身なりかを一枚で示す。外すと別人に見える。
+  pairs_with: [hachimaki, wasou]
+  contrasts_with: [oukan]
+  tags: [応用]
+
+- id: katakake
+  name: 肩掛け
+  kana: かたかけ
+  aliases: [肩に掛ける, 羽織らない]
+  axis: appearance.costume
+  summary: 上着を袖に通さず肩に掛けた着方。きちんと着る気がない。
+  effect: 型を外す人物だと着方で見せる。脱ぎ捨てる動作が絵になる。
+  pairs_with: [gaitou, seifuku]
+  contrasts_with: [gunpuku, hakui]
+  tags: [応用]
+
+# 110巡目。104巡目に 2 作品以上を全部見て 7 種に減らしていたが、その後
+# 100 名ほど収録が増えて 24 種に戻った。新しい記録が 1 作品だったものを
+# 2 作品に押し上げるので、語を足せる機会は収録が増えるたびに来る。
+#
+# 採ったのは 2 語と、既存語への 3 綴り。どれも「報告した人物のうち、その
+# 見出し語を持っていない人数」が 1 以上あるものだけ（102巡目に確かめた
+# 数え方）。
+#   頭巾（headscarf・white_headscarf）… アカリ 0.82・翠星石 0.68。
+#     2 名とも 鉢巻 を持っていない。鉢巻は額に巻くもので別のファセット。
+#   肩掛け（jacket_on_shoulders・coat_on_shoulders）… 大場なな 0.45・
+#     巽完二 0.41。2 名とも コート・マント を持っていない。
+#   刻印 ← body_markings（長離 0.46 が持っていない）
+#   獣耳 ← notched_ear（ミスルン 0.53 が持っていない）
+#   ピアス ← nose_piercing（ヴァイ 0.36 が持っていない）
+#
+# 0 件のものは GENERIC_TAGS へ回した。star_earrings → ピアス、
+# sheep_horns → 角、eyeshadow → 化粧（101巡目に一度足して取り消した綴りが
+# 再び報告されたが、今回も 3 名全員が 化粧 を持っていた）、
+# bandaid_on_face → 包帯、green_kimono・open_kimono → 和装、
+# frilled_sleeves → フリル。色や部位の言い換え（red_flower・red_scrunchie・
+# hair_over_shoulder）と、絵の瞬間を指すもの（armpits）も同じ扱い。

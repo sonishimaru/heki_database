@@ -117,6 +117,11 @@ GENERIC_TAGS = {
     "official_alternate_hairstyle", "mecha", "arm_cannon", "chest_jewel",
     "traditional_halo", "headgear", "headpiece", "bindi", "cleft_chin",
     "mole_on_neck", "fruit",
+    # 110巡目。報告した人物が全員その見出し語を持っていた綴りと、
+    # 色・部位の言い換えと、絵の瞬間を指すもの。
+    "star_earrings", "sheep_horns", "eyeshadow", "bandaid_on_face",
+    "green_kimono", "open_kimono", "frilled_sleeves", "red_flower",
+    "red_scrunchie", "hair_over_shoulder", "armpits",
     "black_dress", "bamboo", "symbol-shaped_pupils", "cross-shaped_pupils",
     "slit_pupils", "summer_uniform",
     "pink_ribbon", "red_ribbon", "blue_ribbon",

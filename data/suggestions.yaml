@@ -564,10 +564,6 @@
   name: アカリ
   date: '2026-12-07'
   unmapped_danbooru:
-  - tag: headscarf
-    frequency: 0.8178
-  - tag: white_headscarf
-    frequency: 0.7301
   - tag: galaxy_team_survey_corps_uniform
     frequency: 0.3941
   near_miss:
@@ -1250,8 +1246,6 @@
   unmapped_danbooru:
   - tag: draph
     frequency: 0.979
-  - tag: sheep_horns
-    frequency: 0.7436
   near_miss:
   - id: tebukuro
     tag: gloves
@@ -1430,8 +1424,6 @@
   name: ヴァイ
   date: '2026-12-08'
   unmapped_danbooru:
-  - tag: nose_piercing
-    frequency: 0.4398
   near_miss:
   - id: aome
     tag: blue_eyes
@@ -1798,14 +1790,8 @@
     frequency: 0.435
   - tag: asymmetrical_clothes
     frequency: 0.4101
-  - tag: open_kimono
-    frequency: 0.4042
-  - tag: eyeshadow
-    frequency: 0.4032
   - tag: green_eyeshadow
     frequency: 0.3952
-  - tag: green_kimono
-    frequency: 0.3774
   near_miss:
   - id: kinniku
     tag: toned
@@ -1984,8 +1970,6 @@
   name: アトランタ
   date: '2026-12-08'
   unmapped_danbooru:
-  - tag: star_earrings
-    frequency: 0.7591
   - tag: garrison_cap
     frequency: 0.4599
   near_miss: []
@@ -2264,8 +2248,6 @@
     frequency: 0.5243
   - tag: amputee
     frequency: 0.4872
-  - tag: open_kimono
-    frequency: 0.3996
   near_miss:
   - id: samurai
     tag: samurai
@@ -3102,8 +3084,6 @@
     frequency: 0.7751
   - tag: ring_hair_extensions
     frequency: 0.7704
-  - tag: body_markings
-    frequency: 0.4596
   - tag: black_collar
     frequency: 0.4422
   - tag: tacet_mark_(wuthering_waves)
@@ -3668,8 +3648,6 @@
   name: 大場なな
   date: '2026-12-08'
   unmapped_danbooru:
-  - tag: jacket_on_shoulders
-    frequency: 0.4545
   near_miss:
   - id: seifuku
     tag: school_uniform
@@ -6394,8 +6372,6 @@
   name: 春川魔姫
   date: '2026-12-08'
   unmapped_danbooru:
-  - tag: red_scrunchie
-    frequency: 0.6816
   near_miss:
   - id: kurokami
     tag: black_hair
@@ -7122,12 +7098,8 @@
   name: 卑弥呼
   date: '2026-12-08'
   unmapped_danbooru:
-  - tag: body_markings
-    frequency: 0.7426
   - tag: magatama_necklace
     frequency: 0.6213
-  - tag: armpits
-    frequency: 0.426
   near_miss: []
   new_tag_proposals: []
 - id: himmel
@@ -7358,8 +7330,6 @@
   name: 広井きくり
   date: '2026-12-08'
   unmapped_danbooru:
-  - tag: hair_over_shoulder
-    frequency: 0.4022
   near_miss:
   - id: itome
     tag: closed_eyes
@@ -9554,8 +9524,6 @@
   name: ジャングルポケット
   date: '2026-12-08'
   unmapped_danbooru:
-  - tag: notched_ear
-    frequency: 0.5901
   near_miss:
   - id: mitsuami
     tag: braid
@@ -12228,8 +12196,6 @@
     frequency: 0.8216
   - tag: heart_of_string
     frequency: 0.4454
-  - tag: frilled_sleeves
-    frequency: 0.3842
   - tag: hat_ribbon
     frequency: 0.3824
   - tag: frilled_shirt_collar
@@ -15361,8 +15327,6 @@
   name: ミスルン
   date: '2026-12-06'
   unmapped_danbooru:
-  - tag: notched_ear
-    frequency: 0.532
   - tag: uneven_eyes
     frequency: 0.3931
   - tag: gorget
@@ -15845,8 +15809,6 @@
   name: モンキー・D・ガープ
   date: '2026-12-07'
   unmapped_danbooru:
-  - tag: coat_on_shoulders
-    frequency: 0.3521
   near_miss:
   - id: hakui
     tag: white_coat
@@ -15883,8 +15845,6 @@
   name: モルドレッド
   date: '2026-12-07'
   unmapped_danbooru:
-  - tag: red_scrunchie
-    frequency: 0.3606
   near_miss:
   - id: hinnyuu
     tag: small_breasts
@@ -17097,8 +17057,6 @@
   name: ルリナ
   date: '2026-12-07'
   unmapped_danbooru:
-  - tag: eyeshadow
-    frequency: 0.451
   near_miss: []
   new_tag_proposals: []
 - id: nia-teppelin
@@ -17313,8 +17271,6 @@
   unmapped_danbooru:
   - tag: spoken_heart
     frequency: 0.6
-  - tag: armpits
-    frequency: 0.4
   - tag: side-tie_bikini_bottom
     frequency: 0.4
   - tag: cover_page
@@ -17543,8 +17499,6 @@
   name: ノエル
   date: '2026-12-08'
   unmapped_danbooru:
-  - tag: red_flower
-    frequency: 0.5161
   - tag: red_rose
     frequency: 0.4613
   near_miss:
@@ -18646,8 +18600,6 @@
   name: ネズ
   date: '2026-12-08'
   unmapped_danbooru:
-  - tag: eyeshadow
-    frequency: 0.6925
   - tag: grey_eyeshadow
     frequency: 0.3824
   near_miss:
@@ -19624,8 +19576,6 @@
   name: ロゼッタ
   date: '2026-12-06'
   unmapped_danbooru:
-  - tag: star_earrings
-    frequency: 0.5879
   near_miss:
   - id: kyonyuu
     tag: large_breasts
@@ -20454,8 +20404,6 @@
   name: 真田明彦
   date: '2026-12-08'
   unmapped_danbooru:
-  - tag: bandaid_on_face
-    frequency: 0.512
   - tag: gekkoukan_high_school_uniform
     frequency: 0.4157
   - tag: bandaid_on_forehead
@@ -21210,8 +21158,6 @@
   unmapped_danbooru:
   - tag: hair_flaps
     frequency: 0.7164
-  - tag: hair_over_shoulder
-    frequency: 0.6224
   near_miss:
   - id: tebukuro
     tag: gloves
@@ -22773,10 +22719,6 @@
   name: 翠星石
   date: '2026-12-08'
   unmapped_danbooru:
-  - tag: headscarf
-    frequency: 0.6788
-  - tag: white_headscarf
-    frequency: 0.6524
   near_miss:
   - id: furiru
     tag: frills
@@ -23601,8 +23543,6 @@
   name: 巽完二
   date: '2026-12-08'
   unmapped_danbooru:
-  - tag: jacket_on_shoulders
-    frequency: 0.4072
   near_miss:
   - id: tanpatsu
     tag: short_hair
@@ -24431,8 +24371,6 @@
   unmapped_danbooru:
   - tag: meandros
     frequency: 0.6571
-  - tag: sheep_horns
-    frequency: 0.6538
   - tag: horn_ribbon
     frequency: 0.5947
   - tag: red_sleeves
@@ -25383,8 +25321,6 @@
   name: ヴァイ
   date: '2026-12-06'
   unmapped_danbooru:
-  - tag: nose_piercing
-    frequency: 0.3613
   near_miss:
   - id: piasu
     tag: piercing
@@ -25497,8 +25433,6 @@
     frequency: 0.8933
   - tag: merfolk
     frequency: 0.8876
-  - tag: green_kimono
-    frequency: 0.5296
   near_miss:
   - id: kyonyuu
     tag: large_breasts
@@ -25573,8 +25507,6 @@
   name: ウォースパイト
   date: '2026-12-07'
   unmapped_danbooru:
-  - tag: red_flower
-    frequency: 0.3502
   near_miss:
   - id: kusekke
     tag: hair_between_eyes
@@ -25769,8 +25701,6 @@
   name: ウイニングチケット
   date: '2026-12-06'
   unmapped_danbooru:
-  - tag: bandaid_on_face
-    frequency: 0.6156
   - tag: bandaid_on_cheek
     frequency: 0.3873
   near_miss:
@@ -25953,8 +25883,6 @@
   name: 行秋
   date: '2026-12-08'
   unmapped_danbooru:
-  - tag: frilled_sleeves
-    frequency: 0.4007
   near_miss: []
   new_tag_proposals: []
 - id: yabuki-joe

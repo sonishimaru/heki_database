@@ -10585,6 +10585,14 @@ characters:
   # 作品（37 名超）をこれ以上膨らませないよう 3 名に絞って 16 名にした。
   # 男性 5 名・女性 11 名。50〜200 の帯は ヴァイ 166・巽完二 167 の 2 名。
   #
+  # ＜110巡目に ヴァイ（arcane_vi）を取り消した＞ リーグ・オブ・レジェンドの
+  # ヴァイ（vi_(league)、母数 310）が既に居て、同じ人物を二重に収録して
+  # いた。作品名が「アーケイン」と「リーグ・オブ・レジェンド」で違うため、
+  # 名前と作品の組で照合しても通ってしまった。**翻案（アニメ化・実写化）は
+  # 別の作品名になるので、同名の人物が居たら作品が原作と翻案の関係に
+  # ないかを見る。** Danbooru 側も arcane_vi と vi_(league) で別タグなので、
+  # タグの照合でも引っ掛からない。
+  #
   # ＜作品の偏りを測った（109巡目）＞ 1,373 名 / 450 作品。
   #   上位 5 作品 161 名（11.7%）、上位 20 作品 369 名（26.9%）。
   #   1 名しか居ない作品が 177 件（作品数の 39.3%）。
@@ -10602,12 +10610,6 @@ characters:
   # 一語でも造語性が高ければ書くという例外（ワムウ Wamuu・カーズ Kars）は
   # 今回は取り違えが出なかった。残りの検証は フロストノヴァ・ジータ で続く。
   # --- 69期目
-  - id: arcane-vi
-    name: ヴァイ
-    kana: ばい
-    work: アーケイン
-    year: 2021
-    danbooru: arcane_vi
   - id: tatsumi-kanji
     name: 巽完二
     kana: たつみかんじ
@@ -10708,3 +10710,166 @@ characters:
     work: 原神
     year: 2022
     danbooru: yelan_(genshin_impact)
+
+  # 71期目・72期目（110巡目）。short_ponytail swept_bangs parted_hair tusks
+  # huge_eyebrows wrinkled_skin cropped_jacket sleeves_rolled_up を引き、
+  # 候補 126 件から 22 名を測って全員 50 枚以上。男性 6 名・女性 16 名。
+  # 作品は多くても 2 名（艦これ・プリキュア・シャニマス・時光代理人）で、
+  # 109巡目に決めた上限 3 名に収まっている。
+  #
+  # **男性寄りのタグの選び方を間違えた。** short_ponytail・swept_bangs・
+  # cropped_jacket・sleeves_rolled_up は体でも服でもなく、Danbooru の絵の
+  # 分布がそのまま出るので女性に偏る。確実に男性が返るのは male_focus・
+  # mature_male・muscular_male・topless_male・bishounen・old_man・goatee・
+  # toned_male・huge_pectorals・manly のように**男性の体を名指しする語**だった。
+  # tusks と huge_eyebrows は男性寄りだが候補が少ない。次からは名指しの語に絞る。
+  #
+  # 50〜200 の帯に入ったのは ユウリ 80 の 1 名だけ。帯は引くタグで決まるので、
+  # 名指しの語に戻せば帯も下がる見込み。
+  # --- 71期目
+  - id: victor-pokemon
+    name: ユウリ
+    kana: ゆうり
+    work: ポケットモンスター ソード・シールド
+    year: 2019
+    danbooru: victor_(pokemon)
+  - id: lu-guang
+    name: 陸光
+    kana: るーぐぁん
+    work: 時光代理人
+    year: 2021
+    danbooru: lu_guang
+    anilist: Lu Guang
+  - id: brook
+    name: ブルック
+    kana: ぶるっく
+    work: ONE PIECE
+    year: 1997
+    danbooru: brook_(one_piece)
+  - id: ken-masters
+    name: ケン・マスターズ
+    kana: けんますたーず
+    work: ストリートファイターII
+    year: 1991
+    danbooru: ken_masters
+    anilist: Ken Masters
+  - id: sylvain
+    name: シルヴァン
+    kana: しるばん
+    work: ファイアーエムブレム風花雪月
+    year: 2019
+    danbooru: sylvain_jose_gautier
+    anilist: Sylvain Jose Gautier
+  - id: cheng-xiaoshi
+    name: 程小時
+    kana: ちぇんしゃおし
+    work: 時光代理人
+    year: 2021
+    danbooru: cheng_xiaoshi
+    anilist: Cheng Xiaoshi
+  - id: alina-gray
+    name: アリナ・グレイ
+    kana: ありなぐれい
+    work: マギアレコード
+    year: 2017
+    danbooru: alina_gray
+    anilist: Alina Gray
+  - id: asuka-senran
+    name: 飛鳥
+    kana: あすか
+    work: 閃乱カグラ
+    year: 2011
+    danbooru: asuka_(senran_kagura)
+  - id: hino-akane
+    name: 日野あかね
+    kana: ひのあかね
+    work: スマイルプリキュア！
+    year: 2012
+    danbooru: hino_akane_(precure)
+    anilist: Akane Hino
+  - id: midorikawa-nao
+    name: 緑川なお
+    kana: みどりかわなお
+    work: スマイルプリキュア！
+    year: 2012
+    danbooru: midorikawa_nao
+    anilist: Nao Midorikawa
+  - id: osaki-amana
+    name: 大崎甘奈
+    kana: おおさきあまな
+    work: アイドルマスター シャイニーカラーズ
+    year: 2019
+    danbooru: osaki_amana
+    anilist: Amana Osaki
+
+  # --- 72期目
+  - id: uehara-ayumu
+    name: 上原歩夢
+    kana: うえはらあゆむ
+    work: ラブライブ!虹ヶ咲学園スクールアイドル同好会
+    year: 2017
+    danbooru: uehara_ayumu
+    anilist: Ayumu Uehara
+  - id: angel-kof
+    name: アンジェル
+    kana: あんじぇる
+    work: ザ・キング・オブ・ファイターズ
+    year: 2001
+    danbooru: angel_(kof)
+  - id: skyla-pokemon
+    name: フウロ
+    kana: ふうろ
+    work: ポケットモンスター ブラック・ホワイト
+    year: 2010
+    danbooru: skyla_(pokemon)
+  - id: shiranui-kancolle
+    name: 不知火
+    kana: しらぬい
+    work: 艦隊これくしょん
+    year: 2013
+    danbooru: shiranui_(kancolle)
+  - id: enoshima-junko
+    name: 江ノ島盾子
+    kana: えのしまじゅんこ
+    work: ダンガンロンパ
+    year: 2010
+    danbooru: enoshima_junko
+    anilist: Junko Enoshima
+  - id: meiko
+    name: MEIKO
+    kana: めいこ
+    work: VOCALOID
+    year: 2004
+    danbooru: meiko_(vocaloid)
+  - id: eishin-flash
+    name: エイシンフラッシュ
+    kana: えいしんふらっしゅ
+    work: ウマ娘プリティーダービー
+    year: 2021
+    danbooru: eishin_flash_(umamusume)
+    anilist: Eishin Flash
+  - id: samidare-kancolle
+    name: 五月雨
+    kana: さみだれ
+    work: 艦隊これくしょん
+    year: 2013
+    danbooru: samidare_(kancolle)
+  - id: higuchi-madoka
+    name: 樋口円香
+    kana: ひぐちまどか
+    work: アイドルマスター シャイニーカラーズ
+    year: 2018
+    danbooru: higuchi_madoka
+    anilist: Madoka Higuchi
+  - id: prinz-eugen-azur
+    name: プリンツ・オイゲン
+    kana: ぷりんつおいげん
+    work: アズールレーン
+    year: 2017
+    danbooru: prinz_eugen_(azur_lane)
+  - id: firefly-hsr
+    name: ホタル
+    kana: ほたる
+    work: 崩壊：スターレイル
+    year: 2024
+    danbooru: firefly_(honkai:_star_rail)

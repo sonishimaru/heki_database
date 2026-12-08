@@ -1655,25 +1655,6 @@
     - {id: kurokami, weight: spice, note: 'danbooru black_hair 41%（共有 26% のため比重を下げた）', src: danbooru, confidence: low}
   patterns: []
 
-- id: arcane-vi
-  name: ヴァイ
-  kana: ばい
-  work: アーケイン
-  year: 2021
-  summary: （要記入）
-  analysis:
-    method: danbooru+auto
-    date: '2026-12-08'
-    作例: 166
-    作画: '1girl 99%'
-  elements:
-    - {id: kokuin, weight: core, note: 'danbooru tattoo 67%', src: danbooru}
-    - {id: akagami, weight: sub, note: 'danbooru red_hair 54%', src: danbooru}
-    - {id: houtai, weight: sub, note: 'danbooru bandages 42%', src: danbooru, confidence: low}
-    - {id: piasu, weight: sub, note: 'danbooru piercing 60%', src: danbooru}
-    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 78%（共有 38% のため比重を下げた）', src: danbooru}
-  patterns: []
-
 - id: archie-pokemon
   name: アオギリ
   kana: あおぎり
