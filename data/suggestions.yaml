@@ -732,6 +732,32 @@
     frequency: 0.4905
     threshold: 0.5
   new_tag_proposals: []
+- id: alex-louis-armstrong
+  name: アレックス・ルイ・アームストロング
+  date: '2026-12-08'
+  unmapped_danbooru: []
+  near_miss:
+  - id: ahoge
+    tag: ahoge
+    frequency: 0.3214
+    threshold: 0.35
+  - id: aome
+    tag: blue_eyes
+    frequency: 0.25
+    threshold: 0.35
+  - id: itome
+    tag: closed_eyes
+    frequency: 0.2143
+    threshold: 0.6
+  - id: tebukuro
+    tag: gloves
+    frequency: 0.2143
+    threshold: 0.35
+  - id: yoroi
+    tag: gauntlets
+    frequency: 0.1786
+    threshold: 0.35
+  new_tag_proposals: []
 - id: alhaitham
   name: アルハイゼン
   date: '2026-12-08'
@@ -6422,6 +6448,28 @@
     frequency: 0.1815
     threshold: 0.35
   new_tag_proposals: []
+- id: goredolf-musik
+  name: ゴルドルフ・ムジーク
+  date: '2026-12-08'
+  unmapped_danbooru: []
+  near_miss:
+  - id: pocchari
+    tag: fat
+    frequency: 0.3929
+    threshold: 0.45
+  - id: chouhatsu
+    tag: long_hair
+    frequency: 0.2143
+    threshold: 0.35
+  - id: tanpatsu
+    tag: short_hair
+    frequency: 0.1786
+    threshold: 0.35
+  - id: kusekke
+    tag: hair_between_eyes
+    frequency: 0.1786
+    threshold: 0.5
+  new_tag_proposals: []
 - id: gotoh-hitori
   name: 後藤ひとり
   date: '2026-12-07'
@@ -10272,6 +10320,20 @@
     frequency: 0.2463
     threshold: 0.35
   new_tag_proposals: []
+- id: kabu-pokemon
+  name: カブ
+  date: '2026-12-08'
+  unmapped_danbooru:
+  - tag: towel
+    frequency: 0.543
+  - tag: towel_around_neck
+    frequency: 0.4702
+  near_miss:
+  - id: kurokami
+    tag: black_hair
+    frequency: 0.1589
+    threshold: 0.35
+  new_tag_proposals: []
 - id: kaburagi-kotetsu
   name: 鏑木・T・虎徹
   date: '2026-12-07'
@@ -11640,6 +11702,36 @@
   - id: furiru
     tag: frills
     frequency: 0.2067
+    threshold: 0.35
+  new_tag_proposals: []
+- id: kiawe-pokemon
+  name: カキ
+  date: '2026-12-08'
+  unmapped_danbooru:
+  - tag: red_shorts
+    frequency: 0.4667
+  - tag: sandals
+    frequency: 0.4
+  near_miss:
+  - id: akagami
+    tag: red_hair
+    frequency: 0.3
+    threshold: 0.35
+  - id: kinniku
+    tag: abs
+    frequency: 0.2667
+    threshold: 0.35
+  - id: kurokami
+    tag: black_hair
+    frequency: 0.2667
+    threshold: 0.35
+  - id: kurome
+    tag: black_eyes
+    frequency: 0.2667
+    threshold: 0.35
+  - id: sakotsu
+    tag: collarbone
+    frequency: 0.2333
     threshold: 0.35
   new_tag_proposals: []
 - id: kibutsuji-muzan
@@ -16111,7 +16203,7 @@
   new_tag_proposals: []
 - id: misaka-mikoto
   name: 御坂美琴
-  date: '2026-12-07'
+  date: '2026-12-08'
   unmapped_danbooru: []
   near_miss:
   - id: hinnyuu
@@ -19672,6 +19764,36 @@
     frequency: 0.1999
     threshold: 0.35
   new_tag_proposals: []
+- id: professor-kukui
+  name: ククイ博士
+  date: '2026-12-08'
+  unmapped_danbooru: []
+  near_miss:
+  - id: gaitou
+    tag: coat
+    frequency: 0.3111
+    threshold: 0.35
+  - id: kurokami
+    tag: black_hair
+    frequency: 0.2889
+    threshold: 0.35
+  - id: odango
+    tag: hair_bun
+    frequency: 0.2667
+    threshold: 0.35
+  - id: tanpatsu
+    tag: short_hair
+    frequency: 0.2
+    threshold: 0.35
+  - id: yubiwa
+    tag: ring
+    frequency: 0.1778
+    threshold: 0.3
+  - id: chapatsu
+    tag: brown_hair
+    frequency: 0.1556
+    threshold: 0.35
+  new_tag_proposals: []
 - id: pyra
   name: ホムラ
   date: '2026-12-06'
@@ -20036,6 +20158,26 @@
     frequency: 0.1564
     threshold: 0.35
   new_tag_proposals: []
+- id: rei-hokuto
+  name: レイ
+  date: '2026-12-08'
+  unmapped_danbooru:
+  - tag: shoulder_pads
+    frequency: 0.4091
+  near_miss:
+  - id: aome
+    tag: blue_eyes
+    frequency: 0.2727
+    threshold: 0.35
+  - id: akame
+    tag: red_eyes
+    frequency: 0.2273
+    threshold: 0.35
+  - id: kurokami
+    tag: black_hair
+    frequency: 0.1818
+    threshold: 0.35
+  new_tag_proposals: []
 - id: reigen-arataka
   name: 霊幻新隆
   date: '2026-12-05'
@@ -20067,6 +20209,24 @@
     tag: hair_between_eyes
     frequency: 0.2222
     threshold: 0.5
+  new_tag_proposals: []
+- id: reinhardt-overwatch
+  name: ラインハルト
+  date: '2026-12-08'
+  unmapped_danbooru: []
+  near_miss:
+  - id: kebukai
+    tag: chest_hair
+    frequency: 0.2994
+    threshold: 0.35
+  - id: kishi
+    tag: armor
+    frequency: 0.1737
+    threshold: 0.4
+  - id: yoroi
+    tag: armor
+    frequency: 0.1737
+    threshold: 0.35
   new_tag_proposals: []
 - id: reisen-udongein-inaba
   name: 鈴仙・優曇華院・イナバ
@@ -22300,6 +22460,42 @@
   - id: sakotsu
     tag: collarbone
     frequency: 0.1667
+    threshold: 0.35
+  new_tag_proposals: []
+- id: shinazugawa-genya
+  name: 不死川玄弥
+  date: '2026-12-08'
+  unmapped_danbooru:
+  - tag: mohawk
+    frequency: 0.4118
+  near_miss:
+  - id: wasou
+    tag: japanese_clothes
+    frequency: 0.2941
+    threshold: 0.35
+  - id: buki
+    tag: weapon
+    frequency: 0.2941
+    threshold: 0.35
+  - id: tanpatsu
+    tag: undercut
+    frequency: 0.2059
+    threshold: 0.35
+  - id: messhu
+    tag: multicolored_hair
+    frequency: 0.2059
+    threshold: 0.35
+  - id: kuroi-shiberne
+    tag: colored_sclera
+    frequency: 0.2059
+    threshold: 0.35
+  - id: kinpatsu
+    tag: blonde_hair
+    frequency: 0.1765
+    threshold: 0.35
+  - id: semi-long
+    tag: medium_hair
+    frequency: 0.1765
     threshold: 0.35
   new_tag_proposals: []
 - id: shinazugawa-sanemi
@@ -25089,6 +25285,28 @@
     frequency: 0.1791
     threshold: 0.35
   new_tag_proposals: []
+- id: togata-mirio
+  name: 通形ミリオ
+  date: '2026-12-08'
+  unmapped_danbooru: []
+  near_miss:
+  - id: sakadachi-gami
+    tag: spiked_hair
+    frequency: 0.3206
+    threshold: 0.35
+  - id: kizuato
+    tag: scar
+    frequency: 0.2775
+    threshold: 0.35
+  - id: gaitou
+    tag: cape
+    frequency: 0.2679
+    threshold: 0.35
+  - id: tebukuro
+    tag: gloves
+    frequency: 0.1579
+    threshold: 0.35
+  new_tag_proposals: []
 - id: tohru
   name: トール
   date: '2026-12-07'
@@ -25787,6 +26005,24 @@
   - id: piasu
     tag: earrings
     frequency: 0.1551
+    threshold: 0.5
+  new_tag_proposals: []
+- id: tuxedo-kamen
+  name: タキシード仮面
+  date: '2026-12-08'
+  unmapped_danbooru:
+  - tag: tuxedo
+    frequency: 0.3529
+  - tag: tuxedo_kamen_(cosplay)
+    frequency: 0.3529
+  near_miss:
+  - id: tanpatsu
+    tag: short_hair
+    frequency: 0.3235
+    threshold: 0.35
+  - id: kusekke
+    tag: hair_between_eyes
+    frequency: 0.2059
     threshold: 0.5
   new_tag_proposals: []
 - id: uchiha-itachi

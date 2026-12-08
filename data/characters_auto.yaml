@@ -908,6 +908,29 @@
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 49%（共有 38% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: alex-louis-armstrong
+  name: アレックス・ルイ・アームストロング
+  kana: あれっくするいあーむすとろんぐ
+  work: 鋼の錬金術師
+  year: 2001
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b2079-RnhPS44vyqpJ.jpg'
+    page: 'https://anilist.co/character/2079'
+    credit: AniList
+    media: '鋼の錬金術師 FULLMETAL ALCHEMIST / Hagane no Renkinjutsushi: FULLMETAL ALCHEMIST / 鋼の錬金術師 / Hagane no Renkinjutsushi / 鋼の錬金術師 シャンバラを征く者 / Hagane no Renkinjutsushi: Shamballa wo Yuku Mono / 鋼の錬金術師 嘆きの丘の聖なる星'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-08'
+    作例: 28
+    作画: '1boy 93%'
+  elements:
+    - {id: bushouhige, weight: core, note: 'danbooru facial_hair 82%', src: danbooru}
+    - {id: kinniku, weight: core, note: 'danbooru muscular 82%', src: danbooru}
+    - {id: bouzu, weight: sub, note: 'danbooru bald 50%', src: danbooru}
+    - {id: kinpatsu, weight: sub, note: 'danbooru blonde_hair 61%（共有 15% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: alhaitham
   name: アルハイゼン
   kana: あるはいぜん
@@ -7433,6 +7456,29 @@
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 49%（共有 38% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: goredolf-musik
+  name: ゴルドルフ・ムジーク
+  kana: ごるどるふむじーく
+  work: Fate/Grand Order
+  year: 2018
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b198020-4Z3w9ogb0I5q.png'
+    page: 'https://anilist.co/character/198020'
+    credit: AniList
+    media: 'Fate/Apocrypha / ロード・エルメロイⅡ世の事件簿 {魔眼蒐集列車} Grace note / Lord El-Melloi II-sei no Jikenbo: "Rail Zeppelin" Grace note / Fate/Grand Order -MOONLIGHT/LOSTROOM- / Fate/Grand Order: MOONLIGHT/LOSTROOM / ロード'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-08'
+    作例: 28
+    作画: '1boy 71%'
+  elements:
+    - {id: bushouhige, weight: core, note: 'danbooru facial_hair 75%', src: danbooru}
+    - {id: kinpatsu, weight: sub, note: 'danbooru blonde_hair 79%（共有 15% のため比重を下げた）', src: danbooru}
+    - {id: tebukuro, weight: sub, note: 'danbooru gloves 57%', src: danbooru}
+    - {id: aome, weight: spice, note: 'danbooru blue_eyes 36%（共有 22% のため比重を下げた）', src: danbooru, confidence: low}
+  patterns: []
+
 - id: gotoh-hitori
   name: 後藤ひとり
   kana: ごとうひとり
@@ -12102,6 +12148,25 @@
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 78%（共有 38% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: kabu-pokemon
+  name: カブ
+  kana: かぶ
+  work: ポケットモンスター ソード・シールド
+  year: 2019
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-08'
+    作例: 151
+    作画: '1boy 99%'
+  elements:
+    - {id: kurome, weight: sub, note: 'danbooru black_eyes 37%', src: danbooru, confidence: low}
+    - {id: messhu, weight: sub, note: 'danbooru multicolored_hair 40%', src: danbooru, confidence: low}
+    - {id: shirogami, weight: sub, note: 'danbooru grey_hair 70%（共有 11% のため比重を下げた）', src: danbooru}
+    - {id: tebukuro, weight: sub, note: 'danbooru gloves 38%', src: danbooru, confidence: low}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 62%（共有 38% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: kaburagi-kotetsu
   name: 鏑木・T・虎徹
   kana: かぶらぎてぃーこてつ
@@ -13763,6 +13828,24 @@
     - {id: odango, weight: core, note: 'danbooru hair_bun 87%', src: danbooru}
     - {id: twintail, weight: core, note: 'danbooru twintails 78%', src: danbooru}
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 85%（共有 43% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: kiawe-pokemon
+  name: カキ
+  kana: かき
+  work: ポケットモンスター サン・ムーン
+  year: 2016
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-08'
+    作例: 30
+    作画: '1boy 90%'
+  elements:
+    - {id: kasshoku, weight: core, note: 'danbooru dark_skin 87%', src: danbooru}
+    - {id: messhu, weight: core, note: 'danbooru multicolored_hair 70%', src: danbooru}
+    - {id: chapatsu, weight: sub, note: 'danbooru brown_hair 37%', src: danbooru, confidence: low}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 60%（共有 38% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: kibutsuji-muzan
@@ -18917,11 +19000,11 @@
     media: とある魔術の禁書目録 / Toaru Majutsu no Index / とある科学の超電磁砲 / Toaru Kagaku no Railgun / とある魔術の禁書目録II / Toaru Majutsu no Index II / とある科学の超電磁砲S / Toaru Kagaku no Railgun S / とある魔術の禁書目録III / Toaru Majutsu no Index
   analysis:
     method: danbooru+auto
-    date: '2026-12-07'
+    date: '2026-12-08'
     作例: 4811
     作画: '1girl 100%'
   elements:
-    - {id: chairo-no-me, weight: sub, note: 'danbooru brown_eyes 84%（共有 13% のため比重を下げた）', src: danbooru}
+    - {id: chairo-no-me, weight: sub, note: 'danbooru brown_eyes 84%（共有 12% のため比重を下げた）', src: danbooru}
     - {id: chapatsu, weight: sub, note: 'danbooru brown_hair 90%（共有 19% のため比重を下げた）', src: danbooru}
     - {id: seifuku, weight: sub, note: 'danbooru school_uniform 49%', src: danbooru}
     - {id: semi-long, weight: sub, note: 'danbooru medium_hair 41%', src: danbooru, confidence: low}
@@ -23212,6 +23295,25 @@
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 92%（共有 44% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: professor-kukui
+  name: ククイ博士
+  kana: くくいはかせ
+  work: ポケットモンスター サン・ムーン
+  year: 2016
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-08'
+    作例: 45
+    作画: '1boy 91%'
+  elements:
+    - {id: bushouhige, weight: core, note: 'danbooru facial_hair 82%', src: danbooru}
+    - {id: kasshoku, weight: core, note: 'danbooru dark_skin 64%', src: danbooru}
+    - {id: megane, weight: core, note: 'danbooru sunglasses 64%', src: danbooru}
+    - {id: hakui, weight: sub, note: 'danbooru lab_coat 49%', src: danbooru}
+    - {id: kinniku, weight: sub, note: 'danbooru muscular 47%', src: danbooru}
+  patterns: []
+
 - id: pyra
   name: ホムラ
   kana: ほむら
@@ -23585,6 +23687,23 @@
     - {id: tsuno, weight: sub, note: 'danbooru horns 44%', src: danbooru, confidence: low}
   patterns: []
 
+- id: rei-hokuto
+  name: レイ
+  kana: れい
+  work: 北斗の拳
+  year: 1983
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-08'
+    作例: 22
+    作画: '1boy 86%'
+  elements:
+    - {id: aogami, weight: sub, note: 'danbooru blue_hair 41%', src: danbooru, confidence: low}
+    - {id: kinniku, weight: sub, note: 'danbooru muscular 59%', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 41%（共有 43% のため比重を下げた）', src: danbooru, confidence: low}
+  patterns: []
+
 - id: reigen-arataka
   name: 霊幻新隆
   kana: れいげんあらたか
@@ -23650,6 +23769,26 @@
     - {id: gunpuku, weight: sub, note: 'danbooru military_uniform 47%', src: danbooru}
     - {id: kinpatsu, weight: sub, note: 'danbooru blonde_hair 94%（共有 15% のため比重を下げた）', src: danbooru}
     - {id: aome, weight: spice, note: 'danbooru blue_eyes 75%（共有 23% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: reinhardt-overwatch
+  name: ラインハルト
+  kana: らいんはると
+  work: オーバーウォッチ
+  year: 2016
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-08'
+    作例: 167
+    作画: '1boy 90%'
+  elements:
+    - {id: bushouhige, weight: core, note: 'danbooru facial_hair 77%', src: danbooru}
+    - {id: kinniku, weight: core, note: 'danbooru muscular 69%', src: danbooru}
+    - {id: kizuato, weight: core, note: 'danbooru scar 67%', src: danbooru}
+    - {id: roujin, weight: core, note: 'danbooru old 65%', src: danbooru}
+    - {id: shirogami, weight: sub, note: 'danbooru white_hair 59%', src: danbooru}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 50%（共有 38% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: reisen-udongein-inaba
@@ -23801,7 +23940,7 @@
     - {id: buki, weight: sub, note: 'danbooru weapon 50%', src: danbooru}
     - {id: gaitou, weight: sub, note: 'danbooru cape 43%', src: danbooru, confidence: low}
     - {id: kinpatsu, weight: sub, note: 'danbooru blonde_hair 78%（共有 15% のため比重を下げた）', src: danbooru}
-    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 62%（共有 44% のため比重を下げた）', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 62%（共有 43% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: renton-thurston
@@ -26509,6 +26648,28 @@
   elements:
     - {id: kinpatsu, weight: sub, note: 'danbooru blonde_hair 85%（共有 15% のため比重を下げた）', src: danbooru}
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 83%（共有 38% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: shinazugawa-genya
+  name: 不死川玄弥
+  kana: しなずがわげんや
+  work: 鬼滅の刃
+  year: 2016
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b137776-E0QuFD7y19OQ.jpg'
+    page: 'https://anilist.co/character/137776'
+    credit: AniList
+    media: '鬼滅の刃 / Kimetsu no Yaiba / 鬼滅の刃 無限列車編 / Kimetsu no Yaiba: Mugen Ressha-hen / 鬼滅の刃 刀鍛冶の里編 / Kimetsu no Yaiba: Katanakaji no Sato-hen / 鬼滅の刃 無限列車編 (TV) / Kimetsu no Yaiba: Mugen Ressha-hen (TV) / 鬼滅の刃 柱稽'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-08'
+    作例: 34
+    作画: '1boy 91%'
+  elements:
+    - {id: kizuato, weight: core, note: 'danbooru scar 79%', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 41%（共有 43% のため比重を下げた）', src: danbooru, confidence: low}
+    - {id: kurokami, weight: spice, note: 'danbooru black_hair 71%（共有 26% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: shinazugawa-sanemi
@@ -29831,6 +29992,29 @@
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 72%（共有 38% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: togata-mirio
+  name: 通形ミリオ
+  kana: とおがたみりお
+  work: 僕のヒーローアカデミア
+  year: 2016
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b123527-rz0OotcLY0E4.png'
+    page: 'https://anilist.co/character/123527'
+    credit: AniList
+    media: 僕のヒーローアカデミア３ / Boku no Hero Academia 3 / 僕のヒーローアカデミア４ / Boku no Hero Academia 4 / 僕のヒーローアカデミア５ / Boku no Hero Academia 5 / 僕のヒーローアカデミア６ / Boku no Hero Academia 6 / 僕のヒーローアカデミア 7 / Boku no Hero Academi
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-08'
+    作例: 209
+    作画: '1boy 98%'
+  elements:
+    - {id: kinniku, weight: core, note: 'danbooru muscular 78%', src: danbooru}
+    - {id: kinpatsu, weight: sub, note: 'danbooru blonde_hair 88%（共有 15% のため比重を下げた）', src: danbooru}
+    - {id: aome, weight: spice, note: 'danbooru blue_eyes 79%（共有 22% のため比重を下げた）', src: danbooru}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 85%（共有 38% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: tohru
   name: トール
   kana: とーる
@@ -30687,6 +30871,25 @@
     - {id: odango, weight: core, note: 'danbooru hair_bun 82%', src: danbooru}
     - {id: murasaki-no-me, weight: sub, note: 'danbooru purple_eyes 56%', src: danbooru}
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 83%（共有 44% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: tuxedo-kamen
+  name: タキシード仮面
+  kana: たきしーどかめん
+  work: 美少女戦士セーラームーン
+  year: 1991
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-08'
+    作例: 34
+    作画: '1boy 56%'
+  elements:
+    - {id: gaitou, weight: core, note: 'danbooru cape 62%', src: danbooru}
+    - {id: kamen, weight: sub, note: 'danbooru mask 59%', src: danbooru}
+    - {id: tebukuro, weight: sub, note: 'danbooru gloves 50%', src: danbooru}
+    - {id: aome, weight: spice, note: 'danbooru blue_eyes 35%（共有 22% のため比重を下げた）', src: danbooru, confidence: low}
+    - {id: kurokami, weight: spice, note: 'danbooru black_hair 35%（共有 26% のため比重を下げた）', src: danbooru, confidence: low}
   patterns: []
 
 - id: uchiha-itachi
