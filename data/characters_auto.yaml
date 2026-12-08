@@ -4043,6 +4043,32 @@
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 92%（共有 43% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: daiba-nana
+  name: 大場なな
+  kana: だいばなな
+  work: 少女☆歌劇 レヴュースタァライト
+  year: 2017
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b126662-dQIqfXHubswO.png'
+    page: 'https://anilist.co/character/126662'
+    credit: AniList
+    media: '少女☆歌劇 レヴュー・スタァライト / Shoujo☆Kageki Revue Starlight / 劇場版 少女☆歌劇 レヴュースタァライト / Shoujo☆Kageki Revue Starlight Movie / 少女☆歌劇 レヴュースタァライト ロンド・ロンド・ロンド / Shoujo☆Kageki Revue Starlight: Rondo Rondo Rondo / 少女☆歌劇'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-08'
+    作例: 583
+    作画: '1girl 100%'
+  elements:
+    - {id: twintail, weight: core, note: 'danbooru twintails 71%', src: danbooru}
+    - {id: buki, weight: sub, note: 'danbooru weapon 44%', src: danbooru, confidence: low}
+    - {id: gunpuku, weight: sub, note: 'danbooru aiguillette 39%', src: danbooru, confidence: low}
+    - {id: kinpatsu, weight: sub, note: 'danbooru blonde_hair 76%（共有 15% のため比重を下げた）', src: danbooru}
+    - {id: kusekke, weight: sub, note: 'danbooru hair_between_eyes 53%', src: danbooru}
+    - {id: midori-no-me, weight: sub, note: 'danbooru green_eyes 78%（共有 8% のため比重を下げた）', src: danbooru}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 80%（共有 38% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: daidouji-tomoyo
   name: 大道寺知世
   kana: だいどうじともよ
@@ -4513,6 +4539,29 @@
     - {id: kinpatsu, weight: sub, note: 'danbooru blonde_hair 83%（共有 15% のため比重を下げた）', src: danbooru}
     - {id: piasu, weight: sub, note: 'danbooru earrings 56%', src: danbooru}
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 83%（共有 37% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: doremy-sweet
+  name: ドレミー・スイート
+  kana: どれみーすいーと
+  work: 東方Project
+  year: 2015
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b145562-DXRs20m8SzU1.png'
+    page: 'https://anilist.co/character/145562'
+    credit: AniList
+    media: '東方香霖堂 ~ Curiosities of Lotus Asia / Touhou Kourindou: Curiosities of Lotus Asia / 切れぬ牌などあんまりない！ / Kirenu Pai nado Anmari Nai! / The Grimoire of Usami 秘封倶楽部異界撮影記録 / The Grimoire of Usami Hifuu Kurabu I'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-08'
+    作例: 2094
+    作画: '1girl 100%'
+  elements:
+    - {id: aogami, weight: core, note: 'danbooru blue_hair 73%', src: danbooru}
+    - {id: shippo, weight: core, note: 'danbooru tail 65%', src: danbooru}
+    - {id: aome, weight: spice, note: 'danbooru blue_eyes 61%（共有 23% のため比重を下げた）', src: danbooru}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 65%（共有 38% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: doronjo
@@ -5590,6 +5639,30 @@
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 74%（共有 44% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: floyd-leech
+  name: フロイド・リーチ
+  kana: ふろいどりーち
+  work: ツイステッドワンダーランド
+  year: 2020
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b195647-MBOxIPgKnuhu.png'
+    page: 'https://anilist.co/character/195647'
+    credit: AniList
+    media: 'ディズニー ツイステッドワンダーランド ザ アニメーション シーズン1「エピソード オブ ハーツラビュル」 / Disney Twisted-Wonderland: THE ANIMATION - Season 1: EPISODE of HEARTSLABYUL / ディズニー ツイステッドワンダーランドアンソロジーコミック / Disney Twisted-Wonderland Antholo'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-08'
+    作例: 420
+    作画: '1boy 99%'
+  elements:
+    - {id: aogami, weight: core, note: 'danbooru blue_hair 65%', src: danbooru}
+    - {id: gizaba, weight: core, note: 'danbooru sharp_teeth 63%', src: danbooru}
+    - {id: kin-no-me, weight: core, note: 'danbooru yellow_eyes 62%', src: danbooru}
+    - {id: heterochromia, weight: sub, note: 'danbooru heterochromia 54%', src: danbooru}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 87%（共有 38% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: franky
   name: フランキー
   kana: ふらんきー
@@ -6223,6 +6296,26 @@
     - {id: tebukuro, weight: sub, note: 'danbooru gloves 36%', src: danbooru, confidence: low}
     - {id: aome, weight: spice, note: 'danbooru blue_eyes 57%（共有 23% のため比重を下げた）', src: danbooru}
     - {id: tanpatsu, weight: spice, note: 'danbooru undercut 43%（共有 38% のため比重を下げた）', src: danbooru, confidence: low}
+  patterns: []
+
+- id: gangut
+  name: ガングート
+  kana: がんぐーと
+  work: 艦隊これくしょん
+  year: 2017
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-08'
+    作例: 533
+    作画: '1girl 100%'
+  elements:
+    - {id: kizuato, weight: core, note: 'danbooru scar 68%', src: danbooru}
+    - {id: akame, weight: sub, note: 'danbooru red_eyes 35%', src: danbooru, confidence: low}
+    - {id: gunpuku, weight: sub, note: 'danbooru peaked_cap 48%', src: danbooru}
+    - {id: shirogami, weight: sub, note: 'danbooru grey_hair 86%（共有 10% のため比重を下げた）', src: danbooru}
+    - {id: tebukuro, weight: sub, note: 'danbooru gloves 55%', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 95%（共有 44% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: ganondorf
@@ -8528,6 +8621,31 @@
     - {id: kurokami, weight: spice, note: 'danbooru black_hair 68%（共有 26% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: hiroi-kikuri
+  name: 広井きくり
+  kana: ひろいきくり
+  work: ぼっち・ざ・ろっく！
+  year: 2017
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b291639-VYrixXvuwLqx.png'
+    page: 'https://anilist.co/character/291639'
+    credit: AniList
+    media: 'ぼっち・ざ・ろっく！ / Bocchi the Rock! / ぼっち・ざ・ろっく！Re: / Bocchi the Rock! Re: / ぼっち・ざ・ろっく！ Re:Re: / Bocchi the Rock! Re:Re: / ぼっち・ざ・ろっく！外伝　廣井きくりの深酒日記 / Bocchi the Rock! Gaiden: Hiroi Kikuri no Fukazake Nikki'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-08'
+    作例: 2541
+    作画: '1girl 100%'
+  elements:
+    - {id: mitsuami, weight: core, note: 'danbooru braid 84%', src: danbooru}
+    - {id: murasaki-gami, weight: core, note: 'danbooru purple_hair 67%', src: danbooru}
+    - {id: gizaba, weight: sub, note: 'danbooru sharp_teeth 41%', src: danbooru, confidence: low}
+    - {id: murasaki-no-me, weight: sub, note: 'danbooru purple_eyes 45%', src: danbooru, confidence: low}
+    - {id: pattsun, weight: sub, note: 'danbooru blunt_bangs 42%', src: danbooru, confidence: low}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 72%（共有 44% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: hiruma-youichi
   name: 蛭魔妖一
   kana: ひるまよういち
@@ -10144,6 +10262,28 @@
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 82%（共有 44% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: irene-arknights
+  name: イレーネ
+  kana: いれーね
+  work: アークナイツ
+  year: 2022
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-08'
+    作例: 1866
+    作画: '1girl 100%'
+  elements:
+    - {id: haiiro-no-me, weight: core, note: 'danbooru grey_eyes 67%', src: danbooru}
+    - {id: kizuato, weight: core, note: 'danbooru scar 67%', src: danbooru}
+    - {id: tsubasa, weight: core, note: 'danbooru wings 71%', src: danbooru}
+    - {id: buki, weight: sub, note: 'danbooru weapon 53%', src: danbooru}
+    - {id: piasu, weight: sub, note: 'danbooru earrings 58%', src: danbooru}
+    - {id: shirogami, weight: sub, note: 'danbooru grey_hair 74%（共有 10% のため比重を下げた）', src: danbooru}
+    - {id: tebukuro, weight: sub, note: 'danbooru gloves 65%（共有 16% のため比重を下げた）', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 77%（共有 44% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: iroha-samurai-spirits
   name: いろは
   kana: いろは
@@ -10670,6 +10810,31 @@
     - {id: seifuku, weight: sub, note: 'danbooru school_uniform 82%（共有 16% のため比重を下げた）', src: danbooru}
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 92%（共有 44% のため比重を下げた）', src: danbooru}
     - {id: kurokami, weight: spice, note: 'danbooru black_hair 88%（共有 26% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: jade-leech
+  name: ジェイド・リーチ
+  kana: じぇいどりーち
+  work: ツイステッドワンダーランド
+  year: 2020
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b195638-4i5jwaGpCSWO.png'
+    page: 'https://anilist.co/character/195638'
+    credit: AniList
+    media: 'ディズニー ツイステッドワンダーランド ザ アニメーション シーズン1「エピソード オブ ハーツラビュル」 / Disney Twisted-Wonderland: THE ANIMATION - Season 1: EPISODE of HEARTSLABYUL / ディズニー ツイステッドワンダーランドアンソロジーコミック / Disney Twisted-Wonderland Antholo'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-08'
+    作例: 312
+    作画: '1boy 96%'
+  elements:
+    - {id: aogami, weight: core, note: 'danbooru blue_hair 65%', src: danbooru}
+    - {id: kin-no-me, weight: core, note: 'danbooru yellow_eyes 68%', src: danbooru}
+    - {id: gizaba, weight: sub, note: 'danbooru sharp_teeth 40%', src: danbooru, confidence: low}
+    - {id: heterochromia, weight: sub, note: 'danbooru heterochromia 55%', src: danbooru}
+    - {id: messhu, weight: sub, note: 'danbooru multicolored_hair 36%', src: danbooru, confidence: low}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 80%（共有 38% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: jakob-fire-emblem
@@ -21890,6 +22055,26 @@
     - {id: zense, weight: sub, note: '資料: ピッコロ大魔王の息子であり生まれ変わりであると記載されているため', src: gemini}
   patterns: []
 
+- id: piers-pokemon
+  name: ネズ
+  kana: ねず
+  work: ポケットモンスター ソード・シールド
+  year: 2019
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-08'
+    作例: 374
+    作画: '1boy 99%'
+  elements:
+    - {id: keshou, weight: core, note: 'danbooru makeup 70%', src: danbooru}
+    - {id: messhu, weight: core, note: 'danbooru multicolored_hair 95%', src: danbooru}
+    - {id: midori-no-me, weight: sub, note: 'danbooru green_eyes 54%', src: danbooru}
+    - {id: shirogami, weight: sub, note: 'danbooru white_hair 75%（共有 10% のため比重を下げた）', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 84%（共有 44% のため比重を下げた）', src: danbooru}
+    - {id: kurokami, weight: spice, note: 'danbooru black_hair 86%（共有 26% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: pinoko
   name: ピノコ
   kana: ぴのこ
@@ -24916,6 +25101,25 @@
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 69%（共有 37% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: shanks
+  name: シャンクス
+  kana: しゃんくす
+  work: ONE PIECE
+  year: 1997
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-08'
+    作例: 283
+    作画: '1boy 97%'
+  elements:
+    - {id: bushouhige, weight: core, note: 'danbooru facial_hair 71%', src: danbooru}
+    - {id: kizuato, weight: core, note: 'danbooru scar 77%', src: danbooru}
+    - {id: akagami, weight: sub, note: 'danbooru red_hair 82%（共有 8% のため比重を下げた）', src: danbooru}
+    - {id: buki, weight: sub, note: 'danbooru weapon 36%', src: danbooru, confidence: low}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 75%（共有 38% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: sheeta
   name: シータ
   kana: しーた
@@ -26863,6 +27067,33 @@
     - {id: seifuku, weight: sub, note: 'danbooru school_uniform 46%', src: danbooru}
     - {id: aome, weight: spice, note: 'danbooru blue_eyes 46%（共有 23% のため比重を下げた）', src: danbooru}
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 63%（共有 44% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: sunazuka-akira
+  name: 砂塚あきら
+  kana: すなづかあきら
+  work: アイドルマスター シンデレラガールズ
+  year: 2015
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b246599-DUoq8XgUi7ip.png'
+    page: 'https://anilist.co/character/246599'
+    credit: AniList
+    media: 'アイドルマスター シンデレラガールズ U149 / THE iDOLM@STER Cinderella Girls: U149 / ETERNITY MEMORIES / アイドルマスター シンデレラガールズ劇場 Extra Stage / Cinderella Girls Gekijou: Extra Stage / 星環世界 / Seikan Sekai / アイドルマスター シンデレラガール'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-08'
+    作例: 1122
+    作画: '1girl 100%'
+  elements:
+    - {id: gizaba, weight: core, note: 'danbooru sharp_teeth 65%', src: danbooru}
+    - {id: namida-bokuro, weight: core, note: 'danbooru mole_under_eye 84%', src: danbooru}
+    - {id: twintail, weight: core, note: 'danbooru twintails 73%', src: danbooru}
+    - {id: chairo-no-me, weight: sub, note: 'danbooru brown_eyes 58%', src: danbooru}
+    - {id: chapatsu, weight: sub, note: 'danbooru brown_hair 41%', src: danbooru, confidence: low}
+    - {id: kusekke, weight: sub, note: 'danbooru hair_between_eyes 57%', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 60%（共有 44% のため比重を下げた）', src: danbooru}
+    - {id: kurokami, weight: spice, note: 'danbooru black_hair 49%（共有 26% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: sunny-omori
@@ -28862,6 +29093,28 @@
     - {id: wasou, weight: sub, note: 'danbooru japanese_clothes 38%（作例 8 枚のみ）', src: danbooru, confidence: low}
   patterns: []
 
+- id: toutetsu-yuuma
+  name: 饕餮尤魔
+  kana: とうてつゆうま
+  work: 東方Project
+  year: 2021
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-08'
+    作例: 1219
+    作画: '1girl 100%'
+  elements:
+    - {id: erufu, weight: core, note: 'danbooru pointy_ears 82%', src: danbooru}
+    - {id: gizaba, weight: core, note: 'danbooru sharp_teeth 67%', src: danbooru}
+    - {id: jingai, weight: core, note: 'danbooru horns 98%', src: danbooru}
+    - {id: piasu, weight: core, note: 'danbooru earrings 70%', src: danbooru}
+    - {id: tsuno, weight: core, note: 'danbooru horns 98%', src: danbooru}
+    - {id: akame, weight: sub, note: 'danbooru red_eyes 76%（共有 14% のため比重を下げた）', src: danbooru}
+    - {id: shirogami, weight: sub, note: 'danbooru grey_hair 40%', src: danbooru, confidence: low}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 50%（共有 38% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: touya-akira
   name: 塔矢アキラ
   kana: とうやあきら
@@ -29635,6 +29888,25 @@
     - {id: chairo-no-me, weight: sub, note: 'danbooru brown_eyes 46%', src: danbooru}
     - {id: chapatsu, weight: sub, note: 'danbooru brown_hair 68%（共有 19% のため比重を下げた）', src: danbooru}
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 36%（共有 38% のため比重を下げた）', src: danbooru, confidence: low}
+  patterns: []
+
+- id: usami-sumireko
+  name: 宇佐見菫子
+  kana: うさみすみれこ
+  work: 東方Project
+  year: 2015
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-08'
+    作例: 1430
+    作画: '1girl 100%'
+  elements:
+    - {id: megane, weight: core, note: 'danbooru glasses 89%', src: danbooru}
+    - {id: chairo-no-me, weight: sub, note: 'danbooru brown_eyes 58%', src: danbooru}
+    - {id: chapatsu, weight: sub, note: 'danbooru brown_hair 89%（共有 19% のため比重を下げた）', src: danbooru}
+    - {id: gaitou, weight: sub, note: 'danbooru cape 43%', src: danbooru, confidence: low}
+    - {id: twintail, weight: sub, note: 'danbooru twintails 51%', src: danbooru}
   patterns: []
 
 - id: ushiromiya-battler
