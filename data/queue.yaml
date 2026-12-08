@@ -11204,3 +11204,79 @@ characters:
     year: 2016
     danbooru: togata_mirio
     anilist: Mirio Togata
+
+  # 76期目（男性 7 名・下限を 50 → 20 に下げて拾い直した分）。
+  #
+  # ＜116巡目。下限 50 枚にも根拠が無かった＞
+  # 96巡目に 200 → 50 へ下げたときは「要素が 4 つ保てている」ことを根拠に
+  # したが、50 より下を測っていなかった。収録 1,423 名を数えるとこうなる。
+  #   母数   1〜10   47 件  要素 4.74 個/記録  要素 0 の記録 0 件
+  #   母数  10〜20   46 件  要素 4.07 個/記録  要素 0 の記録 0 件
+  #   母数  20〜35   51 件  要素 4.20 個/記録  要素 0 の記録 0 件
+  #   母数  35〜50   43 件  要素 4.33 個/記録  要素 0 の記録 0 件
+  #   母数  50〜100 103 件  要素 5.00 個/記録  要素 0 の記録 0 件
+  # 50 を切っても要素は 4 つ前後取れていて、要素 0 の記録は 1 件も無い。
+  # 下限 50 を正当化したつもりだった 2 件は、どちらも別の理由だった。
+  #   デデデ大王 52 枚で要素 0 … 母数ではなく人型でないため（50 より上なので
+  #     そもそも下限では防げない）
+  #   八宝斎 1 枚 … 実は 母数 1〜10 の 47 件が平均 4.74 要素を取れている
+  # 本当に落ちるのは merge.py が「solo の集計ができない」と拒む型
+  # （星飛雄馬 3 枚・日向小次郎 16 枚）で、これは merge.py 自身が弾いて
+  # skip に回せる。既知の失敗は 16 枚までなので、余裕を見て **下限 20 枚**にする。
+  #
+  # ＜年代の偏りと母数は衝突する（116巡目に測った）＞
+  #   1960年代  11 件  母数の中央値    71
+  #   1970年代  25 件  母数の中央値    75
+  #   1980年代  78 件  母数の中央値   108
+  #   1990年代 214 件  母数の中央値   238
+  #   2000年代 342 件  母数の中央値   464
+  #   2010年代 590 件  母数の中央値   822
+  #   2020年代 160 件  母数の中央値 1,426
+  # 古い人物は Danbooru の作例が 20 倍少ない。年代の偏り（1990年以前が 9.3%）を
+  # 直すには下限が邪魔になる。下限を 20 にすると、これまで母数で落としていた
+  # 7 名を拾える。レイ（北斗の拳 1983）・タキシード仮面（1991）が年代にも効く。
+  - id: rei-hokuto
+    name: レイ
+    kana: れい
+    work: 北斗の拳
+    year: 1983
+    danbooru: rei_(hokuto_no_ken)
+  - id: alex-louis-armstrong
+    name: アレックス・ルイ・アームストロング
+    kana: あれっくするいあーむすとろんぐ
+    work: 鋼の錬金術師
+    year: 2001
+    danbooru: alex_louis_armstrong
+    anilist: Alex Louis Armstrong
+  - id: goredolf-musik
+    name: ゴルドルフ・ムジーク
+    kana: ごるどるふむじーく
+    work: Fate/Grand Order
+    year: 2018
+    danbooru: goredolf_musik
+    anilist: Goredolf Musik
+  - id: kiawe-pokemon
+    name: カキ
+    kana: かき
+    work: ポケットモンスター サン・ムーン
+    year: 2016
+    danbooru: kiawe_(pokemon)
+  - id: professor-kukui
+    name: ククイ博士
+    kana: くくいはかせ
+    work: ポケットモンスター サン・ムーン
+    year: 2016
+    danbooru: professor_kukui
+  - id: tuxedo-kamen
+    name: タキシード仮面
+    kana: たきしーどかめん
+    work: 美少女戦士セーラームーン
+    year: 1991
+    danbooru: tuxedo_kamen
+  - id: shinazugawa-genya
+    name: 不死川玄弥
+    kana: しなずがわげんや
+    work: 鬼滅の刃
+    year: 2016
+    danbooru: shinazugawa_genya
+    anilist: Genya Shinazugawa
