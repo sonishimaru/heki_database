@@ -1333,6 +1333,25 @@
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 69%（共有 44% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: angela-project-moon
+  name: アンジェラ
+  kana: あんじぇら
+  work: Lobotomy Corporation
+  year: 2018
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-08'
+    作例: 1005
+    作画: '1girl 99%'
+  elements:
+    - {id: aogami, weight: core, note: 'danbooru blue_hair 81%', src: danbooru}
+    - {id: kin-no-me, weight: core, note: 'danbooru yellow_eyes 61%', src: danbooru}
+    - {id: gaitou, weight: sub, note: 'danbooru coat 49%', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 51%（共有 44% のため比重を下げた）', src: danbooru}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 40%（共有 37% のため比重を下げた）', src: danbooru, confidence: low}
+  patterns: []
+
 - id: angelina-arknights
   name: アンジェリーナ
   kana: あんじぇりーな
@@ -6689,6 +6708,36 @@
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 85%（共有 38% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: hakui-koyori
+  name: 博衣こより
+  kana: はくいこより
+  work: ホロライブ
+  year: 2021
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b282107-Ztqu7GUWxQ3L.png'
+    page: 'https://anilist.co/character/282107'
+    credit: AniList
+    media: 'ホロのぐらふぃてぃ / Holo no Graffiti / ホロライブ・サマー2022 / hololive Summer 2022 / おでかけホロライブ / Odekake Hololive / ホロックスみーてぃんぐ！～holoX MEETing!～ / holoX MEETing! / ぎゅーどんかーにばる！ / Gyudon Carnival!'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-08'
+    作例: 3248
+    作画: '1girl 100%'
+  elements:
+    - {id: ahoge, weight: core, note: 'danbooru antenna_hair 72%', src: danbooru}
+    - {id: kemomimi, weight: core, note: 'danbooru animal_ears 97%', src: danbooru}
+    - {id: mitsuami, weight: core, note: 'danbooru braid 71%', src: danbooru}
+    - {id: murasaki-no-me, weight: core, note: 'danbooru purple_eyes 67%', src: danbooru}
+    - {id: pinku-gami, weight: core, note: 'danbooru pink_hair 97%', src: danbooru}
+    - {id: choker, weight: sub, note: 'danbooru choker 36%', src: danbooru, confidence: low}
+    - {id: furiru, weight: sub, note: 'danbooru frills 38%', src: danbooru, confidence: low}
+    - {id: kyonyuu, weight: sub, note: 'danbooru large_breasts 51%', src: danbooru}
+    - {id: odango, weight: sub, note: 'danbooru hair_bun 44%', src: danbooru, confidence: low}
+    - {id: shippo, weight: sub, note: 'danbooru tail 56%', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 79%（共有 44% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: hakurei-reimu
   name: 博麗霊夢
   kana: はくれいれいむ
@@ -7790,6 +7839,36 @@
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 40%（共有 44% のため比重を下げた）', src: danbooru, confidence: low}
   patterns: []
 
+- id: himemori-luna
+  name: 姫森ルーナ
+  kana: ひめもりるーな
+  work: ホロライブ
+  year: 2020
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b182765-hRZmzqnhb32Y.png'
+    page: 'https://anilist.co/character/182765'
+    credit: AniList
+    media: ホロのぐらふぃてぃ / Holo no Graffiti / 『ホロライブ・オルタナティブ』 ティザーPVs / HOLOLIVE ALTERNATIVE Teaser PVs / ギリギリわるくないわため / Girigiri Warukunai Watame / ホロライブ・サマー2022 / hololive Summer 2022 / おでかけホロライブ / Odekake Hololiv
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-08'
+    作例: 1256
+    作画: '1girl 100%'
+  elements:
+    - {id: heterochromia, weight: core, note: 'danbooru heterochromia 73%', src: danbooru}
+    - {id: messhu, weight: core, note: 'danbooru multicolored_hair 76%', src: danbooru}
+    - {id: murasaki-gami, weight: core, note: 'danbooru purple_hair 65%', src: danbooru}
+    - {id: murasaki-no-me, weight: core, note: 'danbooru purple_eyes 69%', src: danbooru}
+    - {id: pinku-gami, weight: core, note: 'danbooru pink_hair 88%', src: danbooru}
+    - {id: ahoge, weight: sub, note: 'danbooru ahoge 44%', src: danbooru, confidence: low}
+    - {id: aogami, weight: sub, note: 'danbooru blue_hair 40%', src: danbooru, confidence: low}
+    - {id: furiru, weight: sub, note: 'danbooru frills 37%', src: danbooru, confidence: low}
+    - {id: midori-no-me, weight: sub, note: 'danbooru green_eyes 78%（共有 8% のため比重を下げた）', src: danbooru}
+    - {id: oukan, weight: sub, note: 'danbooru crown 41%', src: danbooru, confidence: low}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 66%（共有 44% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: himeno-chainsaw-man
   name: 姫野
   kana: ひめの
@@ -8450,6 +8529,32 @@
     - {id: tenshin, weight: sub, note: '通説: 好意も欲求も隠さず、常にストレートに感情をぶつけてくる。', src: knowledge}
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 90%（共有 44% のため比重を下げた）', src: danbooru}
     - {id: zubora, weight: spice, note: '通説: 面倒くさがりで、初期はレッスンをサボって寝てばかりいた。', src: knowledge}
+  patterns: []
+
+- id: hoshikawa-sara
+  name: 星川サラ
+  kana: ほしかわさら
+  work: にじさんじ
+  year: 2018
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b244497-hahxl00zeYDt.png'
+    page: 'https://anilist.co/character/244497'
+    credit: AniList
+    media: ちょこさんじ / Chocosanji
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-08'
+    作例: 1502
+    作画: '1girl 100%'
+  elements:
+    - {id: heterochromia, weight: core, note: 'danbooru heterochromia 81%', src: danbooru}
+    - {id: kin-no-me, weight: core, note: 'danbooru yellow_eyes 60%', src: danbooru}
+    - {id: akame, weight: sub, note: 'danbooru red_eyes 71%（共有 14% のため比重を下げた）', src: danbooru}
+    - {id: choker, weight: sub, note: 'danbooru choker 38%', src: danbooru, confidence: low}
+    - {id: kinpatsu, weight: sub, note: 'danbooru blonde_hair 94%（共有 16% のため比重を下げた）', src: danbooru}
+    - {id: ponytail, weight: sub, note: 'danbooru side_ponytail 51%', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 87%（共有 44% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: hoshino-ai
@@ -9508,6 +9613,34 @@
     - {id: chapatsu, weight: sub, note: 'danbooru brown_hair 92%（共有 19% のため比重を下げた）', src: danbooru}
     - {id: choker, weight: sub, note: 'danbooru collar 46%', src: danbooru}
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 67%（共有 43% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: inui-toko
+  name: 戌亥とこ
+  kana: いぬいとこ
+  work: にじさんじ
+  year: 2018
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b244364-lJXjblC4ecxK.png'
+    page: 'https://anilist.co/character/244364'
+    credit: AniList
+    media: 'Page of Lambda / Alche Miss Katrina / テレスコープ / Telescope / Broken / にじさんじ さんばか～にばる / Nijisanji: Samba Carnival'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-08'
+    作例: 1390
+    作画: '1girl 100%'
+  elements:
+    - {id: heterochromia, weight: core, note: 'danbooru heterochromia 80%', src: danbooru}
+    - {id: kemomimi, weight: core, note: 'danbooru animal_ears 96%', src: danbooru}
+    - {id: kin-no-me, weight: core, note: 'danbooru yellow_eyes 75%', src: danbooru}
+    - {id: akame, weight: sub, note: 'danbooru red_eyes 81%（共有 14% のため比重を下げた）', src: danbooru}
+    - {id: chapatsu, weight: sub, note: 'danbooru brown_hair 66%（共有 19% のため比重を下げた）', src: danbooru}
+    - {id: meido, weight: sub, note: 'danbooru maid_headdress 38%', src: danbooru, confidence: low}
+    - {id: twintail, weight: sub, note: 'danbooru twintails 45%', src: danbooru}
+    - {id: wasou, weight: sub, note: 'danbooru japanese_clothes 42%', src: danbooru, confidence: low}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 72%（共有 44% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: inumaki-toge
@@ -12044,6 +12177,25 @@
     - {id: saikai, weight: sub, note: '資料: 大学時代の恋人であった加持リョウジと作中で再会し、恋愛関係を徐々に再燃させている。', src: gemini}
     - {id: zubora, weight: sub, note: '資料: 勤務外ではだらしなく、大酒飲みであると説明されている。', src: gemini}
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 77%（共有 44% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: katyusha
+  name: カチューシャ
+  kana: かちゅーしゃ
+  work: 'ガールズ&パンツァー'
+  year: 2012
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-08'
+    作例: 1053
+    作画: '1girl 100%'
+  elements:
+    - {id: kinpatsu, weight: sub, note: 'danbooru blonde_hair 85%（共有 16% のため比重を下げた）', src: danbooru}
+    - {id: seifuku, weight: sub, note: 'danbooru school_uniform 31%', src: danbooru, confidence: low}
+    - {id: yaeba, weight: sub, note: 'danbooru fang 49%', src: danbooru}
+    - {id: aome, weight: spice, note: 'danbooru blue_eyes 85%（共有 23% のため比重を下げた）', src: danbooru}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 87%（共有 37% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: kaveh
@@ -19837,6 +19989,25 @@
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 43%（共有 38% のため比重を下げた）', src: danbooru, confidence: low}
   patterns: []
 
+- id: nonna
+  name: ノンナ
+  kana: のんな
+  work: 'ガールズ&パンツァー'
+  year: 2012
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-08'
+    作例: 710
+    作画: '1girl 100%'
+  elements:
+    - {id: kyonyuu, weight: sub, note: 'danbooru large_breasts 53%', src: danbooru}
+    - {id: regent, weight: sub, note: 'danbooru swept_bangs 42%', src: danbooru, confidence: low}
+    - {id: aome, weight: spice, note: 'danbooru blue_eyes 89%（共有 23% のため比重を下げた）', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 77%（共有 44% のため比重を下げた）', src: danbooru}
+    - {id: kurokami, weight: spice, note: 'danbooru black_hair 60%（共有 26% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: norimaki-arale
   name: 則巻アラレ
   kana: のりまきあられ
@@ -25760,6 +25931,30 @@
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 75%（共有 38% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: suiseiseki
+  name: 翠星石
+  kana: すいせいせき
+  work: ローゼンメイデン
+  year: 2002
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b1105-h6PYZJS69F0V.png'
+    page: 'https://anilist.co/character/1105'
+    credit: AniList
+    media: 'ローゼンメイデン / Rozen Maiden / ローゼンメイデン ~ トロイメント / Rozen Maiden: Träumend / ローゼンメイデン (2013) / Rozen Maiden (2013) / ローゼンメイデン オーベルテューレ / Rozen Maiden: Ouvertüre'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-08'
+    作例: 1096
+    作画: '1girl 99%'
+  elements:
+    - {id: heterochromia, weight: core, note: 'danbooru heterochromia 80%', src: danbooru}
+    - {id: akame, weight: sub, note: 'danbooru red_eyes 51%', src: danbooru}
+    - {id: chapatsu, weight: sub, note: 'danbooru brown_hair 75%（共有 19% のため比重を下げた）', src: danbooru}
+    - {id: midori-no-me, weight: sub, note: 'danbooru green_eyes 56%', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 93%（共有 44% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: sukoya-kana
   name: 健屋花那
   kana: すこやかな
@@ -26202,6 +26397,32 @@
     - {id: seifuku, weight: sub, note: 'danbooru school_uniform 43%', src: danbooru, confidence: low}
     - {id: sekininkan, weight: sub, note: '資料: 廃部寸前だった軽音部を再始動させ、それ以来部のリーダーとなった。', src: gemini}
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 76%（共有 38% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: takagaki-kaede
+  name: 高垣楓
+  kana: たかがきかえで
+  work: アイドルマスター シンデレラガールズ
+  year: 2011
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b88948-Tdb4KBJNNf7z.png'
+    page: 'https://anilist.co/character/88948'
+    credit: AniList
+    media: 'アイドルマスターシンデレラガールズ / THE IDOLM@STER Cinderella Girls / アイドルマスターシンデレラガールズ 2nd SEASON / THE IDOLM@STER Cinderella Girls 2nd SEASON / アイドルマスター シンデレラガールズ U149 / THE iDOLM@STER Cinderella Girls: U149 / シンデレ'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-08'
+    作例: 3243
+    作画: '1girl 100%'
+  elements:
+    - {id: heterochromia, weight: core, note: 'danbooru heterochromia 76%', src: danbooru}
+    - {id: namida-bokuro, weight: core, note: 'danbooru mole_under_eye 90%', src: danbooru}
+    - {id: chapatsu, weight: sub, note: 'danbooru brown_hair 49%', src: danbooru}
+    - {id: midori-no-me, weight: sub, note: 'danbooru green_eyes 75%（共有 8% のため比重を下げた）', src: danbooru}
+    - {id: midorigami, weight: sub, note: 'danbooru green_hair 35%', src: danbooru, confidence: low}
+    - {id: aome, weight: spice, note: 'danbooru blue_eyes 75%（共有 23% のため比重を下げた）', src: danbooru}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 74%（共有 37% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: takagi-san
@@ -27456,6 +27677,32 @@
   elements:
     - {id: bushouhige, weight: sub, note: 'danbooru facial_hair 42%', src: danbooru, confidence: low}
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 71%（共有 44% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: tokisaki-kurumi
+  name: 時崎狂三
+  kana: ときさきくるみ
+  work: デート・ア・ライブ
+  year: 2011
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b70069-DEV7X6o2L7oG.jpg'
+    page: 'https://anilist.co/character/70069'
+    credit: AniList
+    media: 'デート・ア・ライブ / Date A Live / デート・ア・ライブⅡ / Date A Live II / デート・ア・ライブⅢ / Date A Live III / デート・ア・ライブIV / Date A Live IV / デート・ア・ライブ DATE TO DATE / Date A Live: DATE TO DATE'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-08'
+    作例: 1857
+    作画: '1girl 100%'
+  elements:
+    - {id: heterochromia, weight: core, note: 'danbooru heterochromia 71%', src: danbooru}
+    - {id: kin-no-me, weight: core, note: 'danbooru yellow_eyes 66%', src: danbooru}
+    - {id: twintail, weight: core, note: 'danbooru twintails 79%', src: danbooru}
+    - {id: akame, weight: sub, note: 'danbooru red_eyes 86%（共有 14% のため比重を下げた）', src: danbooru}
+    - {id: furiru, weight: sub, note: 'danbooru lolita_fashion 36%', src: danbooru, confidence: low}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 79%（共有 44% のため比重を下げた）', src: danbooru}
+    - {id: kurokami, weight: spice, note: 'danbooru black_hair 88%（共有 26% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: tokitou-muichirou
@@ -29925,6 +30172,33 @@
     - {id: murasaki-gami, weight: sub, note: 'danbooru purple_hair 38%', src: danbooru, confidence: low}
   patterns: []
 
+- id: yuffie
+  name: ユフィ
+  kana: ゆふぃ
+  work: ファイナルファンタジーVII
+  year: 1997
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/2911.jpg'
+    page: 'https://anilist.co/character/2911'
+    credit: AniList
+    media: 'ファイナルファンタジーVII アドベントチルドレン / Final Fantasy VII: Advent Children / ファイナルファンタジーVII アドベント チルドレン コンプリート / Final Fantasy VII: Advent Children Complete / キングダムハーツ / Kingdom Hearts / キングダムハーツⅡ / Kingdom Heart'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-08'
+    作例: 1260
+    作画: '1girl 100%'
+  elements:
+    - {id: hachimaki, weight: core, note: 'danbooru headband 73%', src: danbooru}
+    - {id: chairo-no-me, weight: sub, note: 'danbooru brown_eyes 55%', src: danbooru}
+    - {id: chapatsu, weight: sub, note: 'danbooru brown_hair 48%', src: danbooru}
+    - {id: knit, weight: sub, note: 'danbooru turtleneck 58%', src: danbooru}
+    - {id: tebukuro, weight: sub, note: 'danbooru gloves 57%', src: danbooru}
+    - {id: yoroi, weight: sub, note: 'danbooru armor 35%', src: danbooru, confidence: low}
+    - {id: kurokami, weight: spice, note: 'danbooru black_hair 39%（共有 26% のため比重を下げた）', src: danbooru, confidence: low}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 88%（共有 37% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: yugi-amane
   name: 花子くん
   kana: はなこくん
@@ -30323,6 +30597,38 @@
     - {id: seifuku, weight: sub, note: 'danbooru school_uniform 70%（共有 15% のため比重を下げた）', src: danbooru}
     - {id: aome, weight: spice, note: 'danbooru blue_eyes 69%（共有 24% のため比重を下げた）', src: danbooru}
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 57%（共有 37% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: yuzuki-choco
+  name: 癒月ちょこ
+  kana: ゆずきちょこ
+  work: ホロライブ
+  year: 2019
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b169499-sgY3URmfn6b6.png'
+    page: 'https://anilist.co/character/169499'
+    credit: AniList
+    media: VTuberなんだが配信切り忘れたら伝説になってた / VTuber nanda ga Haishin Kiri Wasuretara Densetsu ni Natteta / ホロのぐらふぃてぃ / Holo no Graffiti / 『ホロライブ・オルタナティブ』 ティザーPVs / HOLOLIVE ALTERNATIVE Teaser PVs / Shiny Smily Story /
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-08'
+    作例: 1502
+    作画: '1girl 100%'
+  elements:
+    - {id: akuma, weight: core, note: 'danbooru demon_girl 97%', src: danbooru}
+    - {id: erufu, weight: core, note: 'danbooru pointy_ears 91%', src: danbooru}
+    - {id: jingai, weight: core, note: 'danbooru horns 97%', src: danbooru}
+    - {id: shippo, weight: core, note: 'danbooru tail 63%', src: danbooru}
+    - {id: tsubasa, weight: core, note: 'danbooru wings 82%', src: danbooru}
+    - {id: tsuno, weight: core, note: 'danbooru horns 97%', src: danbooru}
+    - {id: kinpatsu, weight: sub, note: 'danbooru blonde_hair 96%（共有 16% のため比重を下げた）', src: danbooru}
+    - {id: kokuin, weight: sub, note: 'danbooru tattoo 60%', src: danbooru}
+    - {id: kyonyuu, weight: sub, note: 'danbooru large_breasts 83%（共有 8% のため比重を下げた）', src: danbooru}
+    - {id: messhu, weight: sub, note: 'danbooru multicolored_hair 47%', src: danbooru}
+    - {id: regent, weight: sub, note: 'danbooru swept_bangs 54%', src: danbooru}
+    - {id: aome, weight: spice, note: 'danbooru blue_eyes 51%（共有 23% のため比重を下げた）', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 85%（共有 44% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: yuzuriha-inori
