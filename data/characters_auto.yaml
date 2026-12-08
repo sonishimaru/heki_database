@@ -627,14 +627,15 @@
   summary: （要記入）
   analysis:
     method: danbooru+auto
-    date: '2026-12-07'
+    date: '2026-12-08'
     作例: 741
     作画: '1girl 99%'
   elements:
     - {id: mafuraa, weight: core, note: 'danbooru scarf 75%', src: danbooru}
+    - {id: zukin, weight: core, note: 'danbooru headscarf 82%', src: danbooru}
     - {id: haiiro-no-me, weight: sub, note: 'danbooru grey_eyes 43%', src: danbooru, confidence: low}
     - {id: ponytail, weight: sub, note: 'danbooru ponytail 37%', src: danbooru, confidence: low}
-    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 75%（共有 43% のため比重を下げた）', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 75%（共有 44% のため比重を下げた）', src: danbooru}
     - {id: kurokami, weight: spice, note: 'danbooru black_hair 74%（共有 26% のため比重を下げた）', src: danbooru}
   patterns: []
 
@@ -3470,8 +3471,8 @@
   summary: （要記入）
   analysis:
     method: danbooru+auto
-    date: '2026-12-07'
-    作例: 2526
+    date: '2026-12-08'
+    作例: 2527
     作画: '1girl 100%'
   elements:
     - {id: messhu, weight: core, note: 'danbooru multicolored_hair 76%', src: danbooru}
@@ -3480,9 +3481,10 @@
     - {id: ahoge, weight: sub, note: 'danbooru ahoge 38%', src: danbooru, confidence: low}
     - {id: choker, weight: sub, note: 'danbooru collar 46%', src: danbooru}
     - {id: kin-no-me, weight: sub, note: 'danbooru yellow_eyes 58%', src: danbooru}
+    - {id: kokuin, weight: sub, note: 'danbooru body_markings 46%', src: danbooru}
     - {id: kusekke, weight: sub, note: 'danbooru hair_between_eyes 58%', src: danbooru}
-    - {id: kyonyuu, weight: sub, note: 'danbooru large_breasts 77%（共有 8% のため比重を下げた）', src: danbooru}
-    - {id: shirogami, weight: sub, note: 'danbooru white_hair 78%（共有 10% のため比重を下げた）', src: danbooru}
+    - {id: kyonyuu, weight: sub, note: 'danbooru large_breasts 77%（共有 9% のため比重を下げた）', src: danbooru}
+    - {id: shirogami, weight: sub, note: 'danbooru white_hair 78%（共有 11% のため比重を下げた）', src: danbooru}
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 74%（共有 44% のため比重を下げた）', src: danbooru}
   patterns: []
 
@@ -4131,9 +4133,10 @@
     - {id: twintail, weight: core, note: 'danbooru twintails 71%', src: danbooru}
     - {id: buki, weight: sub, note: 'danbooru weapon 44%', src: danbooru, confidence: low}
     - {id: gunpuku, weight: sub, note: 'danbooru aiguillette 39%', src: danbooru, confidence: low}
+    - {id: katakake, weight: sub, note: 'danbooru jacket_on_shoulders 45%', src: danbooru}
     - {id: kinpatsu, weight: sub, note: 'danbooru blonde_hair 76%（共有 15% のため比重を下げた）', src: danbooru}
     - {id: kusekke, weight: sub, note: 'danbooru hair_between_eyes 53%', src: danbooru}
-    - {id: midori-no-me, weight: sub, note: 'danbooru green_eyes 78%（共有 8% のため比重を下げた）', src: danbooru}
+    - {id: midori-no-me, weight: sub, note: 'danbooru green_eyes 78%（共有 9% のため比重を下げた）', src: danbooru}
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 80%（共有 38% のため比重を下げた）', src: danbooru}
   patterns: []
 
@@ -18294,15 +18297,16 @@
     media: 'ダンジョン飯 / Dungeon Meshi / ダンジョン飯 ワールドガイド 冒険者バイブル / Dungeon Meshi World Guide Boukensha Bible / 九井諒子ラクガキ本 デイドリーム・アワー / Kui Ryouko Rakugakihon: Daydream Hour'
   analysis:
     method: danbooru+auto
-    date: '2026-12-06'
+    date: '2026-12-08'
     作例: 547
     作画: '1boy 98%'
   elements:
     - {id: erufu, weight: core, note: 'danbooru pointy_ears 95%', src: danbooru}
     - {id: kurome, weight: core, note: 'danbooru black_eyes 60%', src: danbooru}
     - {id: kusekke, weight: core, note: 'danbooru wavy_hair 71%', src: danbooru}
+    - {id: kemomimi, weight: sub, note: 'danbooru notched_ear 53%', src: danbooru}
     - {id: kuma, weight: sub, note: 'danbooru bags_under_eyes 59%', src: danbooru}
-    - {id: shirogami, weight: sub, note: 'danbooru grey_hair 80%（共有 9% のため比重を下げた）', src: danbooru}
+    - {id: shirogami, weight: sub, note: 'danbooru grey_hair 80%（共有 11% のため比重を下げた）', src: danbooru}
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 69%（共有 38% のため比重を下げた）', src: danbooru}
   patterns: []
 
@@ -27177,6 +27181,7 @@
     作画: '1girl 99%'
   elements:
     - {id: heterochromia, weight: core, note: 'danbooru heterochromia 80%', src: danbooru}
+    - {id: zukin, weight: core, note: 'danbooru headscarf 68%', src: danbooru}
     - {id: akame, weight: sub, note: 'danbooru red_eyes 51%', src: danbooru}
     - {id: chapatsu, weight: sub, note: 'danbooru brown_hair 75%（共有 19% のため比重を下げた）', src: danbooru}
     - {id: midori-no-me, weight: sub, note: 'danbooru green_eyes 56%', src: danbooru}
@@ -28360,6 +28365,7 @@
     作画: '1boy 87%'
   elements:
     - {id: kizuato, weight: core, note: 'danbooru scar 75%', src: danbooru}
+    - {id: katakake, weight: sub, note: 'danbooru jacket_on_shoulders 41%', src: danbooru, confidence: low}
     - {id: kinpatsu, weight: sub, note: 'danbooru blonde_hair 54%', src: danbooru}
     - {id: piasu, weight: sub, note: 'danbooru piercing 52%', src: danbooru}
     - {id: seifuku, weight: sub, note: 'danbooru school_uniform 35%', src: danbooru, confidence: low}
