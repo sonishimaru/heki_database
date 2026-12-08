@@ -10873,3 +10873,97 @@ characters:
     work: 崩壊：スターレイル
     year: 2024
     danbooru: firefly_(honkai:_star_rail)
+
+  # 73期目（男性 12 名・110巡目の反省を入れた回）。
+  # male_focus mature_male muscular_male topless_male goatee manly を limit 50 で
+  # 引き直した（上位 25 は既に掘ってあるので 26〜50 位を見た）。候補 100 件から
+  # 13 名を測り、50 枚未満の 1 名（カキ 30）だけ落として 12 名。**全員男性。**
+  #
+  # 母数 50〜200 の帯に 6 名入った（ロブ・ルッチ 72・エシディシ 79・蟇郡苛 81・
+  # 人修羅 114・グレイブス 144・ユースタス・キッド 173）。110巡目に中立の語
+  # （short_ponytail など）を引いて男性 6 名・帯 1 名だったのと比べると、
+  # **男性の体を名指しする語に絞るだけで男性と薄い語の両方が同時に取れる。**
+  # 同じ語でも limit を上げれば新しい層が出るので、語が尽きても掘り直せる。
+  #
+  # 作品は ONE PIECE 2 名が最多で、上限 3 名に収まっている。
+  - id: rob-lucci
+    name: ロブ・ルッチ
+    kana: ろぶるっち
+    work: ONE PIECE
+    year: 1997
+    danbooru: rob_lucci
+    anilist: Rob Lucci
+  - id: esidisi
+    name: エシディシ
+    kana: えしでぃし
+    work: ジョジョの奇妙な冒険
+    year: 1987
+    danbooru: esidisi
+    anilist: Esidisi
+  - id: gamagoori-ira
+    name: 蟇郡苛
+    kana: がまごおりいら
+    work: キルラキル
+    year: 2013
+    danbooru: gamagoori_ira
+    anilist: Ira Gamagoori
+  - id: demi-fiend
+    name: 人修羅
+    kana: ひとしゅら
+    work: 真・女神転生III NOCTURNE
+    year: 2003
+    danbooru: demi-fiend
+    anilist: Demi-fiend
+  - id: graves-league
+    name: グレイブス
+    kana: ぐれいぶす
+    work: リーグ・オブ・レジェンド
+    year: 2012
+    danbooru: graves_(league)
+  - id: eustass-kid
+    name: ユースタス・キッド
+    kana: ゆーすたすきっど
+    work: ONE PIECE
+    year: 1997
+    danbooru: eustass_kid
+    anilist: Eustass Kid
+  - id: cassidy-overwatch
+    name: キャシディ
+    kana: きゃしでぃ
+    work: オーバーウォッチ
+    year: 2016
+    danbooru: cassidy_(overwatch)
+  - id: arataki-itto
+    name: 荒瀧一斗
+    kana: あらたきいっと
+    work: 原神
+    year: 2021
+    danbooru: arataki_itto
+    anilist: Arataki Itto
+  - id: vegetto
+    name: ベジット
+    kana: べじっと
+    work: ドラゴンボール
+    year: 1995
+    danbooru: vegetto
+    anilist: Vegetto
+  - id: fushiguro-toji
+    name: 伏黒甚爾
+    kana: ふしぐろとうじ
+    work: 呪術廻戦
+    year: 2018
+    danbooru: fushiguro_toji
+    anilist: Toji Fushiguro
+  - id: kotomine-kirei
+    name: 言峰綺礼
+    kana: ことみねきれい
+    work: Fate/stay night
+    year: 2004
+    danbooru: kotomine_kirei
+    anilist: Kirei Kotomine
+  - id: ike-fe
+    name: アイク
+    kana: あいく
+    work: ファイアーエムブレム蒼炎の軌跡
+    year: 2005
+    danbooru: ike_(fire_emblem)
