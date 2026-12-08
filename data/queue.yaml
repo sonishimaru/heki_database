@@ -11280,3 +11280,102 @@ characters:
     year: 2016
     danbooru: shinazugawa_genya
     anilist: Genya Shinazugawa
+
+  # 77期目（12名・未使用の男性タグを試した回）。
+  # pectoral_cleavage veiny_arms biceps large_hands salaryman male_swimwear
+  # bandaged_head aged_up を引いた。**8 語すべて実在した**（該当なしは 0 件）。
+  # ただし bandaged_head と aged_up は男性を名指ししないので女性が多く出た。
+  # 男性を名指しするのは pectoral_cleavage・veiny_arms・biceps・large_hands・
+  # salaryman・male_swimwear の 6 語で、そこから男性 5 名を拾えた。
+  # 候補 102 件から 12 名を測り、全員が下限 20 枚を超えていた（最小は
+  # ウルフ・オドネル 51）。
+  #
+  # ロード・エルメロイII世（1,171 枚）は ウェイバー・ベルベット と同一人物
+  # なので落とした（110巡目のヴァイと同じ型。作品名が「ロード・エルメロイII世の
+  # 事件簿」と「Fate/Zero」で違うので、名前と作品の照合では通ってしまう）。
+  # ドンキーコングは人型でないので外した。
+  #
+  # 年代の薄いところに効く人物を選んだ: リディア（FFIV 1991）・
+  # ウルフ・オドネル（1997）・レオナ・ハイデルン（1997）・クロロ（1998）・
+  # ノイ（2000）・水銀燈と蒼星石（2002）。1990年以前は 9.3% のまま薄い。
+  - id: wolf-odonnell
+    name: ウルフ・オドネル
+    kana: うるふおどねる
+    work: スターフォックス
+    year: 1997
+    danbooru: wolf_o'donnell
+    anilist: Wolf O'Donnell
+  - id: larry-pokemon
+    name: ラリー
+    kana: らりー
+    work: ポケットモンスター スカーレット・バイオレット
+    year: 2022
+    danbooru: larry_(pokemon)
+  - id: asgore
+    name: アズゴア
+    kana: あずごあ
+    work: UNDERTALE
+    year: 2015
+    danbooru: asgore_dreemurr
+    anilist: Asgore Dreemurr
+  - id: yamada-tae
+    name: 山田たえ
+    kana: やまだたえ
+    work: ゾンビランドサガ
+    year: 2018
+    danbooru: yamada_tae
+    anilist: Tae Yamada
+  - id: chrollo
+    name: クロロ・ルシルフル
+    kana: くろろるしるふる
+    work: HUNTER×HUNTER
+    year: 1998
+    danbooru: chrollo_lucilfer
+    anilist: Chrollo Lucilfer
+  - id: noi-dorohedoro
+    name: ノイ
+    kana: のい
+    work: ドロヘドロ
+    year: 2000
+    danbooru: noi_(dorohedoro)
+  - id: dr-ratio
+    name: ドクター・ラチオ
+    kana: どくたーらちお
+    work: 崩壊：スターレイル
+    year: 2023
+    danbooru: dr._ratio_(honkai:_star_rail)
+  - id: souseiseki
+    name: 蒼星石
+    kana: そうせいせき
+    work: ローゼンメイデン
+    year: 2002
+    danbooru: souseiseki
+    anilist: Souseiseki
+  - id: rydia
+    name: リディア
+    kana: りでぃあ
+    work: ファイナルファンタジーIV
+    year: 1991
+    danbooru: rydia_(ff4)
+    anilist: Rydia
+  - id: leona-heidern
+    name: レオナ・ハイデルン
+    kana: れおなはいでるん
+    work: ザ・キング・オブ・ファイターズ
+    year: 1997
+    danbooru: leona_heidern
+    anilist: Leona Heidern
+  - id: hoto-cocoa
+    name: 保登心愛
+    kana: ほとここあ
+    work: ご注文はうさぎですか？
+    year: 2011
+    danbooru: hoto_cocoa
+    anilist: Cocoa Hoto
+  - id: suigintou
+    name: 水銀燈
+    kana: すいぎんとう
+    work: ローゼンメイデン
+    year: 2002
+    danbooru: suigintou
+    anilist: Suigintou

@@ -662,8 +662,6 @@
   name: 豪鬼
   date: '2026-12-08'
   unmapped_danbooru:
-  - tag: prayer_beads
-    frequency: 0.4537
   near_miss:
   - id: kasshoku
     tag: dark_skin
@@ -836,10 +834,6 @@
   unmapped_danbooru:
   - tag: straight_hair
     frequency: 0.5524
-  - tag: blunt_ends
-    frequency: 0.4435
-  - tag: black_vest
-    frequency: 0.4113
   near_miss:
   - id: kinpatsu
     tag: blonde_hair
@@ -1270,14 +1264,8 @@
   name: アンジェル
   date: '2026-12-08'
   unmapped_danbooru:
-  - tag: cropped_jacket
-    frequency: 0.6003
   - tag: chaps
     frequency: 0.598
-  - tag: leather
-    frequency: 0.4864
-  - tag: leather_jacket
-    frequency: 0.4694
   near_miss:
   - id: ahoge
     tag: ahoge
@@ -3806,8 +3794,6 @@
   name: クー・フーリン
   date: '2026-12-06'
   unmapped_danbooru:
-  - tag: polearm
-    frequency: 0.366
   near_miss:
   - id: paakaa
     tag: hood
@@ -4148,8 +4134,6 @@
   name: ディルムッド
   date: '2026-12-08'
   unmapped_danbooru:
-  - tag: polearm
-    frequency: 0.4977
   - tag: gae_dearg_(fate)
     frequency: 0.4773
   - tag: gae_buidhe_(fate)
@@ -4908,8 +4892,6 @@
   unmapped_danbooru:
   - tag: bear_hair_ornament
     frequency: 0.6112
-  - tag: red_nails
-    frequency: 0.4207
   near_miss:
   - id: kyonyuu
     tag: large_breasts
@@ -6224,8 +6206,6 @@
   name: グラディオラス
   date: '2026-12-08'
   unmapped_danbooru:
-  - tag: arm_tattoo
-    frequency: 0.3523
   near_miss:
   - id: tanpatsu
     tag: undercut
@@ -7656,8 +7636,6 @@
   unmapped_danbooru:
   - tag: wristband
     frequency: 0.4247
-  - tag: black_vest
-    frequency: 0.3625
   near_miss:
   - id: kyonyuu
     tag: large_breasts
@@ -8210,12 +8188,6 @@
   name: 星竜馬
   date: '2026-12-08'
   unmapped_danbooru:
-  - tag: leather
-    frequency: 0.5897
-  - tag: leather_jacket
-    frequency: 0.5846
-  - tag: collared_jacket
-    frequency: 0.4667
   - tag: striped_pants
     frequency: 0.4051
   near_miss:
@@ -8391,8 +8363,6 @@
   - tag: long_legs
     frequency: 0.5
   - tag: open_hand
-    frequency: 0.5
-  - tag: collared_jacket
     frequency: 0.5
   - tag: space
     frequency: 0.5
@@ -9870,8 +9840,6 @@
     frequency: 0.6411
   - tag: torn_pantyhose
     frequency: 0.4108
-  - tag: red_nails
-    frequency: 0.3773
   near_miss:
   - id: pattsun
     tag: blunt_bangs
@@ -10032,8 +10000,6 @@
   name: ジンベエ
   date: '2026-12-06'
   unmapped_danbooru:
-  - tag: tusks
-    frequency: 0.8204
   - tag: fish_boy
     frequency: 0.6407
   - tag: curly_eyebrows
@@ -11012,8 +10978,6 @@
   name: 神威
   date: '2026-12-06'
   unmapped_danbooru:
-  - tag: cropped_jacket
-    frequency: 0.4006
   near_miss:
   - id: kusekke
     tag: hair_between_eyes
@@ -11708,8 +11672,6 @@
   name: カキ
   date: '2026-12-08'
   unmapped_danbooru:
-  - tag: red_shorts
-    frequency: 0.4667
   - tag: sandals
     frequency: 0.4
   near_miss:
@@ -12676,8 +12638,6 @@
   unmapped_danbooru:
   - tag: mutton_chops
     frequency: 0.859
-  - tag: tusks
-    frequency: 0.7949
   near_miss:
   - id: midori-no-me
     tag: green_eyes
@@ -16177,8 +16137,6 @@
   name: 弥勒
   date: '2026-12-05'
   unmapped_danbooru:
-  - tag: prayer_beads
-    frequency: 0.3636
   near_miss:
   - id: kusekke
     tag: hair_between_eyes
@@ -19732,8 +19690,6 @@
   name: プリンツ・オイゲン
   date: '2026-12-08'
   unmapped_danbooru:
-  - tag: mole_on_breast
-    frequency: 0.4231
   near_miss:
   - id: kusekke
     tag: hair_between_eyes
@@ -20466,8 +20422,6 @@
   name: 力石徹
   date: '2026-12-05'
   unmapped_danbooru:
-  - tag: red_shorts
-    frequency: 0.5
   near_miss:
   - id: buki
     tag: weapon
@@ -21706,8 +21660,6 @@
   name: スカラマシュ
   date: '2026-12-06'
   unmapped_danbooru:
-  - tag: blunt_ends
-    frequency: 0.7066
   near_miss:
   - id: kishi
     tag: armor
@@ -22466,8 +22418,6 @@
   name: 不死川玄弥
   date: '2026-12-08'
   unmapped_danbooru:
-  - tag: mohawk
-    frequency: 0.4118
   near_miss:
   - id: wasou
     tag: japanese_clothes
@@ -23292,8 +23242,6 @@
     frequency: 0.4539
   - tag: blue_shorts
     frequency: 0.4093
-  - tag: cropped_jacket
-    frequency: 0.371
   near_miss:
   - id: chouhatsu
     tag: long_hair
@@ -27223,8 +27171,6 @@
   name: 魈
   date: '2026-12-06'
   unmapped_danbooru:
-  - tag: arm_tattoo
-    frequency: 0.4714
   near_miss:
   - id: tanpatsu
     tag: short_hair
@@ -27685,8 +27631,6 @@
   unmapped_danbooru:
   - tag: diagonal_bangs
     frequency: 0.4968
-  - tag: mole_on_breast
-    frequency: 0.4493
   - tag: dice
     frequency: 0.409
   near_miss:
@@ -28383,8 +28327,6 @@
   name: ザンギエフ
   date: '2026-12-08'
   unmapped_danbooru:
-  - tag: mohawk
-    frequency: 0.7211
   near_miss: []
   new_tag_proposals: []
 - id: zelda

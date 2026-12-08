@@ -1779,3 +1779,51 @@
 # bandaid_on_face → 包帯、green_kimono・open_kimono → 和装、
 # frilled_sleeves → フリル。色や部位の言い換え（red_flower・red_scrunchie・
 # hair_over_shoulder）と、絵の瞬間を指すもの（armpits）も同じ扱い。
+
+- id: kawajan
+  name: 革ジャン
+  kana: かわじゃん
+  aliases: [レザージャケット, ライダース]
+  axis: appearance.costume
+  summary: 革の上着。硬くて重い布を好んで着ている。
+  effect: 群れないことを着るもので示す。脱いだときの落差が出る。
+  pairs_with: [tebukuro, piasu]
+  contrasts_with: [seifuku, hakui]
+  tags: [応用]
+
+- id: mohikan
+  name: モヒカン
+  kana: もひかん
+  aliases: [モヒカン刈り, 逆トサカ]
+  axis: appearance.hairstyle
+  summary: 両側を剃り中央だけ残した髪。手間と痛みを引き受けた形。
+  effect: 暴力の側に立つ合図になる。整えた人物との対比が強い。
+  pairs_with: [kinniku, kizuato]
+  contrasts_with: [oorubakku, bob-cut]
+  tags: [応用]
+
+- id: juzu
+  name: 数珠
+  kana: じゅず
+  aliases: [念珠, 仏具]
+  axis: appearance.item
+  summary: 手や首に掛けた珠。祈る相手がいることを身に着けている。
+  effect: 殺生と祈りを同じ人物に同居させられる。外す仕草が意味を持つ。
+  pairs_with: [wasou, kinniku]
+  contrasts_with: []
+  tags: [応用]
+
+# 117巡目。110巡目に 7 種へ減らした 2 作品以上が、収録 1,433 名で 21 種に
+# 戻った（新しい記録が 1 作品だったものを 2 作品へ押し上げる）。
+# 足したのは 3 語と、既存語への 2 綴り。どれも「報告した人物のうちその
+# 見出し語を持っていない人数」が 1 以上あるものだけ。
+#   革ジャン（leather_jacket・leather）… アンジェル 0.49・星竜馬 0.59。
+#     2 名とも コート・マント も パーカー も持っていない。
+#   モヒカン（mohawk）… 不死川玄弥 0.41・ザンギエフ 0.72。髪型の軸に無かった。
+#   数珠（prayer_beads）… 豪鬼 0.45・弥勒 0.36。小物の軸に仏具が無かった。
+#   ぱっつん ← blunt_ends（アリナ・グレイ・スカラマシュの 2 名が持っていない）
+#   ギザ歯 ← tusks（クラウス・V・ラインヘルツ 0.79 が持っていない）
+#
+# 0 件だったもの（polearm → 得物、arm_tattoo → 刻印）と、色・部位の言い換え
+# （red_shorts・collared_jacket・black_vest・red_nails・mole_on_breast）と、
+# jacket の系列（cropped_jacket。jacket は既に GENERIC）は GENERIC_TAGS へ。

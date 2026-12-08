@@ -117,6 +117,10 @@ GENERIC_TAGS = {
     "official_alternate_hairstyle", "mecha", "arm_cannon", "chest_jewel",
     "traditional_halo", "headgear", "headpiece", "bindi", "cleft_chin",
     "mole_on_neck", "fruit",
+    # 117巡目。傘の下（polearm → 得物、arm_tattoo → 刻印）と、色・部位の
+    # 言い換えと、jacket の系列。
+    "polearm", "arm_tattoo", "cropped_jacket", "red_shorts", "collared_jacket",
+    "black_vest", "red_nails", "mole_on_breast",
     # 110巡目。報告した人物が全員その見出し語を持っていた綴りと、
     # 色・部位の言い換えと、絵の瞬間を指すもの。
     "star_earrings", "sheep_horns", "eyeshadow", "bandaid_on_face",
