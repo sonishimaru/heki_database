@@ -10324,7 +10324,9 @@ characters:
     work: ストリートファイターII
     year: 1991
     danbooru: zangief
-    anilist: Zangief
+    # 107巡目に はじめの一歩 の肖像が付いた。造語に近い一語でも、別の作品に
+    # 同じ名前の人物が居れば当たる。ストリートファイターII のアニメは
+    # AniList にあるのに、返ってきたのは別人だった。
   - id: ingo-pokemon
     name: ノボリ
     kana: のぼり
@@ -10441,3 +10443,138 @@ characters:
     work: 原神
     year: 2021
     danbooru: eula_(genshin_impact)
+
+  # 67期目・68期目（107巡目）。manly bodysuit_under_clothes shoulder_armor
+  # gauntlets topknot high_collar scar_on_nose single_earring を引き、候補 104 件
+  # から 20 名を測って 50 枚未満の 2 名（不死川玄弥 34・始皇帝 15）を落とした。
+  # 男性 8 名・女性 10 名。50〜200 の帯に入ったのは ワムウ 115・宮本伊織 152・
+  # セット 183 の 3 名。
+  #
+  # 66期目の結果: 落ちた件数 0（15 回連続）。母数の予測は 23 件が完全一致、
+  # 1 件が +1 枚。50〜200 の帯の男性 7 名は 要素 35 個のうち 18 個が収録
+  # 100 件未満の語だった（通算 18 件・78 個中 43 個）。
+  # ザンギエフが 104巡目に足した 毛深い の 3 件目を埋めた。
+  #
+  # 肖像で 1 件やられた。ザンギエフに はじめの一歩 の肖像が付いた。
+  # 造語に近い一語でも、別の作品に同じ名前の人物が居れば当たる。
+  # ストリートファイターII のアニメは AniList にあるのに別人が返った。
+  # 一語の名前は、普通名詞でなくても書かないことにする。
+  # --- 67期目
+  - id: wamuu
+    name: ワムウ
+    kana: わむう
+    work: ジョジョの奇妙な冒険
+    year: 1987
+    danbooru: wamuu
+    anilist: Wamuu
+  - id: miyamoto-iori
+    name: 宮本伊織
+    kana: みやもといおり
+    work: Fate/Grand Order
+    year: 2020
+    danbooru: miyamoto_iori_(fate)
+    anilist: Iori Miyamoto
+  - id: sett-league
+    name: セット
+    kana: せっと
+    work: リーグ・オブ・レジェンド
+    year: 2020
+    danbooru: sett_(league)
+  - id: lady-dmc
+    name: レディ
+    kana: れでぃ
+    work: デビル メイ クライ
+    year: 2003
+    danbooru: lady_(devil_may_cry)
+  - id: himiko-fate
+    name: 卑弥呼
+    kana: ひみこ
+    work: Fate/Grand Order
+    year: 2020
+    danbooru: himiko_(fate)
+  - id: acerola
+    name: アセロラ
+    kana: あせろら
+    work: ポケットモンスター サン・ムーン
+    year: 2016
+    danbooru: acerola_(pokemon)
+  - id: achilles-fate
+    name: アキレウス
+    kana: あきれうす
+    work: Fate/Grand Order
+    year: 2017
+    danbooru: achilles_(fate)
+  - id: crocodile
+    name: クロコダイル
+    kana: くろこだいる
+    work: ONE PIECE
+    year: 1997
+    danbooru: crocodile_(one_piece)
+  - id: kars
+    name: カーズ
+    kana: かーず
+    work: ジョジョの奇妙な冒険
+    year: 1987
+    danbooru: kars_(jojo)
+    anilist: Kars
+
+  # --- 68期目
+  - id: roxie-pokemon
+    name: ホミカ
+    kana: ほみか
+    work: ポケットモンスター ブラック2・ホワイト2
+    year: 2012
+    danbooru: roxie_(pokemon)
+  - id: xingqiu
+    name: 行秋
+    kana: こうしゅう
+    work: 原神
+    year: 2020
+    danbooru: xingqiu_(genshin_impact)
+  - id: frostnova
+    name: フロストノヴァ
+    kana: ふろすとのば
+    work: アークナイツ
+    year: 2019
+    danbooru: frostnova_(arknights)
+    anilist: Frostnova
+  - id: mitaka-asa
+    name: 三鷹アサ
+    kana: みたかあさ
+    work: チェンソーマン
+    year: 2018
+    danbooru: mitaka_asa
+    anilist: Asa Mitaka
+  - id: jungle-pocket
+    name: ジャングルポケット
+    kana: じゃんぐるぽけっと
+    work: ウマ娘プリティーダービー
+    year: 2021
+    danbooru: jungle_pocket_(umamusume)
+    anilist: Jungle Pocket
+  - id: dante-dmc
+    name: ダンテ
+    kana: だんて
+    work: デビル メイ クライ
+    year: 2001
+    danbooru: dante_(devil_may_cry)
+  - id: symboli-rudolf
+    name: シンボリルドルフ
+    kana: しんぼりるどるふ
+    work: ウマ娘プリティーダービー
+    year: 2021
+    danbooru: symboli_rudolf_(umamusume)
+    anilist: Symboli Rudolf
+  - id: atlanta-kancolle
+    name: アトランタ
+    kana: あとらんた
+    work: 艦隊これくしょん
+    year: 2013
+    danbooru: atlanta_(kancolle)
+  - id: djeeta
+    name: ジータ
+    kana: じーた
+    work: グランブルーファンタジー
+    year: 2014
+    danbooru: djeeta_(granblue_fantasy)
+    anilist: Djeeta
