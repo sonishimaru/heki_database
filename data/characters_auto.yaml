@@ -1704,6 +1704,30 @@
     - {id: kurokami, weight: spice, note: 'danbooru black_hair 41%（共有 26% のため比重を下げた）', src: danbooru, confidence: low}
   patterns: []
 
+- id: arataki-itto
+  name: 荒瀧一斗
+  kana: あらたきいっと
+  work: 原神
+  year: 2021
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-08'
+    作例: 360
+    作画: '1boy 88%'
+  elements:
+    - {id: jingai, weight: core, note: 'danbooru horns 93%', src: danbooru}
+    - {id: tsuno, weight: core, note: 'danbooru horns 93%', src: danbooru}
+    - {id: akagami, weight: sub, note: 'danbooru red_hair 47%', src: danbooru}
+    - {id: akame, weight: sub, note: 'danbooru red_eyes 64%（共有 14% のため比重を下げた）', src: danbooru}
+    - {id: kinniku, weight: sub, note: 'danbooru abs 45%', src: danbooru}
+    - {id: kokuin, weight: sub, note: 'danbooru facepaint 37%', src: danbooru, confidence: low}
+    - {id: messhu, weight: sub, note: 'danbooru multicolored_hair 52%', src: danbooru}
+    - {id: oni, weight: sub, note: 'danbooru oni 46%', src: danbooru}
+    - {id: shirogami, weight: sub, note: 'danbooru white_hair 74%（共有 11% のため比重を下げた）', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 81%（共有 44% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: archie-pokemon
   name: アオギリ
   kana: あおぎり
@@ -3431,6 +3455,27 @@
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 78%（共有 38% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: cassidy-overwatch
+  name: キャシディ
+  kana: きゃしでぃ
+  work: オーバーウォッチ
+  year: 2016
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-08'
+    作例: 219
+    作画: '1boy 75%'
+  elements:
+    - {id: bushouhige, weight: core, note: 'danbooru facial_hair 68%', src: danbooru}
+    - {id: buki, weight: sub, note: 'danbooru weapon 37%', src: danbooru, confidence: low}
+    - {id: chairo-no-me, weight: sub, note: 'danbooru brown_eyes 35%', src: danbooru, confidence: low}
+    - {id: chapatsu, weight: sub, note: 'danbooru brown_hair 69%（共有 19% のため比重を下げた）', src: danbooru}
+    - {id: kinniku, weight: sub, note: 'danbooru muscular 37%', src: danbooru, confidence: low}
+    - {id: tebukuro, weight: sub, note: 'danbooru gloves 38%', src: danbooru, confidence: low}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 45%（共有 38% のため比重を下げた）', src: danbooru, confidence: low}
+  patterns: []
+
 - id: cc
   name: C.C.
   kana: しーつー
@@ -4403,6 +4448,29 @@
     - {id: seifuku, weight: sub, note: 'danbooru school_uniform 62%（共有 16% のため比重を下げた）', src: danbooru}
     - {id: aome, weight: spice, note: 'danbooru blue_eyes 84%（共有 23% のため比重を下げた）', src: danbooru}
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 95%（共有 44% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: demi-fiend
+  name: 人修羅
+  kana: ひとしゅら
+  work: 真・女神転生III NOCTURNE
+  year: 2003
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b195976-Fq0RemMWpokO.jpg'
+    page: 'https://anilist.co/character/195976'
+    credit: AniList
+    media: '真・女神転生IIIーNOCTURNE / Shin Megami Tensei III: Nocturne / 真・女神転生IIIーNOCTURNE 4コマギャグバトル / Shin Megami Tensei III: Nocturne - 4-koma Gag Battle / 真・女神転生IIIーNOCTURNE アンソロジー KINGDOM / Shin Megami Tensei III'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-08'
+    作例: 114
+    作画: '1boy 93%'
+  elements:
+    - {id: kin-no-me, weight: core, note: 'danbooru yellow_eyes 65%', src: danbooru}
+    - {id: kokuin, weight: core, note: 'danbooru tattoo 86%', src: danbooru}
+    - {id: kurokami, weight: spice, note: 'danbooru black_hair 76%（共有 25% のため比重を下げた）', src: danbooru}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 61%（共有 38% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: denji
@@ -5465,6 +5533,27 @@
     - {id: kurokami, weight: spice, note: 'danbooru black_hair 41%（共有 26% のため比重を下げた）', src: danbooru, confidence: low}
   patterns: []
 
+- id: esidisi
+  name: エシディシ
+  kana: えしでぃし
+  work: ジョジョの奇妙な冒険
+  year: 1987
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b21964-nA0cw9XBwitK.png'
+    page: 'https://anilist.co/character/21964'
+    credit: AniList
+    media: 'ジョジョの奇妙な冒険 (TV) / JoJo no Kimyou na Bouken (TV) / ジョジョの奇妙な冒険 戦闘潮流 / JoJo no Kimyou na Bouken: Sentou Chouryuu'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-08'
+    作例: 79
+    作画: '1boy 84%'
+  elements:
+    - {id: kokuin, weight: core, note: 'danbooru facial_mark 61%', src: danbooru}
+    - {id: shirogami, weight: sub, note: 'danbooru white_hair 57%', src: danbooru}
+  patterns: []
+
 - id: eula
   name: エウルア
   kana: えうるあ
@@ -5503,6 +5592,29 @@
     - {id: aogami, weight: sub, note: 'danbooru aqua_hair 51%', src: danbooru}
     - {id: murasaki-no-me, weight: sub, note: 'danbooru purple_eyes 52%', src: danbooru}
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 70%（共有 38% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: eustass-kid
+  name: ユースタス・キッド
+  kana: ゆーすたすきっど
+  work: ONE PIECE
+  year: 1997
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b14989-uykLqnBTdAc2.jpg'
+    page: 'https://anilist.co/character/14989'
+    credit: AniList
+    media: 'ONE PIECE / ONE PIECE STAMPEDE / ONE PIECE学園!! / ONE PIECE Gakuen!!'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-08'
+    作例: 173
+    作画: '1boy 96%'
+  elements:
+    - {id: googuru, weight: core, note: 'danbooru goggles 84%', src: danbooru}
+    - {id: kizuato, weight: core, note: 'danbooru scar 71%', src: danbooru}
+    - {id: akagami, weight: sub, note: 'danbooru red_hair 85%（共有 8% のため比重を下げた）', src: danbooru}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 76%（共有 38% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: exusiai-arknights
@@ -6313,6 +6425,29 @@
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 84%（共有 38% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: fushiguro-toji
+  name: 伏黒甚爾
+  kana: ふしぐろとうじ
+  work: 呪術廻戦
+  year: 2018
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b162722-btzdghBizxKS.jpg'
+    page: 'https://anilist.co/character/162722'
+    credit: AniList
+    media: '呪術廻戦 第2期 / Jujutsu Kaisen 2nd Season / 呪術廻戦 死滅回游 前編 / Jujutsu Kaisen: Shimetsu Kaiyuu - Zenpen / 呪術廻戦 / Jujutsu Kaisen / 呪術廻戦 懐玉・玉折 / Jujutsu Kaisen: Kaigyoku・Gyokusetsu / 呪術廻戦≡ / Jujutsu Kaisen Modul'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-08'
+    作例: 568
+    作画: '1boy 98%'
+  elements:
+    - {id: kizuato, weight: core, note: 'danbooru scar 68%', src: danbooru}
+    - {id: kinniku, weight: sub, note: 'danbooru muscular 52%', src: danbooru}
+    - {id: kurokami, weight: spice, note: 'danbooru black_hair 71%（共有 25% のため比重を下げた）', src: danbooru}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 90%（共有 38% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: fushiguro-tsumiki
   name: 伏黒津美紀
   kana: ふしぐろつみき
@@ -6458,6 +6593,28 @@
     - {id: tebukuro, weight: sub, note: 'danbooru gloves 36%', src: danbooru, confidence: low}
     - {id: aome, weight: spice, note: 'danbooru blue_eyes 57%（共有 23% のため比重を下げた）', src: danbooru}
     - {id: tanpatsu, weight: spice, note: 'danbooru undercut 43%（共有 38% のため比重を下げた）', src: danbooru, confidence: low}
+  patterns: []
+
+- id: gamagoori-ira
+  name: 蟇郡苛
+  kana: がまごおりいら
+  work: キルラキル
+  year: 2013
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/87604.jpg'
+    page: 'https://anilist.co/character/87604'
+    credit: AniList
+    media: 'キルラキル / Kill la Kill / キルラキル 特別編 / Kill la Kill Tokubetsu-hen'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-08'
+    作例: 81
+    作画: '1boy 88%'
+  elements:
+    - {id: kasshoku, weight: sub, note: 'danbooru dark_skin 36%', src: danbooru, confidence: low}
+    - {id: kinniku, weight: sub, note: 'danbooru muscular 40%', src: danbooru, confidence: low}
+    - {id: kinpatsu, weight: sub, note: 'danbooru blonde_hair 58%', src: danbooru}
   patterns: []
 
 - id: gangut
@@ -6987,6 +7144,29 @@
     - {id: yubiwa, weight: sub, note: 'danbooru ring 32%', src: danbooru, confidence: low}
   patterns: []
 
+- id: gokuhara-gonta
+  name: 獄原ゴン太
+  kana: ごくはらごんた
+  work: ニューダンガンロンパV3
+  year: 2017
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b131663-Yc2JVOBTQZwf.png'
+    page: 'https://anilist.co/character/131663'
+    credit: AniList
+    media: 'ニューダンガンロンパV3 みんなのコロシアイ新学期 コミックアンソロジー / New Danganronpa V3: Minna no Koroshiai Shin Gakki Comic Anthology'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-08'
+    作例: 110
+    作画: '1boy 90%'
+  elements:
+    - {id: megane, weight: core, note: 'danbooru glasses 69%', src: danbooru}
+    - {id: akame, weight: sub, note: 'danbooru red_eyes 54%', src: danbooru}
+    - {id: midorigami, weight: sub, note: 'danbooru green_hair 41%', src: danbooru, confidence: low}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 84%（共有 44% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: gol-d-roger
   name: ゴール・D・ロジャー
   kana: ごーるでぃーろじゃー
@@ -7105,6 +7285,25 @@
     - {id: shoutai, weight: sub, note: '資料: 自宅の押入れでギターカバー動画を録画し、YouTubeチャンネル「guitarhero」に投稿して一定のフォロワーを集めた。', src: gemini}
     - {id: aome, weight: spice, note: 'danbooru blue_eyes 73%（共有 23% のため比重を下げた）', src: danbooru}
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 87%（共有 44% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: graves-league
+  name: グレイブス
+  kana: ぐれいぶす
+  work: リーグ・オブ・レジェンド
+  year: 2012
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-08'
+    作例: 144
+    作画: '1boy 99%'
+  elements:
+    - {id: bushouhige, weight: core, note: 'danbooru facial_hair 94%', src: danbooru}
+    - {id: kinniku, weight: core, note: 'danbooru muscular 83%', src: danbooru}
+    - {id: futomayu, weight: sub, note: 'danbooru thick_eyebrows 39%', src: danbooru, confidence: low}
+    - {id: kebukai, weight: sub, note: 'danbooru chest_hair 58%', src: danbooru}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 79%（共有 38% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: gregor-limbus
@@ -10013,6 +10212,26 @@
     - {id: aome, weight: spice, note: 'danbooru blue_eyes 87%（共有 23% のため比重を下げた）', src: danbooru}
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 95%（共有 44% のため比重を下げた）', src: danbooru}
     - {id: kurokami, weight: spice, note: 'danbooru black_hair 95%（共有 26% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: ike-fe
+  name: アイク
+  kana: あいく
+  work: ファイアーエムブレム蒼炎の軌跡
+  year: 2005
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-08'
+    作例: 1048
+    作画: '1boy 94%'
+  elements:
+    - {id: hachimaki, weight: core, note: 'danbooru headband 88%', src: danbooru}
+    - {id: aogami, weight: sub, note: 'danbooru blue_hair 89%（共有 8% のため比重を下げた）', src: danbooru}
+    - {id: buki, weight: sub, note: 'danbooru weapon 43%', src: danbooru, confidence: low}
+    - {id: gaitou, weight: sub, note: 'danbooru cape 41%', src: danbooru, confidence: low}
+    - {id: aome, weight: spice, note: 'danbooru blue_eyes 81%（共有 23% のため比重を下げた）', src: danbooru}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 72%（共有 38% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: ikusaba-mukuro
@@ -14997,6 +15216,27 @@
     - {id: murasaki-no-me, weight: core, note: 'danbooru purple_eyes 92%', src: danbooru}
     - {id: chapatsu, weight: sub, note: 'danbooru brown_hair 74%（共有 19% のため比重を下げた）', src: danbooru}
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 65%（共有 38% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: kotomine-kirei
+  name: 言峰綺礼
+  kana: ことみねきれい
+  work: Fate/stay night
+  year: 2004
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b506-qeg0TqitdCMS.png'
+    page: 'https://anilist.co/character/506'
+    credit: AniList
+    media: 'Fate/Zero / Fate/stay night [Unlimited Blade Works] / Fate/stay night: Unlimited Blade Works / Fate/Zero 2ndシーズン / Fate/Zero 2nd Season / Fate/stay night [Unlimited Blade Works] 2ndシーズン / Fate/stay ni'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-08'
+    作例: 694
+    作画: '1boy 92%'
+  elements:
+    - {id: chairo-no-me, weight: sub, note: 'danbooru brown_eyes 52%', src: danbooru}
+    - {id: chapatsu, weight: sub, note: 'danbooru brown_hair 70%（共有 19% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: kougami-shinya
@@ -30613,6 +30853,25 @@
     - {id: tebukuro, weight: sub, note: 'danbooru gloves 64%（共有 14% のため比重を下げた）', src: danbooru}
     - {id: teishinchou, weight: sub, note: '資料: 身長が164 cmと記載されていることから。', src: gemini}
     - {id: doryokuka, weight: spice, note: '資料: 趣味がトレーニングであることから。', src: gemini}
+  patterns: []
+
+- id: vegetto
+  name: ベジット
+  kana: べじっと
+  work: ドラゴンボール
+  year: 1995
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-08'
+    作例: 484
+    作画: '1boy 98%'
+  elements:
+    - {id: kinniku, weight: core, note: 'danbooru muscular 63%', src: danbooru}
+    - {id: piasu, weight: core, note: 'danbooru earrings 96%', src: danbooru}
+    - {id: sakadachi-gami, weight: core, note: 'danbooru spiked_hair 85%', src: danbooru}
+    - {id: tebukuro, weight: sub, note: 'danbooru gloves 79%（共有 16% のため比重を下げた）', src: danbooru}
+    - {id: aome, weight: spice, note: 'danbooru blue_eyes 42%（共有 23% のため比重を下げた）', src: danbooru, confidence: low}
   patterns: []
 
 - id: velvet-crowe
