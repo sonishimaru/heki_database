@@ -3962,6 +3962,52 @@
     frequency: 0.2195
     threshold: 0.35
   new_tag_proposals: []
+- id: darius-league
+  name: ダリウス
+  date: '2026-12-08'
+  unmapped_danbooru: []
+  near_miss:
+  - id: shirogami
+    tag: white_hair
+    frequency: 0.3418
+    threshold: 0.35
+  - id: buki
+    tag: weapon
+    frequency: 0.3165
+    threshold: 0.35
+  - id: messhu
+    tag: multicolored_hair
+    frequency: 0.3165
+    threshold: 0.35
+  - id: bushouhige
+    tag: facial_hair
+    frequency: 0.2785
+    threshold: 0.35
+  - id: tebukuro
+    tag: gloves
+    frequency: 0.2658
+    threshold: 0.35
+  - id: futomayu
+    tag: thick_eyebrows
+    frequency: 0.2658
+    threshold: 0.35
+  - id: akame
+    tag: red_eyes
+    frequency: 0.2152
+    threshold: 0.35
+  - id: sakadachi-gami
+    tag: spiked_hair
+    frequency: 0.2152
+    threshold: 0.35
+  - id: gaitou
+    tag: cape
+    frequency: 0.1646
+    threshold: 0.35
+  - id: chapatsu
+    tag: brown_hair
+    frequency: 0.1646
+    threshold: 0.35
+  new_tag_proposals: []
 - id: darjeeling-gup
   name: ダージリン
   date: '2026-12-06'
@@ -4510,6 +4556,26 @@
   - id: ponytail
     tag: ponytail
     frequency: 0.1759
+    threshold: 0.35
+  new_tag_proposals: []
+- id: edward-newgate
+  name: エドワード・ニューゲート
+  date: '2026-12-08'
+  unmapped_danbooru:
+  - tag: black_bandana
+    frequency: 0.3542
+  near_miss:
+  - id: katakake
+    tag: coat_on_shoulders
+    frequency: 0.3229
+    threshold: 0.35
+  - id: chouhatsu
+    tag: long_hair
+    frequency: 0.1979
+    threshold: 0.35
+  - id: kinpatsu
+    tag: blonde_hair
+    frequency: 0.1562
     threshold: 0.35
   new_tag_proposals: []
 - id: eishin-flash
@@ -6126,6 +6192,30 @@
   - id: midori-no-me
     tag: green_eyes
     frequency: 0.189
+    threshold: 0.35
+  new_tag_proposals: []
+- id: gladiolus
+  name: グラディオラス
+  date: '2026-12-08'
+  unmapped_danbooru:
+  - tag: arm_tattoo
+    frequency: 0.3523
+  near_miss:
+  - id: tanpatsu
+    tag: undercut
+    frequency: 0.2273
+    threshold: 0.35
+  - id: oorubakku
+    tag: hair_slicked_back
+    frequency: 0.1932
+    threshold: 0.35
+  - id: buki
+    tag: weapon
+    frequency: 0.1818
+    threshold: 0.35
+  - id: chapatsu
+    tag: brown_hair
+    frequency: 0.1818
     threshold: 0.35
   new_tag_proposals: []
 - id: gladion
@@ -11662,6 +11752,22 @@
     frequency: 0.1986
     threshold: 0.35
   new_tag_proposals: []
+- id: killer-one-piece
+  name: キラー
+  date: '2026-12-08'
+  unmapped_danbooru:
+  - tag: hockey_mask
+    frequency: 0.4051
+  near_miss:
+  - id: houtai
+    tag: bandages
+    frequency: 0.1899
+    threshold: 0.35
+  - id: ponytail
+    tag: ponytail
+    frequency: 0.1646
+    threshold: 0.35
+  new_tag_proposals: []
 - id: killua-zoldyck
   name: キルア＝ゾルディック
   date: '2026-12-05'
@@ -12288,6 +12394,32 @@
     frequency: 0.1635
     threshold: 0.35
   new_tag_proposals: []
+- id: kishibe
+  name: 岸辺
+  date: '2026-12-08'
+  unmapped_danbooru: []
+  near_miss:
+  - id: kizuato
+    tag: scar
+    frequency: 0.2836
+    threshold: 0.35
+  - id: kurokami
+    tag: black_hair
+    frequency: 0.2537
+    threshold: 0.35
+  - id: buki
+    tag: weapon
+    frequency: 0.2313
+    threshold: 0.35
+  - id: kinpatsu
+    tag: blonde_hair
+    frequency: 0.1866
+    threshold: 0.35
+  - id: shirogami
+    tag: grey_hair
+    frequency: 0.1567
+    threshold: 0.35
+  new_tag_proposals: []
 - id: kishibe-rohan
   name: 岸辺露伴
   date: '2026-12-05'
@@ -12414,6 +12546,16 @@
     frequency: 0.1784
     threshold: 0.35
   new_tag_proposals: []
+- id: kizaru
+  name: 黄猿
+  date: '2026-12-08'
+  unmapped_danbooru: []
+  near_miss:
+  - id: hakui
+    tag: white_coat
+    frequency: 0.3182
+    threshold: 0.35
+  new_tag_proposals: []
 - id: kizuna-akari
   name: 紲星あかり
   date: '2026-12-07'
@@ -12434,6 +12576,20 @@
   - id: twintail
     tag: twintails
     frequency: 0.1864
+    threshold: 0.35
+  new_tag_proposals: []
+- id: klaus-von-reinhertz
+  name: クラウス・V・ラインヘルツ
+  date: '2026-12-08'
+  unmapped_danbooru:
+  - tag: mutton_chops
+    frequency: 0.859
+  - tag: tusks
+    frequency: 0.7949
+  near_miss:
+  - id: midori-no-me
+    tag: green_eyes
+    frequency: 0.2692
     threshold: 0.35
   new_tag_proposals: []
 - id: klee
@@ -17885,6 +18041,28 @@
   - id: semi-long
     tag: medium_hair
     frequency: 0.1511
+    threshold: 0.35
+  new_tag_proposals: []
+- id: nidai-nekomaru
+  name: 弐大猫丸
+  date: '2026-12-08'
+  unmapped_danbooru: []
+  near_miss:
+  - id: sakotsu
+    tag: collarbone
+    frequency: 0.32
+    threshold: 0.35
+  - id: kizuato
+    tag: scar
+    frequency: 0.32
+    threshold: 0.35
+  - id: futomayu
+    tag: thick_eyebrows
+    frequency: 0.26
+    threshold: 0.35
+  - id: kin-no-me
+    tag: yellow_eyes
+    frequency: 0.2
     threshold: 0.35
   new_tag_proposals: []
 - id: nijima-makoto
@@ -23477,6 +23655,36 @@
     frequency: 0.1655
     threshold: 0.35
   new_tag_proposals: []
+- id: strider-hiryuu
+  name: ストライダー飛竜
+  date: '2026-12-08'
+  unmapped_danbooru: []
+  near_miss:
+  - id: kamen
+    tag: mask
+    frequency: 0.3788
+    threshold: 0.4
+  - id: aome
+    tag: blue_eyes
+    frequency: 0.2576
+    threshold: 0.35
+  - id: sakadachi-gami
+    tag: spiked_hair
+    frequency: 0.2121
+    threshold: 0.35
+  - id: kinniku
+    tag: muscular
+    frequency: 0.1818
+    threshold: 0.35
+  - id: houtai
+    tag: bandages
+    frequency: 0.1515
+    threshold: 0.35
+  - id: akame
+    tag: red_eyes
+    frequency: 0.1515
+    threshold: 0.35
+  new_tag_proposals: []
 - id: sucy-manbavaran
   name: スーシィ・マンバヴァラン
   date: '2026-12-06'
@@ -26337,6 +26545,28 @@
     frequency: 0.2004
     threshold: 0.35
   new_tag_proposals: []
+- id: vlad-iii
+  name: ヴラド三世
+  date: '2026-12-08'
+  unmapped_danbooru: []
+  near_miss:
+  - id: aome
+    tag: blue_eyes
+    frequency: 0.3333
+    threshold: 0.35
+  - id: buki
+    tag: weapon
+    frequency: 0.2613
+    threshold: 0.35
+  - id: shirogami
+    tag: white_hair
+    frequency: 0.2072
+    threshold: 0.35
+  - id: piasu
+    tag: earrings
+    frequency: 0.1892
+    threshold: 0.5
+  new_tag_proposals: []
 - id: von-lycaon
   name: フォン・ライカン
   date: '2026-12-06'
@@ -27072,6 +27302,22 @@
   - tag: red_border
     frequency: 0.5
   near_miss: []
+  new_tag_proposals: []
+- id: yami-sukehiro
+  name: ヤミ・スケヒロ
+  date: '2026-12-08'
+  unmapped_danbooru:
+  - tag: white_tank_top
+    frequency: 0.3934
+  near_miss:
+  - id: buki
+    tag: weapon
+    frequency: 0.3197
+    threshold: 0.35
+  - id: sakadachi-gami
+    tag: spiked_hair
+    frequency: 0.2377
+    threshold: 0.35
   new_tag_proposals: []
 - id: yang-wen-li
   name: ヤン・ウェンリー
