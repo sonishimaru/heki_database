@@ -4776,6 +4776,20 @@
     frequency: 0.1544
     threshold: 0.35
   new_tag_proposals: []
+- id: elpeo-puru
+  name: エルピー・プル
+  date: '2026-12-08'
+  unmapped_danbooru: []
+  near_miss:
+  - id: murasaki-no-me
+    tag: purple_eyes
+    frequency: 0.2374
+    threshold: 0.35
+  - id: hinnyuu
+    tag: small_breasts
+    frequency: 0.1768
+    threshold: 0.5
+  new_tag_proposals: []
 - id: elysia
   name: エリシア
   date: '2026-12-06'
@@ -6038,7 +6052,7 @@
   new_tag_proposals: []
 - id: gasai-yuno
   name: 我妻由乃
-  date: '2026-12-07'
+  date: '2026-12-08'
   unmapped_danbooru: []
   near_miss:
   - id: twintail
@@ -11642,6 +11656,28 @@
   - id: knit
     tag: sweater
     frequency: 0.3333
+    threshold: 0.35
+  new_tag_proposals: []
+- id: kei-dirty-pair
+  name: ケイ
+  date: '2026-12-08'
+  unmapped_danbooru: []
+  near_miss:
+  - id: piasu
+    tag: earrings
+    frequency: 0.4429
+    threshold: 0.5
+  - id: kyonyuu
+    tag: large_breasts
+    frequency: 0.4143
+    threshold: 0.5
+  - id: buki
+    tag: weapon
+    frequency: 0.3
+    threshold: 0.35
+  - id: chairo-no-me
+    tag: brown_eyes
+    frequency: 0.1571
     threshold: 0.35
   new_tag_proposals: []
 - id: kel-omori
@@ -17281,7 +17317,7 @@
   new_tag_proposals: []
 - id: nagato-yuki
   name: 長門有希
-  date: '2026-12-07'
+  date: '2026-12-08'
   unmapped_danbooru: []
   near_miss:
   - id: megane
@@ -19942,6 +19978,22 @@
     frequency: 0.1789
     threshold: 0.35
   new_tag_proposals: []
+- id: quattro-bajeena
+  name: クワトロ・バジーナ
+  date: '2026-12-08'
+  unmapped_danbooru:
+  - tag: aeug
+    frequency: 0.4608
+  near_miss:
+  - id: tanpatsu
+    tag: short_hair
+    frequency: 0.3137
+    threshold: 0.35
+  - id: knit
+    tag: turtleneck
+    frequency: 0.1961
+    threshold: 0.35
+  new_tag_proposals: []
 - id: raiden-shogun
   name: 雷電将軍
   date: '2026-12-05'
@@ -21018,6 +21070,24 @@
     frequency: 0.174
     threshold: 0.35
   new_tag_proposals: []
+- id: ryouko-tenchi
+  name: 魎呼
+  date: '2026-12-08'
+  unmapped_danbooru: []
+  near_miss:
+  - id: piasu
+    tag: earrings
+    frequency: 0.435
+    threshold: 0.5
+  - id: erufu
+    tag: pointy_ears
+    frequency: 0.3333
+    threshold: 0.35
+  - id: kyonyuu
+    tag: large_breasts
+    frequency: 0.3164
+    threshold: 0.5
+  new_tag_proposals: []
 - id: ryu-sf
   name: リュウ
   date: '2026-12-05'
@@ -21260,6 +21330,36 @@
     frequency: 0.1667
     threshold: 0.35
   new_tag_proposals: []
+- id: sailor-jupiter
+  name: セーラージュピター
+  date: '2026-12-08'
+  unmapped_danbooru:
+  - tag: back_bow
+    frequency: 0.4132
+  near_miss:
+  - id: oukan
+    tag: tiara
+    frequency: 0.3052
+    threshold: 0.35
+  - id: kyonyuu
+    tag: large_breasts
+    frequency: 0.231
+    threshold: 0.5
+  new_tag_proposals: []
+- id: sailor-mars
+  name: セーラーマーズ
+  date: '2026-12-08'
+  unmapped_danbooru: []
+  near_miss:
+  - id: oukan
+    tag: tiara
+    frequency: 0.2896
+    threshold: 0.35
+  - id: murasaki-gami
+    tag: purple_hair
+    frequency: 0.1555
+    threshold: 0.35
+  new_tag_proposals: []
 - id: sailor-mercury
   name: セーラーマーキュリー
   date: '2026-12-08'
@@ -21290,6 +21390,28 @@
   - id: sakotsu
     tag: collarbone
     frequency: 0.282
+    threshold: 0.35
+  new_tag_proposals: []
+- id: sailor-venus
+  name: セーラーヴィーナス
+  date: '2026-12-08'
+  unmapped_danbooru:
+  - tag: orange_skirt
+    frequency: 0.7173
+  - tag: orange_sailor_collar
+    frequency: 0.6875
+  - tag: orange_choker
+    frequency: 0.5938
+  - tag: back_bow
+    frequency: 0.3849
+  near_miss:
+  - id: piasu
+    tag: earrings
+    frequency: 0.4162
+    threshold: 0.5
+  - id: oukan
+    tag: tiara
+    frequency: 0.2841
     threshold: 0.35
   new_tag_proposals: []
 - id: saitama
@@ -28403,6 +28525,24 @@
   - id: semi-long
     tag: medium_hair
     frequency: 0.2088
+    threshold: 0.35
+  new_tag_proposals: []
+- id: yuri-dirty-pair
+  name: ユリ
+  date: '2026-12-08'
+  unmapped_danbooru: []
+  near_miss:
+  - id: piasu
+    tag: earrings
+    frequency: 0.4545
+    threshold: 0.5
+  - id: kyonyuu
+    tag: large_breasts
+    frequency: 0.3766
+    threshold: 0.5
+  - id: buki
+    tag: weapon
+    frequency: 0.2597
     threshold: 0.35
   new_tag_proposals: []
 - id: yuria-hokuto

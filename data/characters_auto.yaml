@@ -5400,6 +5400,23 @@
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 76%（共有 38% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: elpeo-puru
+  name: エルピー・プル
+  kana: えるぴーぷる
+  work: 機動戦士ガンダムZZ
+  year: 1986
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-08'
+    作例: 198
+    作画: '1girl 99%'
+  elements:
+    - {id: akagami, weight: sub, note: 'danbooru orange_hair 80%（共有 8% のため比重を下げた）', src: danbooru}
+    - {id: aome, weight: spice, note: 'danbooru blue_eyes 60%（共有 22% のため比重を下げた）', src: danbooru}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 71%（共有 38% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: elysia
   name: エリシア
   kana: えりしあ
@@ -7006,14 +7023,14 @@
     media: '未来日記 / Mirai Nikki / 未来日記リダイヤル / Mirai Nikki: Redial / Mirai Nikki OVA / 未来日記 裏未来日記 / Mirai Nikki: Ura Mirai Nikki'
   analysis:
     method: danbooru+auto
-    date: '2026-12-07'
+    date: '2026-12-08'
     作例: 571
     作画: '1girl 100%'
   elements:
     - {id: pinku-gami, weight: core, note: 'danbooru pink_hair 90%', src: danbooru}
     - {id: momoiro-no-me, weight: sub, note: 'danbooru pink_eyes 53%', src: danbooru}
     - {id: seifuku, weight: sub, note: 'danbooru school_uniform 38%', src: danbooru, confidence: low}
-    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 80%（共有 44% のため比重を下げた）', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 80%（共有 43% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: gastly
@@ -13833,6 +13850,26 @@
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 100%（作例 3 枚のみ）（共有 38% のため比重を下げた）', src: danbooru, confidence: low}
   patterns: []
 
+- id: kei-dirty-pair
+  name: ケイ
+  kana: けい
+  work: ダーティペア
+  year: 1985
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-08'
+    作例: 70
+    作画: '1girl 100%'
+  elements:
+    - {id: hachimaki, weight: core, note: 'danbooru headband 63%', src: danbooru}
+    - {id: akagami, weight: sub, note: 'danbooru red_hair 79%（共有 8% のため比重を下げた）', src: danbooru}
+    - {id: akame, weight: sub, note: 'danbooru red_eyes 44%', src: danbooru, confidence: low}
+    - {id: kasshoku, weight: sub, note: 'danbooru dark_skin 43%', src: danbooru, confidence: low}
+    - {id: tebukuro, weight: sub, note: 'danbooru gloves 51%', src: danbooru}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 69%（共有 38% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: kel-omori
   name: ケル
   kana: ける
@@ -20315,13 +20352,13 @@
     media: '涼宮ハルヒの憂鬱 / Suzumiya Haruhi no Yuuutsu / 涼宮ハルヒの消失 / Suzumiya Haruhi no Shoushitsu / Suzumiya Haruhi no Yuuutsu (2009) / 長門有希ちゃんの消失 / Nagato Yuki-chan no Shoushitsu / 涼宮ハルヒちゃんの憂鬱 / Suzumiya Haruhi-chan'
   analysis:
     method: danbooru+auto
-    date: '2026-12-07'
+    date: '2026-12-08'
     作例: 4613
     作画: '1girl 100%'
   elements:
     - {id: chairo-no-me, weight: sub, note: 'danbooru brown_eyes 37%', src: danbooru, confidence: low}
     - {id: murasaki-gami, weight: sub, note: 'danbooru purple_hair 54%', src: danbooru}
-    - {id: seifuku, weight: sub, note: 'danbooru school_uniform 66%（共有 15% のため比重を下げた）', src: danbooru}
+    - {id: seifuku, weight: sub, note: 'danbooru school_uniform 66%（共有 14% のため比重を下げた）', src: danbooru}
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 90%（共有 38% のため比重を下げた）', src: danbooru}
   patterns: []
 
@@ -23536,6 +23573,25 @@
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 58%（共有 44% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: quattro-bajeena
+  name: クワトロ・バジーナ
+  kana: くわとろばじーな
+  work: 機動戦士Zガンダム
+  year: 1985
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-08'
+    作例: 102
+    作画: '1boy 68%'
+  elements:
+    - {id: megane, weight: core, note: 'danbooru sunglasses 76%', src: danbooru}
+    - {id: gunpuku, weight: sub, note: 'danbooru military_uniform 52%', src: danbooru}
+    - {id: kinpatsu, weight: sub, note: 'danbooru blonde_hair 70%（共有 15% のため比重を下げた）', src: danbooru}
+    - {id: tebukuro, weight: sub, note: 'danbooru gloves 53%', src: danbooru}
+    - {id: aome, weight: spice, note: 'danbooru blue_eyes 40%（共有 22% のため比重を下げた）', src: danbooru, confidence: low}
+  patterns: []
+
 - id: raiden-shogun
   name: 雷電将軍
   kana: らいでんしょうぐん
@@ -24090,7 +24146,7 @@
     作画: '1boy 97%'
   elements:
     - {id: messhu, weight: core, note: 'danbooru multicolored_hair 84%', src: danbooru}
-    - {id: akagami, weight: sub, note: 'danbooru red_hair 63%（共有 9% のため比重を下げた）', src: danbooru}
+    - {id: akagami, weight: sub, note: 'danbooru red_hair 63%（共有 8% のため比重を下げた）', src: danbooru}
     - {id: buki, weight: sub, note: 'danbooru weapon 50%', src: danbooru}
     - {id: gaitou, weight: sub, note: 'danbooru cape 43%', src: danbooru, confidence: low}
     - {id: kinpatsu, weight: sub, note: 'danbooru blonde_hair 78%（共有 15% のため比重を下げた）', src: danbooru}
@@ -24810,6 +24866,24 @@
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 73%（共有 38% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: ryouko-tenchi
+  name: 魎呼
+  kana: りょうこ
+  work: 天地無用！
+  year: 1992
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-08'
+    作例: 177
+    作画: '1girl 100%'
+  elements:
+    - {id: kin-no-me, weight: core, note: 'danbooru yellow_eyes 81%', src: danbooru}
+    - {id: sakadachi-gami, weight: core, note: 'danbooru spiked_hair 76%', src: danbooru}
+    - {id: aogami, weight: sub, note: 'danbooru blue_hair 60%', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 48%（共有 43% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: ryu-sf
   name: リュウ
   kana: りゅう
@@ -25095,6 +25169,61 @@
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 83%（共有 38% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: sailor-jupiter
+  name: セーラージュピター
+  kana: せーらーじゅぴたー
+  work: 美少女戦士セーラームーン
+  year: 1991
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b2825-d7HrsHjJgixD.png'
+    page: 'https://anilist.co/character/2825'
+    credit: AniList
+    media: '美少女戦士セーラームーン / Bishoujo Senshi Sailor Moon / 美少女戦士セーラームーン R / Bishoujo Senshi Sailor Moon R / 美少女戦士セーラームーンCrystal / Bishoujo Senshi Sailor Moon: Crystal / 美少女戦士セーラームーン S / Bishoujo Senshi Sailor Moon'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-08'
+    作例: 593
+    作画: '1girl 99%'
+  elements:
+    - {id: choker, weight: core, note: 'danbooru choker 69%', src: danbooru}
+    - {id: mahou-shoujo, weight: core, note: 'danbooru magical_girl 76%', src: danbooru}
+    - {id: chapatsu, weight: sub, note: 'danbooru brown_hair 86%（共有 19% のため比重を下げた）', src: danbooru}
+    - {id: midori-no-me, weight: sub, note: 'danbooru green_eyes 79%（共有 9% のため比重を下げた）', src: danbooru}
+    - {id: piasu, weight: sub, note: 'danbooru earrings 53%', src: danbooru}
+    - {id: ponytail, weight: sub, note: 'danbooru ponytail 89%（共有 9% のため比重を下げた）', src: danbooru}
+    - {id: seifuku, weight: sub, note: 'danbooru sailor_collar 77%（共有 14% のため比重を下げた）', src: danbooru}
+    - {id: tebukuro, weight: sub, note: 'danbooru gloves 83%（共有 16% のため比重を下げた）', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 69%（共有 43% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: sailor-mars
+  name: セーラーマーズ
+  kana: せーらーまーず
+  work: 美少女戦士セーラームーン
+  year: 1991
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b2367-KAExXjTB13mJ.png'
+    page: 'https://anilist.co/character/2367'
+    credit: AniList
+    media: '美少女戦士セーラームーン / Bishoujo Senshi Sailor Moon / 美少女戦士セーラームーン R / Bishoujo Senshi Sailor Moon R / 美少女戦士セーラームーンCrystal / Bishoujo Senshi Sailor Moon: Crystal / 美少女戦士セーラームーン S / Bishoujo Senshi Sailor Moon'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-08'
+    作例: 656
+    作画: '1girl 99%'
+  elements:
+    - {id: choker, weight: core, note: 'danbooru choker 63%', src: danbooru}
+    - {id: mahou-shoujo, weight: core, note: 'danbooru magical_girl 79%', src: danbooru}
+    - {id: piasu, weight: core, note: 'danbooru earrings 67%', src: danbooru}
+    - {id: murasaki-no-me, weight: sub, note: 'danbooru purple_eyes 50%', src: danbooru}
+    - {id: seifuku, weight: sub, note: 'danbooru sailor_collar 78%（共有 14% のため比重を下げた）', src: danbooru}
+    - {id: tebukuro, weight: sub, note: 'danbooru gloves 85%（共有 16% のため比重を下げた）', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 93%（共有 43% のため比重を下げた）', src: danbooru}
+    - {id: kurokami, weight: spice, note: 'danbooru black_hair 70%（共有 26% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: sailor-mercury
   name: セーラーマーキュリー
   kana: せーらーまーきゅりー
@@ -25148,6 +25277,32 @@
     - {id: tebukuro, weight: sub, note: 'danbooru gloves 49%', src: danbooru}
     - {id: aome, weight: spice, note: 'danbooru blue_eyes 75%（共有 23% のため比重を下げた）', src: danbooru}
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 88%（共有 43% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: sailor-venus
+  name: セーラーヴィーナス
+  kana: せーらーびーなす
+  work: 美少女戦士セーラームーン
+  year: 1991
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b2826-BwX3oCmxTo6A.png'
+    page: 'https://anilist.co/character/2826'
+    credit: AniList
+    media: '美少女戦士セーラームーン / Bishoujo Senshi Sailor Moon / 美少女戦士セーラームーン R / Bishoujo Senshi Sailor Moon R / 美少女戦士セーラームーンCrystal / Bishoujo Senshi Sailor Moon: Crystal / 美少女戦士セーラームーン S / Bishoujo Senshi Sailor Moon'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-08'
+    作例: 704
+    作画: '1girl 99%'
+  elements:
+    - {id: choker, weight: core, note: 'danbooru choker 71%', src: danbooru}
+    - {id: mahou-shoujo, weight: core, note: 'danbooru magical_girl 80%', src: danbooru}
+    - {id: kinpatsu, weight: sub, note: 'danbooru blonde_hair 90%（共有 15% のため比重を下げた）', src: danbooru}
+    - {id: seifuku, weight: sub, note: 'danbooru sailor_collar 75%（共有 14% のため比重を下げた）', src: danbooru}
+    - {id: tebukuro, weight: sub, note: 'danbooru gloves 84%（共有 16% のため比重を下げた）', src: danbooru}
+    - {id: aome, weight: spice, note: 'danbooru blue_eyes 79%（共有 22% のため比重を下げた）', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 93%（共有 43% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: saitama
@@ -33519,6 +33674,24 @@
     - {id: shirogami, weight: sub, note: 'danbooru white_hair 71%（共有 9% のため比重を下げた）', src: danbooru}
     - {id: wasou, weight: sub, note: 'danbooru japanese_clothes 36%', src: danbooru, confidence: low}
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 80%（共有 44% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: yuri-dirty-pair
+  name: ユリ
+  kana: ゆり
+  work: ダーティペア
+  year: 1985
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-08'
+    作例: 77
+    作画: '1girl 100%'
+  elements:
+    - {id: aogami, weight: core, note: 'danbooru blue_hair 82%', src: danbooru}
+    - {id: tebukuro, weight: sub, note: 'danbooru gloves 60%', src: danbooru}
+    - {id: aome, weight: spice, note: 'danbooru blue_eyes 69%（共有 22% のため比重を下げた）', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 91%（共有 43% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: yuria-hokuto
