@@ -10967,3 +10967,98 @@ characters:
     work: ファイアーエムブレム蒼炎の軌跡
     year: 2005
     danbooru: ike_(fire_emblem)
+
+  # 74期目（男性 12 名・111巡目と同じ方法で limit 75）。
+  # male_focus mature_male muscular_male topless_male goatee manly を limit 75 で
+  # 引き、51〜75 位の層から 12 名。候補 149 件のうち測った 12 名は全員
+  # 50 枚以上だった。**12 名全員が男性で、6 名が母数 50〜200 の帯に入った**
+  # （獄原ゴン太 110・オールマイト 169・ソルジャー76 188・星竜馬 195・
+  # ハンゾー 197・鯉登音之進 198）。
+  # 111巡目（limit 50）と同じ取れ高で、同じ語を掘り下げれば続けられると分かった。
+  #
+  # ニューダンガンロンパV3 は候補が 4 名出たが上限の 3 名に絞った
+  # （天海蘭太郎・獄原ゴン太・星竜馬。真宮寺是清を落とした）。
+  # オーバーウォッチと Fate/Zero は 2 名ずつで上限内。
+  #
+  # ソルジャー76 のタグは soldier:_76_(overwatch) で : を含む。103巡目に
+  # 字種を広げていなければ測れなかった型。
+  - id: gokuhara-gonta
+    name: 獄原ゴン太
+    kana: ごくはらごんた
+    work: ニューダンガンロンパV3
+    year: 2017
+    danbooru: gokuhara_gonta
+    anilist: Gonta Gokuhara
+  - id: all-might
+    name: オールマイト
+    kana: おーるまいと
+    work: 僕のヒーローアカデミア
+    year: 2014
+    danbooru: all_might
+    anilist: All Might
+  - id: soldier-76
+    name: ソルジャー76
+    kana: そるじゃーななろく
+    work: オーバーウォッチ
+    year: 2016
+    danbooru: soldier:_76_(overwatch)
+  - id: hoshi-ryoma
+    name: 星竜馬
+    kana: ほしりょうま
+    work: ニューダンガンロンパV3
+    year: 2017
+    danbooru: hoshi_ryoma
+    anilist: Ryoma Hoshi
+  - id: hanzo-overwatch
+    name: ハンゾー
+    kana: はんぞー
+    work: オーバーウォッチ
+    year: 2016
+    danbooru: hanzo_(overwatch)
+  - id: koito-otonoshin
+    name: 鯉登音之進
+    kana: こいとおとのしん
+    work: ゴールデンカムイ
+    year: 2014
+    danbooru: koito_otonoshin
+    anilist: Otonoshin Koito
+  - id: akuma-sf
+    name: 豪鬼
+    kana: ごうき
+    work: ストリートファイターII
+    year: 1994
+    danbooru: akuma_(street_fighter)
+  - id: donquixote-rocinante
+    name: ドンキホーテ・ロシナンテ
+    kana: どんきほーてろしなんて
+    work: ONE PIECE
+    year: 1997
+    danbooru: donquixote_rocinante
+    anilist: Donquixote Rosinante
+  - id: matou-kariya
+    name: 間桐雁夜
+    kana: まとうかりや
+    work: Fate/Zero
+    year: 2006
+    danbooru: matou_kariya
+    anilist: Kariya Matou
+  - id: reiner-braun
+    name: ライナー・ブラウン
+    kana: らいなーぶらうん
+    work: 進撃の巨人
+    year: 2010
+    danbooru: reiner_braun
+    anilist: Reiner Braun
+  - id: diarmuid
+    name: ディルムッド
+    kana: でぃるむっど
+    work: Fate/Zero
+    year: 2006
+    danbooru: diarmuid_ua_duibhne_(fate)
+  - id: amami-rantaro
+    name: 天海蘭太郎
+    kana: あまみらんたろう
+    work: ニューダンガンロンパV3
+    year: 2017
+    danbooru: amami_rantaro
+    anilist: Rantaro Amami
