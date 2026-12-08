@@ -248,7 +248,7 @@ characters:
     anilist: L Lawliet
   - id: violet-evergarden
     name: ヴァイオレット・エヴァーガーデン
-    kana: ゔぁいおれっとえゔぁーがーでん
+    kana: ばいおれっとえゔぁーがーでん
     work: ヴァイオレット・エヴァーガーデン
     year: 2015
     danbooru: violet_evergarden_(character)
@@ -7867,7 +7867,7 @@ characters:
     anilist: Caitlyn
   - id: vi-league
     name: ヴァイ
-    kana: ゔぁい
+    kana: ばい
     work: リーグ・オブ・レジェンド
     year: 2012
     danbooru: vi_(league)
@@ -10578,3 +10578,123 @@ characters:
     year: 2014
     danbooru: djeeta_(granblue_fantasy)
     anilist: Djeeta
+
+  # 69期目・70期目（108巡目）。undercut scar_across_eye jacket_on_shoulders
+  # open_shirt fedora prayer_beads sharp_teeth slit_pupils を引き、候補 103 件
+  # から 18 名を測って全員 50 枚以上。うち東方が 5 名出たので、収録最多の
+  # 作品（37 名超）をこれ以上膨らませないよう 3 名に絞って 16 名にした。
+  # 男性 5 名・女性 11 名。50〜200 の帯は ヴァイ 166・巽完二 167 の 2 名。
+  #
+  # 67期目の結果: 落ちた件数 0（16 回連続）。母数の予測は 12 件すべて完全一致。
+  # 50〜200 の帯の 3 名は 要素 15 個のうち 8 個が収録 100 件未満
+  # （ワムウ: 筋肉 51件・刻印 52件・ピアス 68件／宮本伊織: 袴 9件・和装 86件／
+  # セット: 筋肉 51件・傷跡 52件・獣耳 80件）。通算 21 件・93 個中 51 個。
+  # 一語でも造語性が高ければ書くという例外（ワムウ Wamuu・カーズ Kars）は
+  # 今回は取り違えが出なかった。残りの検証は フロストノヴァ・ジータ で続く。
+  # --- 69期目
+  - id: arcane-vi
+    name: ヴァイ
+    kana: ばい
+    work: アーケイン
+    year: 2021
+    danbooru: arcane_vi
+  - id: tatsumi-kanji
+    name: 巽完二
+    kana: たつみかんじ
+    work: ペルソナ4
+    year: 2008
+    danbooru: tatsumi_kanji
+    anilist: Kanji Tatsumi
+  - id: tendo-maya
+    name: 天堂真矢
+    kana: てんどうまや
+    work: 少女☆歌劇 レヴュースタァライト
+    year: 2017
+    danbooru: tendo_maya
+    anilist: Maya Tendo
+  - id: shanks
+    name: シャンクス
+    kana: しゃんくす
+    work: ONE PIECE
+    year: 1997
+    danbooru: shanks_(one_piece)
+  - id: jade-leech
+    name: ジェイド・リーチ
+    kana: じぇいどりーち
+    work: ツイステッドワンダーランド
+    year: 2020
+    danbooru: jade_leech
+    anilist: Jade Leech
+  - id: piers-pokemon
+    name: ネズ
+    kana: ねず
+    work: ポケットモンスター ソード・シールド
+    year: 2019
+    danbooru: piers_(pokemon)
+  - id: floyd-leech
+    name: フロイド・リーチ
+    kana: ふろいどりーち
+    work: ツイステッドワンダーランド
+    year: 2020
+    danbooru: floyd_leech
+    anilist: Floyd Leech
+  - id: gangut
+    name: ガングート
+    kana: がんぐーと
+    work: 艦隊これくしょん
+    year: 2017
+    danbooru: gangut_(kancolle)
+
+  # --- 70期目
+  - id: daiba-nana
+    name: 大場なな
+    kana: だいばなな
+    work: 少女☆歌劇 レヴュースタァライト
+    year: 2017
+    danbooru: daiba_nana
+    anilist: Nana Daiba
+  - id: sunazuka-akira
+    name: 砂塚あきら
+    kana: すなづかあきら
+    work: アイドルマスター シンデレラガールズ
+    year: 2015
+    danbooru: sunazuka_akira
+    anilist: Akira Sunazuka
+  - id: toutetsu-yuuma
+    name: 饕餮尤魔
+    kana: とうてつゆうま
+    work: 東方Project
+    year: 2021
+    danbooru: toutetsu_yuuma
+  - id: usami-sumireko
+    name: 宇佐見菫子
+    kana: うさみすみれこ
+    work: 東方Project
+    year: 2015
+    danbooru: usami_sumireko
+  - id: irene-arknights
+    name: イレーネ
+    kana: いれーね
+    work: アークナイツ
+    year: 2022
+    danbooru: irene_(arknights)
+  - id: doremy-sweet
+    name: ドレミー・スイート
+    kana: どれみーすいーと
+    work: 東方Project
+    year: 2015
+    danbooru: doremy_sweet
+    anilist: Doremy Sweet
+  - id: hiroi-kikuri
+    name: 広井きくり
+    kana: ひろいきくり
+    work: ぼっち・ざ・ろっく！
+    year: 2017
+    danbooru: hiroi_kikuri
+    anilist: Kikuri Hiroi
+  - id: yelan
+    name: 夜蘭
+    kana: いぇらん
+    work: 原神
+    year: 2022
+    danbooru: yelan_(genshin_impact)
