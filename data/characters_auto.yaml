@@ -767,6 +767,24 @@
     - {id: kurokami, weight: spice, note: 'danbooru black_hair 88%（共有 26% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: akuma-sf
+  name: 豪鬼
+  kana: ごうき
+  work: ストリートファイターII
+  year: 1994
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-08'
+    作例: 216
+    作画: '1boy 80%'
+  elements:
+    - {id: kinniku, weight: core, note: 'danbooru muscular 60%', src: danbooru}
+    - {id: akagami, weight: sub, note: 'danbooru red_hair 52%', src: danbooru}
+    - {id: akame, weight: sub, note: 'danbooru red_eyes 56%', src: danbooru}
+    - {id: ponytail, weight: sub, note: 'danbooru topknot 40%', src: danbooru, confidence: low}
+  patterns: []
+
 - id: akutagawa-ryuunosuke
   name: 芥川龍之介
   kana: あくたがわりゅうのすけ
@@ -1002,6 +1020,28 @@
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 88%（共有 44% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: all-might
+  name: オールマイト
+  kana: おーるまいと
+  work: 僕のヒーローアカデミア
+  year: 2014
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b89224-K6KEuQAuYKzq.jpg'
+    page: 'https://anilist.co/character/89224'
+    credit: AniList
+    media: 僕のヒーローアカデミア / Boku no Hero Academia / 僕のヒーローアカデミア２ / Boku no Hero Academia 2 / 僕のヒーローアカデミア３ / Boku no Hero Academia 3 / 僕のヒーローアカデミア４ / Boku no Hero Academia 4 / 僕のヒーローアカデミア５ / Boku no Hero Academia 5
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-08'
+    作例: 169
+    作画: '1boy 77%'
+  elements:
+    - {id: kinniku, weight: sub, note: 'danbooru muscular 38%', src: danbooru, confidence: low}
+    - {id: kinpatsu, weight: sub, note: 'danbooru blonde_hair 57%', src: danbooru}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 50%（共有 38% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: allen-walker
   name: アレン・ウォーカー
   kana: あれんうぉーかー
@@ -1116,6 +1156,27 @@
     - {id: chapatsu, weight: sub, note: 'danbooru brown_hair 84%（共有 19% のため比重を下げた）', src: danbooru}
     - {id: doryokuka, weight: sub, note: '資料: プロデューサーを喜ばせるために最も努力しているとされる。', src: gemini}
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 67%（共有 38% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: amami-rantaro
+  name: 天海蘭太郎
+  kana: あまみらんたろう
+  work: ニューダンガンロンパV3
+  year: 2017
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-08'
+    作例: 591
+    作画: '1boy 96%'
+  elements:
+    - {id: kusekke, weight: core, note: 'danbooru hair_between_eyes 61%', src: danbooru}
+    - {id: midorigami, weight: core, note: 'danbooru green_hair 83%', src: danbooru}
+    - {id: ahoge, weight: sub, note: 'danbooru antenna_hair 43%', src: danbooru, confidence: low}
+    - {id: midori-no-me, weight: sub, note: 'danbooru green_eyes 72%（共有 9% のため比重を下げた）', src: danbooru}
+    - {id: sakotsu, weight: sub, note: 'danbooru collarbone 51%', src: danbooru}
+    - {id: yubiwa, weight: sub, note: 'danbooru ring 34%', src: danbooru, confidence: low}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 90%（共有 38% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: amamiya-ren
@@ -4522,6 +4583,25 @@
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 84%（共有 38% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: diarmuid
+  name: ディルムッド
+  kana: でぃるむっど
+  work: Fate/Zero
+  year: 2006
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-08'
+    作例: 440
+    作画: '1boy 95%'
+  elements:
+    - {id: kin-no-me, weight: core, note: 'danbooru yellow_eyes 64%', src: danbooru}
+    - {id: namida-bokuro, weight: core, note: 'danbooru mole_under_eye 70%', src: danbooru}
+    - {id: ahoge, weight: sub, note: 'danbooru ahoge 59%', src: danbooru}
+    - {id: buki, weight: sub, note: 'danbooru weapon 54%', src: danbooru}
+    - {id: kurokami, weight: spice, note: 'danbooru black_hair 80%（共有 25% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: diluc
   name: ディルック
   kana: でぃるっく
@@ -4699,6 +4779,30 @@
     - {id: kinpatsu, weight: sub, note: 'danbooru blonde_hair 83%（共有 15% のため比重を下げた）', src: danbooru}
     - {id: piasu, weight: sub, note: 'danbooru earrings 56%', src: danbooru}
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 83%（共有 37% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: donquixote-rocinante
+  name: ドンキホーテ・ロシナンテ
+  kana: どんきほーてろしなんて
+  work: ONE PIECE
+  year: 1997
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b120536-PxdNxEhQwE8d.png'
+    page: 'https://anilist.co/character/120536'
+    credit: AniList
+    media: ONE PIECE
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-08'
+    作例: 226
+    作画: '1boy 99%'
+  elements:
+    - {id: keshou, weight: core, note: 'danbooru makeup 62%', src: danbooru}
+    - {id: kinpatsu, weight: sub, note: 'danbooru blonde_hair 85%（共有 15% のため比重を下げた）', src: danbooru}
+    - {id: paakaa, weight: sub, note: 'danbooru hood 50%', src: danbooru}
+    - {id: tabako, weight: sub, note: 'danbooru cigarette 47%', src: danbooru}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 57%（共有 38% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: doremy-sweet
@@ -7685,6 +7789,28 @@
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 50%（共有 38% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: hanzo-overwatch
+  name: ハンゾー
+  kana: はんぞー
+  work: オーバーウォッチ
+  year: 2016
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-08'
+    作例: 197
+    作画: '1boy 76%'
+  elements:
+    - {id: bushouhige, weight: core, note: 'danbooru facial_hair 65%', src: danbooru}
+    - {id: kokuin, weight: core, note: 'danbooru tattoo 71%', src: danbooru}
+    - {id: buki, weight: sub, note: 'danbooru weapon 39%', src: danbooru, confidence: low}
+    - {id: kinniku, weight: sub, note: 'danbooru muscular 43%', src: danbooru, confidence: low}
+    - {id: ponytail, weight: sub, note: 'danbooru ponytail 57%', src: danbooru}
+    - {id: wasou, weight: sub, note: 'danbooru japanese_clothes 47%', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 39%（共有 44% のため比重を下げた）', src: danbooru, confidence: low}
+    - {id: kurokami, weight: spice, note: 'danbooru black_hair 60%（共有 25% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: haramura-nodoka
   name: 原村和
   kana: はらむらのどか
@@ -9380,6 +9506,25 @@
     - {id: seifuku, weight: sub, note: 'danbooru school_uniform 61%（共有 16% のため比重を下げた）', src: danbooru}
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 85%（共有 44% のため比重を下げた）', src: danbooru}
     - {id: kurokami, weight: spice, note: 'danbooru black_hair 94%（共有 26% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: hoshi-ryoma
+  name: 星竜馬
+  kana: ほしりょうま
+  work: ニューダンガンロンパV3
+  year: 2017
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-08'
+    作例: 195
+    作画: '1boy 92%'
+  elements:
+    - {id: chapatsu, weight: sub, note: 'danbooru brown_hair 58%', src: danbooru}
+    - {id: jingai, weight: sub, note: 'danbooru horns 36%', src: danbooru, confidence: low}
+    - {id: kurome, weight: sub, note: 'danbooru black_eyes 36%', src: danbooru, confidence: low}
+    - {id: tsuno, weight: sub, note: 'danbooru horns 36%', src: danbooru, confidence: low}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 78%（共有 38% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: hoshiguma-yuugi
@@ -14749,6 +14894,30 @@
     - {id: tebukuro, weight: sub, note: 'danbooru gloves 50%（作例 6 枚のみ）', src: danbooru, confidence: low}
   patterns: []
 
+- id: koito-otonoshin
+  name: 鯉登音之進
+  kana: こいとおとのしん
+  work: ゴールデンカムイ
+  year: 2014
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b128971-Q0eIaHh0QffS.png'
+    page: 'https://anilist.co/character/128971'
+    credit: AniList
+    media: 'ゴールデンカムイ 第二期 / Golden Kamuy 2nd Season / ゴールデンカムイ 第三期 / Golden Kamuy 3rd Season / ゴールデンカムイ / Golden Kamuy / ゴールデンカムイ 第四期 / Golden Kamuy 4th Season / ゴールデンカムイ 最終章 / Golden Kamuy: Saishuushou'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-08'
+    作例: 198
+    作画: '1boy 93%'
+  elements:
+    - {id: kasshoku, weight: core, note: 'danbooru dark_skin 75%', src: danbooru}
+    - {id: gunpuku, weight: sub, note: 'danbooru military_uniform 42%', src: danbooru, confidence: low}
+    - {id: kurome, weight: sub, note: 'danbooru black_eyes 38%', src: danbooru, confidence: low}
+    - {id: kurokami, weight: spice, note: 'danbooru black_hair 47%（共有 25% のため比重を下げた）', src: danbooru}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 83%（共有 38% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: koito-yuu
   name: 小糸侑
   kana: こいとゆう
@@ -17489,6 +17658,27 @@
     - {id: aome, weight: spice, note: 'danbooru blue_eyes 57%（共有 23% のため比重を下げた）', src: danbooru}
     - {id: kurokami, weight: spice, note: 'danbooru black_hair 81%（共有 26% のため比重を下げた）', src: danbooru}
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 64%（共有 38% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: matou-kariya
+  name: 間桐雁夜
+  kana: まとうかりや
+  work: Fate/Zero
+  year: 2006
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b16026-cicpiktY4SOs.png'
+    page: 'https://anilist.co/character/16026'
+    credit: AniList
+    media: 'Fate/Zero / Fate/Zero 2ndシーズン / Fate/Zero 2nd Season / Fate/kaleid liner プリズマ☆イリヤ 雪下の誓い / Fate/kaleid liner Prisma☆Illya: Sekka no Chikai / Fate/ゼロカフェ / Fate/Zero Cafe'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-08'
+    作例: 235
+    作画: '1boy 94%'
+  elements:
+    - {id: paakaa, weight: core, note: 'danbooru hood 65%', src: danbooru}
+    - {id: shirogami, weight: sub, note: 'danbooru white_hair 69%（共有 11% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: matou-sakura
@@ -23217,6 +23407,29 @@
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 64%（共有 38% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: reiner-braun
+  name: ライナー・ブラウン
+  kana: らいなーぶらうん
+  work: 進撃の巨人
+  year: 2010
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b46484-P6A2GjNQn49F.png'
+    page: 'https://anilist.co/character/46484'
+    credit: AniList
+    media: '進撃の巨人 / Shingeki no Kyojin / 進撃の巨人 Season２ / Shingeki no Kyojin Season 2 / 進撃の巨人 Season３ / Shingeki no Kyojin Season 3 / 進撃の巨人 The Final Season / Shingeki no Kyojin: The Final Season / 進撃の巨人 Season３ P'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-08'
+    作例: 324
+    作画: '1boy 100%'
+  elements:
+    - {id: bushouhige, weight: sub, note: 'danbooru facial_hair 47%', src: danbooru}
+    - {id: kinniku, weight: sub, note: 'danbooru muscular 46%', src: danbooru}
+    - {id: kinpatsu, weight: sub, note: 'danbooru blonde_hair 73%（共有 15% のため比重を下げた）', src: danbooru}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 92%（共有 38% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: reinhard-von-lohengramm
   name: ラインハルト・フォン・ローエングラム
   kana: らいんはるとふぉんろーえんぐらむ
@@ -23380,7 +23593,7 @@
   summary: （要記入）
   analysis:
     method: danbooru+auto
-    date: '2026-12-07'
+    date: '2026-12-08'
     作例: 771
     作画: '1boy 97%'
   elements:
@@ -27123,6 +27336,26 @@
     - {id: ponytail, weight: sub, note: 'danbooru ponytail 52%', src: danbooru}
     - {id: tebukuro, weight: sub, note: 'danbooru gloves 60%（共有 14% のため比重を下げた）', src: danbooru}
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 64%（共有 44% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: soldier-76
+  name: ソルジャー76
+  kana: そるじゃーななろく
+  work: オーバーウォッチ
+  year: 2016
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-08'
+    作例: 188
+    作画: '1boy 79%'
+  elements:
+    - {id: kamen, weight: sub, note: 'danbooru mask 43%', src: danbooru, confidence: low}
+    - {id: kinniku, weight: sub, note: 'danbooru muscular 35%', src: danbooru, confidence: low}
+    - {id: kizuato, weight: sub, note: 'danbooru scar 53%', src: danbooru}
+    - {id: shirogami, weight: sub, note: 'danbooru white_hair 61%（共有 11% のため比重を下げた）', src: danbooru}
+    - {id: tebukuro, weight: sub, note: 'danbooru gloves 36%', src: danbooru, confidence: low}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 45%（共有 38% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: solid-snake
