@@ -390,6 +390,12 @@ def report_images(db: dict) -> None:
             # ハイスクールD×D と ハイスクールDxD のような掛け算記号の違いを吸収する
             if ch in "×✕╳":
                 out.append("x")
+            elif ch == "ー":
+                # 114巡目。長音符を区切りに使う題があり、そこで食い違っていた。
+                # 真・女神転生III NOCTURNE（こちら）と 真・女神転生IIIーNOCTURNE
+                # （AniList）。ー は isalnum が真なので非英数の除去では落ちない。
+                # 両側から同じように落とすので、落としても取り違えは増えない。
+                continue
             elif ch.isalnum():
                 out.append(ch.lower())
         return "".join(out)
