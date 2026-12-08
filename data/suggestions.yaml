@@ -9822,6 +9822,32 @@
     frequency: 0.1749
     threshold: 0.35
   new_tag_proposals: []
+- id: karyl
+  name: キャル
+  date: '2026-12-08'
+  unmapped_danbooru: []
+  near_miss:
+  - id: kusekke
+    tag: hair_between_eyes
+    frequency: 0.2381
+    threshold: 0.5
+  - id: hinnyuu
+    tag: small_breasts
+    frequency: 0.2329
+    threshold: 0.5
+  - id: sakotsu
+    tag: collarbone
+    frequency: 0.2258
+    threshold: 0.35
+  - id: furiru
+    tag: frills
+    frequency: 0.2127
+    threshold: 0.35
+  - id: megane
+    tag: sunglasses
+    frequency: 0.1557
+    threshold: 0.35
+  new_tag_proposals: []
 - id: kasane-teto
   name: 重音テト
   date: '2026-12-06'
@@ -19914,6 +19940,16 @@
   - id: chapatsu
     tag: brown_hair
     frequency: 0.1718
+    threshold: 0.35
+  new_tag_proposals: []
+- id: shampoo
+  name: シャンプー
+  date: '2026-12-08'
+  unmapped_danbooru: []
+  near_miss:
+  - id: murasaki-no-me
+    tag: purple_eyes
+    frequency: 0.2498
     threshold: 0.35
   new_tag_proposals: []
 - id: shana

@@ -11784,6 +11784,33 @@
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 36%（共有 38% のため比重を下げた）', src: danbooru, confidence: low}
   patterns: []
 
+- id: karyl
+  name: キャル
+  kana: きゃる
+  work: 'プリンセスコネクト！Re:Dive'
+  year: 2018
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b160246-g44lB2ZlqdiT.png'
+    page: 'https://anilist.co/character/160246'
+    credit: AniList
+    media: 'プリンセスコネクト！Re:Dive / Princess Connect! Re:Dive / プリンセスコネクト！Re:Dive Season 2 / Princess Connect! Re:Dive Season 2 / プリンセスコネクト！ Re:Dive / ぷりこねっ！りだいぶ / Purikone! Re-dive'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-08'
+    作例: 2684
+    作画: '1girl 100%'
+  elements:
+    - {id: kemomimi, weight: core, note: 'danbooru animal_ears 96%', src: danbooru}
+    - {id: messhu, weight: core, note: 'danbooru multicolored_hair 92%', src: danbooru}
+    - {id: shippo, weight: core, note: 'danbooru tail 68%', src: danbooru}
+    - {id: twintail, weight: core, note: 'danbooru twintails 66%', src: danbooru}
+    - {id: midori-no-me, weight: sub, note: 'danbooru green_eyes 85%（共有 8% のため比重を下げた）', src: danbooru}
+    - {id: yaeba, weight: sub, note: 'danbooru fang 37%', src: danbooru, confidence: low}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 89%（共有 44% のため比重を下げた）', src: danbooru}
+    - {id: kurokami, weight: spice, note: 'danbooru black_hair 91%（共有 26% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: kasane-teto
   name: 重音テト
   kana: かさねてと
@@ -23880,6 +23907,25 @@
     - {id: tsubasa, weight: sub, note: 'danbooru wings 51%', src: danbooru}
     - {id: kurokami, weight: spice, note: 'danbooru black_hair 69%（共有 26% のため比重を下げた）', src: danbooru}
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 65%（共有 38% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: shampoo
+  name: シャンプー
+  kana: しゃんぷー
+  work: らんま1/2
+  year: 1987
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-08'
+    作例: 2158
+    作画: '1girl 100%'
+  elements:
+    - {id: chuukafuku, weight: core, note: 'danbooru chinese_clothes 68%', src: danbooru}
+    - {id: murasaki-gami, weight: core, note: 'danbooru purple_hair 84%', src: danbooru}
+    - {id: odango, weight: core, note: 'danbooru hair_bun 74%', src: danbooru}
+    - {id: akame, weight: sub, note: 'danbooru red_eyes 39%', src: danbooru, confidence: low}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 84%（共有 44% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: shana

@@ -3,20 +3,19 @@
 # 掘らずに分かる。tools/report.py run で整形して表示できる。
 
 date: '2026-12-08'
-処理した id: ogata-hyakunosuke tsurumi-tokushirou zack-fair ryotsu-kankichi tanigaki-genjirou
-対象: 5
-完了: 5
+処理した id: shampoo karyl
+対象: 2
+完了: 2
 失敗: []
 レーン:
-  資料: 0 / 4
-  識別: 0 / 5
+  資料: 0 / 1
+  識別: 0 / 2
 レーンの理由:
   資料: Gemini の残高が尽きています。AI Studio（https://ai.studio/projects）で課金を確認してください。
   識別: Gemini の残高が尽きています。AI Studio（https://ai.studio/projects）で課金を確認してください。
 取得元:
-  danbooru: 5 / 5
-  anilist: 4 / 5
+  danbooru: 2 / 2
+  anilist: 1 / 1
 再試行: 0
-取得元の理由:
-  anilist: 'HTTP 404: https://graphql.anilist.co'
+取得元の理由: {}
 失敗の理由: {}
