@@ -10269,3 +10269,175 @@ characters:
     year: 2018
     danbooru: karyl_(princess_connect!)
     anilist: Karyl
+
+  # 65期目・66期目（106巡目）。男性寄りのタグだけを引いた回。
+  # goatee toned_male huge_pectorals trench_coat tuxedo cigarette greatsword
+  # bandaged_arm で候補 112 件。25 名に絞って測り、50 枚未満の 1 名
+  # （タキシード仮面 34 枚）だけ落として 24 名。男性 15 名・女性 9 名。
+  #
+  # 狙っていた 50〜200 の帯に男性が 7 名入った（クダリ 95・荒垣真次郎 149・
+  # ザンギエフ 147・真田明彦 166・リーパー 181・ノボリ 192・遠坂時臣 200）。
+  # 103巡目は最小が 710 枚でこの帯が 1 件も無かったので、帯は引くタグで
+  # 決まるという見立ての裏付けになる。男性寄りのタグを引くと帯も下がる。
+  #
+  # 64期目は 1 人あたり 7.75 要素で過去最高だった。VTuber とアイドルの
+  # 衣装が細かいため。母数の予測は 10 件が完全一致、2 件が +1 枚。
+  # --- 65期目（男性 12 名）
+  - id: alhaitham
+    name: アルハイゼン
+    kana: あるはいぜん
+    work: 原神
+    year: 2022
+    danbooru: alhaitham_(genshin_impact)
+    anilist: Alhaitham
+  - id: sanada-akihiko
+    name: 真田明彦
+    kana: さなだあきひこ
+    work: ペルソナ3
+    year: 2006
+    danbooru: sanada_akihiko
+    anilist: Akihiko Sanada
+  - id: aragaki-shinjirou
+    name: 荒垣真次郎
+    kana: あらがきしんじろう
+    work: ペルソナ3
+    year: 2006
+    danbooru: aragaki_shinjirou
+    anilist: Shinjiro Aragaki
+  - id: tohsaka-tokiomi
+    name: 遠坂時臣
+    kana: とおさかときおみ
+    work: Fate/Zero
+    year: 2006
+    danbooru: tohsaka_tokiomi
+    anilist: Tokiomi Tohsaka
+  - id: wolfwood
+    name: ニコラス・D・ウルフウッド
+    kana: にこらすでぃーうるふうっど
+    work: トライガン
+    year: 1995
+    danbooru: nicholas_d._wolfwood
+    anilist: Nicholas D. Wolfwood
+  - id: zangief
+    name: ザンギエフ
+    kana: ざんぎえふ
+    work: ストリートファイターII
+    year: 1991
+    danbooru: zangief
+    anilist: Zangief
+  - id: ingo-pokemon
+    name: ノボリ
+    kana: のぼり
+    work: ポケットモンスター ブラック・ホワイト
+    year: 2010
+    danbooru: ingo_(pokemon)
+  - id: emmet-pokemon
+    name: クダリ
+    kana: くだり
+    work: ポケットモンスター ブラック・ホワイト
+    year: 2010
+    danbooru: emmet_(pokemon)
+  - id: reaper-overwatch
+    name: リーパー
+    kana: りーぱー
+    work: オーバーウォッチ
+    year: 2016
+    danbooru: reaper_(overwatch)
+  - id: hector-fate
+    name: ヘクトール
+    kana: へくとーる
+    work: Fate/Grand Order
+    year: 2016
+    danbooru: hector_(fate)
+  - id: senji-muramasa
+    name: 千子村正
+    kana: せんじむらまさ
+    work: Fate/Grand Order
+    year: 2015
+    danbooru: senji_muramasa_(fate)
+  - id: gregor-limbus
+    name: グレゴール
+    kana: ぐれごーる
+    work: Limbus Company
+    year: 2023
+    danbooru: gregor_(project_moon)
+
+  # --- 66期目（男性 3 名 + 女性 9 名）
+  - id: ashiya-douman
+    name: 蘆屋道満
+    kana: あしやどうまん
+    work: Fate/Grand Order
+    year: 2019
+    danbooru: ashiya_douman_(fate)
+  - id: blade-hsr
+    name: 刃
+    kana: じん
+    work: 崩壊：スターレイル
+    year: 2023
+    danbooru: blade_(honkai:_star_rail)
+  - id: sinclair-limbus
+    name: シンクレア
+    kana: しんくれあ
+    work: Limbus Company
+    year: 2023
+    danbooru: sinclair_(project_moon)
+  - id: sonohara-anri
+    name: 園原杏里
+    kana: そのはらあんり
+    work: デュラララ!!
+    year: 2004
+    danbooru: sonohara_anri
+    anilist: Anri Sonohara
+  - id: velvet-crowe
+    name: ベルベット・クラウ
+    kana: べるべっとくらう
+    work: テイルズ オブ ベルセリア
+    year: 2016
+    danbooru: velvet_crowe
+    anilist: Velvet Crowe
+  - id: jill-stingray
+    name: ジル・スティングレイ
+    kana: じるすてぃんぐれい
+    work: VA-11 HALL-A
+    year: 2016
+    danbooru: jill_stingray
+    anilist: Jill Stingray
+  - id: sailor-mercury
+    name: セーラーマーキュリー
+    kana: せーらーまーきゅりー
+    work: 美少女戦士セーラームーン
+    year: 1991
+    danbooru: sailor_mercury
+    anilist: Sailor Mercury
+  - id: nia-teppelin
+    name: ニア・テッペリン
+    kana: にあてっぺりん
+    work: 天元突破グレンラガン
+    year: 2007
+    danbooru: nia_teppelin
+    anilist: Nia Teppelin
+  - id: harukawa-maki
+    name: 春川魔姫
+    kana: はるかわまき
+    work: ニューダンガンロンパV3
+    year: 2017
+    danbooru: harukawa_maki
+    anilist: Maki Harukawa
+  - id: noelle-genshin
+    name: ノエル
+    kana: のえる
+    work: 原神
+    year: 2020
+    danbooru: noelle_(genshin_impact)
+  - id: lucy-cyberpunk
+    name: ルーシー
+    kana: るーしー
+    work: サイバーパンク エッジランナーズ
+    year: 2022
+    danbooru: lucy_(cyberpunk)
+  - id: eula
+    name: エウルア
+    kana: えうるあ
+    work: 原神
+    year: 2021
+    danbooru: eula_(genshin_impact)
