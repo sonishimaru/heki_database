@@ -11092,3 +11092,115 @@ characters:
   # 小さい n で一般化して外したのはこれで 4 度目（79巡目の band 規則、
   # 86巡目の語数、97巡目の「黒髪・短髪ばかり」、そして今回）。
   # 比べる相手（収録全体の数字）を先に出さずに「確認した」と書かない。
+
+  # 75期目（男性 15 名・limit 100 の層から）。
+  # male_focus mature_male muscular_male topless_male goatee manly を limit 100 で
+  # 引き、76〜100 位の層を見た。候補 192 件のうち 18 名を測り、50 枚未満の
+  # 3 名（ククイ博士 45・アームストロング 28・レイ 22）を落として 15 名。
+  # **全員男性。** 弐大猫丸はちょうど 50 枚で下限に引っ掛かっている。
+  #
+  # この層は作品の裾が広い代わりに、日本語名に確信が持てないものが増えた
+  # （東京放課後サモナーズ・Live A Hero・cyphers・gyee などのアプリ作品と、
+  # 洋ゲー・海外コミックが多い）。18 名しか拾えなかったのはそのため。
+  # 111巡目（limit 50）と 113巡目（limit 75）は 12 名を無理なく拾えたので、
+  # limit を上げ続けるのは 100 あたりで頭打ちになると見ておく。
+  #
+  # 作品の上限 3 名は守っている（ONE PIECE 3・Fate 2・ほか 1 名ずつ）。
+  # ストライダー飛竜（1989）は 1980年代が 5.8% と薄いので年代の側にも効く。
+  - id: nidai-nekomaru
+    name: 弐大猫丸
+    kana: にだいねこまる
+    work: スーパーダンガンロンパ2
+    year: 2012
+    danbooru: nidai_nekomaru
+    anilist: Nekomaru Nidai
+  - id: strider-hiryuu
+    name: ストライダー飛竜
+    kana: すとらいだーひりゅう
+    work: ストライダー飛竜
+    year: 1989
+    danbooru: strider_hiryuu
+    anilist: Strider Hiryu
+  - id: killer-one-piece
+    name: キラー
+    kana: きらー
+    work: ONE PIECE
+    year: 1997
+    danbooru: killer_(one_piece)
+  - id: darius-league
+    name: ダリウス
+    kana: だりうす
+    work: リーグ・オブ・レジェンド
+    year: 2012
+    danbooru: darius_(league)
+  - id: klaus-von-reinhertz
+    name: クラウス・V・ラインヘルツ
+    kana: くらうすぶいらいんへるつ
+    work: 血界戦線
+    year: 2009
+    danbooru: klaus_von_reinhertz
+    anilist: Klaus von Reinherz
+  - id: gladiolus
+    name: グラディオラス
+    kana: ぐらでぃおらす
+    work: ファイナルファンタジーXV
+    year: 2016
+    danbooru: gladiolus_amicitia
+    anilist: Gladiolus Amicitia
+  - id: edward-newgate
+    name: エドワード・ニューゲート
+    kana: えどわーどにゅーげーと
+    work: ONE PIECE
+    year: 1997
+    danbooru: edward_newgate
+    anilist: Edward Newgate
+  - id: beowulf-fate
+    name: ベオウルフ
+    kana: べおうるふ
+    work: Fate/Grand Order
+    year: 2016
+    danbooru: beowulf_(fate)
+  - id: kizaru
+    name: 黄猿
+    kana: きざる
+    work: ONE PIECE
+    year: 1997
+    danbooru: kizaru_(one_piece)
+  - id: vlad-iii
+    name: ヴラド三世
+    kana: ぶらどさんせい
+    work: Fate/Apocrypha
+    year: 2015
+    danbooru: vlad_iii_(fate/apocrypha)
+  - id: yami-sukehiro
+    name: ヤミ・スケヒロ
+    kana: やみすけひろ
+    work: ブラッククローバー
+    year: 2015
+    danbooru: yami_sukehiro
+    anilist: Yami Sukehiro
+  - id: kishibe
+    name: 岸辺
+    kana: きしべ
+    work: チェンソーマン
+    year: 2018
+    danbooru: kishibe_(chainsaw_man)
+  - id: kabu-pokemon
+    name: カブ
+    kana: かぶ
+    work: ポケットモンスター ソード・シールド
+    year: 2019
+    danbooru: kabu_(pokemon)
+  - id: reinhardt-overwatch
+    name: ラインハルト
+    kana: らいんはると
+    work: オーバーウォッチ
+    year: 2016
+    danbooru: reinhardt_(overwatch)
+  - id: togata-mirio
+    name: 通形ミリオ
+    kana: とおがたみりお
+    work: 僕のヒーローアカデミア
+    year: 2016
+    danbooru: togata_mirio
+    anilist: Mirio Togata
