@@ -661,7 +661,7 @@
 - id: akuma-sf
   name: 豪鬼
   date: '2026-12-08'
-  unmapped_danbooru: null
+  unmapped_danbooru: []
   near_miss:
   - id: kasshoku
     tag: dark_skin
@@ -16259,8 +16259,8 @@
   new_tag_proposals: []
 - id: miroku-inuyasha
   name: 弥勒
-  date: '2026-12-05'
-  unmapped_danbooru: null
+  date: '2026-12-08'
+  unmapped_danbooru: []
   near_miss:
   - id: kusekke
     tag: hair_between_eyes
@@ -21822,28 +21822,30 @@
   new_tag_proposals: []
 - id: scaramouche-genshin
   name: スカラマシュ
-  date: '2026-12-06'
-  unmapped_danbooru: null
+  date: '2026-12-08'
+  unmapped_danbooru:
+  - tag: eyeliner
+    frequency: 0.4682
   near_miss:
   - id: kishi
     tag: armor
-    frequency: 0.3224
+    frequency: 0.322
     threshold: 0.4
   - id: yoroi
     tag: armor
-    frequency: 0.3224
+    frequency: 0.322
     threshold: 0.35
   - id: tsurime
     tag: tsurime
-    frequency: 0.3092
+    frequency: 0.3112
     threshold: 0.35
   - id: gaitou
     tag: cape
-    frequency: 0.241
+    frequency: 0.2414
     threshold: 0.35
   - id: tanpatsu
     tag: short_hair
-    frequency: 0.2176
+    frequency: 0.2166
     threshold: 0.35
   new_tag_proposals: []
 - id: scathach
@@ -22581,7 +22583,7 @@
 - id: shinazugawa-genya
   name: 不死川玄弥
   date: '2026-12-08'
-  unmapped_danbooru: null
+  unmapped_danbooru: []
   near_miss:
   - id: wasou
     tag: japanese_clothes

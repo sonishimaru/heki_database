@@ -782,6 +782,7 @@
     - {id: kinniku, weight: core, note: 'danbooru muscular 60%', src: danbooru}
     - {id: akagami, weight: sub, note: 'danbooru red_hair 52%', src: danbooru}
     - {id: akame, weight: sub, note: 'danbooru red_eyes 56%', src: danbooru}
+    - {id: juzu, weight: sub, note: 'danbooru prayer_beads 45%', src: danbooru}
     - {id: ponytail, weight: sub, note: 'danbooru topknot 40%', src: danbooru, confidence: low}
   patterns: []
 
@@ -1039,8 +1040,9 @@
     - {id: midorigami, weight: core, note: 'danbooru green_hair 90%', src: danbooru}
     - {id: gunpuku, weight: sub, note: 'danbooru peaked_cap 45%', src: danbooru, confidence: low}
     - {id: midori-no-me, weight: sub, note: 'danbooru green_eyes 37%', src: danbooru, confidence: low}
-    - {id: aome, weight: spice, note: 'danbooru aqua_eyes 40%（共有 23% のため比重を下げた）', src: danbooru, confidence: low}
-    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 88%（共有 44% のため比重を下げた）', src: danbooru}
+    - {id: pattsun, weight: sub, note: 'danbooru blunt_ends 44%', src: danbooru, confidence: low}
+    - {id: aome, weight: spice, note: 'danbooru aqua_eyes 40%（共有 22% のため比重を下げた）', src: danbooru, confidence: low}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 88%（共有 43% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: all-might
@@ -1517,11 +1519,12 @@
     作画: '1girl 100%'
   elements:
     - {id: mekakure, weight: core, note: 'danbooru hair_over_one_eye 79%', src: danbooru}
+    - {id: kawajan, weight: sub, note: 'danbooru leather 49%', src: danbooru}
     - {id: kinniku, weight: sub, note: 'danbooru toned 46%', src: danbooru}
-    - {id: kyonyuu, weight: sub, note: 'danbooru large_breasts 79%（共有 9% のため比重を下げた）', src: danbooru}
+    - {id: kyonyuu, weight: sub, note: 'danbooru large_breasts 79%（共有 8% のため比重を下げた）', src: danbooru}
     - {id: shirogami, weight: sub, note: 'danbooru white_hair 71%（共有 11% のため比重を下げた）', src: danbooru}
     - {id: tebukuro, weight: sub, note: 'danbooru gloves 77%（共有 16% のため比重を下げた）', src: danbooru}
-    - {id: aome, weight: spice, note: 'danbooru blue_eyes 69%（共有 23% のため比重を下げた）', src: danbooru}
+    - {id: aome, weight: spice, note: 'danbooru blue_eyes 69%（共有 22% のため比重を下げた）', src: danbooru}
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 73%（共有 38% のため比重を下げた）', src: danbooru}
   patterns: []
 
@@ -9723,6 +9726,7 @@
   elements:
     - {id: chapatsu, weight: sub, note: 'danbooru brown_hair 58%', src: danbooru}
     - {id: jingai, weight: sub, note: 'danbooru horns 36%', src: danbooru, confidence: low}
+    - {id: kawajan, weight: sub, note: 'danbooru leather 59%', src: danbooru}
     - {id: kurome, weight: sub, note: 'danbooru black_eyes 36%', src: danbooru, confidence: low}
     - {id: tsuno, weight: sub, note: 'danbooru horns 36%', src: danbooru, confidence: low}
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 78%（共有 38% のため比重を下げた）', src: danbooru}
@@ -15004,8 +15008,9 @@
     作画: '1boy 99%'
   elements:
     - {id: bushouhige, weight: core, note: 'danbooru facial_hair 87%', src: danbooru}
+    - {id: gizaba, weight: core, note: 'danbooru tusks 79%', src: danbooru}
     - {id: megane, weight: core, note: 'danbooru glasses 73%', src: danbooru}
-    - {id: akagami, weight: sub, note: 'danbooru red_hair 65%（共有 9% のため比重を下げた）', src: danbooru}
+    - {id: akagami, weight: sub, note: 'danbooru red_hair 65%（共有 8% のため比重を下げた）', src: danbooru}
     - {id: kinniku, weight: sub, note: 'danbooru muscular 47%', src: danbooru}
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 62%（共有 38% のため比重を下げた）', src: danbooru}
   patterns: []
@@ -19104,15 +19109,16 @@
     media: '犬夜叉 / Inuyasha / 犬夜叉 完結編 / Inuyasha: Kanketsu-hen / 半妖の夜叉姫 / Hanyou no Yashahime / 犬夜叉 時代を越える想い / Inuyasha: Toki wo Koeru Omoi / 犬夜叉 鏡の中の夢幻城 / Inuyasha: Kagami no Naka no Mugenjo'
   analysis:
     method: danbooru+auto
-    date: '2026-12-05'
+    date: '2026-12-08'
     作例: 11
     作画: '1boy 91%'
   elements:
     - {id: piasu, weight: core, note: 'danbooru earrings 64%', src: danbooru}
     - {id: wasou, weight: core, note: 'danbooru japanese_clothes 73%', src: danbooru}
     - {id: buki, weight: sub, note: 'danbooru staff 64%（共有 8% のため比重を下げた）', src: danbooru}
-    - {id: ponytail, weight: sub, note: 'danbooru ponytail 64%（共有 8% のため比重を下げた）', src: danbooru}
-    - {id: aome, weight: spice, note: 'danbooru blue_eyes 45%（共有 23% のため比重を下げた）', src: danbooru}
+    - {id: juzu, weight: sub, note: 'danbooru prayer_beads 36%', src: danbooru, confidence: low}
+    - {id: ponytail, weight: sub, note: 'danbooru ponytail 64%（共有 9% のため比重を下げた）', src: danbooru}
+    - {id: aome, weight: spice, note: 'danbooru blue_eyes 45%（共有 22% のため比重を下げた）', src: danbooru}
     - {id: kurokami, weight: spice, note: 'danbooru black_hair 73%（共有 26% のため比重を下げた）', src: danbooru}
   patterns: []
 
@@ -25908,10 +25914,11 @@
     media: '原神 燼中歌 / Yuanshen: Jin Zhong Ge'
   analysis:
     method: danbooru+auto
-    date: '2026-12-06'
-    作例: 10985
+    date: '2026-12-08'
+    作例: 11036
     作画: '1boy 98%'
   elements:
+    - {id: pattsun, weight: core, note: 'danbooru blunt_ends 71%', src: danbooru}
     - {id: keshou, weight: sub, note: 'danbooru makeup 53%', src: danbooru}
     - {id: murasaki-gami, weight: sub, note: 'danbooru purple_hair 37%', src: danbooru, confidence: low}
     - {id: murasaki-no-me, weight: sub, note: 'danbooru purple_eyes 58%', src: danbooru}
@@ -26838,6 +26845,7 @@
     作画: '1boy 91%'
   elements:
     - {id: kizuato, weight: core, note: 'danbooru scar 79%', src: danbooru}
+    - {id: mohikan, weight: sub, note: 'danbooru mohawk 41%', src: danbooru, confidence: low}
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 41%（共有 43% のため比重を下げた）', src: danbooru, confidence: low}
     - {id: kurokami, weight: spice, note: 'danbooru black_hair 71%（共有 26% のため比重を下げた）', src: danbooru}
   patterns: []
@@ -33718,10 +33726,11 @@
   elements:
     - {id: bushouhige, weight: core, note: 'danbooru facial_hair 82%', src: danbooru}
     - {id: kinniku, weight: core, note: 'danbooru muscular 74%', src: danbooru}
+    - {id: mohikan, weight: core, note: 'danbooru mohawk 72%', src: danbooru}
     - {id: chapatsu, weight: sub, note: 'danbooru brown_hair 39%', src: danbooru, confidence: low}
     - {id: kebukai, weight: sub, note: 'danbooru chest_hair 53%', src: danbooru}
     - {id: kizuato, weight: sub, note: 'danbooru scar 52%', src: danbooru}
-    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 47%（共有 37% のため比重を下げた）', src: danbooru}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 47%（共有 38% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: zelda
