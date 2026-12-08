@@ -1426,6 +1426,34 @@
     frequency: 0.1528
     threshold: 0.35
   new_tag_proposals: []
+- id: arcane-vi
+  name: ヴァイ
+  date: '2026-12-08'
+  unmapped_danbooru:
+  - tag: nose_piercing
+    frequency: 0.4398
+  near_miss:
+  - id: aome
+    tag: blue_eyes
+    frequency: 0.3373
+    threshold: 0.35
+  - id: pinku-gami
+    tag: pink_hair
+    frequency: 0.2711
+    threshold: 0.35
+  - id: kinniku
+    tag: muscular
+    frequency: 0.1988
+    threshold: 0.35
+  - id: sakotsu
+    tag: collarbone
+    frequency: 0.1687
+    threshold: 0.35
+  - id: kizuato
+    tag: scar
+    frequency: 0.1627
+    threshold: 0.35
+  new_tag_proposals: []
 - id: archie-pokemon
   name: アオギリ
   date: '2026-12-07'
@@ -1951,6 +1979,16 @@
     tag: collarbone
     frequency: 0.1582
     threshold: 0.35
+  new_tag_proposals: []
+- id: atlanta-kancolle
+  name: アトランタ
+  date: '2026-12-08'
+  unmapped_danbooru:
+  - tag: star_earrings
+    frequency: 0.7591
+  - tag: garrison_cap
+    frequency: 0.4599
+  near_miss: []
   new_tag_proposals: []
 - id: atobe-keigo
   name: 跡部景吾
@@ -3712,6 +3750,20 @@
     frequency: 0.2202
     threshold: 0.35
   new_tag_proposals: []
+- id: dante-dmc
+  name: ダンテ
+  date: '2026-12-08'
+  unmapped_danbooru: []
+  near_miss:
+  - id: tanpatsu
+    tag: short_hair
+    frequency: 0.2594
+    threshold: 0.35
+  - id: bushouhige
+    tag: facial_hair
+    frequency: 0.2195
+    threshold: 0.35
+  new_tag_proposals: []
 - id: darjeeling-gup
   name: ダージリン
   date: '2026-12-06'
@@ -3910,6 +3962,36 @@
   - id: jingai
     tag: monster_girl
     frequency: 0.1634
+    threshold: 0.35
+  new_tag_proposals: []
+- id: djeeta
+  name: ジータ
+  date: '2026-12-08'
+  unmapped_danbooru: []
+  near_miss:
+  - id: tebukuro
+    tag: gloves
+    frequency: 0.2748
+    threshold: 0.35
+  - id: sakotsu
+    tag: collarbone
+    frequency: 0.2536
+    threshold: 0.35
+  - id: buki
+    tag: weapon
+    frequency: 0.1906
+    threshold: 0.35
+  - id: kyonyuu
+    tag: large_breasts
+    frequency: 0.1788
+    threshold: 0.5
+  - id: yoroi
+    tag: gauntlets
+    frequency: 0.1525
+    threshold: 0.35
+  - id: kin-no-me
+    tag: yellow_eyes
+    frequency: 0.152
     threshold: 0.35
   new_tag_proposals: []
 - id: doflamingo
@@ -4846,6 +4928,20 @@
   - id: tsuno
     tag: horns
     frequency: 0.1784
+    threshold: 0.35
+  new_tag_proposals: []
+- id: frostnova
+  name: フロストノヴァ
+  date: '2026-12-08'
+  unmapped_danbooru: []
+  near_miss:
+  - id: gaitou
+    tag: coat
+    frequency: 0.2732
+    threshold: 0.35
+  - id: hakui
+    tag: white_coat
+    frequency: 0.1915
     threshold: 0.35
   new_tag_proposals: []
 - id: fubuki-blue-archive
@@ -9312,6 +9408,34 @@
   - id: chouhatsu
     tag: long_hair
     frequency: 0.1811
+    threshold: 0.35
+  new_tag_proposals: []
+- id: jungle-pocket
+  name: ジャングルポケット
+  date: '2026-12-08'
+  unmapped_danbooru:
+  - tag: notched_ear
+    frequency: 0.5901
+  near_miss:
+  - id: mitsuami
+    tag: braid
+    frequency: 0.3267
+    threshold: 0.35
+  - id: hinnyuu
+    tag: small_breasts
+    frequency: 0.318
+    threshold: 0.5
+  - id: piasu
+    tag: earrings
+    frequency: 0.2596
+    threshold: 0.5
+  - id: sakotsu
+    tag: collarbone
+    frequency: 0.2273
+    threshold: 0.35
+  - id: messhu
+    tag: multicolored_hair
+    frequency: 0.1975
     threshold: 0.35
   new_tag_proposals: []
 - id: kaai-yuki
@@ -15083,6 +15207,16 @@
     frequency: 0.1601
     threshold: 0.5
   new_tag_proposals: []
+- id: mitaka-asa
+  name: 三鷹アサ
+  date: '2026-12-08'
+  unmapped_danbooru: []
+  near_miss:
+  - id: kurome
+    tag: black_eyes
+    frequency: 0.1899
+    threshold: 0.35
+  new_tag_proposals: []
 - id: mithrun
   name: ミスルン
   date: '2026-12-06'
@@ -19366,6 +19500,26 @@
     frequency: 0.175
     threshold: 0.35
   new_tag_proposals: []
+- id: roxie-pokemon
+  name: ホミカ
+  date: '2026-12-08'
+  unmapped_danbooru:
+  - tag: multicolored_hair_bobbles
+    frequency: 0.7349
+  - tag: striped_dress
+    frequency: 0.492
+  - tag: bass_guitar
+    frequency: 0.3675
+  near_miss:
+  - id: tanpatsu
+    tag: short_hair
+    frequency: 0.2871
+    threshold: 0.35
+  - id: hinnyuu
+    tag: small_breasts
+    frequency: 0.1566
+    threshold: 0.5
+  new_tag_proposals: []
 - id: roxy-migurdia
   name: ロキシー・ミグルディア
   date: '2026-12-05'
@@ -22657,6 +22811,32 @@
     frequency: 0.1638
     threshold: 0.5
   new_tag_proposals: []
+- id: symboli-rudolf
+  name: シンボリルドルフ
+  date: '2026-12-08'
+  unmapped_danbooru: []
+  near_miss:
+  - id: piasu
+    tag: earrings
+    frequency: 0.4294
+    threshold: 0.5
+  - id: gunpuku
+    tag: epaulettes
+    frequency: 0.3028
+    threshold: 0.35
+  - id: tebukuro
+    tag: gloves
+    frequency: 0.2909
+    threshold: 0.35
+  - id: gaitou
+    tag: cape
+    frequency: 0.1958
+    threshold: 0.35
+  - id: seifuku
+    tag: school_uniform
+    frequency: 0.1538
+    threshold: 0.3
+  new_tag_proposals: []
 - id: tachibana-hibiki
   name: 立花響
   date: '2026-12-05'
@@ -23211,6 +23391,22 @@
     frequency: 0.4729
     threshold: 0.5
   new_tag_proposals: []
+- id: tatsumi-kanji
+  name: 巽完二
+  date: '2026-12-08'
+  unmapped_danbooru:
+  - tag: jacket_on_shoulders
+    frequency: 0.4072
+  near_miss:
+  - id: tanpatsu
+    tag: short_hair
+    frequency: 0.2156
+    threshold: 0.35
+  - id: haiiro-no-me
+    tag: grey_eyes
+    frequency: 0.1916
+    threshold: 0.35
+  new_tag_proposals: []
 - id: tedeza-rize
   name: 天々座理世
   date: '2026-12-05'
@@ -23228,6 +23424,24 @@
     tag: large_breasts
     frequency: 0.2441
     threshold: 0.5
+  new_tag_proposals: []
+- id: tendo-maya
+  name: 天堂真矢
+  date: '2026-12-08'
+  unmapped_danbooru: []
+  near_miss:
+  - id: buki
+    tag: weapon
+    frequency: 0.3295
+    threshold: 0.35
+  - id: gunpuku
+    tag: epaulettes
+    frequency: 0.2989
+    threshold: 0.35
+  - id: seifuku
+    tag: school_uniform
+    frequency: 0.1839
+    threshold: 0.3
   new_tag_proposals: []
 - id: tendou-akane
   name: 天道あかね
@@ -25484,6 +25698,14 @@
     tag: closed_eyes
     frequency: 0.1546
     threshold: 0.6
+  new_tag_proposals: []
+- id: xingqiu
+  name: 行秋
+  date: '2026-12-08'
+  unmapped_danbooru:
+  - tag: frilled_sleeves
+    frequency: 0.4007
+  near_miss: []
   new_tag_proposals: []
 - id: yabuki-joe
   name: 矢吹丈
