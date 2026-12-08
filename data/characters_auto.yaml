@@ -974,6 +974,33 @@
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 69%（共有 38% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: alina-gray
+  name: アリナ・グレイ
+  kana: ありなぐれい
+  work: マギアレコード
+  year: 2017
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b162222-aSbZX8yZVRin.png'
+    page: 'https://anilist.co/character/162222'
+    credit: AniList
+    media: 'マギアレコード 魔法少女まどか☆マギカ外伝 / Magia Record: Mahou Shoujo Madoka☆Magica Gaiden / マギアレコード 魔法少女まどか☆マギカ外伝 2nd SEASON -覚醒前夜- / Magia Record: Mahou Shoujo Madoka☆Magica Gaiden 2nd SEASON - Kakusei Zenya / マギアレコード'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-08'
+    作例: 496
+    作画: '1girl 100%'
+  elements:
+    - {id: kusekke, weight: core, note: 'danbooru hair_between_eyes 76%', src: danbooru}
+    - {id: mahou-shoujo, weight: core, note: 'danbooru magical_girl 60%', src: danbooru}
+    - {id: messhu, weight: core, note: 'danbooru multicolored_hair 60%', src: danbooru}
+    - {id: midorigami, weight: core, note: 'danbooru green_hair 90%', src: danbooru}
+    - {id: gunpuku, weight: sub, note: 'danbooru peaked_cap 45%', src: danbooru, confidence: low}
+    - {id: midori-no-me, weight: sub, note: 'danbooru green_eyes 37%', src: danbooru, confidence: low}
+    - {id: aome, weight: spice, note: 'danbooru aqua_eyes 40%（共有 23% のため比重を下げた）', src: danbooru, confidence: low}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 88%（共有 44% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: allen-walker
   name: アレン・ウォーカー
   kana: あれんうぉーかー
@@ -2172,6 +2199,27 @@
     - {id: kurokami, weight: spice, note: 'danbooru black_hair 37%（共有 26% のため比重を下げた）', src: danbooru, confidence: low}
   patterns: []
 
+- id: asuka-senran
+  name: 飛鳥
+  kana: あすか
+  work: 閃乱カグラ
+  year: 2011
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-08'
+    作例: 746
+    作画: '1girl 100%'
+  elements:
+    - {id: chairo-no-me, weight: sub, note: 'danbooru brown_eyes 86%（共有 13% のため比重を下げた）', src: danbooru}
+    - {id: chapatsu, weight: sub, note: 'danbooru brown_hair 60%', src: danbooru}
+    - {id: kyonyuu, weight: sub, note: 'danbooru large_breasts 88%（共有 8% のため比重を下げた）', src: danbooru}
+    - {id: mafuraa, weight: sub, note: 'danbooru scarf 43%', src: danbooru, confidence: low}
+    - {id: ponytail, weight: sub, note: 'danbooru ponytail 82%（共有 9% のため比重を下げた）', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 38%（共有 44% のため比重を下げた）', src: danbooru, confidence: low}
+    - {id: kurokami, weight: spice, note: 'danbooru black_hair 35%（共有 26% のため比重を下げた）', src: danbooru, confidence: low}
+  patterns: []
+
 - id: atago-azur-lane
   name: 愛宕
   kana: あたご
@@ -3186,6 +3234,21 @@
     - {id: kurokami, weight: spice, note: 'danbooru black_hair 50%（共有 26% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: brook
+  name: ブルック
+  kana: ぶるっく
+  work: ONE PIECE
+  year: 1997
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-08'
+    作例: 225
+    作画: '1boy 96%'
+  elements:
+    - {id: kurokami, weight: spice, note: 'danbooru black_hair 74%（共有 26% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: bruno-bucciarati
   name: ブローノ・ブチャラティ
   kana: ぶろーのぶちゃらてぃ
@@ -3492,6 +3555,30 @@
     - {id: chairo-no-me, weight: sub, note: 'danbooru brown_eyes 43%', src: danbooru, confidence: low}
     - {id: chapatsu, weight: sub, note: 'danbooru brown_hair 83%（共有 19% のため比重を下げた）', src: danbooru}
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 66%（共有 38% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: cheng-xiaoshi
+  name: 程小時
+  kana: ちぇんしゃおし
+  work: 時光代理人
+  year: 2021
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b218266-ypsehWLIcfER.png'
+    page: 'https://anilist.co/character/218266'
+    credit: AniList
+    media: '时光代理人 / Shiguang Dailiren / 时光代理人 第二季 / Shiguang Dailiren II / 时光代理人英都篇 / Shiguang Dailiren: Yingdu Pian / 时光代理人 番外篇 / Shiguang Dailiren Special / 时光代理人 第三季 Part One / Shiguang Dailiren III Part One'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-08'
+    作例: 395
+    作画: '1boy 98%'
+  elements:
+    - {id: kusekke, weight: core, note: 'danbooru hair_between_eyes 70%', src: danbooru}
+    - {id: ahoge, weight: sub, note: 'danbooru antenna_hair 41%', src: danbooru, confidence: low}
+    - {id: ponytail, weight: sub, note: 'danbooru ponytail 61%（共有 9% のため比重を下げた）', src: danbooru}
+    - {id: kurokami, weight: spice, note: 'danbooru black_hair 84%（共有 26% のため比重を下げた）', src: danbooru}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 96%（共有 38% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: chiaki-shinichi
@@ -8530,6 +8617,30 @@
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 71%（共有 38% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: hino-akane
+  name: 日野あかね
+  kana: ひのあかね
+  work: スマイルプリキュア！
+  year: 2012
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b53671-drdlH8QPuobh.png'
+    page: 'https://anilist.co/character/53671'
+    credit: AniList
+    media: 'スマイルプリキュア / Smile Precure! / HUGっと！プリキュア / HUGtto! Precure / スマイルプリキュア! 絵本の中はみんなチグハグ! / Smile Precure! Ehon no Naka wa Minna Chiguhagu! / ＨＵＧっと！プリキュア♡ふたりはプリキュア オールスターズメモリーズ / HUGtto! Precure ♡ Futari'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-08'
+    作例: 764
+    作画: '1girl 100%'
+  elements:
+    - {id: akagami, weight: sub, note: 'danbooru red_hair 52%', src: danbooru}
+    - {id: akame, weight: sub, note: 'danbooru red_eyes 52%', src: danbooru}
+    - {id: choker, weight: sub, note: 'danbooru choker 36%', src: danbooru, confidence: low}
+    - {id: mahou-shoujo, weight: sub, note: 'danbooru magical_girl 43%', src: danbooru, confidence: low}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 59%（共有 38% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: hino-rei
   name: 火野レイ
   kana: ひのれい
@@ -13013,6 +13124,29 @@
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 80%（共有 38% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: ken-masters
+  name: ケン・マスターズ
+  kana: けんますたーず
+  work: ストリートファイターII
+  year: 1991
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b9313-T4jq0jGXmmyN.png'
+    page: 'https://anilist.co/character/9313'
+    credit: AniList
+    media: 'トニカクカワイイ / Tonikaku Kawaii / ハイスコアガール / Hi Score Girl / ハイスコアガール II / Hi Score Girl II / 対ありでした。 ～お嬢さまは格闘ゲームなんてしない～ / Tai-Ari deshita.: Ojou-sama wa Kakutou Game nante Shinai / ストリートファイターII / Street F'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-08'
+    作例: 257
+    作画: '1boy 84%'
+  elements:
+    - {id: futomayu, weight: sub, note: 'danbooru thick_eyebrows 35%', src: danbooru, confidence: low}
+    - {id: kinniku, weight: sub, note: 'danbooru muscular 53%', src: danbooru}
+    - {id: kinpatsu, weight: sub, note: 'danbooru blonde_hair 75%（共有 15% のため比重を下げた）', src: danbooru}
+    - {id: tebukuro, weight: sub, note: 'danbooru gloves 53%', src: danbooru}
+  patterns: []
+
 - id: kenshirou
   name: ケンシロウ
   kana: けんしろう
@@ -16124,6 +16258,29 @@
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 95%（共有 44% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: lu-guang
+  name: 陸光
+  kana: るーぐぁん
+  work: 時光代理人
+  year: 2021
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b218267-dl2RO0rxGOAU.png'
+    page: 'https://anilist.co/character/218267'
+    credit: AniList
+    media: '时光代理人 / Shiguang Dailiren / 时光代理人 第二季 / Shiguang Dailiren II / 时光代理人英都篇 / Shiguang Dailiren: Yingdu Pian / 时光代理人 番外篇 / Shiguang Dailiren Special / 时光代理人 第三季 Part One / Shiguang Dailiren III Part One'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-08'
+    作例: 203
+    作画: '1boy 98%'
+  elements:
+    - {id: kusekke, weight: core, note: 'danbooru hair_between_eyes 68%', src: danbooru}
+    - {id: shirogami, weight: sub, note: 'danbooru white_hair 82%（共有 11% のため比重を下げた）', src: danbooru}
+    - {id: aome, weight: spice, note: 'danbooru blue_eyes 45%（共有 23% のため比重を下げた）', src: danbooru}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 95%（共有 38% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: lucina
   name: ルキナ
   kana: るきな
@@ -17426,6 +17583,30 @@
     - {id: shippo, weight: core, note: 'danbooru tail 62%', src: danbooru}
     - {id: kinpatsu, weight: sub, note: 'danbooru blonde_hair 93%（共有 15% のため比重を下げた）', src: danbooru}
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 48%（共有 38% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: midorikawa-nao
+  name: 緑川なお
+  kana: みどりかわなお
+  work: スマイルプリキュア！
+  year: 2012
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b53677-SFX3jU2epnbE.png'
+    page: 'https://anilist.co/character/53677'
+    credit: AniList
+    media: 'スマイルプリキュア / Smile Precure! / HUGっと！プリキュア / HUGtto! Precure / スマイルプリキュア! 絵本の中はみんなチグハグ! / Smile Precure! Ehon no Naka wa Minna Chiguhagu! / ＨＵＧっと！プリキュア♡ふたりはプリキュア オールスターズメモリーズ / HUGtto! Precure ♡ Futari'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-08'
+    作例: 893
+    作画: '1girl 100%'
+  elements:
+    - {id: midorigami, weight: core, note: 'danbooru green_hair 94%', src: danbooru}
+    - {id: mahou-shoujo, weight: sub, note: 'danbooru magical_girl 40%', src: danbooru, confidence: low}
+    - {id: midori-no-me, weight: sub, note: 'danbooru green_eyes 89%（共有 9% のため比重を下げた）', src: danbooru}
+    - {id: ponytail, weight: sub, note: 'danbooru ponytail 74%（共有 9% のため比重を下げた）', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 54%（共有 44% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: midorima-shintarou
@@ -21564,6 +21745,26 @@
     - {id: akame, weight: sub, note: 'danbooru red_eyes 62%（共有 14% のため比重を下げた）', src: danbooru}
     - {id: kurokami, weight: spice, note: 'danbooru black_hair 73%（共有 26% のため比重を下げた）', src: danbooru}
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 49%（共有 38% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: osaki-amana
+  name: 大崎甘奈
+  kana: おおさきあまな
+  work: アイドルマスター シャイニーカラーズ
+  year: 2019
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-08'
+    作例: 1008
+    作画: '1girl 100%'
+  elements:
+    - {id: kin-no-me, weight: core, note: 'danbooru yellow_eyes 67%', src: danbooru}
+    - {id: akagami, weight: sub, note: 'danbooru red_hair 46%', src: danbooru}
+    - {id: chapatsu, weight: sub, note: 'danbooru brown_hair 50%', src: danbooru}
+    - {id: regent, weight: sub, note: 'danbooru swept_bangs 50%', src: danbooru}
+    - {id: sakotsu, weight: sub, note: 'danbooru collarbone 39%', src: danbooru, confidence: low}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 85%（共有 44% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: oscar-de-jarjayes
@@ -27313,6 +27514,26 @@
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 63%（共有 38% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: sylvain
+  name: シルヴァン
+  kana: しるばん
+  work: ファイアーエムブレム風花雪月
+  year: 2019
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b183707-WNupHhV4FYe0.png'
+    page: 'https://anilist.co/character/183707'
+    credit: AniList
+    media: 'ファイアーエムブレム ヒーローズ 英雄たちの日常 / Fire Emblem Heroes: Eiyuutachi no Nichijou'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-08'
+    作例: 285
+    作画: '1boy 99%'
+  elements:
+    - {id: akagami, weight: sub, note: 'danbooru orange_hair 55%', src: danbooru}
+  patterns: []
+
 - id: symboli-rudolf
   name: シンボリルドルフ
   kana: しんぼりるどるふ
@@ -30222,6 +30443,23 @@
     - {id: aome, weight: spice, note: 'danbooru blue_eyes 72%（共有 23% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: victor-pokemon
+  name: ユウリ
+  kana: ゆうり
+  work: ポケットモンスター ソード・シールド
+  year: 2019
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-08'
+    作例: 80
+    作画: '1boy 96%'
+  elements:
+    - {id: chairo-no-me, weight: sub, note: 'danbooru brown_eyes 69%（共有 13% のため比重を下げた）', src: danbooru}
+    - {id: chapatsu, weight: sub, note: 'danbooru brown_hair 84%（共有 19% のため比重を下げた）', src: danbooru}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 70%（共有 38% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: vinegar-doppio
   name: ヴィネガー・ドッピオ
   kana: びねがーどっぴお
@@ -31175,6 +31413,28 @@
     - {id: kansatsu, weight: sub, note: '資料: 穂乃果の新しいアイドルグループを事前に観察してから加入したため。', src: gemini}
     - {id: teishinchou, weight: sub, note: '資料: 17歳で身長154cmという小柄な体格であるため。', src: gemini}
     - {id: kurokami, weight: spice, note: 'danbooru black_hair 88%（共有 26% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: yelan
+  name: 夜蘭
+  kana: いぇらん
+  work: 原神
+  year: 2022
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-08'
+    作例: 2780
+    作画: '1girl 100%'
+  elements:
+    - {id: aogami, weight: sub, note: 'danbooru blue_hair 79%（共有 8% のため比重を下げた）', src: danbooru}
+    - {id: bob-cut, weight: sub, note: 'danbooru bob_cut 39%', src: danbooru, confidence: low}
+    - {id: kyonyuu, weight: sub, note: 'danbooru large_breasts 67%（共有 8% のため比重を下げた）', src: danbooru}
+    - {id: messhu, weight: sub, note: 'danbooru multicolored_hair 39%', src: danbooru, confidence: low}
+    - {id: midori-no-me, weight: sub, note: 'danbooru green_eyes 69%（共有 9% のため比重を下げた）', src: danbooru}
+    - {id: tebukuro, weight: sub, note: 'danbooru gloves 56%', src: danbooru}
+    - {id: kurokami, weight: spice, note: 'danbooru black_hair 42%（共有 26% のため比重を下げた）', src: danbooru, confidence: low}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 78%（共有 38% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: ymir-shingeki
