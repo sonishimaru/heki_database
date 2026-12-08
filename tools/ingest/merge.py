@@ -100,6 +100,23 @@ GENERIC_TAGS = {
     # 属性ではなく、gerudo はゼルダの種族名で作品固有。
     "sleeveless_dress", "off_shoulder", "off-shoulder_shirt", "off-shoulder_dress",
     "torn_clothes", "fur-trimmed_jacket", "retro_artstyle", "gerudo",
+    # 104巡目。suggestions.yaml の 2 作品以上 59 種を全部見た結果。
+    # (a) 既存の見出し語の傘の下にあって足しても実例が増えない綴り。
+    #     報告した人物が全員その見出し語を持っていた（102巡目の数え方）。
+    "cigar", "obi", "white_robe", "scar_on_chest", "scar_on_arm", "rabbit_tail",
+    "fox_boy", "red_wings", "red_eyeliner", "hooded_jacket", "horn_ornament",
+    "white_fur",
+    # (b) 色や部位を足しただけの言い換え。基の語は既にここか見出し語にある。
+    "black_coat", "blue_dress", "brown_hat", "orange_hat", "white_apron",
+    "purple_flower", "star_print", "pearl_necklace", "bow_hairband",
+    "hair_beads", "hair_stick", "puffy_short_sleeves", "pinafore_dress",
+    "multicolored_skin", "two-tone_skin", "colored_extremities", "red_hands",
+    # (c) 描き方・表情・持ち物の瞬間で、人物の属性ではない。
+    "double-parted_bangs", "bright_pupils", "white_pupils", "eyelashes",
+    "surprised", "frown", "v", "sideboob", "holding_ball", "short_eyebrows",
+    "official_alternate_hairstyle", "mecha", "arm_cannon", "chest_jewel",
+    "traditional_halo", "headgear", "headpiece", "bindi", "cleft_chin",
+    "mole_on_neck", "fruit",
     "black_dress", "bamboo", "symbol-shaped_pupils", "cross-shaped_pupils",
     "slit_pupils", "summer_uniform",
     "pink_ribbon", "red_ribbon", "blue_ribbon",

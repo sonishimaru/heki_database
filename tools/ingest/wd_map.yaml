@@ -796,3 +796,12 @@ elements:
   hanekazari:
     # シーザー・カーヴェ・七詩ムメイ の 3 作品 3 件、最高 0.61。
     tags: [feather_hair_ornament, head_feathers]
+  # --- 104巡目。suggestions.yaml の 2 作品以上 59 種を全部見て 2 語だけ採った ---
+  oorubakku:
+    # 尾形百之助 0.57・鶴見篤四郎 0.39・ザック・フェア 0.39 の 2 作品 3 件。
+    # リーゼントは別の形なので傘にならない。
+    tags: [hair_slicked_back, slicked_back_hair]
+  kebukai:
+    # 両津勘吉 0.69・谷垣源次郎 0.36 の 2 作品 2 件。髭 は顔だけなので
+    # 体毛を指す語が無かった。
+    tags: [hairy, chest_hair, arm_hair]

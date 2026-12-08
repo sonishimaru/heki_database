@@ -1693,3 +1693,45 @@
 # 実例は 1 件も増えなかった。refresh_all はキューの順に取り直すので、
 # 先頭 38 名（アーニャ以降）が対象になり、報告した人物が入っていなかった。
 # 見出し語を足した後は --only に報告した人物を並べて走らせる。
+
+- id: oorubakku
+  name: オールバック
+  kana: おーるばっく
+  aliases: [撫で付け, 後ろ髪]
+  axis: appearance.hairstyle
+  summary: 前髪を後ろへ撫で付けた髪。額を隠さず出している。
+  effect: 隙のなさを形で見せる。崩れたときに素が出る。
+  pairs_with: [gunpuku, megane]
+  contrasts_with: [mekakure, kusekke]
+  tags: [応用]
+
+- id: kebukai
+  name: 毛深い
+  kana: けぶかい
+  aliases: [体毛, 胸毛]
+  axis: appearance.build
+  summary: 体毛の濃い身体。手入れされていない生の身体を見せている。
+  effect: 野性と年齢を同時に出す。整えた人物との対比に使える。
+  pairs_with: [bushouhige, kinniku, roujin]
+  contrasts_with: [bishounen, chuuseiteki]
+  tags: [応用]
+
+# 104巡目。suggestions.yaml に 2 作品以上で出ていた 59 種を全部見た。
+# 採ったのは 2 語だけ。残りの理由は以下。
+#
+# 傘の下にあって足しても実例が増えないもの（報告した人物が全員その見出し語を
+# 既に持っていた。102巡目に確かめた数え方で 0 人だった）:
+#   cigar → 煙草 / obi → 和装 / white_robe → ローブ / scar_on_chest・scar_on_arm
+#   → 傷跡 / rabbit_tail → 尻尾 / fox_boy → 獣耳 / red_wings → 翼 /
+#   red_eyeliner → 化粧 / hooded_jacket → パーカー / horn_ornament → 角
+#   （角の綴りについては 角 の項に先の判断がある）
+#
+# 誤って当たるもの:
+#   white_fur → ディミトリ 0.50 が引っ掛かるが、これは外套の毛皮であって
+#     獣の毛ではない。獣人 に入れると間違った要素になる。
+#   claws → フェリシア・リドリーの 2 名は 手 を持っていないが、claws は
+#     鉤爪で「手」とは別のファセット。1軸1ファセットに反するので入れない。
+#
+# 保留（通り語と言えるか自信が持てない。件数が増えてから決める）:
+#   tentacle_hair 3作品 / big_hair 3作品 / jester_cap 2作品 / head_fins 2作品 /
+#   claws 2作品 / arm_warmers 2作品 / blue_bodysuit 2作品
