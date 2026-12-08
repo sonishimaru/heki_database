@@ -2135,6 +2135,26 @@
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 51%（共有 38% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: asgore
+  name: アズゴア
+  kana: あずごあ
+  work: UNDERTALE
+  year: 2015
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-08'
+    作例: 123
+    作画: '1boy 93%'
+  elements:
+    - {id: bushouhige, weight: core, note: 'danbooru facial_hair 73%', src: danbooru}
+    - {id: jingai, weight: core, note: 'danbooru horns 82%', src: danbooru}
+    - {id: juujin, weight: core, note: 'danbooru furry 89%', src: danbooru}
+    - {id: tsuno, weight: core, note: 'danbooru horns 82%', src: danbooru}
+    - {id: kebukai, weight: sub, note: 'danbooru chest_hair 41%', src: danbooru, confidence: low}
+    - {id: kinpatsu, weight: sub, note: 'danbooru blonde_hair 85%（共有 15% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: ash-lynx
   name: アッシュ・リンクス
   kana: あっしゅりんくす
@@ -4000,6 +4020,30 @@
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 86%（共有 37% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: chrollo
+  name: クロロ・ルシルフル
+  kana: くろろるしるふる
+  work: HUNTER×HUNTER
+  year: 1998
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b58-USOmsz3nursi.jpg'
+    page: 'https://anilist.co/character/58'
+    credit: AniList
+    media: 'HUNTER×HUNTER (2011) / HUNTER×HUNTER / 劇場版 HUNTER×HUNTER 緋色の幻影（ファントム・ルージュ） / HUNTER×HUNTER: Phantom Rouge / HUNTER×HUNTER OVA'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-08'
+    作例: 336
+    作画: '1boy 97%'
+  elements:
+    - {id: piasu, weight: core, note: 'danbooru earrings 81%', src: danbooru}
+    - {id: kokuin, weight: sub, note: 'danbooru facial_mark 47%', src: danbooru}
+    - {id: kurome, weight: sub, note: 'danbooru black_eyes 54%', src: danbooru}
+    - {id: kurokami, weight: spice, note: 'danbooru black_hair 80%（共有 26% のため比重を下げた）', src: danbooru}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 77%（共有 38% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: chun-li
   name: 春麗
   kana: しゅんりー
@@ -4935,6 +4979,25 @@
     - {id: googuru, weight: sub, note: 'danbooru goggles 44%', src: danbooru, confidence: low}
     - {id: megane, weight: sub, note: 'danbooru round_eyewear 44%', src: danbooru, confidence: low}
     - {id: tebukuro, weight: sub, note: 'danbooru gloves 73%（共有 15% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: dr-ratio
+  name: ドクター・ラチオ
+  kana: どくたーらちお
+  work: 崩壊：スターレイル
+  year: 2023
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-08'
+    作例: 489
+    作画: '1boy 96%'
+  elements:
+    - {id: kusekke, weight: core, note: 'danbooru hair_between_eyes 66%', src: danbooru}
+    - {id: akame, weight: sub, note: 'danbooru red_eyes 46%', src: danbooru}
+    - {id: aogami, weight: sub, note: 'danbooru blue_hair 54%', src: danbooru}
+    - {id: tebukuro, weight: sub, note: 'danbooru gloves 45%', src: danbooru}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 80%（共有 38% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: dracule-mihawk
@@ -9895,6 +9958,28 @@
     - {id: doryokuka, weight: sub, note: '資料: 高坂穂乃果と同様に非常にエネルギッシュで努力家で活発であるが、行動を起こす前に他人の感情や意見を非常に配慮する点が異なる。', src: gemini}
     - {id: kin-no-me, weight: sub, note: 'danbooru yellow_eyes 55%', src: danbooru}
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 89%（共有 38% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: hoto-cocoa
+  name: 保登心愛
+  kana: ほとここあ
+  work: ご注文はうさぎですか？
+  year: 2011
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b84491-sxM637Dhh6yr.png'
+    page: 'https://anilist.co/character/84491'
+    credit: AniList
+    media: 'ご注文はうさぎですか？ / Gochuumon wa Usagi desu ka? / ご注文はうさぎですか？？ / Gochuumon wa Usagi desu ka?? / ご注文はうさぎですか？ BLOOM / Gochuumon wa Usagi desu ka? BLOOM / ご注文はうさぎですか?? ~Dear My Sister~ / Gochuumon wa Usagi des'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-08'
+    作例: 1313
+    作画: '1girl 100%'
+  elements:
+    - {id: murasaki-no-me, weight: core, note: 'danbooru purple_eyes 79%', src: danbooru}
+    - {id: akagami, weight: sub, note: 'danbooru orange_hair 49%', src: danbooru}
+    - {id: chapatsu, weight: sub, note: 'danbooru brown_hair 38%', src: danbooru, confidence: low}
   patterns: []
 
 - id: houjou-satoko
@@ -16618,6 +16703,26 @@
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 87%（共有 43% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: larry-pokemon
+  name: ラリー
+  kana: らりー
+  work: ポケットモンスター スカーレット・バイオレット
+  year: 2022
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-08'
+    作例: 68
+    作画: '1boy 97%'
+  elements:
+    - {id: messhu, weight: core, note: 'danbooru multicolored_hair 69%', src: danbooru}
+    - {id: futomayu, weight: sub, note: 'danbooru thick_eyebrows 40%', src: danbooru, confidence: low}
+    - {id: kurome, weight: sub, note: 'danbooru black_eyes 37%', src: danbooru, confidence: low}
+    - {id: shirogami, weight: sub, note: 'danbooru grey_hair 54%', src: danbooru}
+    - {id: kurokami, weight: spice, note: 'danbooru black_hair 85%（共有 26% のため比重を下げた）', src: danbooru}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 62%（共有 38% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: leafa
   name: リーファ
   kana: りーふぁ
@@ -16732,6 +16837,30 @@
     - {id: tebukuro, weight: sub, note: 'danbooru gloves 36%', src: danbooru, confidence: low}
     - {id: aome, weight: spice, note: 'danbooru blue_eyes 46%（共有 23% のため比重を下げた）', src: danbooru}
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 80%（共有 38% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: leona-heidern
+  name: レオナ・ハイデルン
+  kana: れおなはいでるん
+  work: ザ・キング・オブ・ファイターズ
+  year: 1997
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b52411-BUqLCEMeJvEq.png'
+    page: 'https://anilist.co/character/52411'
+    credit: AniList
+    media: 'ザ・キング・オブ・ファイターズ アナザーデイ / King of Fighters: Another Day / THE KING OF FIGHTERS ～A NEW BEGINNING～ / THE KING OF FIGHTERS: A NEW BEGINNING / KOF XV スペシャルショートアニメーション / KOF XV: Special Animated Short / ザ・キ'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-08'
+    作例: 1193
+    作画: '1girl 100%'
+  elements:
+    - {id: aogami, weight: core, note: 'danbooru blue_hair 82%', src: danbooru}
+    - {id: piasu, weight: sub, note: 'danbooru earrings 58%', src: danbooru}
+    - {id: ponytail, weight: sub, note: 'danbooru ponytail 85%（共有 9% のため比重を下げた）', src: danbooru}
+    - {id: tebukuro, weight: sub, note: 'danbooru gloves 71%（共有 16% のため比重を下げた）', src: danbooru}
+    - {id: aome, weight: spice, note: 'danbooru blue_eyes 76%（共有 22% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: leorio
@@ -21811,6 +21940,25 @@
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 43%（共有 38% のため比重を下げた）', src: danbooru, confidence: low}
   patterns: []
 
+- id: noi-dorohedoro
+  name: ノイ
+  kana: のい
+  work: ドロヘドロ
+  year: 2000
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-08'
+    作例: 356
+    作画: '1girl 100%'
+  elements:
+    - {id: kinniku, weight: core, note: 'danbooru muscular 68%', src: danbooru}
+    - {id: piasu, weight: core, note: 'danbooru earrings 63%', src: danbooru}
+    - {id: akame, weight: sub, note: 'danbooru red_eyes 72%（共有 14% のため比重を下げた）', src: danbooru}
+    - {id: shirogami, weight: sub, note: 'danbooru white_hair 59%', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 79%（共有 43% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: nonna
   name: ノンナ
   kana: のんな
@@ -24571,6 +24719,28 @@
     - {id: akame, weight: sub, note: 'danbooru red_eyes 77%（共有 14% のため比重を下げた）', src: danbooru}
     - {id: kinpatsu, weight: sub, note: 'danbooru blonde_hair 92%（共有 15% のため比重を下げた）', src: danbooru}
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 68%（共有 38% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: rydia
+  name: リディア
+  kana: りでぃあ
+  work: ファイナルファンタジーIV
+  year: 1991
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/15670.jpg'
+    page: 'https://anilist.co/character/15670'
+    credit: AniList
+    media: 戦闘妖精雪風 / Sentou Yousei Yukikaze
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-08'
+    作例: 799
+    作画: '1girl 100%'
+  elements:
+    - {id: midorigami, weight: core, note: 'danbooru green_hair 90%', src: danbooru}
+    - {id: midori-no-me, weight: sub, note: 'danbooru green_eyes 46%', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 60%（共有 43% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: ryomen-sukuna
@@ -28042,6 +28212,30 @@
     - {id: toshi-no-sa, weight: spice, note: '資料: 自身の2倍以上の年齢である加持に対して恋心を抱いている。', src: gemini}
   patterns: []
 
+- id: souseiseki
+  name: 蒼星石
+  kana: そうせいせき
+  work: ローゼンメイデン
+  year: 2002
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/1107.jpg'
+    page: 'https://anilist.co/character/1107'
+    credit: AniList
+    media: 'ローゼンメイデン / Rozen Maiden / ローゼンメイデン ~ トロイメント / Rozen Maiden: Träumend / ローゼンメイデン (2013) / Rozen Maiden (2013) / ローゼンメイデン オーベルテューレ / Rozen Maiden: Ouvertüre'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-08'
+    作例: 774
+    作画: '1girl 100%'
+  elements:
+    - {id: heterochromia, weight: core, note: 'danbooru heterochromia 70%', src: danbooru}
+    - {id: akame, weight: sub, note: 'danbooru red_eyes 42%', src: danbooru, confidence: low}
+    - {id: chapatsu, weight: sub, note: 'danbooru brown_hair 83%（共有 19% のため比重を下げた）', src: danbooru}
+    - {id: midori-no-me, weight: sub, note: 'danbooru green_eyes 43%', src: danbooru, confidence: low}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 81%（共有 38% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: sousuke-aizen
   name: 藍染惣右介
   kana: あいぜんそうすけ
@@ -28247,6 +28441,29 @@
     - {id: mafuraa, weight: sub, note: 'danbooru scarf 46%', src: danbooru}
     - {id: kurokami, weight: spice, note: 'danbooru black_hair 41%（共有 26% のため比重を下げた）', src: danbooru, confidence: low}
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 75%（共有 38% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: suigintou
+  name: 水銀燈
+  kana: すいぎんとう
+  work: ローゼンメイデン
+  year: 2002
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b1072-qj1qGbO5FKN4.png'
+    page: 'https://anilist.co/character/1072'
+    credit: AniList
+    media: 'ローゼンメイデン / Rozen Maiden / ローゼンメイデン ~ トロイメント / Rozen Maiden: Träumend / ローゼンメイデン (2013) / Rozen Maiden (2013) / ローゼンメイデン オーベルテューレ / Rozen Maiden: Ouvertüre'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-08'
+    作例: 3179
+    作画: '1girl 100%'
+  elements:
+    - {id: akame, weight: sub, note: 'danbooru red_eyes 45%', src: danbooru}
+    - {id: shirogami, weight: sub, note: 'danbooru grey_hair 46%', src: danbooru}
+    - {id: tsubasa, weight: sub, note: 'danbooru wings 51%', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 76%（共有 43% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: suiseiseki
@@ -32048,6 +32265,24 @@
     - {id: shirogami, weight: sub, note: 'danbooru grey_hair 45%', src: danbooru, confidence: low}
   patterns: []
 
+- id: wolf-odonnell
+  name: ウルフ・オドネル
+  kana: うるふおどねる
+  work: スターフォックス
+  year: 1997
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-08'
+    作例: 51
+    作画: '1boy 96%'
+  elements:
+    - {id: gantai, weight: core, note: 'danbooru eyepatch 67%', src: danbooru}
+    - {id: juujin, weight: core, note: 'danbooru furry 88%', src: danbooru}
+    - {id: akame, weight: sub, note: 'danbooru red_eyes 37%', src: danbooru, confidence: low}
+    - {id: kemomimi, weight: sub, note: 'danbooru animal_ears 45%', src: danbooru}
+  patterns: []
+
 - id: wolfwood
   name: ニコラス・D・ウルフウッド
   kana: にこらすでぃーうるふうっど
@@ -32414,6 +32649,30 @@
     - {id: kin-no-me, weight: core, note: 'danbooru yellow_eyes 77%', src: danbooru}
     - {id: namida-bokuro, weight: core, note: 'danbooru mole_under_eye 66%', src: danbooru}
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 73%（共有 38% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: yamada-tae
+  name: 山田たえ
+  kana: やまだたえ
+  work: ゾンビランドサガ
+  year: 2018
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/n127650-sJrUSwE4taUC.png'
+    page: 'https://anilist.co/character/127650'
+    credit: AniList
+    media: 'ゾンビランドサガ / Zombie Land Saga / ゾンビランドサガ リベンジ / Zombie Land Saga: Revenge / ゾンビランドサガ ゆめぎんがパラダイス / Zombie Land Saga: Yume Ginga Paradise / 佐賀事変 / Saga Jihen'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-08'
+    作例: 190
+    作画: '1girl 100%'
+  elements:
+    - {id: kusekke, weight: core, note: 'danbooru hair_between_eyes 75%', src: danbooru}
+    - {id: akame, weight: sub, note: 'danbooru red_eyes 87%（共有 14% のため比重を下げた）', src: danbooru}
+    - {id: houtai, weight: sub, note: 'danbooru bandages 55%', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 96%（共有 43% のため比重を下げた）', src: danbooru}
+    - {id: kurokami, weight: spice, note: 'danbooru black_hair 94%（共有 26% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: yamaguchi-tadashi

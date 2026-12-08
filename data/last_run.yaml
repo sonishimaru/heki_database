@@ -3,21 +3,20 @@
 # 掘らずに分かる。tools/report.py run で整形して表示できる。
 
 date: '2026-12-08'
-処理した id: kabu-pokemon reinhardt-overwatch togata-mirio rei-hokuto alex-louis-armstrong
-  goredolf-musik kiawe-pokemon professor-kukui tuxedo-kamen shinazugawa-genya rengoku-kyojuro
-  misaka-mikoto
+処理した id: wolf-odonnell larry-pokemon asgore yamada-tae chrollo noi-dorohedoro dr-ratio
+  souseiseki rydia leona-heidern hoto-cocoa suigintou
 対象: 12
 完了: 12
 失敗: []
 レーン:
-  資料: 0 / 5
+  資料: 0 / 7
   識別: 0 / 12
 レーンの理由:
   資料: Gemini の残高が尽きています。AI Studio（https://ai.studio/projects）で課金を確認してください。
   識別: Gemini の残高が尽きています。AI Studio（https://ai.studio/projects）で課金を確認してください。
 取得元:
   danbooru: 12 / 12
-  anilist: 5 / 6
+  anilist: 7 / 9
 再試行: 0
 取得元の理由:
   anilist: 'HTTP 404: https://graphql.anilist.co'
