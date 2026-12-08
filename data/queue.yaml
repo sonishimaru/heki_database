@@ -11379,3 +11379,76 @@ characters:
     year: 2002
     danbooru: suigintou
     anilist: Suigintou
+
+  # 78期目（8名・年代の偏りを狙った回）。
+  #
+  # 逆引きの語を「絵柄の年代」に変えた。retro_artstyle 1980s_(style)
+  # 1990s_(style) oldschool sepia film_grain halftone screentones の 8 語。
+  # **1980s_(style)・1990s_(style)・oldschool・retro_artstyle は狙った通りに
+  # 古い人物を返した**（セーラームーン 1991・Zガンダム 1985・ガンダムZZ 1986・
+  # ダーティペア 1985・天地無用！ 1992・らんま1/2 1987）。
+  # sepia・film_grain・halftone・screentones は絵の加工の語なので年代と関係なく、
+  # 艦これやブルアカが出た。年代を狙うなら style 系の 4 語を使う。
+  #
+  # ガンダム・ザク・Zガンダム・νガンダム・VF-1・オプティマスプライム・
+  # メガトロン・バックベアードは人物ではないので外した（機動兵器と妖怪の目玉）。
+  # 早乙女乱馬は既収録だった。
+  #
+  # 候補 96 件から 8 名を測り、全員が下限 20 枚を超えていた（最小は
+  # ケイ 70）。**1980年代の人物でも 70〜200 枚はある**ので、116巡目に下限を
+  # 20 へ下げた判断がここでも効いている（下限 50 なら 2 名落ちていた）。
+  # 作品の上限 3 名は守っている（セーラームーン 3・ダーティペア 2・ガンダムは
+  # Z と ZZ で別作品）。
+  - id: kei-dirty-pair
+    name: ケイ
+    kana: けい
+    work: ダーティペア
+    year: 1985
+    danbooru: kei_(dirty_pair)
+  - id: yuri-dirty-pair
+    name: ユリ
+    kana: ゆり
+    work: ダーティペア
+    year: 1985
+    danbooru: yuri_(dirty_pair)
+  - id: quattro-bajeena
+    name: クワトロ・バジーナ
+    kana: くわとろばじーな
+    work: 機動戦士Zガンダム
+    year: 1985
+    danbooru: quattro_bajeena
+    anilist: Quattro Bajeena
+  - id: ryouko-tenchi
+    name: 魎呼
+    kana: りょうこ
+    work: 天地無用！
+    year: 1992
+    danbooru: ryouko_(tenchi_muyou!)
+  - id: elpeo-puru
+    name: エルピー・プル
+    kana: えるぴーぷる
+    work: 機動戦士ガンダムZZ
+    year: 1986
+    danbooru: elpeo_puru
+    anilist: Elpeo Puru
+  - id: sailor-jupiter
+    name: セーラージュピター
+    kana: せーらーじゅぴたー
+    work: 美少女戦士セーラームーン
+    year: 1991
+    danbooru: sailor_jupiter
+    anilist: Sailor Jupiter
+  - id: sailor-mars
+    name: セーラーマーズ
+    kana: せーらーまーず
+    work: 美少女戦士セーラームーン
+    year: 1991
+    danbooru: sailor_mars
+    anilist: Sailor Mars
+  - id: sailor-venus
+    name: セーラーヴィーナス
+    kana: せーらーびーなす
+    work: 美少女戦士セーラームーン
+    year: 1991
+    danbooru: sailor_venus
+    anilist: Sailor Venus
