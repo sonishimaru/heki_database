@@ -11618,3 +11618,122 @@ characters:
     year: 1996
     danbooru: hoshino_ruri
     anilist: Ruri Hoshino
+
+  # 81期目・82期目（15名・年代狙いの 3 回目）。
+  # style 系 4 語を limit 150 まで掘った（118巡目 limit 30 → 119巡目 80 →
+  # 今回 150）。候補 200 件から 24 名を測って、下限 20 枚を切った 9 名を
+  # 落として 15 名。1979〜1997年に収まっている。
+  #
+  # **掘るほど下限で落ちる割合が上がる。** limit 80 では 24 名のうち 3 名
+  # （12%）だったが、limit 150 では 9 名（38%）になった。落ちたのは
+  # 柾木天地 1・レコア・ロンド 5・ジェリド・メサ 6・レイナ・アーシタ 6・
+  # ロイ・フォッカー 6・マクシミリアン・ジーナス 12・真備清音 13・
+  # パプテマス・シロッコ 18・ガウリイ・ガブリエフ 18。
+  # 古い作品の男性脇役はとくに作例が少ない（Zガンダムの男性 3 名が全滅）。
+  # 年代狙いで取れる人数には天井があると見ておく。
+  #
+  # 作品の上限 3 名は守っている（うる星やつら 3・ほか 1 名ずつ）。
+  # --- 81期目
+  - id: oyuki-urusei
+    name: お雪
+    kana: おゆき
+    work: うる星やつら
+    year: 1981
+    danbooru: oyuki_(urusei_yatsura)
+  - id: fujinami-ryuunosuke
+    name: 藤波竜之介
+    kana: ふじなみりゅうのすけ
+    work: うる星やつら
+    year: 1981
+    danbooru: fujinami_ryuunosuke
+    anilist: Ryuunosuke Fujinami
+  - id: jung-freud
+    name: ユング・フロイト
+    kana: ゆんぐふろいと
+    work: トップをねらえ！
+    year: 1988
+    danbooru: jung_freud
+    anilist: Jung Freud
+  - id: elle-vianno
+    name: エル・ビアンノ
+    kana: えるびあんの
+    work: 機動戦士ガンダムZZ
+    year: 1986
+    danbooru: elle_vianno
+    anilist: Elle Vianno
+  - id: hakubi-washuu
+    name: 鷲羽
+    kana: わしゅう
+    work: 天地無用！
+    year: 1992
+    danbooru: hakubi_washuu
+    anilist: Washuu Hakubi
+  - id: maria-tachibana
+    name: マリア・タチバナ
+    kana: まりあたちばな
+    work: サクラ大戦
+    year: 1996
+    danbooru: maria_tachibana
+    anilist: Maria Tachibana
+  - id: amelia-slayers
+    name: アメリア
+    kana: あめりあ
+    work: スレイヤーズ
+    year: 1990
+    danbooru: amelia_wil_tesla_seyruun
+    anilist: Amelia Wil Tesla Seyruun
+  - id: christina-mackenzie
+    name: クリスチーナ・マッケンジー
+    kana: くりすちーなまっけんじー
+    work: 機動戦士ガンダム0080
+    year: 1989
+    danbooru: christina_mackenzie
+    anilist: Christina Mackenzie
+  - id: benten-urusei
+    name: 弁天
+    kana: べんてん
+    work: うる星やつら
+    year: 1981
+    danbooru: benten_(urusei_yatsura)
+  - id: fraw-bow
+    name: フラウ・ボゥ
+    kana: ふらうぼう
+    work: 機動戦士ガンダム
+    year: 1979
+    danbooru: fraw_bow
+    anilist: Fraw Bow
+  - id: fujisaki-shiori
+    name: 藤崎詩織
+    kana: ふじさきしおり
+    work: ときめきメモリアル
+    year: 1994
+    danbooru: fujisaki_shiori
+    anilist: Shiori Fujisaki
+  - id: urd
+    name: ウルド
+    kana: うるど
+    work: ああっ女神さまっ
+    year: 1988
+    danbooru: urd_(aa_megami-sama)
+
+  # --- 82期目
+  - id: sailor-pluto
+    name: セーラープルート
+    kana: せーらーぷるーと
+    work: 美少女戦士セーラームーン
+    year: 1993
+    danbooru: sailor_pluto
+    anilist: Sailor Pluto
+  - id: ayanokouji-rem
+    name: 綾小路麗夢
+    kana: あやのこうじれむ
+    work: ドリームハンター麗夢
+    year: 1985
+    danbooru: ayanokouji_rem
+    anilist: Rem Ayanokouji
+  - id: feena-grandia
+    name: フィーナ
+    kana: ふぃーな
+    work: グランディア
+    year: 1997
+    danbooru: feena_(grandia)

@@ -381,6 +381,12 @@ def report_images(db: dict) -> None:
         "ホロライブ": ["ホロのぐらふぃてぃ", "holonograffiti", "hololive", "ゾンちゅう"],
     }
 
+    GREEK_LOOKALIKE = {
+        "Α": "a", "Β": "b", "Ε": "e", "Ζ": "z", "Η": "h", "Ι": "i",
+        "Κ": "k", "Μ": "m", "Ν": "n", "Ο": "o", "Ρ": "p", "Τ": "t",
+        "Υ": "y", "Χ": "x",
+    }
+
     def norm(text: str) -> str:
         # 84巡目に NFKC を通すようにした。マジンガーＺ（全角）と マジンガーZ、
         # 銀河鉄道９９９ と 銀河鉄道999 のように、同じ題が全角・半角の違いだけで
@@ -390,6 +396,13 @@ def report_images(db: dict) -> None:
             # ハイスクールD×D と ハイスクールDxD のような掛け算記号の違いを吸収する
             if ch in "×✕╳":
                 out.append("x")
+            elif ch in GREEK_LOOKALIKE:
+                # 120巡目。ファ・ユイリィとフォウ・ムラサメ（どちらも肖像は
+                # 正しい）が引っ掛かった。AniList の題が 機動戦士Ζガンダム で、
+                # Ζ がギリシャ文字のゼータ。こちらは ラテン文字の Z。NFKC は
+                # ギリシャ文字をラテン文字へ寄せないので別物と判定される。
+                # 見た目が同じ大文字だけを寄せる。
+                out.append(GREEK_LOOKALIKE[ch])
             elif ch == "ー":
                 # 114巡目。長音符を区切りに使う題があり、そこで食い違っていた。
                 # 真・女神転生III NOCTURNE（こちら）と 真・女神転生IIIーNOCTURNE
