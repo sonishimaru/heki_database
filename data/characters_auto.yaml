@@ -2544,12 +2544,12 @@
     media: '新世紀エヴァンゲリオン / Shin Seiki Evangelion / 新世紀エヴァンゲリオン劇場版 Air/まごころを、君に / Shin Seiki Evangelion Movie: Air / Magokoro wo, Kimi ni / ヱヴァンゲリヲン新劇場版:序 / Evangelion Shin Movie: Jo / ヱヴァンゲリヲン新劇場版:破 / Evangelion S'
   analysis:
     method: danbooru+auto
-    date: '2026-12-07'
-    作例: 5734
+    date: '2026-12-09'
+    作例: 5735
     作画: '1girl 100%'
   elements:
-    - {id: aogami, weight: core, note: 'danbooru blue_hair 84%', src: danbooru}
     - {id: akame, weight: sub, note: 'danbooru red_eyes 80%（共有 14% のため比重を下げた）', src: danbooru}
+    - {id: aogami, weight: sub, note: 'danbooru blue_hair 84%（共有 8% のため比重を下げた）', src: danbooru}
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 79%（共有 38% のため比重を下げた）', src: danbooru}
   patterns: []
 
@@ -5621,15 +5621,15 @@
     media: 'Re:ゼロから始める異世界生活 / Re:Zero kara Hajimeru Isekai Seikatsu / Re:ゼロから始める異世界生活 2nd Season / Re:Zero kara Hajimeru Isekai Seikatsu 2nd Season / Re:ゼロから始める異世界生活 2nd Season Part 2 / Re:Zero kara Hajimeru Isek'
   analysis:
     method: danbooru+auto
-    date: '2026-12-07'
-    作例: 3012
+    date: '2026-12-09'
+    作例: 3013
     作画: '1girl 100%'
   elements:
     - {id: erufu, weight: core, note: 'danbooru pointy_ears 71%', src: danbooru}
     - {id: mitsuami, weight: core, note: 'danbooru braid 60%', src: danbooru}
     - {id: murasaki-no-me, weight: core, note: 'danbooru purple_eyes 87%', src: danbooru}
     - {id: shirogami, weight: sub, note: 'danbooru white_hair 54%', src: danbooru}
-    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 92%（共有 44% のため比重を下げた）', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 92%（共有 43% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: emiya-archer
@@ -7323,7 +7323,7 @@
     media: '未来日記 / Mirai Nikki / 未来日記リダイヤル / Mirai Nikki: Redial / Mirai Nikki OVA / 未来日記 裏未来日記 / Mirai Nikki: Ura Mirai Nikki'
   analysis:
     method: danbooru+auto
-    date: '2026-12-08'
+    date: '2026-12-09'
     作例: 571
     作画: '1girl 100%'
   elements:
@@ -13046,7 +13046,7 @@
     media: '銀魂 / Gintama / 斉木楠雄のΨ難 2 / Saiki Kusuo no Ψ-nan 2 / 銀魂゜ / Gintama° / 銀魂’ / Gintama'' / 銀魂’延長戦 / Gintama'': Enchousen'
   analysis:
     method: danbooru+knowledge+auto
-    date: '2026-12-07'
+    date: '2026-12-09'
     作例: 491
     作画: '1girl 98%'
   elements:
@@ -13572,8 +13572,8 @@
     media: '魔法少女まどか☆マギカ / Mahou Shoujo Madoka☆Magica / 劇場版 魔法少女まどか☆マギカ 叛逆の物語 / Mahou Shoujo Madoka☆Magica: Hangyaku no Monogatari / マギアレコード 魔法少女まどか☆マギカ外伝 / Magia Record: Mahou Shoujo Madoka☆Magica Gaiden / 劇場版 魔法'
   analysis:
     method: danbooru+auto
-    date: '2026-12-06'
-    作例: 7869
+    date: '2026-12-09'
+    作例: 7872
     作画: '1girl 99%'
   elements:
     - {id: pinku-gami, weight: core, note: 'danbooru pink_hair 86%', src: danbooru}
@@ -13581,7 +13581,7 @@
     - {id: choker, weight: sub, note: 'danbooru choker 39%', src: danbooru, confidence: low}
     - {id: mahou-shoujo, weight: sub, note: 'danbooru magical_girl 47%', src: danbooru}
     - {id: momoiro-no-me, weight: sub, note: 'danbooru pink_eyes 51%', src: danbooru}
-    - {id: tebukuro, weight: sub, note: 'danbooru gloves 54%', src: danbooru}
+    - {id: tebukuro, weight: sub, note: 'danbooru gloves 53%', src: danbooru}
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 37%（共有 38% のため比重を下げた）', src: danbooru, confidence: low}
   patterns: []
 
@@ -19695,7 +19695,7 @@
     media: とある魔術の禁書目録 / Toaru Majutsu no Index / とある科学の超電磁砲 / Toaru Kagaku no Railgun / とある魔術の禁書目録II / Toaru Majutsu no Index II / とある科学の超電磁砲S / Toaru Kagaku no Railgun S / とある魔術の禁書目録III / Toaru Majutsu no Index
   analysis:
     method: danbooru+auto
-    date: '2026-12-08'
+    date: '2026-12-09'
     作例: 4811
     作画: '1girl 100%'
   elements:
@@ -20942,8 +20942,8 @@
     media: '涼宮ハルヒの憂鬱 / Suzumiya Haruhi no Yuuutsu / 涼宮ハルヒの消失 / Suzumiya Haruhi no Shoushitsu / Suzumiya Haruhi no Yuuutsu (2009) / 長門有希ちゃんの消失 / Nagato Yuki-chan no Shoushitsu / 涼宮ハルヒちゃんの憂鬱 / Suzumiya Haruhi-chan'
   analysis:
     method: danbooru+auto
-    date: '2026-12-08'
-    作例: 4613
+    date: '2026-12-09'
+    作例: 4614
     作画: '1girl 100%'
   elements:
     - {id: chairo-no-me, weight: sub, note: 'danbooru brown_eyes 37%', src: danbooru, confidence: low}
@@ -20965,14 +20965,14 @@
     media: 'イジらないで、長瀞さん / Ijiranaide, Nagatoro-san / イジらないで、長瀞さん 2nd Attack / Ijiranaide, Nagatoro-san 2nd Attack / 長瀞さんを、イジりたいっ！！ / Nagatoro-san wo, Ijiritai!! / イジらないで、長瀞さん 2nd Attack ミニアニメ / Ijiranaide, Nagato'
   analysis:
     method: danbooru+auto
-    date: '2026-12-07'
+    date: '2026-12-09'
     作例: 1279
     作画: '1girl 100%'
   elements:
     - {id: kasshoku, weight: core, note: 'danbooru tan 86%', src: danbooru}
-    - {id: chairo-no-me, weight: sub, note: 'danbooru brown_eyes 70%（共有 13% のため比重を下げた）', src: danbooru}
-    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 85%（共有 44% のため比重を下げた）', src: danbooru}
-    - {id: kurokami, weight: spice, note: 'danbooru black_hair 84%（共有 26% のため比重を下げた）', src: danbooru}
+    - {id: chairo-no-me, weight: sub, note: 'danbooru brown_eyes 70%（共有 12% のため比重を下げた）', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 85%（共有 43% のため比重を下げた）', src: danbooru}
+    - {id: kurokami, weight: spice, note: 'danbooru black_hair 84%（共有 25% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: nagisa-kaworu
@@ -24767,12 +24767,12 @@
   summary: （要記入）
   analysis:
     method: danbooru+auto
-    date: '2026-12-08'
+    date: '2026-12-09'
     作例: 771
     作画: '1boy 97%'
   elements:
     - {id: messhu, weight: core, note: 'danbooru multicolored_hair 84%', src: danbooru}
-    - {id: akagami, weight: sub, note: 'danbooru red_hair 63%（共有 8% のため比重を下げた）', src: danbooru}
+    - {id: akagami, weight: sub, note: 'danbooru red_hair 63%（共有 9% のため比重を下げた）', src: danbooru}
     - {id: buki, weight: sub, note: 'danbooru weapon 50%', src: danbooru}
     - {id: gaitou, weight: sub, note: 'danbooru cape 43%', src: danbooru, confidence: low}
     - {id: kinpatsu, weight: sub, note: 'danbooru blonde_hair 78%（共有 15% のため比重を下げた）', src: danbooru}
@@ -26212,14 +26212,14 @@
     media: '魔法少女まどか☆マギカ / Mahou Shoujo Madoka☆Magica / 劇場版 魔法少女まどか☆マギカ 叛逆の物語 / Mahou Shoujo Madoka☆Magica: Hangyaku no Monogatari / マギアレコード 魔法少女まどか☆マギカ外伝 / Magia Record: Mahou Shoujo Madoka☆Magica Gaiden / 劇場版 魔法'
   analysis:
     method: danbooru+auto
-    date: '2026-12-06'
+    date: '2026-12-09'
     作例: 3715
     作画: '1girl 99%'
   elements:
-    - {id: akagami, weight: sub, note: 'danbooru red_hair 83%（共有 8% のため比重を下げた）', src: danbooru}
+    - {id: akagami, weight: sub, note: 'danbooru red_hair 83%（共有 9% のため比重を下げた）', src: danbooru}
     - {id: akame, weight: sub, note: 'danbooru red_eyes 71%（共有 14% のため比重を下げた）', src: danbooru}
     - {id: mahou-shoujo, weight: sub, note: 'danbooru magical_girl 38%', src: danbooru, confidence: low}
-    - {id: ponytail, weight: sub, note: 'danbooru ponytail 69%（共有 8% のため比重を下げた）', src: danbooru}
+    - {id: ponytail, weight: sub, note: 'danbooru ponytail 69%（共有 9% のため比重を下げた）', src: danbooru}
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 94%（共有 43% のため比重を下げた）', src: danbooru}
   patterns: []
 
@@ -28023,15 +28023,15 @@
     media: とある魔術の禁書目録 / Toaru Majutsu no Index / とある科学の超電磁砲 / Toaru Kagaku no Railgun / とある魔術の禁書目録II / Toaru Majutsu no Index II / とある科学の超電磁砲S / Toaru Kagaku no Railgun S / とある魔術の禁書目録III / Toaru Majutsu no Index
   analysis:
     method: danbooru+auto
-    date: '2026-12-06'
+    date: '2026-12-09'
     作例: 1209
     作画: '1girl 100%'
   elements:
     - {id: twintail, weight: core, note: 'danbooru twintails 86%', src: danbooru}
-    - {id: chairo-no-me, weight: sub, note: 'danbooru brown_eyes 69%（共有 14% のため比重を下げた）', src: danbooru}
+    - {id: chairo-no-me, weight: sub, note: 'danbooru brown_eyes 69%（共有 12% のため比重を下げた）', src: danbooru}
     - {id: chapatsu, weight: sub, note: 'danbooru brown_hair 84%（共有 19% のため比重を下げた）', src: danbooru}
-    - {id: seifuku, weight: sub, note: 'danbooru school_uniform 60%（共有 16% のため比重を下げた）', src: danbooru}
-    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 68%（共有 44% のため比重を下げた）', src: danbooru}
+    - {id: seifuku, weight: sub, note: 'danbooru school_uniform 60%（共有 14% のため比重を下げた）', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 68%（共有 43% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: shirakami-fubuki
@@ -31405,8 +31405,8 @@
     media: '魔法少女まどか☆マギカ / Mahou Shoujo Madoka☆Magica / 劇場版 魔法少女まどか☆マギカ 叛逆の物語 / Mahou Shoujo Madoka☆Magica: Hangyaku no Monogatari / マギアレコード 魔法少女まどか☆マギカ外伝 / Magia Record: Mahou Shoujo Madoka☆Magica Gaiden / 劇場版 魔法'
   analysis:
     method: danbooru+auto
-    date: '2026-12-06'
-    作例: 5392
+    date: '2026-12-09'
+    作例: 5395
     作画: '1girl 99%'
   elements:
     - {id: kin-no-me, weight: core, note: 'danbooru yellow_eyes 71%', src: danbooru}
