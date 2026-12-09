@@ -1902,3 +1902,10 @@
 #   人外 ← merfolk・head_fins / 無精髭 ← mustache_stubble
 #   ヘッドホン ← animal_ear_headphones / 獣耳 ← wolf_boy / 獣人 ← grey_fur
 #   化粧 ← eyeliner / 鎧 ← bikini_armor
+#
+# 当て直し（only で 7 件）の結果: 予想した 7 名ちょうどに付いた。
+#   ブルック afro 93% ／ センシ dwarf 91% ／ 両津勘吉 huge_eyebrows 89%
+#   フェリシア claws 45% ／ リドリー claws 47%
+#   クレイジー・オリー zombie 94% ／ 山田たえ zombie 44%
+# 「報告した人物のうちその見出し語を持っていない人数＝新しい実例の数」は
+# これで 5 回連続で的中（102・110・117・111巡目の当て直し・121巡目）。
