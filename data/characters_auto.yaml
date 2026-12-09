@@ -3560,11 +3560,12 @@
   summary: （要記入）
   analysis:
     method: danbooru+auto
-    date: '2026-12-08'
+    date: '2026-12-09'
     作例: 225
     作画: '1boy 96%'
   elements:
-    - {id: kurokami, weight: spice, note: 'danbooru black_hair 74%（共有 26% のため比重を下げた）', src: danbooru}
+    - {id: afuro, weight: core, note: 'danbooru afro 93%', src: danbooru}
+    - {id: kurokami, weight: spice, note: 'danbooru black_hair 74%（共有 25% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: bruno-bucciarati
@@ -6311,13 +6312,14 @@
   summary: （要記入）
   analysis:
     method: danbooru+auto
-    date: '2026-12-07'
-    作例: 1493
+    date: '2026-12-09'
+    作例: 1494
     作画: '1girl 100%'
   elements:
-    - {id: aogami, weight: core, note: 'danbooru blue_hair 76%', src: danbooru}
     - {id: kemomimi, weight: core, note: 'danbooru animal_ears 95%', src: danbooru}
     - {id: shippo, weight: core, note: 'danbooru tail 81%', src: danbooru}
+    - {id: aogami, weight: sub, note: 'danbooru blue_hair 76%（共有 8% のため比重を下げた）', src: danbooru}
+    - {id: kagizume, weight: sub, note: 'danbooru claws 45%', src: danbooru, confidence: low}
     - {id: aome, weight: spice, note: 'danbooru blue_eyes 45%（共有 23% のため比重を下げた）', src: danbooru, confidence: low}
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 82%（共有 43% のため比重を下げた）', src: danbooru}
   patterns: []
@@ -16732,20 +16734,21 @@
     media: '魔王2099 / Maou 2099 / ホロのぐらふぃてぃ / Holo no Graffiti / ゾンちゅう～ゾンビJKはゲーム配信中～ / Zonchuu: Zombie JK wa Game Haishinchuu'
   analysis:
     method: danbooru+auto
-    date: '2026-12-08'
-    作例: 1319
+    date: '2026-12-09'
+    作例: 1322
     作画: '1girl 99%'
   elements:
     - {id: heterochromia, weight: core, note: 'danbooru heterochromia 68%', src: danbooru}
     - {id: kin-no-me, weight: core, note: 'danbooru yellow_eyes 69%', src: danbooru}
     - {id: messhu, weight: core, note: 'danbooru multicolored_hair 87%', src: danbooru}
+    - {id: zonbi, weight: core, note: 'danbooru zombie 94%', src: danbooru}
     - {id: ahoge, weight: sub, note: 'danbooru ahoge 39%', src: danbooru, confidence: low}
-    - {id: akagami, weight: sub, note: 'danbooru red_hair 93%（共有 8% のため比重を下げた）', src: danbooru}
+    - {id: akagami, weight: sub, note: 'danbooru red_hair 93%（共有 9% のため比重を下げた）', src: danbooru}
     - {id: akame, weight: sub, note: 'danbooru red_eyes 60%', src: danbooru}
     - {id: odango, weight: sub, note: 'danbooru hair_bun 44%', src: danbooru, confidence: low}
     - {id: pinku-gami, weight: sub, note: 'danbooru pink_hair 46%', src: danbooru}
     - {id: shirogami, weight: sub, note: 'danbooru grey_hair 49%', src: danbooru}
-    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 51%（共有 44% のため比重を下げた）', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 51%（共有 43% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: kuririn
@@ -25117,10 +25120,11 @@
   summary: （要記入）
   analysis:
     method: danbooru+auto
-    date: '2026-12-05'
+    date: '2026-12-09'
     作例: 38
     作画: '1girl 58%'
   elements:
+    - {id: kagizume, weight: sub, note: 'danbooru claws 47%', src: danbooru}
     - {id: ponytail, weight: sub, note: 'danbooru ponytail 39%', src: danbooru, confidence: low}
     - {id: shippo, weight: sub, note: 'danbooru tail 39%', src: danbooru, confidence: low}
     - {id: tsubasa, weight: sub, note: 'danbooru wings 55%', src: danbooru}
@@ -25670,16 +25674,17 @@
   summary: （要記入）
   analysis:
     method: danbooru+auto
-    date: '2026-12-08'
+    date: '2026-12-09'
     作例: 27
     作画: '1boy 96%'
   elements:
     - {id: bushouhige, weight: core, note: 'danbooru stubble 93%', src: danbooru}
+    - {id: futomayu, weight: core, note: 'danbooru huge_eyebrows 89%', src: danbooru}
     - {id: kebukai, weight: core, note: 'danbooru arm_hair 74%', src: danbooru}
     - {id: kinniku, weight: core, note: 'danbooru muscular 78%', src: danbooru}
     - {id: keikan, weight: sub, note: 'danbooru police 44%', src: danbooru, confidence: low}
-    - {id: kurokami, weight: spice, note: 'danbooru black_hair 81%（共有 26% のため比重を下げた）', src: danbooru}
-    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 96%（共有 37% のため比重を下げた）', src: danbooru}
+    - {id: kurokami, weight: spice, note: 'danbooru black_hair 81%（共有 25% のため比重を下げた）', src: danbooru}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 96%（共有 38% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: ryougi-shiki
@@ -27157,11 +27162,12 @@
     media: ダンジョン飯 / Dungeon Meshi / ダンジョン飯 第２期 / Dungeon Meshi 2nd Season / グリッドマン ユニバース / GRIDMAN UNIVERSE / ダンジョン飯 CM / Dungeon Meshi CM
   analysis:
     method: danbooru+auto
-    date: '2026-12-05'
+    date: '2026-12-09'
     作例: 806
     作画: '1boy 97%'
   elements:
     - {id: bushouhige, weight: core, note: 'danbooru facial_hair 96%', src: danbooru}
+    - {id: dowaafu, weight: core, note: 'danbooru dwarf 91%', src: danbooru}
     - {id: helmet, weight: core, note: 'danbooru helmet 72%', src: danbooru}
     - {id: jingai, weight: core, note: 'danbooru horns 71%', src: danbooru}
     - {id: tsuno, weight: core, note: 'danbooru horns 71%', src: danbooru}
@@ -33818,15 +33824,16 @@
     media: 'ゾンビランドサガ / Zombie Land Saga / ゾンビランドサガ リベンジ / Zombie Land Saga: Revenge / ゾンビランドサガ ゆめぎんがパラダイス / Zombie Land Saga: Yume Ginga Paradise / 佐賀事変 / Saga Jihen'
   analysis:
     method: danbooru+auto
-    date: '2026-12-08'
+    date: '2026-12-09'
     作例: 190
     作画: '1girl 100%'
   elements:
     - {id: kusekke, weight: core, note: 'danbooru hair_between_eyes 75%', src: danbooru}
     - {id: akame, weight: sub, note: 'danbooru red_eyes 87%（共有 14% のため比重を下げた）', src: danbooru}
     - {id: houtai, weight: sub, note: 'danbooru bandages 55%', src: danbooru}
+    - {id: zonbi, weight: sub, note: 'danbooru zombie 44%', src: danbooru, confidence: low}
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 96%（共有 43% のため比重を下げた）', src: danbooru}
-    - {id: kurokami, weight: spice, note: 'danbooru black_hair 94%（共有 26% のため比重を下げた）', src: danbooru}
+    - {id: kurokami, weight: spice, note: 'danbooru black_hair 94%（共有 25% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: yamaguchi-tadashi

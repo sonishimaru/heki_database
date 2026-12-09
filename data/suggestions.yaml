@@ -3226,10 +3226,8 @@
   new_tag_proposals: []
 - id: brook
   name: ブルック
-  date: '2026-12-08'
+  date: '2026-12-09'
   unmapped_danbooru:
-  - tag: afro
-    frequency: 0.9333
   - tag: blue_ascot
     frequency: 0.3511
   near_miss:
@@ -5524,34 +5522,32 @@
   new_tag_proposals: []
 - id: felicia
   name: フェリシア
-  date: '2026-12-07'
+  date: '2026-12-09'
   unmapped_danbooru:
   - tag: animal_hands
-    frequency: 0.8265
+    frequency: 0.8266
   - tag: organic_bra
-    frequency: 0.7254
+    frequency: 0.7249
   - tag: big_hair
-    frequency: 0.6597
-  - tag: claws
-    frequency: 0.4481
+    frequency: 0.66
   - tag: cat_paws
-    frequency: 0.3885
+    frequency: 0.3889
   near_miss:
   - id: kyonyuu
     tag: large_breasts
-    frequency: 0.4849
+    frequency: 0.4853
     threshold: 0.5
   - id: midori-no-me
     tag: green_eyes
-    frequency: 0.2559
+    frequency: 0.2557
     threshold: 0.35
   - id: juujin
     tag: body_fur
-    frequency: 0.2184
+    frequency: 0.2189
     threshold: 0.5
   - id: yaeba
     tag: fang
-    frequency: 0.1835
+    frequency: 0.1834
     threshold: 0.35
   new_tag_proposals: []
 - id: fennec
@@ -14174,30 +14170,32 @@
   new_tag_proposals: []
 - id: kureiji-ollie
   name: クレイジー・オリー
-  date: '2026-12-08'
+  date: '2026-12-09'
   unmapped_danbooru:
-  - tag: zombie
-    frequency: 0.9409
   - tag: grey_skin
-    frequency: 0.7536
+    frequency: 0.7542
   - tag: stitched_torso
-    frequency: 0.4435
+    frequency: 0.4433
   near_miss:
+  - id: pattsun
+    tag: blunt_ends
+    frequency: 0.2526
+    threshold: 0.4
   - id: midori-no-me
     tag: green_eyes
-    frequency: 0.2464
+    frequency: 0.2466
     threshold: 0.35
   - id: houtai
     tag: bandages
-    frequency: 0.2456
+    frequency: 0.2451
     threshold: 0.35
   - id: buki
     tag: weapon
-    frequency: 0.2055
+    frequency: 0.205
     threshold: 0.35
   - id: yaeba
     tag: fangs
-    frequency: 0.2009
+    frequency: 0.2012
     threshold: 0.35
   new_tag_proposals: []
 - id: kuririn
@@ -21390,10 +21388,8 @@
   new_tag_proposals: []
 - id: ridley
   name: リドリー
-  date: '2026-12-05'
-  unmapped_danbooru:
-  - tag: claws
-    frequency: 0.4737
+  date: '2026-12-09'
+  unmapped_danbooru: []
   near_miss:
   - id: kinpatsu
     tag: blonde_hair
@@ -21876,12 +21872,8 @@
   new_tag_proposals: []
 - id: ryotsu-kankichi
   name: 両津勘吉
-  date: '2026-12-08'
+  date: '2026-12-09'
   unmapped_danbooru:
-  - tag: mustache_stubble
-    frequency: 0.8889
-  - tag: huge_eyebrows
-    frequency: 0.8889
   - tag: unibrow
     frequency: 0.8889
   - tag: strongman_waist
@@ -21897,6 +21889,10 @@
   - tag: thick_arm_hair
     frequency: 0.4074
   - tag: leg_hair
+    frequency: 0.3704
+  - tag: very_hairy
+    frequency: 0.3704
+  - tag: foot_hair
     frequency: 0.3704
   near_miss:
   - id: buki
@@ -22992,14 +22988,16 @@
   new_tag_proposals: []
 - id: senshi
   name: センシ
-  date: '2026-12-05'
-  unmapped_danbooru:
-  - tag: dwarf
-    frequency: 0.9057
+  date: '2026-12-09'
+  unmapped_danbooru: []
   near_miss:
   - id: kinniku
     tag: muscular
     frequency: 0.2928
+    threshold: 0.35
+  - id: kebukai
+    tag: hairy
+    frequency: 0.1998
     threshold: 0.35
   - id: pocchari
     tag: plump
@@ -28779,10 +28777,8 @@
   new_tag_proposals: []
 - id: yamada-tae
   name: 山田たえ
-  date: '2026-12-08'
-  unmapped_danbooru:
-  - tag: zombie
-    frequency: 0.4368
+  date: '2026-12-09'
+  unmapped_danbooru: []
   near_miss:
   - id: kyonyuu
     tag: large_breasts
