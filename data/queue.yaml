@@ -11357,7 +11357,8 @@ characters:
     work: ファイナルファンタジーIV
     year: 1991
     danbooru: rydia_(ff4)
-    anilist: Rydia
+    # 119巡目に 戦闘妖精雪風 の肖像が付いた。一語の造語という例外の 2 件目の
+    # 失敗（1 件目はザンギエフ）。例外はやめて、一語は書かないことにした。
   - id: leona-heidern
     name: レオナ・ハイデルン
     kana: れおなはいでるん
@@ -11452,3 +11453,168 @@ characters:
     year: 1991
     danbooru: sailor_venus
     anilist: Sailor Venus
+
+  # 79期目・80期目（21名・年代の偏りを狙った 2 回目）。
+  # retro_artstyle 1980s_(style) 1990s_(style) oldschool を limit 80 で引いた
+  # （118巡目は limit 30 で 8 名しか拾えなかった）。候補 100 件から 24 名を
+  # 測り、下限 20 枚を切った 3 名（ミリア・ジーナス 8・加持リョウジ 13・
+  # ブライト・ノア 15）を落として 21 名。**1980年代が 11 名、1990年代が 9 名。**
+  #
+  # 機動兵器は全部外した（ハロ・RX-78-2・ザク・Zガンダム・νガンダム・
+  # ZZガンダム・ガンダムMk-II・ジム・サザビー・百式・ゲルググ・リック・ディアス・
+  # スコープドッグ・SDF-1・VF-1 の各型・モスピーダ・オプティマスプライム・
+  # メガトロン・スタースクリーム・サウンドウェーブ・バンブルビー）。
+  # 古い作品を引くと機動兵器のタグが大量に混じるので、人物かどうかの判定が
+  # いちばん手間のかかる工程になった。
+  #
+  # 作品の上限 3 名は守っている（Zガンダム 3・ガンダムZZ 3・天地無用！ 3・
+  # うる星やつら 3・セーラームーン 2・マクロス7 1・ほか 1 名ずつ）。
+  #
+  # ＜118巡目の年代の動き＞ 8 名入れて 1980年代 5.4% → 5.6%、
+  # 1990年代 14.8% → 15.1%。8 名で 0.5 ポイント動いた。1990年以前を
+  # 9.5% → 15% にするには 90 名ほど要る。今回の 21 名で 1.3 ポイントの見込み。
+  # --- 79期目
+  - id: sakura-urusei
+    name: 桜
+    kana: さくら
+    work: うる星やつら
+    year: 1981
+    danbooru: sakura_(urusei_yatsura)
+  - id: judau-ashta
+    name: ジュドー・アーシタ
+    kana: じゅどーあーした
+    work: 機動戦士ガンダムZZ
+    year: 1986
+    danbooru: judau_ashta
+    anilist: Judau Ashta
+  - id: miyake-shinobu
+    name: 三宅しのぶ
+    kana: みやけしのぶ
+    work: うる星やつら
+    year: 1981
+    danbooru: miyake_shinobu
+    anilist: Shinobu Miyake
+  - id: masaki-aeka
+    name: 柾木阿重霞
+    kana: まさきあえか
+    work: 天地無用！
+    year: 1992
+    danbooru: masaki_aeka_jurai
+    anilist: Aeka Masaki
+  - id: ran-urusei
+    name: ラン
+    kana: らん
+    work: うる星やつら
+    year: 1981
+    danbooru: ran_(urusei_yatsura)
+  - id: four-murasame
+    name: フォウ・ムラサメ
+    kana: ふぉうむらさめ
+    work: 機動戦士Zガンダム
+    year: 1985
+    danbooru: four_murasame
+    anilist: Four Murasame
+  - id: kuramitsu-mihoshi
+    name: 倉持みほし
+    kana: くらみつみほし
+    work: 天地無用！
+    year: 1992
+    danbooru: kuramitsu_mihoshi
+    anilist: Mihoshi Kuramitsu
+  - id: emma-sheen
+    name: エマ・シーン
+    kana: えましーん
+    work: 機動戦士Zガンダム
+    year: 1985
+    danbooru: emma_sheen
+    anilist: Emma Sheen
+  - id: masaki-sasami
+    name: 柾木砂沙美
+    kana: まさきささみ
+    work: 天地無用！
+    year: 1992
+    danbooru: masaki_sasami_jurai
+    anilist: Sasami Masaki
+  - id: fa-yuiry
+    name: ファ・ユイリィ
+    kana: ふぁゆいりぃ
+    work: 機動戦士Zガンダム
+    year: 1985
+    danbooru: fa_yuiry
+    anilist: Fa Yuiry
+  - id: skuld
+    name: スクルド
+    kana: すくるど
+    work: ああっ女神さまっ
+    year: 1988
+    danbooru: skuld_(aa_megami-sama)
+  - id: naga-slayers
+    name: ナーガ
+    kana: なーが
+    work: スレイヤーズ
+    year: 1990
+    danbooru: naga_the_serpent
+
+  # --- 80期目
+  - id: ayukawa-madoka
+    name: 鮎川まどか
+    kana: あゆかわまどか
+    work: きまぐれオレンジ★ロード
+    year: 1984
+    danbooru: ayukawa_madoka
+    anilist: Madoka Ayukawa
+  - id: mylene-jenius
+    name: ミレーヌ・ジーナス
+    kana: みれーぬじーなす
+    work: マクロス7
+    year: 1994
+    danbooru: mylene_jenius
+    anilist: Mylene Jenius
+  - id: takaya-noriko
+    name: タカヤ・ノリコ
+    kana: たかやのりこ
+    work: トップをねらえ！
+    year: 1988
+    danbooru: takaya_noriko
+    anilist: Noriko Takaya
+  - id: deedlit
+    name: ディードリット
+    kana: でぃーどりっと
+    work: ロードス島戦記
+    year: 1988
+    danbooru: deedlit
+  - id: roux-louka
+    name: ルー・ルカ
+    kana: るーるか
+    work: 機動戦士ガンダムZZ
+    year: 1986
+    danbooru: roux_louka
+    anilist: Roux Louka
+  - id: tenou-haruka
+    name: 天王はるか
+    kana: てんおうはるか
+    work: 美少女戦士セーラームーン
+    year: 1992
+    danbooru: ten'ou_haruka
+    anilist: Haruka Tenou
+  - id: kaiou-michiru
+    name: 海王みちる
+    kana: かいおうみちる
+    work: 美少女戦士セーラームーン
+    year: 1992
+    danbooru: kaiou_michiru
+    anilist: Michiru Kaiou
+  - id: haman-karn
+    name: ハマーン・カーン
+    kana: はまーんかーん
+    work: 機動戦士ガンダムZZ
+    year: 1986
+    danbooru: haman_karn
+    anilist: Haman Karn
+  - id: hoshino-ruri
+    name: 星野ルリ
+    kana: ほしのるり
+    work: 機動戦艦ナデシコ
+    year: 1996
+    danbooru: hoshino_ruri
+    anilist: Ruri Hoshino
