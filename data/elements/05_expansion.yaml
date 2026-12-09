@@ -1827,3 +1827,78 @@
 # 0 件だったもの（polearm → 得物、arm_tattoo → 刻印）と、色・部位の言い換え
 # （red_shorts・collared_jacket・black_vest・red_nails・mole_on_breast）と、
 # jacket の系列（cropped_jacket。jacket は既に GENERIC）は GENERIC_TAGS へ。
+
+# --- 121巡目
+- id: zonbi
+  name: ゾンビ
+  kana: ぞんび
+  aliases: [死人, アンデッド]
+  axis: appearance.species
+  summary: 死んでから動いている体。腐敗と生前の面影が同じ顔に残る。
+  effect: 本人の意思と体の都合が食い違う。生者との距離がそのまま主題になる。
+  pairs_with: [houtai, kizuato]
+  contrasts_with: [jinzou]
+  tags: [応用]
+
+- id: dowaafu
+  name: ドワーフ
+  kana: どわーふ
+  aliases: [小人族]
+  axis: appearance.species
+  summary: 背が低く骨太な種族。鍛冶と酒と髭の記号を背負う。
+  effect: エルフと対にして世界の層を示せる。年齢が見た目から外れる。
+  pairs_with: [bushouhige, kinniku]
+  contrasts_with: [erufu]
+  tags: [応用]
+
+- id: afuro
+  name: アフロ
+  kana: あふろ
+  aliases: [アフロヘア]
+  axis: appearance.hairstyle
+  summary: 球状に広がらせた縮毛。輪郭そのものが名刺になる。
+  effect: 一目で判別でき、崩れると落差が出る。
+  pairs_with: [megane, tabako]
+  contrasts_with: [oorubakku, mohikan]
+  tags: [応用]
+
+- id: kagizume
+  name: 鉤爪
+  kana: かぎづめ
+  aliases: [爪, クロー]
+  axis: appearance.parts
+  summary: 指先の尖った爪。素手がそのまま武器になっている。
+  effect: 手を握るだけで危険が見える。触れる場面に緊張を持ち込む。
+  pairs_with: [gizaba, kemomimi]
+  contrasts_with: [buki]
+  tags: [応用]
+
+# 121巡目の採否。収録 1,509 名。「報告した人物のうちその見出し語を
+# 持っていない人数」＝新しい実例の数で測った。
+#   ゾンビ（zombie）… クレイジー・オリー 0.94・山田たえ 0.44 の 2 作品。
+#     種族の軸に死者が無かった。人造（jinzou）とは別の facet。+2 名。
+#   ドワーフ（dwarf）… センシ 0.91。エルフだけが入っていて対が無かった。+1 名。
+#   アフロ（afro）… ブルック 0.93。髪型の軸に無かった。+1 名。
+#   鉤爪（claws）… フェリシア 0.45・リドリー 0.47 の 2 作品。獣人へ寄せると
+#     体毛の意味になって誤対応なので、牙（gizaba）と並ぶ部位として独立させた。+2 名。
+#
+# 却下したもの:
+#   ビキニアーマー（bikini_armor, 3 作品 0.69）… 通り語で、語としては足せる。
+#     しかし報告した 3 名（綾小路麗夢・弁天・ナーガ）全員が既に 鎧 を持っていて
+#     新しい実例は 0 名、しかも同じ服装の軸に 2 値が立つ。除外の仕組みが無い
+#     （37巡目の宿題）ので、今回は 鎧 のタグに足すだけにした。
+#   触手髪（tentacle_hair, 3 作品 0.91）… facet は実在するが「触手髪」が
+#     通り語か自信が無い。GENERIC_TAGS にも入れず、報告に出続けさせる。
+#   big_hair（3 作品 0.72）… 「盛り髪」も「ボリュームヘア」も通り語として弱い。同上。
+#   hair_pulled_back（2 作品 0.75）… オールバックに寄せると誤対応（鷲羽は
+#     後ろでまとめた髷で、前髪を流した髪型ではない）。同上。
+#   unibrow（両津勘吉 0.89）… 太眉とは別 facet だが 1 名で、「一本眉」は
+#     通り語として弱い。huge_eyebrows のほうは太眉の程度差なので太眉へ入れた。
+#   arm_warmers（2 作品 0.48）… 通り語は「アームウォーマー」で 8 文字。
+#     7 文字以内の目安に収まる言い換えが見つからない。
+#
+# 実例は増えないが報告を黙らせるために既存語へ足した綴り（kuroi-shiberne の
+# yellow_sclera と同じ扱い。増えないと分かっていて足している）:
+#   人外 ← merfolk・head_fins / 無精髭 ← mustache_stubble
+#   ヘッドホン ← animal_ear_headphones / 獣耳 ← wolf_boy / 獣人 ← grey_fur
+#   化粧 ← eyeliner / 鎧 ← bikini_armor

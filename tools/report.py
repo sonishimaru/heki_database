@@ -381,38 +381,6 @@ def report_images(db: dict) -> None:
         "ホロライブ": ["ホロのぐらふぃてぃ", "holonograffiti", "hololive", "ゾンちゅう"],
     }
 
-    GREEK_LOOKALIKE = {
-        "Α": "a", "Β": "b", "Ε": "e", "Ζ": "z", "Η": "h", "Ι": "i",
-        "Κ": "k", "Μ": "m", "Ν": "n", "Ο": "o", "Ρ": "p", "Τ": "t",
-        "Υ": "y", "Χ": "x",
-    }
-
-    def norm(text: str) -> str:
-        # 84巡目に NFKC を通すようにした。マジンガーＺ（全角）と マジンガーZ、
-        # 銀河鉄道９９９ と 銀河鉄道999 のように、同じ題が全角・半角の違いだけで
-        # 別物と判定されていた。NFKC は全角英数を半角へ、半角カナを全角へ揃える。
-        out = []
-        for ch in unicodedata.normalize("NFKC", text or ""):
-            # ハイスクールD×D と ハイスクールDxD のような掛け算記号の違いを吸収する
-            if ch in "×✕╳":
-                out.append("x")
-            elif ch in GREEK_LOOKALIKE:
-                # 120巡目。ファ・ユイリィとフォウ・ムラサメ（どちらも肖像は
-                # 正しい）が引っ掛かった。AniList の題が 機動戦士Ζガンダム で、
-                # Ζ がギリシャ文字のゼータ。こちらは ラテン文字の Z。NFKC は
-                # ギリシャ文字をラテン文字へ寄せないので別物と判定される。
-                # 見た目が同じ大文字だけを寄せる。
-                out.append(GREEK_LOOKALIKE[ch])
-            elif ch == "ー":
-                # 114巡目。長音符を区切りに使う題があり、そこで食い違っていた。
-                # 真・女神転生III NOCTURNE（こちら）と 真・女神転生IIIーNOCTURNE
-                # （AniList）。ー は isalnum が真なので非英数の除去では落ちない。
-                # 両側から同じように落とすので、落としても取り違えは増えない。
-                continue
-            elif ch.isalnum():
-                out.append(ch.lower())
-        return "".join(out)
-
     rows = [c for c in db["characters"] if (c.get("image") or {}).get("url")]
     no_media = [c for c in rows if not (c.get("image") or {}).get("media")]
     suspect = []
@@ -421,9 +389,9 @@ def report_images(db: dict) -> None:
         if not media:
             continue
         work_raw = c.get("work") or ""
-        work = norm(work_raw)
-        titles = [norm(t) for t in media.split(" / ")]
-        keys = [work] + [norm(a) for a in ALIASES.get(work_raw, [])]
+        work = loose(work_raw)
+        titles = [loose(t) for t in media.split(" / ")]
+        keys = [work] + [loose(a) for a in ALIASES.get(work_raw, [])]
         hit = any(k and any(k in t or t in k for t in titles if t) for k in keys)
         if work and not hit:
             suspect.append((c, media))
@@ -695,6 +663,68 @@ def report_names() -> None:
         print("  どちらが正しいか確かめる。訳名や別読みなら NAME_EXCEPTIONS に足す。")
 
 
+GREEK_LOOKALIKE = {
+    "Α": "a", "Β": "b", "Ε": "e", "Ζ": "z", "Η": "h", "Ι": "i", "Κ": "k",
+    "Μ": "m", "Ν": "n", "Ο": "o", "Ρ": "p", "Τ": "t", "Υ": "y", "Χ": "x",
+}
+
+
+def loose(text: str) -> str:
+    """表記のゆれを潰した比較用の形。
+
+    121巡目まで report_images の中に閉じていた。作品名のゆれ（report_works）でも
+    同じ正規化が要るので外へ出した。二箇所に書くと片方だけ直して食い違うので、
+    6 類目を足すときもここだけを直す。各規則は実際に偽陽性を見てから足している。
+
+    84巡目に NFKC を通すようにした。マジンガーＺ（全角）と マジンガーZ、
+    銀河鉄道９９９ と 銀河鉄道999 のように、同じ題が全角・半角の違いだけで
+    別物と判定されていた。NFKC は全角英数を半角へ、半角カナを全角へ揃える。
+    """
+    out = []
+    for ch in unicodedata.normalize("NFKC", text or ""):
+        # ハイスクールD×D と ハイスクールDxD のような掛け算記号の違いを吸収する
+        if ch in "×✕╳":
+            out.append("x")
+        elif ch in GREEK_LOOKALIKE:
+            # 120巡目。ファ・ユイリィとフォウ・ムラサメ（どちらも肖像は
+            # 正しい）が引っ掛かった。AniList の題が 機動戦士Ζガンダム で、
+            # Ζ がギリシャ文字のゼータ。こちらは ラテン文字の Z。NFKC は
+            # ギリシャ文字をラテン文字へ寄せないので別物と判定される。
+            # 見た目が同じ大文字だけを寄せる。
+            out.append(GREEK_LOOKALIKE[ch])
+        elif ch == "ー":
+            # 114巡目。長音符を区切りに使う題があり、そこで食い違っていた。
+            # 真・女神転生III NOCTURNE（こちら）と 真・女神転生IIIーNOCTURNE
+            # （AniList）。ー は isalnum が真なので非英数の除去では落ちない。
+            # 両側から同じように落とすので、落としても取り違えは増えない。
+            continue
+        elif ch.isalnum():
+            out.append(ch.lower())
+    return "".join(out)
+
+
+def report_works(db: dict) -> None:
+    """同じ作品が二つの綴りで入っている件。
+
+    121巡目に見つけた。機動戦士Zガンダム の Z がギリシャ文字の記録が 1 件あり、
+    作品が 2 件に割れていた。? と ？、! と ！、空白の有無でも同じことが起きる。
+    作品数（偏りを見る分母）が水増しされるだけでなく、同一人物の重複を隠す
+    （後藤ひとり が 2 件入っていたのは、作品名の ! が片方で全角だったため)。
+    """
+    groups: dict[str, dict[str, int]] = {}
+    for character in db["characters"]:
+        work = character.get("work") or ""
+        groups.setdefault(loose(work), {}).setdefault(work, 0)
+        groups[loose(work)][work] += 1
+    split = {k: v for k, v in groups.items() if len(v) > 1}
+    print(f"\n■ 同じ作品が二つの綴りで入っている件: {len(split)}（作品 {len(groups)} 件）")
+    print("  どちらかに揃える。data/queue.yaml と data/characters_auto.yaml の")
+    print("  work 行の両方を直さないと、次の取り込みで戻る。")
+    for spellings in split.values():
+        order = sorted(spellings.items(), key=lambda kv: -kv[1])
+        print("    " + " ／ ".join(f"{w}（{n}名）" for w, n in order))
+
+
 def report_conflicts(db: dict) -> None:
     """同じ軸の中で両立しない語を同時に持っている人物。
 
@@ -736,6 +766,8 @@ def main() -> None:
         report_names()
     if which in ("all", "conflicts"):
         report_conflicts(db)
+    if which in ("all", "works"):
+        report_works(db)
     if which in ("all", "gaps"):
         report_gaps(db)
     if which in ("all", "axes"):

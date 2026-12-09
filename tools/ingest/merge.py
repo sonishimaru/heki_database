@@ -75,6 +75,14 @@ def from_tags(tags_path: Path) -> tuple[list[dict], int]:
 
 # 見出し語の候補にならない汎用タグ（構図・ポーズ・背景・画面上の記号など）
 GENERIC_TAGS = {
+    # --- 121巡目 ---
+    # (a) 作品固有の種族・装備の呼び名
+    "pokemon_(creature)", "draph", "octoling", "inkling", "metamoran_vest",
+    "potara_earrings", "conductor_baton", "flat_sign",
+    # (b) 色・部位の言い換え（見出し語のほうが先に当たる）
+    "yellow_bow", "blue_bodysuit",
+    # (c) 作画様式。年代を狙って引くと必ず出るが、人物の要素ではない
+    "1980s_(style)",
     "solo", "1girl", "1boy", "2girls", "2boys", "multiple_girls", "multiple_boys",
     "looking_at_viewer", "looking_back", "looking_to_the_side", "smile", "grin",
     "open_mouth", "closed_mouth", "parted_lips", "blush", "teeth", "upper_teeth_only",

@@ -5407,7 +5407,7 @@
 - id: eishin-flash
   name: エイシンフラッシュ
   kana: えいしんふらっしゅ
-  work: ウマ娘プリティーダービー
+  work: ウマ娘 プリティーダービー
   year: 2021
   summary: （要記入）
   image:
@@ -7791,7 +7791,7 @@
 - id: gold-ship
   name: ゴールドシップ
   kana: ごーるどしっぷ
-  work: ウマ娘プリティーダービー
+  work: ウマ娘 プリティーダービー
   year: 2021
   summary: （要記入）
   image:
@@ -7860,29 +7860,6 @@
     - {id: kinpatsu, weight: sub, note: 'danbooru blonde_hair 79%（共有 15% のため比重を下げた）', src: danbooru}
     - {id: tebukuro, weight: sub, note: 'danbooru gloves 57%', src: danbooru}
     - {id: aome, weight: spice, note: 'danbooru blue_eyes 36%（共有 22% のため比重を下げた）', src: danbooru, confidence: low}
-  patterns: []
-
-- id: gotoh-hitori
-  name: 後藤ひとり
-  kana: ごとうひとり
-  work: ぼっち・ざ・ろっく！
-  year: 2017
-  summary: （要記入）
-  image:
-    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b257562-Ru35NYPfsqhY.png'
-    page: 'https://anilist.co/character/257562'
-    credit: AniList
-    media: 'ぼっち・ざ・ろっく！ / Bocchi the Rock! / ぼっち・ざ・ろっく！ 2期 / Bocchi the Rock! 2nd Season / スローループ / Slow Loop / ぼっち・ざ・ろっく！Re: / Bocchi the Rock! Re:'
-  analysis:
-    method: danbooru+auto
-    date: '2026-12-07'
-    作例: 7014
-    作画: '1girl 99%'
-  elements:
-    - {id: pinku-gami, weight: core, note: 'danbooru pink_hair 93%', src: danbooru}
-    - {id: ponytail, weight: sub, note: 'danbooru one_side_up 53%', src: danbooru}
-    - {id: aome, weight: spice, note: 'danbooru blue_eyes 73%（共有 23% のため比重を下げた）', src: danbooru}
-    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 87%（共有 43% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: gotou-hitori
@@ -9718,7 +9695,7 @@
 - id: hiroi-kikuri
   name: 広井きくり
   kana: ひろいきくり
-  work: ぼっち・ざ・ろっく！
+  work: ぼっち・ざ・ろっく!
   year: 2017
   summary: （要記入）
   image:
@@ -10346,7 +10323,7 @@
 - id: hoto-cocoa
   name: 保登心愛
   kana: ほとここあ
-  work: ご注文はうさぎですか？
+  work: ご注文はうさぎですか?
   year: 2011
   summary: （要記入）
   image:
@@ -12577,7 +12554,7 @@
 - id: jungle-pocket
   name: ジャングルポケット
   kana: じゃんぐるぽけっと
-  work: ウマ娘プリティーダービー
+  work: ウマ娘 プリティーダービー
   year: 2021
   summary: （要記入）
   image:
@@ -13375,7 +13352,7 @@
 - id: kamille-bidan
   name: カミーユ・ビダン
   kana: かみーゆびだん
-  work: 機動戦士Ζガンダム
+  work: 機動戦士Zガンダム
   year: 1985
   summary: （要記入）
   image:
@@ -13820,7 +13797,7 @@
 - id: karyl
   name: キャル
   kana: きゃる
-  work: 'プリンセスコネクト！Re:Dive'
+  work: 'プリンセスコネクト!Re:Dive'
   year: 2018
   summary: （要記入）
   image:
@@ -18266,7 +18243,7 @@
 - id: manhattan-cafe
   name: マンハッタンカフェ
   kana: まんはったんかふぇ
-  work: ウマ娘プリティーダービー
+  work: ウマ娘 プリティーダービー
   year: 2021
   summary: （要記入）
   image:
@@ -18902,7 +18879,7 @@
 - id: mejiro-mcqueen
   name: メジロマックイーン
   kana: めじろまっくいーん
-  work: ウマ娘プリティーダービー
+  work: ウマ娘 プリティーダービー
   year: 2021
   summary: （要記入）
   image:
@@ -24889,7 +24866,7 @@
 - id: rice-shower
   name: ライスシャワー
   kana: らいすしゃわー
-  work: ウマ娘プリティーダービー
+  work: ウマ娘 プリティーダービー
   year: 2021
   summary: （要記入）
   image:
@@ -26517,7 +26494,7 @@
 - id: sans-undertale
   name: サンズ
   kana: さんず
-  work: Undertale
+  work: UNDERTALE
   year: 2015
   summary: （要記入）
   analysis:
@@ -29714,7 +29691,7 @@
 - id: symboli-rudolf
   name: シンボリルドルフ
   kana: しんぼりるどるふ
-  work: ウマ娘プリティーダービー
+  work: ウマ娘 プリティーダービー
   year: 2021
   summary: （要記入）
   image:
@@ -30417,7 +30394,7 @@
 - id: tanino-gimlet
   name: タニノギムレット
   kana: たにのぎむれっと
-  work: ウマ娘プリティーダービー
+  work: ウマ娘 プリティーダービー
   year: 2021
   summary: （要記入）
   image:
@@ -31004,7 +30981,7 @@
 - id: tm-opera-o
   name: テイエムオペラオー
   kana: ていえむおぺらおー
-  work: ウマ娘プリティーダービー
+  work: ウマ娘 プリティーダービー
   year: 2021
   summary: （要記入）
   image:
@@ -32152,7 +32129,7 @@
 - id: undyne
   name: アンダイン
   kana: あんだいん
-  work: Undertale
+  work: UNDERTALE
   year: 2015
   summary: （要記入）
   analysis:

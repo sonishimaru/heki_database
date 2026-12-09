@@ -311,7 +311,7 @@ elements:
   houtai:
     tags: [bandages, bandaged_arm, bandaged_head, bandaid, bandaged_hand, bandaged_leg, bandaged_neck, bandage_over_one_eye]
   heddohon:
-    tags: [headphones, headset, earphones, headphones_around_neck]
+    tags: [headphones, headset, earphones, headphones_around_neck, animal_ear_headphones]
   buki:
     tags: [holding_weapon, weapon, sword, katana, gun, spear, scythe, holding_sword, sheath, knife, shield, legendary_shield_(tate_no_yuusha_no_nariagari), holding_gun, rifle, assault_rifle, handgun, holding_scythe, galaxia_(sword), dagger, axe, boomerang, hiraikotsu,
         holding_knife, monado, keyblade, sword_of_dios, dominator_(gun), arm_shield, staff, shakujou, dual_wielding]
@@ -319,10 +319,12 @@ elements:
   # --- 種族（外見から確実に読める範囲だけ） ---
   kemomimi:
     # 110巡目に notched_ear を足した（ミスルン 0.53 がその見出し語を持っていない）。
-    tags: [animal_ears, cat_ears, fox_ears, wolf_ears, animal_ear_fluff, wolf_girl, cat_girl, fox_girl, dog_ears, rabbit_ears, extra_ears, raccoon_girl, raccoon_ears, horse_ears, horse_girl, rabbit_girl, dog_girl, kitsune, notched_ear]
+    tags: [animal_ears, cat_ears, fox_ears, wolf_ears, animal_ear_fluff, wolf_girl, cat_girl, fox_girl, dog_ears, rabbit_ears, extra_ears, raccoon_girl, raccoon_ears, horse_ears, horse_girl, rabbit_girl, dog_girl, kitsune, notched_ear, wolf_boy]
   jingai:
-    tags: [horns, monster_girl, slime_girl, lamia, mermaid, red_horns, cone_horns, goat_horns, green_skin, antennae, crystal_hair,
-        single_horn, black_horns, antlers, shark_girl, fins]
+    # 121巡目に merfolk・head_fins を足した。mermaid・fins で既に付いている
+    # 2 名（アンダイン・わかさぎ姫）の重複報告を黙らせるためで、実例は増えない。
+    tags: [horns, monster_girl, slime_girl, lamia, mermaid, merfolk, red_horns, cone_horns, goat_horns, green_skin, antennae, crystal_hair,
+        single_horn, black_horns, antlers, shark_girl, fins, head_fins]
   jinzou:
     tags: [android, robot, robot_joints, mechanical_parts, doll_joints, joints, cyborg, mechanical_magical_girl]
 
@@ -489,7 +491,7 @@ elements:
     tags: [bald, shaved_head]
   bushouhige:
     tags: [stubble, beard_stubble, facial_hair, beard, goatee, goatee_stubble,
-      mustache, thick_mustache, long_beard, very_long_beard]
+      mustache, thick_mustache, mustache_stubble, long_beard, very_long_beard]
   sobakasu:
     tags: [freckles]
   kamen:
@@ -514,13 +516,15 @@ elements:
     threshold: 0.3
     note: 手に持つものなので指輪・扇子と同じ扱い。獄寺隼人 0.3421 が 0.35 のすぐ下
   keshou:
-    tags: [lipstick, makeup, red_lips]
+    tags: [lipstick, makeup, red_lips, eyeliner]
   gyaru:
     tags: [gyaru, kogal]
 
   # --- 9 巡目 ---
   futomayu:
-    tags: [thick_eyebrows]
+    # 121巡目に huge_eyebrows を足した（両津勘吉 0.89 が太眉を持っていない）。
+    # unibrow は別 facet なので入れない。
+    tags: [thick_eyebrows, huge_eyebrows]
 
   # --- 33 巡目に昇格した語 ---
   sensu:
@@ -577,7 +581,7 @@ elements:
 
   # --- 18 巡目に昇格した語 ---
   juujin:
-    tags: [furry, furry_female, furry_male, anthro, body_fur]
+    tags: [furry, furry_female, furry_male, anthro, body_fur, grey_fur]
     threshold: 0.5
     note: 獣耳だけの絵にも付くことがあるので閾値を上げている
   kuroi-shiberne:
@@ -600,7 +604,9 @@ elements:
 
   # --- 23 巡目に昇格した語 ---
   yoroi:
-    tags: [armor, armored_dress, shoulder_armor, pauldrons, breastplate, gauntlets, plate_armor]
+    # 121巡目に bikini_armor を足した。ビキニアーマーは通り語だが、報告した
+    # 3 名全員が既に 鎧 を持っていて、独立させると服装の軸に 2 値が立つ。
+    tags: [armor, armored_dress, shoulder_armor, pauldrons, breastplate, gauntlets, plate_armor, bikini_armor]
 
   # --- 25 巡目に昇格した語 ---
   hachimaki:
@@ -830,3 +836,18 @@ elements:
   juzu:
     # 豪鬼 0.45・弥勒 0.36 の 2 作品。小物の軸に仏具が無かった。
     tags: [prayer_beads, buddhist_prayer_beads]
+
+  # --- 121巡目
+  zonbi:
+    # クレイジー・オリー 0.94・山田たえ 0.44 の 2 作品。種族の軸に死者が無かった。
+    tags: [zombie, undead]
+  dowaafu:
+    # センシ 0.91。エルフだけが入っていて対が無かった。
+    tags: [dwarf]
+  afuro:
+    # ブルック 0.93。髪型の軸に無かった。
+    tags: [afro]
+  kagizume:
+    # フェリシア 0.45・リドリー 0.47 の 2 作品。獣人に寄せると体毛の意味に
+    # なるので、牙と並ぶ部位として独立させた。
+    tags: [claws]

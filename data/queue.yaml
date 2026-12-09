@@ -4985,7 +4985,7 @@ characters:
   - id: sans-undertale
     name: サンズ
     kana: さんず
-    work: Undertale
+    work: UNDERTALE
     year: 2015
     danbooru: sans_(undertale)
     # anilist は外した（81巡目）。AniList は最上位 1 件を無条件に採るので
@@ -7590,7 +7590,7 @@ characters:
   - id: kamille-bidan
     name: カミーユ・ビダン
     kana: かみーゆびだん
-    work: 機動戦士Ζガンダム
+    work: 機動戦士Zガンダム
     year: 1985
     danbooru: kamille_bidan
     anilist: Kamille Bidan
@@ -8680,7 +8680,7 @@ characters:
   - id: undyne
     name: アンダイン
     kana: あんだいん
-    work: Undertale
+    work: UNDERTALE
     year: 2015
     danbooru: undyne
   - id: blue-pikmin
@@ -9039,14 +9039,14 @@ characters:
   - id: rice-shower
     name: ライスシャワー
     kana: らいすしゃわー
-    work: ウマ娘プリティーダービー
+    work: ウマ娘 プリティーダービー
     year: 2021
     danbooru: rice_shower_(umamusume)
     anilist: Rice Shower
   - id: mejiro-mcqueen
     name: メジロマックイーン
     kana: めじろまっくいーん
-    work: ウマ娘プリティーダービー
+    work: ウマ娘 プリティーダービー
     year: 2021
     danbooru: mejiro_mcqueen_(umamusume)
     anilist: Mejiro McQueen
@@ -9358,14 +9358,14 @@ characters:
   - id: gold-ship
     name: ゴールドシップ
     kana: ごーるどしっぷ
-    work: ウマ娘プリティーダービー
+    work: ウマ娘 プリティーダービー
     year: 2021
     danbooru: gold_ship_(umamusume)
     anilist: Gold Ship
   - id: tanino-gimlet
     name: タニノギムレット
     kana: たにのぎむれっと
-    work: ウマ娘プリティーダービー
+    work: ウマ娘 プリティーダービー
     year: 2021
     danbooru: tanino_gimlet_(umamusume)
     anilist: Tanino Gimlet
@@ -9581,7 +9581,7 @@ characters:
   - id: manhattan-cafe
     name: マンハッタンカフェ
     kana: まんはったんかふぇ
-    work: ウマ娘プリティーダービー
+    work: ウマ娘 プリティーダービー
     year: 2021
     danbooru: manhattan_cafe_(umamusume)
     anilist: Manhattan Cafe
@@ -9768,7 +9768,7 @@ characters:
   - id: tm-opera-o
     name: テイエムオペラオー
     kana: ていえむおぺらおー
-    work: ウマ娘プリティーダービー
+    work: ウマ娘 プリティーダービー
     year: 2021
     danbooru: t.m._opera_o_(umamusume)
     anilist: T.M. Opera O
@@ -9837,13 +9837,6 @@ characters:
     work: Fate/stay night
     year: 2004
     danbooru: archer_(fate)
-  - id: gotoh-hitori
-    name: 後藤ひとり
-    kana: ごとうひとり
-    work: ぼっち・ざ・ろっく！
-    year: 2017
-    danbooru: gotoh_hitori
-    anilist: Hitori Gotou
   - id: yukihana-lamy
     name: 雪花ラミィ
     kana: ゆきはならみぃ
@@ -10265,7 +10258,7 @@ characters:
   - id: karyl
     name: キャル
     kana: きゃる
-    work: プリンセスコネクト！Re:Dive
+    work: プリンセスコネクト!Re:Dive
     year: 2018
     danbooru: karyl_(princess_connect!)
     anilist: Karyl
@@ -10548,7 +10541,7 @@ characters:
   - id: jungle-pocket
     name: ジャングルポケット
     kana: じゃんぐるぽけっと
-    work: ウマ娘プリティーダービー
+    work: ウマ娘 プリティーダービー
     year: 2021
     danbooru: jungle_pocket_(umamusume)
     anilist: Jungle Pocket
@@ -10561,7 +10554,7 @@ characters:
   - id: symboli-rudolf
     name: シンボリルドルフ
     kana: しんぼりるどるふ
-    work: ウマ娘プリティーダービー
+    work: ウマ娘 プリティーダービー
     year: 2021
     danbooru: symboli_rudolf_(umamusume)
     anilist: Symboli Rudolf
@@ -10700,7 +10693,7 @@ characters:
   - id: hiroi-kikuri
     name: 広井きくり
     kana: ひろいきくり
-    work: ぼっち・ざ・ろっく！
+    work: ぼっち・ざ・ろっく!
     year: 2017
     danbooru: hiroi_kikuri
     anilist: Kikuri Hiroi
@@ -10844,7 +10837,7 @@ characters:
   - id: eishin-flash
     name: エイシンフラッシュ
     kana: えいしんふらっしゅ
-    work: ウマ娘プリティーダービー
+    work: ウマ娘 プリティーダービー
     year: 2021
     danbooru: eishin_flash_(umamusume)
     anilist: Eishin Flash
@@ -11369,7 +11362,7 @@ characters:
   - id: hoto-cocoa
     name: 保登心愛
     kana: ほとここあ
-    work: ご注文はうさぎですか？
+    work: ご注文はうさぎですか?
     year: 2011
     danbooru: hoto_cocoa
     anilist: Cocoa Hoto
@@ -11761,3 +11754,259 @@ characters:
   #      命中率  50%                               → あと 196 名
   #    1990年代の作品を混ぜると分母だけ増えるので、次に年代を狙うときは
   #    1980年代以前の作品だけから引く。
+
+  # --- 83期目。121巡目の補充。前の巡で決めたとおり 1980年代以前の作品だけから
+  # 引いた（1990年代を混ぜると分母だけ増える）。候補 100 件の母数を lookup で
+  # 先に数え、20 枚以上だけを採った。下記 33 名はすべて 1990年以前。
+  - id: atom
+    name: アトム
+    kana: あとむ
+    work: 鉄腕アトム
+    year: 1952
+    danbooru: astro_boy
+  - id: oozora-hibari
+    name: 大空ひばり
+    kana: おおぞらひばり
+    work: ストップ!!ひばりくん!
+    year: 1981
+    danbooru: oozora_hibari
+    anilist: Hibari Oozora
+  - id: cobra
+    name: コブラ
+    kana: こぶら
+    work: コブラ
+    year: 1978
+    danbooru: cobra_(space_adventure_cobra)
+  - id: emeraldas
+    name: エメラルダス
+    kana: えめらるだす
+    work: 宇宙海賊キャプテンハーロック
+    year: 1977
+    danbooru: emeraldas
+  - id: kido-saori
+    name: 城戸沙織
+    kana: きどさおり
+    work: 聖闘士星矢
+    year: 1986
+    danbooru: kido_saori
+    anilist: Saori Kido
+  - id: pisces-aphrodite
+    name: アフロディーテ
+    kana: あふろでぃーて
+    work: 聖闘士星矢
+    year: 1986
+    danbooru: pisces_aphrodite
+  - id: aries-muu
+    name: ムウ
+    kana: むう
+    work: 聖闘士星矢
+    year: 1986
+    danbooru: aries_muu
+  - id: asuka-ryou
+    name: 飛鳥了
+    kana: あすかりょう
+    work: デビルマン
+    year: 1972
+    danbooru: asuka_ryou
+    anilist: Ryo Asuka
+  - id: sirene
+    name: シレーヌ
+    kana: しれーぬ
+    work: デビルマン
+    year: 1972
+    danbooru: sirene_(devilman)
+  - id: makimura-miki
+    name: 牧村美樹
+    kana: まきむらみき
+    work: デビルマン
+    year: 1972
+    danbooru: makimura_miki
+    anilist: Miki Makimura
+  - id: francoise-arnoul
+    name: フランソワーズ・アルヌール
+    kana: ふらんそわーずあるぬーる
+    work: サイボーグ009
+    year: 1964
+    danbooru: francoise_arnoul
+    # anilist は書かない。同名の実在の女優がいる（Françoise Arnoul）。
+  - id: kushana
+    name: クシャナ
+    kana: くしゃな
+    work: 風の谷のナウシカ
+    year: 1982
+    danbooru: kushana
+
+  # --- 84期目
+  - id: kusakabe-satsuki
+    name: 草壁サツキ
+    kana: くさかべさつき
+    work: となりのトトロ
+    year: 1988
+    danbooru: kusakabe_satsuki
+    anilist: Satsuki Kusakabe
+  - id: muska
+    name: ムスカ
+    kana: むすか
+    work: 天空の城ラピュタ
+    year: 1986
+    danbooru: muska
+  - id: kaneda-shoutarou-akira
+    name: 金田正太郎
+    kana: かねだしょうたろう
+    work: AKIRA
+    year: 1982
+    danbooru: kaneda_shoutarou_(akira)
+    # anilist は書かない。鉄人28号の主人公と同姓同名（タグに _(akira) が付く理由）。
+  - id: batou
+    name: バトー
+    kana: ばとー
+    work: 攻殻機動隊
+    year: 1989
+    danbooru: batou_(gits)
+  - id: nagumo-shinobu
+    name: 南雲しのぶ
+    kana: なぐもしのぶ
+    work: 機動警察パトレイバー
+    year: 1988
+    danbooru: nagumo_shinobu
+    anilist: Shinobu Nagumo
+  - id: mirai-yashima
+    name: ミライ・ヤシマ
+    kana: みらいやしま
+    work: 機動戦士ガンダム
+    year: 1979
+    danbooru: mirai_yashima
+    anilist: Mirai Yashima
+  - id: griffith
+    name: グリフィス
+    kana: ぐりふぃす
+    work: ベルセルク
+    year: 1989
+    danbooru: griffith_(berserk)
+  - id: pirotess
+    name: ピロテース
+    kana: ぴろてーす
+    work: ロードス島戦記
+    year: 1988
+    danbooru: pirotess
+  - id: maam
+    name: マァム
+    kana: まぁむ
+    work: ダイの大冒険
+    year: 1989
+    danbooru: maam
+  - id: soldier-blue
+    name: ソルジャー・ブルー
+    kana: そるじゃーぶるー
+    work: 地球へ…
+    year: 1977
+    danbooru: soldier_blue
+  - id: tokimatsuri-eve
+    name: 時祭イヴ
+    kana: ときまつりいぶ
+    work: メガゾーン23
+    year: 1985
+    danbooru: tokimatsuri_eve
+    anilist: Eve Tokimatsuri
+
+  # --- 85期目
+  - id: rockman
+    name: ロックマン
+    kana: ろっくまん
+    work: ロックマン
+    year: 1987
+    danbooru: rockman
+  - id: roll
+    name: ロール
+    kana: ろーる
+    work: ロックマン
+    year: 1987
+    danbooru: roll_(rockman)
+  - id: blues
+    name: ブルース
+    kana: ぶるーす
+    work: ロックマン
+    year: 1987
+    danbooru: blues_(rockman)
+  - id: simon-belmont
+    name: シモン・ベルモンド
+    kana: しもんべるもんど
+    work: 悪魔城ドラキュラ
+    year: 1986
+    danbooru: simon_belmont
+    anilist: Simon Belmont
+  - id: trevor-belmont
+    name: トレヴァー・ベルモンド
+    kana: とれヴぁーべるもんど
+    work: 悪魔城伝説
+    year: 1989
+    danbooru: trevor_c._belmont
+    anilist: Trevor Belmont
+  - id: dracula-castlevania
+    name: ドラキュラ
+    kana: どらきゅら
+    work: 悪魔城ドラキュラ
+    year: 1986
+    danbooru: dracula_(castlevania)
+    # anilist は書かない。古典の名で、翻案が多すぎる。
+  - id: kisugi-rui
+    name: 来生泪
+    kana: きすぎるい
+    work: キャッツ・アイ
+    year: 1981
+    danbooru: kisugi_rui
+    anilist: Rui Kisugi
+  - id: nogami-saeko
+    name: 野上冴子
+    kana: のがみさえこ
+    work: シティーハンター
+    year: 1985
+    danbooru: nogami_saeko
+    anilist: Saeko Nogami
+  - id: minky-momo
+    name: ミンキーモモ
+    kana: みんきーもも
+    work: 魔法のプリンセス ミンキーモモ
+    year: 1982
+    danbooru: minky_momo
+  - id: priscilla-asagiri
+    name: 朝霧プリス
+    kana: あさぎりぷりす
+    work: バブルガムクライシス
+    year: 1987
+    danbooru: priscilla_asagiri
+    anilist: Priscilla Asagiri
+
+  # --- 121巡目の補充の記録
+  # 1980年代以前の作品だけから候補を出し、lookup で solo 作例数（母数）を
+  # 100 件測った。下限 20 を越えたのは 35 件（35%）。33 名を入れ、2 名は
+  # 「1 作品から 3 名まで」で次回へ回した。年代の命中率は 33/33 = 100%。
+  #
+  # 測って越えたが上限で回したもの（次の補充で使える。測り直さない）:
+  #   andromeda_shun 35 ／ gemini_saga 21（どちらも聖闘士星矢）
+  #
+  # 下限落ちで、同じ名前を二度測らないための記録（母数）:
+  #   ウラン 10 ／ ちびまる子 14 ／ サザエ 8 ／ キルヒアイス 11 ／ ロイエンタール 9
+  #   ミッターマイヤー 4 ／ ロビンマスク 5 ／ ウォーズマン 9 ／ ラーメンマン 40（総数）
+  #   メイ 7 ／ トグサ 9 ／ ドーラ 15 ／ パーン 3 ／ ダイ 10 ／ アマノ・カズミ 14
+  #   サラ・ザビアロフ 9 ／ ガウリイ 18 ／ 来生愛 8 ／ 五代裕作 3 ／ 檜山ひかる 14
+  #   春日恭介 0 ／ 上杉和也 0 ／ ねずみ男 5 ／ スネ夫 2 ／ 白木葉子 2 ／ 若林源三 2
+  #   ネネ 14 ／ シリア 10 ／ リンナ 5 ／ バーニィ 8 ／ 香津美 6 ／ 北島マヤ 4
+  #   キャンディ 17 ／ 花村紅緒 14 ／ デューク・フリード 2 ／ 伊達征士 2 ／ ワタル 7
+  #
+  # 母数 0（タグの綴りが違っていたもの。正しい綴りは後の回で引き直した）:
+  #   hyakkimaru・dororo・heidi_(heidi)・hyoga_(saint_seiya)・shun_(saint_seiya)
+  #   sirene・dola・batou・fyana・recoa_londe・popp・simon_belmondo・zelgadis_greywords
+  #   priss_s_asagiri・eve_(megazone_23)・uesugi_katsuya・kasuga_kyousuke
+  #   patalliro_de_malinera・nagare_ryouma・ashura_danshaku・alfin・jomy_marcus_shin
+  #   eiji_asuka・sapphire_(ribon_no_kishi)・sally_(mahoutsukai_sally)・shurato
+  #   sakuragi_mami・yamaoka_shirou
+  #   綴りの当てはめは、作品の copyright タグを lookup の tags に渡すと
+  #   人物タグが正しい綴りで返るので、推測より先にそれを使うほうが速い。
+  #
+  # 1970年代以前の脇役と、少女漫画・ロボットものの女性人物は下限に届かない
+  # ことが多い（4 巡目の「古い男性脇役は下限落ちする」と同じ形）。
+  # 1990年以前を 15% にするには、残り 143 名のうち約 90 名が当たりである必要が
+  # あるが、母数 20 以上の 1980年代以前の人物はこの 100 件でだいぶ掘った。
+  # 次に年代を狙うときは、作品単位で copyright タグを引いて人物を洗い出す
+  # （思い付いた名前を測る方式は当たりが 35% まで落ちている）。
