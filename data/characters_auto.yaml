@@ -1879,6 +1879,25 @@
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 71%（共有 38% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: aries-muu
+  name: ムウ
+  kana: むう
+  work: 聖闘士星矢
+  year: 1986
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-09'
+    作例: 39
+    作画: '1boy 87%'
+  elements:
+    - {id: kishi, weight: core, note: 'danbooru armor 82%', src: danbooru}
+    - {id: yoroi, weight: core, note: 'danbooru armor 82%', src: danbooru}
+    - {id: murasaki-gami, weight: sub, note: 'danbooru purple_hair 41%', src: danbooru, confidence: low}
+    - {id: pinku-gami, weight: sub, note: 'danbooru pink_hair 36%', src: danbooru, confidence: low}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 79%（共有 43% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: arima-kana
   name: 有馬かな
   kana: ありまかな
@@ -2371,6 +2390,30 @@
     - {id: kurokami, weight: spice, note: 'danbooru black_hair 37%（共有 26% のため比重を下げた）', src: danbooru, confidence: low}
   patterns: []
 
+- id: asuka-ryou
+  name: 飛鳥了
+  kana: あすかりょう
+  work: デビルマン
+  year: 1972
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b4092-63yxC7cCrWke.png'
+    page: 'https://anilist.co/character/4092'
+    credit: AniList
+    media: 'DEVILMAN crybaby / デビルマン / Devilman / デビルマン 誕生編 / Devilman: Tanjou-hen / デビルマン 妖鳥シレーヌ編 / Devilman: Youchou Sirene-hen / AMON デビルマン黙示録 / AMON: Devilman Mokushiroku'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-09'
+    作例: 44
+    作画: '1boy 68%'
+  elements:
+    - {id: gaitou, weight: sub, note: 'danbooru coat 43%', src: danbooru, confidence: low}
+    - {id: kinpatsu, weight: sub, note: 'danbooru blonde_hair 89%（共有 15% のため比重を下げた）', src: danbooru}
+    - {id: tsubasa, weight: sub, note: 'danbooru wings 36%', src: danbooru, confidence: low}
+    - {id: aome, weight: spice, note: 'danbooru blue_eyes 61%（共有 23% のため比重を下げた）', src: danbooru}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 52%（共有 38% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: asuka-senran
   name: 飛鳥
   kana: あすか
@@ -2461,6 +2504,23 @@
     - {id: chapatsu, weight: sub, note: 'danbooru brown_hair 48%', src: danbooru}
     - {id: aome, weight: spice, note: 'danbooru blue_eyes 48%（共有 23% のため比重を下げた）', src: danbooru}
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 43%（共有 38% のため比重を下げた）', src: danbooru, confidence: low}
+  patterns: []
+
+- id: atom
+  name: アトム
+  kana: あとむ
+  work: 鉄腕アトム
+  year: 1952
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-09'
+    作例: 112
+    作画: '1boy 71%'
+  elements:
+    - {id: jinzou, weight: sub, note: 'danbooru android 46%', src: danbooru}
+    - {id: kurokami, weight: spice, note: 'danbooru black_hair 73%（共有 25% のため比重を下げた）', src: danbooru}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 36%（共有 38% のため比重を下げた）', src: danbooru, confidence: low}
   patterns: []
 
 - id: aubrey-omori
@@ -4331,6 +4391,22 @@
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 95%（共有 43% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: cobra
+  name: コブラ
+  kana: こぶら
+  work: コブラ
+  year: 1978
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-09'
+    作例: 35
+    作画: '1boy 63%'
+  elements:
+    - {id: buki, weight: sub, note: 'danbooru weapon 66%（共有 8% のため比重を下げた）', src: danbooru}
+    - {id: kinpatsu, weight: sub, note: 'danbooru blonde_hair 51%', src: danbooru}
+  patterns: []
+
 - id: columbina
   name: コロンビーナ
   kana: ころんびーな
@@ -5591,6 +5667,27 @@
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 88%（共有 44% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: emeraldas
+  name: エメラルダス
+  kana: えめらるだす
+  work: 宇宙海賊キャプテンハーロック
+  year: 1977
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-09'
+    作例: 33
+    作画: '1girl 97%'
+  elements:
+    - {id: kizuato, weight: core, note: 'danbooru scar 88%', src: danbooru}
+    - {id: akagami, weight: sub, note: 'danbooru orange_hair 48%', src: danbooru}
+    - {id: buki, weight: sub, note: 'danbooru weapon 45%', src: danbooru}
+    - {id: gaitou, weight: sub, note: 'danbooru cape 45%', src: danbooru}
+    - {id: tebukuro, weight: sub, note: 'danbooru gloves 55%', src: danbooru}
+    - {id: aome, weight: spice, note: 'danbooru blue_eyes 45%（共有 23% のため比重を下げた）', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 85%（共有 43% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: emil-nier
   name: エミール
   kana: えみーる
@@ -6449,6 +6546,24 @@
     - {id: aogami, weight: sub, note: 'danbooru aqua_hair 62%（共有 8% のため比重を下げた）', src: danbooru}
     - {id: aome, weight: spice, note: 'danbooru blue_eyes 47%（共有 22% のため比重を下げた）', src: danbooru}
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 80%（共有 38% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: francoise-arnoul
+  name: フランソワーズ・アルヌール
+  kana: ふらんそわーずあるぬーる
+  work: サイボーグ009
+  year: 1964
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-09'
+    作例: 120
+    作画: '1girl 100%'
+  elements:
+    - {id: mafuraa, weight: core, note: 'danbooru scarf 65%', src: danbooru}
+    - {id: kinpatsu, weight: sub, note: 'danbooru blonde_hair 74%（共有 15% のため比重を下げた）', src: danbooru}
+    - {id: aome, weight: spice, note: 'danbooru blue_eyes 45%（共有 23% のため比重を下げた）', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 48%（共有 43% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: franky
@@ -9695,7 +9810,7 @@
 - id: hiroi-kikuri
   name: 広井きくり
   kana: ひろいきくり
-  work: ぼっち・ざ・ろっく!
+  work: 'ぼっち・ざ・ろっく!'
   year: 2017
   summary: （要記入）
   image:
@@ -10323,7 +10438,7 @@
 - id: hoto-cocoa
   name: 保登心愛
   kana: ほとここあ
-  work: ご注文はうさぎですか?
+  work: 'ご注文はうさぎですか?'
   year: 2011
   summary: （要記入）
   image:
@@ -14427,6 +14542,28 @@
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 91%（共有 38% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: kido-saori
+  name: 城戸沙織
+  kana: きどさおり
+  work: 聖闘士星矢
+  year: 1986
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/5628.jpg'
+    page: 'https://anilist.co/character/5628'
+    credit: AniList
+    media: '聖闘士星矢 / Saint Seiya / 聖闘士星矢 冥王ハーデス十二宮編 / Saint Seiya: Meiou Hades Juuni Kyuu-hen / 聖闘士星矢 冥王ハーデス冥界編 / Saint Seiya: Meiou Hades Meikai-hen / 聖闘士星矢Ω / Saint Seiya Ω / 聖闘士星矢 冥王ハーデス エリシオン編 / Saint Seiya: M'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-09'
+    作例: 63
+    作画: '1girl 100%'
+  elements:
+    - {id: murasaki-gami, weight: core, note: 'danbooru purple_hair 75%', src: danbooru}
+    - {id: buki, weight: sub, note: 'danbooru staff 40%', src: danbooru, confidence: low}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 87%（共有 43% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: kieran
   name: スグリ
   kana: すぐり
@@ -16860,6 +16997,25 @@
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 62%（共有 38% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: kushana
+  name: クシャナ
+  kana: くしゃな
+  work: 風の谷のナウシカ
+  year: 1982
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-09'
+    作例: 46
+    作画: '1girl 100%'
+  elements:
+    - {id: kinpatsu, weight: sub, note: 'danbooru blonde_hair 39%', src: danbooru, confidence: low}
+    - {id: kishi, weight: sub, note: 'danbooru armor 50%', src: danbooru}
+    - {id: yoroi, weight: sub, note: 'danbooru armor 50%', src: danbooru}
+    - {id: aome, weight: spice, note: 'danbooru blue_eyes 57%（共有 23% のため比重を下げた）', src: danbooru}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 54%（共有 38% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: kushieda-minori
   name: 櫛枝実乃梨
   kana: くしえだみのり
@@ -18094,6 +18250,27 @@
     - {id: chapatsu, weight: sub, note: 'danbooru brown_hair 50%', src: danbooru}
     - {id: sakotsu, weight: sub, note: 'danbooru collarbone 42%', src: danbooru, confidence: low}
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 42%（共有 38% のため比重を下げた）', src: danbooru, confidence: low}
+  patterns: []
+
+- id: makimura-miki
+  name: 牧村美樹
+  kana: まきむらみき
+  work: デビルマン
+  year: 1972
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b7968-te8U6niaAoKk.png'
+    page: 'https://anilist.co/character/7968'
+    credit: AniList
+    media: 'DEVILMAN crybaby / デビルマン / Devilman / デビルマン 誕生編 / Devilman: Tanjou-hen / デビルマン 妖鳥シレーヌ編 / Devilman: Youchou Sirene-hen'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-09'
+    作例: 23
+    作画: '1girl 100%'
+  elements:
+    - {id: chapatsu, weight: sub, note: 'danbooru brown_hair 83%（共有 19% のため比重を下げた）', src: danbooru}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 74%（共有 38% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: makinami-mari
@@ -23266,6 +23443,28 @@
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 93%（共有 38% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: oozora-hibari
+  name: 大空ひばり
+  kana: おおぞらひばり
+  work: 'ストップ!!ひばりくん!'
+  year: 1981
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b27668-gKSlPtNbHH5e.png'
+    page: 'https://anilist.co/character/27668'
+    credit: AniList
+    media: 'ストップ！！ひばりくん！ / Stop!! Hibari-kun! / ストップ!! ひばりくん!'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-09'
+    作例: 44
+    作画: '1boy 91%'
+  elements:
+    - {id: josou, weight: core, note: 'danbooru trap 89%', src: danbooru}
+    - {id: kinpatsu, weight: sub, note: 'danbooru blonde_hair 77%（共有 15% のため比重を下げた）', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 82%（共有 43% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: oozora-tsubasa
   name: 大空翼
   kana: おおぞらつばさ
@@ -23900,6 +24099,27 @@
   elements:
     - {id: chapatsu, weight: sub, note: 'danbooru brown_hair 60%（共有 19% のため比重を下げた）', src: danbooru}
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 87%（共有 38% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: pisces-aphrodite
+  name: アフロディーテ
+  kana: あふろでぃーて
+  work: 聖闘士星矢
+  year: 1986
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-09'
+    作例: 71
+    作画: '1boy 83%'
+  elements:
+    - {id: kishi, weight: core, note: 'danbooru armor 61%', src: danbooru}
+    - {id: namida-bokuro, weight: core, note: 'danbooru mole_under_eye 61%', src: danbooru}
+    - {id: yoroi, weight: core, note: 'danbooru armor 61%', src: danbooru}
+    - {id: aogami, weight: sub, note: 'danbooru blue_hair 62%（共有 8% のため比重を下げた）', src: danbooru}
+    - {id: josou, weight: sub, note: 'danbooru trap 52%', src: danbooru}
+    - {id: aome, weight: spice, note: 'danbooru blue_eyes 58%（共有 23% のため比重を下げた）', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 82%（共有 43% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: pit-kid-icarus
@@ -28555,6 +28775,24 @@
     - {id: kin-no-me, weight: core, note: 'danbooru yellow_eyes 73%', src: danbooru}
     - {id: kinpatsu, weight: sub, note: 'danbooru blonde_hair 86%（共有 15% のため比重を下げた）', src: danbooru}
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 48%（共有 38% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: sirene
+  name: シレーヌ
+  kana: しれーぬ
+  work: デビルマン
+  year: 1972
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-09'
+    作例: 58
+    作画: '1girl 100%'
+  elements:
+    - {id: jingai, weight: core, note: 'danbooru monster_girl 66%', src: danbooru}
+    - {id: kagizume, weight: core, note: 'danbooru claws 72%', src: danbooru}
+    - {id: tsubasa, weight: core, note: 'danbooru wings 95%', src: danbooru}
+    - {id: shirogami, weight: sub, note: 'danbooru white_hair 36%', src: danbooru, confidence: low}
   patterns: []
 
 - id: sister-claire
