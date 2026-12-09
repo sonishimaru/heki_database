@@ -2681,6 +2681,28 @@
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 48%（共有 38% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: ayukawa-madoka
+  name: 鮎川まどか
+  kana: あゆかわまどか
+  work: きまぐれオレンジ★ロード
+  year: 1984
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b2756-Y9hlv7LV95D7.png'
+    page: 'https://anilist.co/character/2756'
+    credit: AniList
+    media: 'きまぐれオレンジ☆ロード / Kimagure Orange☆Road / きまぐれオレンジ☆ロード　あの日にかえりたい / Kimagure Orange☆Road: Ano Hi ni Kaeritai / 新きまぐれオレンジ☆ロード ～ そして、あの夏のはじまり / Shin Kimagure Orange☆Road: Soshite, Ano Natsu no Hajimari / Kim'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-09'
+    作例: 173
+    作画: '1girl 99%'
+  elements:
+    - {id: aome, weight: spice, note: 'danbooru blue_eyes 35%（共有 23% のため比重を下げた）', src: danbooru, confidence: low}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 90%（共有 43% のため比重を下げた）', src: danbooru}
+    - {id: kurokami, weight: spice, note: 'danbooru black_hair 68%（共有 25% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: ayuzawa-misaki
   name: 鮎沢美咲
   kana: あゆざわみさき
@@ -4596,6 +4618,27 @@
     - {id: kusekke, weight: sub, note: 'danbooru hair_between_eyes 59%', src: danbooru}
     - {id: kurokami, weight: spice, note: 'danbooru black_hair 43%（共有 26% のため比重を下げた）', src: danbooru, confidence: low}
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 87%（共有 38% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: deedlit
+  name: ディードリット
+  kana: でぃーどりっと
+  work: ロードス島戦記
+  year: 1988
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-09'
+    作例: 253
+    作画: '1girl 100%'
+  elements:
+    - {id: erufu, weight: core, note: 'danbooru pointy_ears 98%', src: danbooru}
+    - {id: gaitou, weight: sub, note: 'danbooru cape 46%', src: danbooru}
+    - {id: kinpatsu, weight: sub, note: 'danbooru blonde_hair 89%（共有 15% のため比重を下げた）', src: danbooru}
+    - {id: kishi, weight: sub, note: 'danbooru armor 54%', src: danbooru}
+    - {id: midori-no-me, weight: sub, note: 'danbooru green_eyes 59%', src: danbooru}
+    - {id: yoroi, weight: sub, note: 'danbooru armor 54%', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 88%（共有 43% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: dekomori-sanae
@@ -6532,6 +6575,27 @@
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 43%（共有 38% のため比重を下げた）', src: danbooru, confidence: low}
   patterns: []
 
+- id: fujinami-ryuunosuke
+  name: 藤波竜之介
+  kana: ふじなみりゅうのすけ
+  work: うる星やつら
+  year: 1981
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b3646-FDsINzDkEul2.jpg'
+    page: 'https://anilist.co/character/3646'
+    credit: AniList
+    media: 'うる星やつら (2022) / Urusei Yatsura (2022) / うる星やつら / Urusei Yatsura / うる星やつら (2022) 第2期 / Urusei Yatsura (2022) 2nd Season / うる星やつら2 ビューティフル・ドリーマー / Urusei Yatsura 2: Beautiful Dreamer'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-09'
+    作例: 39
+    作画: '1girl 97%'
+  elements:
+    - {id: aogami, weight: sub, note: 'danbooru blue_hair 54%', src: danbooru}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 90%（共有 38% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: fujioka-haruhi
   name: 藤岡ハルヒ
   kana: ふじおかはるひ
@@ -7918,6 +7982,27 @@
     - {id: furiru, weight: sub, note: 'danbooru frills 47%', src: danbooru}
     - {id: nouryokusha, weight: sub, note: '資料: かつての敵を含め、誰とでも仲良くなる能力を持つ。', src: gemini}
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 57%（共有 44% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: haman-karn
+  name: ハマーン・カーン
+  kana: はまーんかーん
+  work: 機動戦士ガンダムZZ
+  year: 1986
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b1421-urdPpq3WozsZ.png'
+    page: 'https://anilist.co/character/1421'
+    credit: AniList
+    media: '機動戦士Ζガンダム / Kidou Senshi Ζ Gundam / 機動戦士ガンダムZZ / Kidou Senshi Gundam ZZ / 機動戦士ガンダム0083 STARDUST MEMORY / Kidou Senshi Gundam 0083: STARDUST MEMORY / 機動戦士ΖガンダムII A New Translation -恋人たち- / Kidou Senshi'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-09'
+    作例: 419
+    作画: '1girl 100%'
+  elements:
+    - {id: pinku-gami, weight: core, note: 'danbooru pink_hair 79%', src: danbooru}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 65%（共有 38% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: hanagaki-takemichi
@@ -9999,6 +10084,29 @@
     - {id: kinpatsu, weight: sub, note: 'danbooru blonde_hair 90%（共有 15% のため比重を下げた）', src: danbooru}
     - {id: ponytail, weight: sub, note: 'danbooru one_side_up 53%', src: danbooru}
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 83%（共有 44% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: hoshino-ruri
+  name: 星野ルリ
+  kana: ほしのるり
+  work: 機動戦艦ナデシコ
+  year: 1996
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b2461-3PYnDiJjkUDM.jpg'
+    page: 'https://anilist.co/character/2461'
+    credit: AniList
+    media: '機動戦艦ナデシコ / Kidou Senkan Nadesico / 機動戦艦ナデシコ The prince of darkness / Kidou Senkan Nadesico: The prince of darkness / ゲキ・ガンガー３　熱血大決戦 / Gekiganger 3: Nekketsu Daikessen / 遊撃宇宙戦艦ナデシコ / Yuugeki Uchuu Senk'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-09'
+    作例: 772
+    作画: '1girl 100%'
+  elements:
+    - {id: twintail, weight: core, note: 'danbooru twintails 87%', src: danbooru}
+    - {id: aogami, weight: sub, note: 'danbooru blue_hair 45%', src: danbooru}
+    - {id: kin-no-me, weight: sub, note: 'danbooru yellow_eyes 59%', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 67%（共有 43% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: hoshino-tetsurou
@@ -12260,6 +12368,28 @@
     - {id: shippo, weight: sub, note: 'danbooru tail 43%', src: danbooru, confidence: low}
   patterns: []
 
+- id: jung-freud
+  name: ユング・フロイト
+  kana: ゆんぐふろいと
+  work: トップをねらえ！
+  year: 1988
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b3886-gv0HCaUhmYAN.jpg'
+    page: 'https://anilist.co/character/3886'
+    credit: AniList
+    media: 'トップをねらえ! GunBuster / Top wo Nerae! GunBuster / トップをねらえ！＆トップをねらえ２！合体劇場版!! / Top wo Nerae! & Top wo Nerae 2! Gattai Movie!! / トップをねらえ！ / Gunbuster Renewal EX / コミックガンバスター / Comic Gunbuster'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-09'
+    作例: 39
+    作画: '1girl 97%'
+  elements:
+    - {id: akagami, weight: sub, note: 'danbooru red_hair 79%（共有 8% のため比重を下げた）', src: danbooru}
+    - {id: midori-no-me, weight: sub, note: 'danbooru green_eyes 49%', src: danbooru}
+    - {id: ponytail, weight: sub, note: 'danbooru ponytail 59%', src: danbooru}
+  patterns: []
+
 - id: jungle-pocket
   name: ジャングルポケット
   kana: じゃんぐるぽけっと
@@ -12839,6 +12969,33 @@
     - {id: joushi, weight: sub, note: '資料: アリア商会の頭領（chief）であるという記載から、組織の上位に立つ立場であることが確認できるため。', src: gemini}
     - {id: shirogami, weight: sub, note: 'danbooru white_hair 52%', src: danbooru}
     - {id: tebukuro, weight: sub, note: 'danbooru gloves 56%', src: danbooru}
+  patterns: []
+
+- id: kaiou-michiru
+  name: 海王みちる
+  kana: かいおうみちる
+  work: 美少女戦士セーラームーン
+  year: 1992
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b2829-UlgVH6pJExiB.png'
+    page: 'https://anilist.co/character/2829'
+    credit: AniList
+    media: '美少女戦士セーラームーン S / Bishoujo Senshi Sailor Moon S / 美少女戦士セーラームーン セーラースターズ / Bishoujo Senshi Sailor Moon: Sailor Stars / 美少女戦士セーラームーン / Bishoujo Senshi Sailor Moon / 美少女戦士セーラームーン Crystal デス・バスターズ編 / Bisho'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-09'
+    作例: 331
+    作画: '1girl 100%'
+  elements:
+    - {id: aogami, weight: sub, note: 'danbooru aqua_hair 49%', src: danbooru}
+    - {id: choker, weight: sub, note: 'danbooru choker 52%', src: danbooru}
+    - {id: mahou-shoujo, weight: sub, note: 'danbooru magical_girl 53%', src: danbooru}
+    - {id: midorigami, weight: sub, note: 'danbooru green_hair 43%', src: danbooru, confidence: low}
+    - {id: seifuku, weight: sub, note: 'danbooru sailor_collar 38%', src: danbooru, confidence: low}
+    - {id: tebukuro, weight: sub, note: 'danbooru gloves 53%', src: danbooru}
+    - {id: aome, weight: spice, note: 'danbooru blue_eyes 43%（共有 23% のため比重を下げた）', src: danbooru, confidence: low}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 65%（共有 43% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: kaito-vocaloid
@@ -20473,6 +20630,28 @@
     - {id: kurokami, weight: spice, note: 'danbooru black_hair 46%（共有 26% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: mylene-jenius
+  name: ミレーヌ・ジーナス
+  kana: みれーぬじーなす
+  work: マクロス7
+  year: 1994
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/4811.jpg'
+    page: 'https://anilist.co/character/4811'
+    credit: AniList
+    media: 'マクロス７ / Macross 7 / マクロスダイナマイト7 / Macross Dynamite 7 / マクロス7 -銀河がオレを呼んでいる!- / Macross 7: Ginga ga Ore wo Yonde Iru / マクロス7アンコール / Macross 7 Encore / マクロス7ぷらす / Macross 7 Plus'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-09'
+    作例: 178
+    作画: '1girl 99%'
+  elements:
+    - {id: pinku-gami, weight: core, note: 'danbooru pink_hair 90%', src: danbooru}
+    - {id: midori-no-me, weight: sub, note: 'danbooru green_eyes 74%（共有 9% のため比重を下げた）', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 76%（共有 43% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: naegi-makoto
   name: 苗木誠
   kana: なえぎまこと
@@ -23246,6 +23425,25 @@
     - {id: kurokami, weight: spice, note: 'danbooru black_hair 74%（共有 26% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: oyuki-urusei
+  name: お雪
+  kana: おゆき
+  work: うる星やつら
+  year: 1981
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-09'
+    作例: 31
+    作画: '1girl 100%'
+  elements:
+    - {id: aogami, weight: sub, note: 'danbooru blue_hair 48%', src: danbooru}
+    - {id: ponytail, weight: sub, note: 'danbooru ponytail 52%', src: danbooru}
+    - {id: wasou, weight: sub, note: 'danbooru japanese_clothes 52%', src: danbooru}
+    - {id: aome, weight: spice, note: 'danbooru blue_eyes 42%（共有 23% のため比重を下げた）', src: danbooru, confidence: low}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 77%（共有 43% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: pan-dragonball
   name: パン
   kana: ぱん
@@ -24832,6 +25030,27 @@
     - {id: murasaki-no-me, weight: sub, note: 'danbooru purple_eyes 42%', src: danbooru, confidence: low}
     - {id: tebukuro, weight: sub, note: 'danbooru gloves 65%（共有 14% のため比重を下げた）', src: danbooru}
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 51%（共有 38% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: roux-louka
+  name: ルー・ルカ
+  kana: るーるか
+  work: 機動戦士ガンダムZZ
+  year: 1986
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/14316.jpg'
+    page: 'https://anilist.co/character/14316'
+    credit: AniList
+    media: '機動戦士ガンダムZZ / Kidou Senshi Gundam ZZ / ガンダムEVOLVE / Gundam EVOLVE / 機動戦士ガンダムUC 虹にのれなかった男 / Kidou Senshi Gundam UC: Niji ni Norenakatta Otoko'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-09'
+    作例: 281
+    作画: '1girl 100%'
+  elements:
+    - {id: murasaki-gami, weight: core, note: 'danbooru purple_hair 95%', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 86%（共有 43% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: roxie-pokemon
@@ -29698,6 +29917,29 @@
     - {id: kurokami, weight: spice, note: 'danbooru black_hair 44%（共有 26% のため比重を下げた）', src: danbooru, confidence: low}
   patterns: []
 
+- id: takaya-noriko
+  name: タカヤ・ノリコ
+  kana: たかやのりこ
+  work: トップをねらえ！
+  year: 1988
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/3497-nt9tYrKG0cFl.png'
+    page: 'https://anilist.co/character/3497'
+    credit: AniList
+    media: 'トップをねらえ! GunBuster / Top wo Nerae! GunBuster / トップをねらえ！＆トップをねらえ２！合体劇場版!! / Top wo Nerae! & Top wo Nerae 2! Gattai Movie!! / トップをねらえ！科学講座 / Top wo Nerae! Gunbuster! Science Lesson / 帰ってきた トップをねらえ! 科学講座'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-09'
+    作例: 203
+    作画: '1girl 100%'
+  elements:
+    - {id: hachimaki, weight: core, note: 'danbooru headband 81%', src: danbooru}
+    - {id: chairo-no-me, weight: sub, note: 'danbooru brown_eyes 66%（共有 12% のため比重を下げた）', src: danbooru}
+    - {id: chapatsu, weight: sub, note: 'danbooru brown_hair 70%（共有 19% のため比重を下げた）', src: danbooru}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 46%（共有 38% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: takebe-saori
   name: 武部沙織
   kana: たけべさおり
@@ -30223,6 +30465,33 @@
     - {id: bushouhige, weight: sub, note: 'danbooru facial_hair 42%', src: danbooru, confidence: low}
     - {id: semi-long, weight: sub, note: 'danbooru medium_hair 37%', src: danbooru, confidence: low}
     - {id: kurokami, weight: spice, note: 'danbooru black_hair 68%（共有 26% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: tenou-haruka
+  name: 天王はるか
+  kana: てんおうはるか
+  work: 美少女戦士セーラームーン
+  year: 1992
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b2830-m2n08NMoFPRy.jpg'
+    page: 'https://anilist.co/character/2830'
+    credit: AniList
+    media: '美少女戦士セーラームーン S / Bishoujo Senshi Sailor Moon S / 美少女戦士セーラームーン セーラースターズ / Bishoujo Senshi Sailor Moon: Sailor Stars / 美少女戦士セーラームーン / Bishoujo Senshi Sailor Moon / 美少女戦士セーラームーン Crystal デス・バスターズ編 / Bisho'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-09'
+    作例: 315
+    作画: '1girl 100%'
+  elements:
+    - {id: choker, weight: sub, note: 'danbooru choker 52%', src: danbooru}
+    - {id: kinpatsu, weight: sub, note: 'danbooru blonde_hair 84%（共有 15% のため比重を下げた）', src: danbooru}
+    - {id: mahou-shoujo, weight: sub, note: 'danbooru magical_girl 54%', src: danbooru}
+    - {id: piasu, weight: sub, note: 'danbooru earrings 54%', src: danbooru}
+    - {id: seifuku, weight: sub, note: 'danbooru sailor_collar 54%', src: danbooru}
+    - {id: tebukuro, weight: sub, note: 'danbooru gloves 52%', src: danbooru}
+    - {id: aome, weight: spice, note: 'danbooru blue_eyes 62%（共有 23% のため比重を下げた）', src: danbooru}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 95%（共有 38% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: tenryuu-kancolle
