@@ -5575,6 +5575,30 @@
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 78%（共有 38% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: emma-sheen
+  name: エマ・シーン
+  kana: えましーん
+  work: 機動戦士Zガンダム
+  year: 1985
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b2799-3sGbq2H1os85.jpg'
+    page: 'https://anilist.co/character/2799'
+    credit: AniList
+    media: '機動戦士Ζガンダム / Kidou Senshi Ζ Gundam / 機動戦士Ζガンダム A New Translation -星を継ぐ者- / Kidou Senshi Ζ Gundam: A New Translation - Hoshi wo Tsugu Mono / 機動戦士ΖガンダムII A New Translation -恋人たち- / Kidou Senshi Ζ Gundam:'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-09'
+    作例: 79
+    作画: '1girl 100%'
+  elements:
+    - {id: chapatsu, weight: sub, note: 'danbooru brown_hair 92%（共有 19% のため比重を下げた）', src: danbooru}
+    - {id: gunpuku, weight: sub, note: 'danbooru military_uniform 44%', src: danbooru, confidence: low}
+    - {id: midori-no-me, weight: sub, note: 'danbooru green_eyes 75%（共有 9% のため比重を下げた）', src: danbooru}
+    - {id: tebukuro, weight: sub, note: 'danbooru gloves 57%', src: danbooru}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 71%（共有 38% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: emmet-pokemon
   name: クダリ
   kana: くだり
@@ -5918,6 +5942,30 @@
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 66%（共有 38% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: fa-yuiry
+  name: ファ・ユイリィ
+  kana: ふぁゆいりぃ
+  work: 機動戦士Zガンダム
+  year: 1985
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b1383-2SdOYScINtBa.jpg'
+    page: 'https://anilist.co/character/1383'
+    credit: AniList
+    media: '機動戦士Ζガンダム / Kidou Senshi Ζ Gundam / 機動戦士ガンダムZZ / Kidou Senshi Gundam ZZ / 機動戦士Ζガンダム A New Translation -星を継ぐ者- / Kidou Senshi Ζ Gundam: A New Translation - Hoshi wo Tsugu Mono / 機動戦士ΖガンダムII A New Trans'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-09'
+    作例: 87
+    作画: '1girl 99%'
+  elements:
+    - {id: gunpuku, weight: sub, note: 'danbooru military_uniform 37%', src: danbooru, confidence: low}
+    - {id: semi-long, weight: sub, note: 'danbooru medium_hair 41%', src: danbooru, confidence: low}
+    - {id: tebukuro, weight: sub, note: 'danbooru gloves 61%（共有 16% のため比重を下げた）', src: danbooru}
+    - {id: aome, weight: spice, note: 'danbooru blue_eyes 54%（共有 22% のため比重を下げた）', src: danbooru}
+    - {id: kurokami, weight: spice, note: 'danbooru black_hair 67%（共有 25% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: falin-touden
   name: ファリン・トーデン
   kana: ふぁりんとーでん
@@ -6212,6 +6260,28 @@
     - {id: kin-no-me, weight: core, note: 'danbooru yellow_eyes 62%', src: danbooru}
     - {id: heterochromia, weight: sub, note: 'danbooru heterochromia 54%', src: danbooru}
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 87%（共有 38% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: four-murasame
+  name: フォウ・ムラサメ
+  kana: ふぉうむらさめ
+  work: 機動戦士Zガンダム
+  year: 1985
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b10753-7cXUh8hBkZ9k.jpg'
+    page: 'https://anilist.co/character/10753'
+    credit: AniList
+    media: '機動戦士Ζガンダム / Kidou Senshi Ζ Gundam / 機動戦士ガンダムZZ / Kidou Senshi Gundam ZZ / 機動戦士Ζガンダム A New Translation -星を継ぐ者- / Kidou Senshi Ζ Gundam: A New Translation - Hoshi wo Tsugu Mono / 機動戦士ΖガンダムII A New Trans'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-09'
+    作例: 55
+    作画: '1girl 100%'
+  elements:
+    - {id: aogami, weight: sub, note: 'danbooru aqua_hair 62%（共有 8% のため比重を下げた）', src: danbooru}
+    - {id: aome, weight: spice, note: 'danbooru blue_eyes 47%（共有 22% のため比重を下げた）', src: danbooru}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 80%（共有 38% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: franky
@@ -12149,6 +12219,28 @@
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 44%（共有 44% のため比重を下げた）', src: danbooru, confidence: low}
   patterns: []
 
+- id: judau-ashta
+  name: ジュドー・アーシタ
+  kana: じゅどーあーした
+  work: 機動戦士ガンダムZZ
+  year: 1986
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/7904.jpg'
+    page: 'https://anilist.co/character/7904'
+    credit: AniList
+    media: '機動戦士ガンダムZZ / Kidou Senshi Gundam ZZ / ガンダムEVOLVE / Gundam EVOLVE / 機動戦士SDガンダム / Kidou Senshi SD Gundam / 機動戦士SDガンダム Mk-II / Kidou Senshi SD Gundam Mk-II / 少年とガンダム｜機動戦士ガンダム50周年 -Road to 50- プロローグムービー /'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-09'
+    作例: 33
+    作画: '1boy 88%'
+  elements:
+    - {id: chapatsu, weight: sub, note: 'danbooru brown_hair 82%（共有 19% のため比重を下げた）', src: danbooru}
+    - {id: midori-no-me, weight: sub, note: 'danbooru green_eyes 76%（共有 9% のため比重を下げた）', src: danbooru}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 48%（共有 38% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: judy-hopps
   name: ジュディ・ホップス
   kana: じゅでぃほっぷす
@@ -16123,6 +16215,30 @@
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 85%（共有 44% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: kuramitsu-mihoshi
+  name: 倉持みほし
+  kana: くらみつみほし
+  work: 天地無用！
+  year: 1992
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b5607-e0ZkviAeqgrB.png'
+    page: 'https://anilist.co/character/5607'
+    credit: AniList
+    media: '天地無用！ / Tenchi Muyou! / 天地無用! 魎皇鬼 第1期 / Tenchi Muyou! Ryououki Dai 1-ki / 愛・天地無用! / Ai Tenchi Muyou! / 新・天地無用! / Shin Tenchi Muyou! / 天地無用! GXP / Tenchi Muyou! GXP'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-09'
+    作例: 65
+    作画: '1girl 100%'
+  elements:
+    - {id: kasshoku, weight: core, note: 'danbooru dark_skin 83%', src: danbooru}
+    - {id: erufu, weight: sub, note: 'danbooru pointy_ears 40%', src: danbooru, confidence: low}
+    - {id: kinpatsu, weight: sub, note: 'danbooru blonde_hair 92%（共有 15% のため比重を下げた）', src: danbooru}
+    - {id: ponytail, weight: sub, note: 'danbooru ponytail 46%', src: danbooru}
+    - {id: aome, weight: spice, note: 'danbooru blue_eyes 72%（共有 22% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: kurapika
   name: クラピカ
   kana: くらぴか
@@ -18016,6 +18132,48 @@
     - {id: kurokami, weight: spice, note: 'danbooru black_hair 88%（共有 26% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: masaki-aeka
+  name: 柾木阿重霞
+  kana: まさきあえか
+  work: 天地無用！
+  year: 1992
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-09'
+    作例: 40
+    作画: '1girl 100%'
+  elements:
+    - {id: murasaki-gami, weight: core, note: 'danbooru purple_hair 98%', src: danbooru}
+    - {id: akame, weight: sub, note: 'danbooru red_eyes 78%（共有 14% のため比重を下げた）', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 70%（共有 43% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: masaki-sasami
+  name: 柾木砂沙美
+  kana: まさきささみ
+  work: 天地無用！
+  year: 1992
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b5721-xAWHtqceTqhQ.png'
+    page: 'https://anilist.co/character/5721'
+    credit: AniList
+    media: '天地無用！ / Tenchi Muyou! / 天地無用! 魎皇鬼 第1期 / Tenchi Muyou! Ryououki Dai 1-ki / 愛・天地無用! / Ai Tenchi Muyou! / 新・天地無用! / Shin Tenchi Muyou! / 天地無用! 魎皇鬼 第2期 / Tenchi Muyou! Ryououki Dai 2-ki'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-09'
+    作例: 83
+    作画: '1girl 100%'
+  elements:
+    - {id: kokuin, weight: core, note: 'danbooru facial_mark 77%', src: danbooru}
+    - {id: twintail, weight: core, note: 'danbooru twintails 84%', src: danbooru}
+    - {id: aogami, weight: sub, note: 'danbooru blue_hair 70%（共有 8% のため比重を下げた）', src: danbooru}
+    - {id: momoiro-no-me, weight: sub, note: 'danbooru pink_eyes 49%', src: danbooru}
+    - {id: sobakasu, weight: sub, note: 'danbooru freckles 39%', src: danbooru, confidence: low}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 70%（共有 43% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: mash-kyrielight
   name: マシュ・キリエライト
   kana: ましゅきりえらいと
@@ -19389,6 +19547,29 @@
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 70%（共有 38% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: miyake-shinobu
+  name: 三宅しのぶ
+  kana: みやけしのぶ
+  work: うる星やつら
+  year: 1981
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b4837-MyjmNYCS21b0.jpg'
+    page: 'https://anilist.co/character/4837'
+    credit: AniList
+    media: 'うる星やつら (2022) / Urusei Yatsura (2022) / うる星やつら / Urusei Yatsura / うる星やつら (2022) 第2期 / Urusei Yatsura (2022) 2nd Season / うる星やつら2 ビューティフル・ドリーマー / Urusei Yatsura 2: Beautiful Dreamer'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-09'
+    作例: 35
+    作画: '1girl 97%'
+  elements:
+    - {id: chapatsu, weight: sub, note: 'danbooru brown_hair 77%（共有 19% のため比重を下げた）', src: danbooru}
+    - {id: midori-no-me, weight: sub, note: 'danbooru green_eyes 51%', src: danbooru}
+    - {id: seifuku, weight: sub, note: 'danbooru school_uniform 37%', src: danbooru, confidence: low}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 60%（共有 38% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: miyamizu-mitsuha
   name: 宮水三葉
   kana: みやみずみつは
@@ -20313,6 +20494,28 @@
     - {id: paakaa, weight: core, note: 'danbooru hood 60%', src: danbooru}
     - {id: chapatsu, weight: sub, note: 'danbooru brown_hair 74%（共有 19% のため比重を下げた）', src: danbooru}
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 77%（共有 38% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: naga-slayers
+  name: ナーガ
+  kana: なーが
+  work: スレイヤーズ
+  year: 1990
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-09'
+    作例: 153
+    作画: '1girl 99%'
+  elements:
+    - {id: kishi, weight: core, note: 'danbooru armor 75%', src: danbooru}
+    - {id: murasaki-gami, weight: core, note: 'danbooru purple_hair 74%', src: danbooru}
+    - {id: yoroi, weight: core, note: 'danbooru armor 75%', src: danbooru}
+    - {id: gaitou, weight: sub, note: 'danbooru cape 54%', src: danbooru}
+    - {id: kyonyuu, weight: sub, note: 'danbooru large_breasts 68%（共有 8% のため比重を下げた）', src: danbooru}
+    - {id: tebukuro, weight: sub, note: 'danbooru gloves 78%（共有 16% のため比重を下げた）', src: danbooru}
+    - {id: aome, weight: spice, note: 'danbooru blue_eyes 50%（共有 22% のため比重を下げた）', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 89%（共有 43% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: naganohara-mio
@@ -23692,6 +23895,23 @@
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 60%（共有 44% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: ran-urusei
+  name: ラン
+  kana: らん
+  work: うる星やつら
+  year: 1981
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-09'
+    作例: 53
+    作画: '1girl 100%'
+  elements:
+    - {id: pinku-gami, weight: core, note: 'danbooru pink_hair 89%', src: danbooru}
+    - {id: momoiro-no-me, weight: sub, note: 'danbooru pink_eyes 51%', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 72%（共有 43% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: ranka-lee
   name: ランカ・リー
   kana: らんかりー
@@ -25571,6 +25791,22 @@
     - {id: pinku-gami, weight: core, note: 'danbooru pink_hair 89%', src: danbooru}
     - {id: kuchiguse, weight: sub, note: '資料: 挨拶として「Nya-hello! It''s Sakura Miko!」を使用する。', src: gemini}
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 71%（共有 44% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: sakura-urusei
+  name: 桜
+  kana: さくら
+  work: うる星やつら
+  year: 1981
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-09'
+    作例: 23
+    作画: '1girl 100%'
+  elements:
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 87%（共有 43% のため比重を下げた）', src: danbooru}
+    - {id: kurokami, weight: spice, note: 'danbooru black_hair 43%（共有 25% のため比重を下げた）', src: danbooru, confidence: low}
   patterns: []
 
 - id: sakuragi-hanamichi
@@ -27935,6 +28171,25 @@
     - {id: akame, weight: sub, note: 'danbooru red_eyes 71%（共有 14% のため比重を下げた）', src: danbooru}
     - {id: tebukuro, weight: sub, note: 'danbooru gloves 55%', src: danbooru}
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 98%（共有 44% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: skuld
+  name: スクルド
+  kana: すくるど
+  work: ああっ女神さまっ
+  year: 1988
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-09'
+    作例: 111
+    作画: '1girl 100%'
+  elements:
+    - {id: kokuin, weight: core, note: 'danbooru facial_mark 86%', src: danbooru}
+    - {id: ahoge, weight: sub, note: 'danbooru ahoge 44%', src: danbooru, confidence: low}
+    - {id: chairo-no-me, weight: sub, note: 'danbooru brown_eyes 43%', src: danbooru, confidence: low}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 90%（共有 43% のため比重を下げた）', src: danbooru}
+    - {id: kurokami, weight: spice, note: 'danbooru black_hair 60%（共有 25% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: skyla-pokemon
