@@ -3038,6 +3038,21 @@
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 84%（共有 37% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: batou
+  name: バトー
+  kana: ばとー
+  work: 攻殻機動隊
+  year: 1989
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-10'
+    作例: 21
+    作画: '1boy 90%'
+  elements:
+    - {id: ponytail, weight: sub, note: 'danbooru ponytail 38%', src: danbooru, confidence: low}
+  patterns: []
+
 - id: bayonetta
   name: ベヨネッタ
   kana: べよねった
@@ -8042,6 +8057,25 @@
     - {id: chapatsu, weight: sub, note: 'danbooru brown_hair 73%（共有 19% のため比重を下げた）', src: danbooru}
     - {id: megane, weight: sub, note: 'danbooru glasses 58%', src: danbooru}
     - {id: ponytail, weight: sub, note: 'danbooru ponytail 52%', src: danbooru}
+  patterns: []
+
+- id: griffith
+  name: グリフィス
+  kana: ぐりふぃす
+  work: ベルセルク
+  year: 1989
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-10'
+    作例: 418
+    作画: '1boy 98%'
+  elements:
+    - {id: kishi, weight: sub, note: 'danbooru armor 50%', src: danbooru}
+    - {id: shirogami, weight: sub, note: 'danbooru white_hair 72%（共有 11% のため比重を下げた）', src: danbooru}
+    - {id: yoroi, weight: sub, note: 'danbooru armor 50%', src: danbooru}
+    - {id: aome, weight: spice, note: 'danbooru blue_eyes 56%（共有 23% のため比重を下げた）', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 82%（共有 43% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: guts
@@ -13730,6 +13764,23 @@
     - {id: kurokami, weight: spice, note: 'danbooru black_hair 40%（共有 26% のため比重を下げた）', src: danbooru, confidence: low}
   patterns: []
 
+- id: kaneda-shoutarou-akira
+  name: 金田正太郎
+  kana: かねだしょうたろう
+  work: AKIRA
+  year: 1982
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-10'
+    作例: 168
+    作画: '1boy 81%'
+  elements:
+    - {id: tebukuro, weight: sub, note: 'danbooru gloves 57%', src: danbooru}
+    - {id: kurokami, weight: spice, note: 'danbooru black_hair 61%（共有 25% のため比重を下げた）', src: danbooru}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 38%（共有 38% のため比重を下げた）', src: danbooru, confidence: low}
+  patterns: []
+
 - id: kaneki-ken
   name: 金木研
   kana: かねきけん
@@ -16975,6 +17026,27 @@
     - {id: kurokami, weight: spice, note: 'danbooru black_hair 80%（共有 26% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: kusakabe-satsuki
+  name: 草壁サツキ
+  kana: くさかべさつき
+  work: となりのトトロ
+  year: 1988
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/267.jpg'
+    page: 'https://anilist.co/character/267'
+    credit: AniList
+    media: となりのトトロ / Tonari no Totoro / めいとこねこバス / Mei to Koneko Bus
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-10'
+    作例: 20
+    作画: '1girl 100%'
+  elements:
+    - {id: chapatsu, weight: sub, note: 'danbooru brown_hair 45%', src: danbooru}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 60%（共有 38% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: kusanagi-motoko
   name: 草薙素子
   kana: くさなぎもとこ
@@ -18073,6 +18145,24 @@
     - {id: namida-bokuro, weight: sub, note: 'danbooru mole_under_eye 52%', src: danbooru}
     - {id: tebukuro, weight: sub, note: 'danbooru gloves 37%', src: danbooru, confidence: low}
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 80%（共有 44% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: maam
+  name: マァム
+  kana: まぁむ
+  work: ダイの大冒険
+  year: 1989
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-10'
+    作例: 150
+    作画: '1girl 99%'
+  elements:
+    - {id: pinku-gami, weight: core, note: 'danbooru pink_hair 91%', src: danbooru}
+    - {id: chairo-no-me, weight: sub, note: 'danbooru brown_eyes 39%', src: danbooru, confidence: low}
+    - {id: tebukuro, weight: sub, note: 'danbooru gloves 63%（共有 16% のため比重を下げた）', src: danbooru}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 45%（共有 38% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: maebara-keiichi
@@ -19785,6 +19875,28 @@
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 94%（共有 44% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: mirai-yashima
+  name: ミライ・ヤシマ
+  kana: みらいやしま
+  work: 機動戦士ガンダム
+  year: 1979
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/1352.jpg'
+    page: 'https://anilist.co/character/1352'
+    credit: AniList
+    media: '機動戦士ガンダム / Kidou Senshi Gundam / 機動戦士Ζガンダム / Kidou Senshi Ζ Gundam / 機動戦士ガンダムⅠ / Kidou Senshi Gundam I / 機動戦士ガンダム 逆襲のシャア / Kidou Senshi Gundam: Gyakushuu no Char / 機動戦士ガンダムⅡ　哀・戦士編 / Kidou Senshi Gunda'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-10'
+    作例: 39
+    作画: '1girl 100%'
+  elements:
+    - {id: chapatsu, weight: sub, note: 'danbooru brown_hair 72%（共有 19% のため比重を下げた）', src: danbooru}
+    - {id: gunpuku, weight: sub, note: 'danbooru military_uniform 36%', src: danbooru, confidence: low}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 46%（共有 38% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: mirko
   name: ミルコ
   kana: みるこ
@@ -20953,6 +21065,21 @@
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 68%（共有 43% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: muska
+  name: ムスカ
+  kana: むすか
+  work: 天空の城ラピュタ
+  year: 1986
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-10'
+    作例: 33
+    作画: '1boy 88%'
+  elements:
+    - {id: megane, weight: core, note: 'danbooru glasses 76%', src: danbooru}
+  patterns: []
+
 - id: muten-roushi
   name: 亀仙人
   kana: かめせんにん
@@ -21155,6 +21282,28 @@
     - {id: seifuku, weight: sub, note: 'danbooru school_uniform 45%', src: danbooru}
     - {id: shirogami, weight: sub, note: 'danbooru grey_hair 53%', src: danbooru}
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 57%（共有 38% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: nagumo-shinobu
+  name: 南雲しのぶ
+  kana: なぐもしのぶ
+  work: 機動警察パトレイバー
+  year: 1988
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b9055-nYpsgwQrgwUm.png'
+    page: 'https://anilist.co/character/9055'
+    credit: AniList
+    media: '機動警察パトレイバー / Kidou Keisatsu Patlabor / 機動警察パトレイバー 劇場版 / Kidou Keisatsu Patlabor: The Movie / 機動警察パトレイバー2 the Movie / Kidou Keisatsu Patlabor 2: the Movie / 機動警察パトレイバー ON TELEVISION / Kidou Keisatsu Pa'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-10'
+    作例: 24
+    作画: '1girl 100%'
+  elements:
+    - {id: keikan, weight: sub, note: 'danbooru police 38%', src: danbooru, confidence: low}
+    - {id: ponytail, weight: sub, note: 'danbooru ponytail 42%', src: danbooru, confidence: low}
+    - {id: kurokami, weight: spice, note: 'danbooru black_hair 58%（共有 25% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: nahida-genshin
@@ -24104,6 +24253,26 @@
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 87%（共有 38% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: pirotess
+  name: ピロテース
+  kana: ぴろてーす
+  work: ロードス島戦記
+  year: 1988
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-10'
+    作例: 121
+    作画: '1girl 100%'
+  elements:
+    - {id: erufu, weight: core, note: 'danbooru elf 100%', src: danbooru}
+    - {id: kasshoku, weight: core, note: 'danbooru dark_skin 97%', src: danbooru}
+    - {id: kyonyuu, weight: sub, note: 'danbooru large_breasts 58%', src: danbooru}
+    - {id: shirogami, weight: sub, note: 'danbooru white_hair 67%（共有 11% のため比重を下げた）', src: danbooru}
+    - {id: tebukuro, weight: sub, note: 'danbooru gloves 58%', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 74%（共有 43% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: pisces-aphrodite
   name: アフロディーテ
   kana: あふろでぃーて
@@ -25346,6 +25515,23 @@
     - {id: midori-no-me, weight: sub, note: 'danbooru green_eyes 36%', src: danbooru, confidence: low}
     - {id: tebukuro, weight: sub, note: 'danbooru gloves 46%', src: danbooru}
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 89%（共有 43% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: rockman
+  name: ロックマン
+  kana: ろっくまん
+  work: ロックマン
+  year: 1987
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-10'
+    作例: 13716
+    作画: '1girl 67%'
+  elements:
+    - {id: helmet, weight: sub, note: 'danbooru helmet 37%', src: danbooru, confidence: low}
+    - {id: midori-no-me, weight: sub, note: 'danbooru green_eyes 39%', src: danbooru, confidence: low}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 47%（共有 43% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: roronoa-zoro
@@ -28978,6 +29164,24 @@
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 45%（共有 38% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: soldier-blue
+  name: ソルジャー・ブルー
+  kana: そるじゃーぶるー
+  work: 地球へ…
+  year: 1977
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-10'
+    作例: 29
+    作画: '1boy 100%'
+  elements:
+    - {id: heddohon, weight: core, note: 'danbooru headphones 62%', src: danbooru}
+    - {id: akame, weight: sub, note: 'danbooru red_eyes 72%（共有 14% のため比重を下げた）', src: danbooru}
+    - {id: gaitou, weight: sub, note: 'danbooru cape 59%', src: danbooru}
+    - {id: shirogami, weight: sub, note: 'danbooru white_hair 59%', src: danbooru}
+  patterns: []
+
 - id: solid-snake
   name: ソリッド・スネーク
   kana: そりっどすねーく
@@ -31518,6 +31722,27 @@
   elements:
     - {id: bushouhige, weight: sub, note: 'danbooru facial_hair 42%', src: danbooru, confidence: low}
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 71%（共有 44% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: tokimatsuri-eve
+  name: 時祭イヴ
+  kana: ときまつりいぶ
+  work: メガゾーン23
+  year: 1985
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b27789-s56PWePz0PEj.png'
+    page: 'https://anilist.co/character/27789'
+    credit: AniList
+    media: メガゾーン23 / Megazone 23 / メガゾーン23 PART II 秘密く・だ・さ・い / Megazone 23 PART II Himitsu Kudasai / MEGAZONE23 III
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-10'
+    作例: 25
+    作画: '1girl 100%'
+  elements:
+    - {id: midorigami, weight: core, note: 'danbooru green_hair 60%', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 64%（共有 43% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: tokisaki-kurumi
