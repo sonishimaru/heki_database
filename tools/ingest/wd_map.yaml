@@ -311,7 +311,7 @@ elements:
   houtai:
     tags: [bandages, bandaged_arm, bandaged_head, bandaid, bandaged_hand, bandaged_leg, bandaged_neck, bandage_over_one_eye]
   heddohon:
-    tags: [headphones, headset, earphones, headphones_around_neck, animal_ear_headphones]
+    tags: [headphones, headset, earphones, headphones_around_neck, animal_ear_headphones, cat_ear_headphones]
   buki:
     tags: [holding_weapon, weapon, sword, katana, gun, spear, scythe, holding_sword, sheath, knife, shield, legendary_shield_(tate_no_yuusha_no_nariagari), holding_gun, rifle, assault_rifle, handgun, holding_scythe, galaxia_(sword), dagger, axe, boomerang, hiraikotsu,
         holding_knife, monado, keyblade, sword_of_dios, dominator_(gun), arm_shield, staff, shakujou, dual_wielding]
@@ -380,7 +380,9 @@ elements:
   akuma:
     tags: [demon_girl, demon_horns, demon_tail, demon_wings, demon_boy]
   erufu:
-    tags: [elf, pointy_ears, long_pointy_ears]
+    # 122巡目に dark_elf を足した。ダークエルフは通り語だが、報告した 2 名が
+    # 既に エルフ を持っていて、独立させると種族の軸に 2 値が立つ。
+    tags: [elf, pointy_ears, long_pointy_ears, dark_elf]
   ryuu:
     tags: [dragon_girl, dragon_horns, dragon_tail, dragon_boy]
   oni:
@@ -505,7 +507,7 @@ elements:
     tags: [drill_hair, twin_drills, quad_drills]
   tsubasa:
     tags: [wings, bat_wings, angel_wings, feathered_wings, demon_wings, black_wings, low_wings,
-        white_wings]
+        white_wings, head_wings]
   piasu:
     # 110巡目に nose_piercing を足した（ヴァイ 0.36 がその見出し語を持っていない）。
     tags: [piercing, ear_piercing, earrings, single_earring, snake_earrings, face_piercing, nose_piercing]
@@ -851,3 +853,9 @@ elements:
     # フェリシア 0.45・リドリー 0.47 の 2 作品。獣人に寄せると体毛の意味に
     # なるので、牙と並ぶ部位として独立させた。
     tags: [claws]
+
+  # --- 122巡目
+  bara:
+    # ノエル 0.46・アフロディーテ 0.37 の 2 作品。小物の軸に花が無かった。
+    # rose は背景の花にも付くので入れない。
+    tags: [red_rose]

@@ -12010,3 +12010,193 @@ characters:
   # あるが、母数 20 以上の 1980年代以前の人物はこの 100 件でだいぶ掘った。
   # 次に年代を狙うときは、作品単位で copyright タグを引いて人物を洗い出す
   # （思い付いた名前を測る方式は当たりが 35% まで落ちている）。
+
+  # --- 86期目。122巡目の補充。1980年代以前の作品だけから引いた。
+  # 候補 45 件の母数を測って 23 名（うち 2 名は前巡の繰り越し）。
+  - id: arslan
+    name: アルスラーン
+    kana: あるすらーん
+    work: アルスラーン戦記
+    year: 1986
+    danbooru: arslan
+  - id: falangies
+    name: ファランギース
+    kana: ふぁらんぎーす
+    work: アルスラーン戦記
+    year: 1986
+    danbooru: falangies
+  - id: valkyrie-vnd
+    name: ワルキューレ
+    kana: わるきゅーれ
+    work: ワルキューレの伝説
+    year: 1986
+    danbooru: valkyrie_(vnd)
+  - id: nagare-ryoma
+    name: 流竜馬
+    kana: ながれりょうま
+    work: ゲッターロボ
+    year: 1974
+    danbooru: nagare_ryoma
+    anilist: Ryoma Nagare
+  - id: roppongi-akemi
+    name: 六本木朱美
+    kana: ろっぽんぎあけみ
+    work: めぞん一刻
+    year: 1980
+    danbooru: roppongi_akemi
+    anilist: Akemi Roppongi
+  - id: yagami-ibuki
+    name: 八神いぶき
+    kana: やがみいぶき
+    work: めぞん一刻
+    year: 1980
+    danbooru: yagami_ibuki
+    anilist: Ibuki Yagami
+  - id: alfin
+    name: アルフィン
+    kana: あるふぃん
+    work: クラッシャージョウ
+    year: 1983
+    danbooru: alfin_(crusher_joe)
+  - id: poison
+    name: ポイズン
+    kana: ぽいずん
+    work: ファイナルファイト
+    year: 1989
+    danbooru: poison_(final_fight)
+  - id: cody-travers
+    name: コーディー・トラヴァース
+    kana: こーでぃーとらヴぁーす
+    work: ファイナルファイト
+    year: 1989
+    danbooru: cody_travers
+    anilist: Cody Travers
+  - id: ryu-hayabusa
+    name: リュウ・ハヤブサ
+    kana: りゅうはやぶさ
+    work: 忍者龍剣伝
+    year: 1988
+    danbooru: ryu_hayabusa
+    anilist: Ryu Hayabusa
+  - id: vampire-hunter-d
+    name: D
+    kana: でぃー
+    work: 吸血鬼ハンターD
+    year: 1983
+    danbooru: d_(vampire_hunter_d)
+  - id: sakura-mami
+    name: 佐倉魔美
+    kana: さくらまみ
+    work: エスパー魔美
+    year: 1977
+    danbooru: sakura_mami
+    anilist: Mami Sakura
+
+  # --- 87期目
+  - id: cham-fau
+    name: チャム・ファウ
+    kana: ちゃむふぁう
+    work: 聖戦士ダンバイン
+    year: 1983
+    danbooru: cham_fau
+    anilist: Cham Fau
+  - id: ciela-lapana
+    name: シーラ・ラパーナ
+    kana: しーららぱーな
+    work: 聖戦士ダンバイン
+    year: 1983
+    danbooru: ciela_lapana
+    anilist: Ciela Lapana
+  - id: nei
+    name: ネイ
+    kana: ねい
+    work: ファンタシースターII
+    year: 1989
+    danbooru: nei_(phantasy_star_ii)
+  - id: asagiri-youko
+    name: 朝霧陽子
+    kana: あさぎりようこ
+    work: 幻夢戦記レダ
+    year: 1985
+    danbooru: asagiri_youko
+    anilist: Yoko Asagiri
+  - id: jun-the-swan
+    name: 白鳥のジュン
+    kana: しらとりのじゅん
+    work: 科学忍者隊ガッチャマン
+    year: 1972
+    danbooru: jun_the_swan
+  - id: maria-grace-fleed
+    name: マリア・グレース・フリード
+    kana: まりあぐれーすふりーど
+    work: UFOロボ グレンダイザー
+    year: 1975
+    danbooru: maria_grace_fleed
+    anilist: Maria Grace Fleed
+  - id: iczer-1
+    name: イクサー1
+    kana: いくさーわん
+    work: 冒険!イクサー1
+    year: 1985
+    danbooru: iczer-1
+  - id: magami-eiko
+    name: 真神英子
+    kana: まがみえいこ
+    work: プロジェクトA子
+    year: 1986
+    danbooru: magami_eiko
+    anilist: Eiko Magami
+  - id: nanbara-chizuru
+    name: 南原ちづる
+    kana: なんばらちづる
+    work: 超電磁ロボ コン・バトラーV
+    year: 1976
+    danbooru: nanbara_chizuru
+    anilist: Chizuru Nanbara
+  - id: andromeda-shun
+    name: アンドロメダ瞬
+    kana: あんどろめだしゅん
+    work: 聖闘士星矢
+    year: 1986
+    danbooru: andromeda_shun
+  - id: gemini-saga
+    name: サガ
+    kana: さが
+    work: 聖闘士星矢
+    year: 1986
+    danbooru: gemini_saga
+
+  # --- 122巡目の補充の記録 ★121巡目に書いた「作品単位で引くほうが速い」を訂正する
+  # 作品の copyright タグを lookup の tags に渡す方式を実際に使った。
+  # 綴りの取り違えは消えた（121巡目は 60 件中 28 件が母数 0 だったのが 2 件に）。
+  # だが下限 20 を越える率は変わらなかった:
+  #   121巡目 思い付いた名前を測る … 100 件中 35 件（35%）
+  #   122巡目 作品から人物を洗い出す … 45 件中 21 件（47%、母数 0 は 2 件）
+  # 綴りの空振りが消えた分だけ上がったが、作品を思い付く段で同じ天井に当たる。
+  # 作品から引いても、1970〜80年代の脇役は Danbooru に solo の絵が無い。
+  #
+  # 効いた別の引き方: lookup の tags に 1980s_(style)・1970s_(style)・
+  # retro_artstyle・oldschool を渡し、返った人物タグから未登録を拾う。
+  # 自分の記憶の外から 6 名出た（朝霧陽子 182・南原ちづる 75・白鳥のジュン 47・
+  # マリア・グレース・フリード 40・イクサー1 23・真神英子 22）。返り値の
+  # 大半はメカのタグなので、人物だけを選ぶ手間はかかる。
+  # 作品が分からない人物タグは、その人物タグ自体を lookup の tags に渡すと
+  # 共演者が返るので、そこから作品を当てられる（真神英子・寿詩子・大徳寺美子
+  # が揃って出たので プロジェクトA子 と分かった）。
+  #
+  # 測って越えたが作品を確信できず見送ったもの（次巡で作品を確かめる）:
+  #   anice_farm 92 ／ oka_megumi 34 ／ kamikita_keiko 24
+  #   （共演者から 岡めぐみ=ボルテスV らしいが確信が無い。「日本語名に確信」を守る）
+  #
+  # 下限落ち（二度測らないため）: krino_sandra 5 ／ sabine_(vnd) 9
+  #   marie_antoinette_(versailles_no_bara) 6 ／ rosalie_lamorliere 2
+  #   tombo 2 ／ jin_hayato 8 ／ joe_(crusher_joe) 1 ／ talos 0 ／ ricky 0
+  #   himekawa_ayumi 1 ／ kitajima_maya 4 ／ catty_(gall_force) 6 ／ daryoon 5
+  #   conductor_(ginga_tetsudou_999) 3 ／ mike_haggar 17 ／ hugo_andore 17
+  #   guy_(final_fight) 14 ／ shou_zama 1 ／ marvel_frozen 6 ／ cosmo_yuki 4
+  #   karala_ajiba 6 ／ kasha_imhof 1 ／ kitty_kitten 6 ／ houquet_et_rose 14
+  #   stick_bernard 2 ／ ray_(mospeada) 0 ／ maximilian_jenius 12
+  #   paptimus_scirocco 18 ／ kotobuki_shiiko 5 ／ daitokuji_biko 6 ／ leina_stol 11
+  #
+  # 総数が 30 以上あっても solo が 0 の人物がいる（talos 33→0、ricky 31→0）。
+  # 集合絵にしか出ない人物で、総数から母数は推し量れない。96巡目の結論の補強。
