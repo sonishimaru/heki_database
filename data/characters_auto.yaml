@@ -22947,15 +22947,16 @@
   summary: （要記入）
   analysis:
     method: danbooru+auto
-    date: '2026-12-08'
+    date: '2026-12-10'
     作例: 1240
     作画: '1girl 99%'
   elements:
     - {id: mitsuami, weight: core, note: 'danbooru braid 75%', src: danbooru}
+    - {id: bara, weight: sub, note: 'danbooru red_rose 46%', src: danbooru}
     - {id: kishi, weight: sub, note: 'danbooru armor 48%', src: danbooru}
     - {id: meido, weight: sub, note: 'danbooru maid_headdress 44%', src: danbooru, confidence: low}
     - {id: midori-no-me, weight: sub, note: 'danbooru green_eyes 78%（共有 9% のため比重を下げた）', src: danbooru}
-    - {id: shirogami, weight: sub, note: 'danbooru grey_hair 66%（共有 10% のため比重を下げた）', src: danbooru}
+    - {id: shirogami, weight: sub, note: 'danbooru grey_hair 66%（共有 11% のため比重を下げた）', src: danbooru}
     - {id: yoroi, weight: sub, note: 'danbooru armor 48%', src: danbooru}
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 73%（共有 38% のため比重を下げた）', src: danbooru}
   patterns: []
@@ -24426,7 +24427,7 @@
   summary: （要記入）
   analysis:
     method: danbooru+auto
-    date: '2026-12-09'
+    date: '2026-12-10'
     作例: 71
     作画: '1boy 83%'
   elements:
@@ -24434,6 +24435,7 @@
     - {id: namida-bokuro, weight: core, note: 'danbooru mole_under_eye 61%', src: danbooru}
     - {id: yoroi, weight: core, note: 'danbooru armor 61%', src: danbooru}
     - {id: aogami, weight: sub, note: 'danbooru blue_hair 62%（共有 8% のため比重を下げた）', src: danbooru}
+    - {id: bara, weight: sub, note: 'danbooru red_rose 37%', src: danbooru, confidence: low}
     - {id: josou, weight: sub, note: 'danbooru trap 52%', src: danbooru}
     - {id: aome, weight: spice, note: 'danbooru blue_eyes 58%（共有 23% のため比重を下げた）', src: danbooru}
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 82%（共有 43% のため比重を下げた）', src: danbooru}

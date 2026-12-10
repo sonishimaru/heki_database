@@ -19589,10 +19589,8 @@
   new_tag_proposals: []
 - id: noelle-genshin
   name: ノエル
-  date: '2026-12-08'
-  unmapped_danbooru:
-  - tag: red_rose
-    frequency: 0.4613
+  date: '2026-12-10'
+  unmapped_danbooru: []
   near_miss:
   - id: kyonyuu
     tag: large_breasts
@@ -20882,7 +20880,7 @@
   new_tag_proposals: []
 - id: pisces-aphrodite
   name: アフロディーテ
-  date: '2026-12-09'
+  date: '2026-12-10'
   unmapped_danbooru:
   - tag: gold_saint
     frequency: 0.5352
@@ -20890,8 +20888,6 @@
     frequency: 0.4507
   - tag: gold_cloth_(saint_seiya)
     frequency: 0.3944
-  - tag: red_rose
-    frequency: 0.3662
   near_miss:
   - id: chuuseiteki
     tag: androgynous
