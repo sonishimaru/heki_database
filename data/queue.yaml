@@ -12200,3 +12200,171 @@ characters:
   #
   # 総数が 30 以上あっても solo が 0 の人物がいる（talos 33→0、ricky 31→0）。
   # 集合絵にしか出ない人物で、総数から母数は推し量れない。96巡目の結論の補強。
+
+  # --- 88期目。123巡目の補充（母数 20 以上の通常枠）。
+  - id: kycilia-zabi
+    name: キシリア・ザビ
+    kana: きしりあざび
+    work: 機動戦士ガンダム
+    year: 1979
+    danbooru: kycilia_zabi
+    anilist: Kycilia Zabi
+  - id: puru-two
+    name: プルツー
+    kana: ぷるつー
+    work: 機動戦士ガンダムZZ
+    year: 1986
+    danbooru: puru_two
+  - id: casshern
+    name: キャシャーン
+    kana: きゃしゃーん
+    work: 新造人間キャシャーン
+    year: 1973
+    danbooru: casshern
+  - id: oka-megumi
+    name: 岡めぐみ
+    kana: おかめぐみ
+    work: 超電磁マシーン ボルテスV
+    year: 1977
+    danbooru: oka_megumi
+    anilist: Megumi Oka
+  - id: kamikita-keiko
+    name: 神北恵子
+    kana: かみきたけいこ
+    work: 無敵超人ザンボット3
+    year: 1977
+    danbooru: kamikita_keiko
+    anilist: Keiko Kamikita
+
+  # --- 89期目。★母数の下限を測るための実験枠（母数 12〜19）。
+  # 116巡目に下限を 50 から 20 へ下げたとき、根拠にしたのは収録済みの記録の
+  # 帯ごとの要素数（1〜10 帯で 4.74 個・要素ゼロ 0 件）だった。これは
+  # 生き残りだけを見ている。取り込みに失敗した記録（merge.py が「採用できる
+  # 要素がありませんでした」と言った分）は収録されないので、低い母数の
+  # 失敗率はこの数字からは分からない。下限 20 に測った根拠が無い。
+  # 1990年以前で母数 20 以上の人物がだいぶ枯れた一方、12〜19 の名前は
+  # まだ残っているので、実際に入れて要素ゼロが何件出るかを数える。
+  # 次巡で「14 名のうち要素ゼロが N 件・平均要素数」を記録する。
+  # 母数 10 未満は 要判断.md の (4) で人に尋ねている帯なので触らない。
+  - id: elchi-cargo
+    name: エルチ・カーゴ
+    kana: えるちかーご
+    work: 戦闘メカ ザブングル
+    year: 1982
+    danbooru: elchi_cargo
+    anilist: Elche Cargo
+  - id: gaw-ha-leecee
+    name: ガウ・ハ・レッシィ
+    kana: がうはれっしぃ
+    work: 重戦機エルガイム
+    year: 1984
+    danbooru: gaw_ha_leecee
+  - id: paptimus-scirocco
+    name: パプテマス・シロッコ
+    kana: ぱぷてますしろっこ
+    work: 機動戦士Zガンダム
+    year: 1985
+    danbooru: paptimus_scirocco
+    anilist: Paptimus Scirocco
+  - id: gourry-gabriev
+    name: ガウリイ・ガブリエフ
+    kana: がうりいがぶりえふ
+    work: スレイヤーズ
+    year: 1989
+    danbooru: gourry_gabriev
+    anilist: Gourry Gabriev
+  - id: mike-haggar
+    name: マイク・ハガー
+    kana: まいくはがー
+    work: ファイナルファイト
+    year: 1989
+    danbooru: mike_haggar
+    anilist: Mike Haggar
+  - id: hugo-andore
+    name: ヒューゴー
+    kana: ひゅーごー
+    work: ファイナルファイト
+    year: 1989
+    danbooru: hugo_andore
+  - id: candice-white-ardlay
+    name: キャンディス・ホワイト・アードレー
+    kana: きゃんでぃすほわいとあーどれー
+    work: キャンディ・キャンディ
+    year: 1975
+    danbooru: candice_white_ardlay
+    anilist: Candice White Ardlay
+  - id: bright-noa
+    name: ブライト・ノア
+    kana: ぶらいとのあ
+    work: 機動戦士ガンダム
+    year: 1979
+    danbooru: bright_noa
+    anilist: Bright Noa
+  - id: dola-laputa
+    name: ドーラ
+    kana: どーら
+    work: 天空の城ラピュタ
+    year: 1986
+    danbooru: dola_(laputa)
+  - id: sakura-momoko
+    name: まる子
+    kana: まるこ
+    work: ちびまる子ちゃん
+    year: 1986
+    danbooru: sakura_momoko
+    # anilist は書かない。作者と同姓同名（さくらももこ）。
+  - id: hanamura-benio
+    name: 花村紅緒
+    kana: はなむらべにお
+    work: はいからさんが通る
+    year: 1975
+    danbooru: hanamura_benio
+    anilist: Benio Hanamura
+  - id: amano-kazumi
+    name: アマノ・カズミ
+    kana: あまのかずみ
+    work: トップをねらえ！
+    year: 1988
+    danbooru: amano_kazumi
+    anilist: Kazumi Amano
+  - id: hiyama-hikaru
+    name: 檜山ひかる
+    kana: ひやまひかる
+    work: きまぐれオレンジ★ロード
+    year: 1984
+    danbooru: hiyama_hikaru
+    anilist: Hikaru Hiyama
+  - id: nene-romanova
+    name: ネネ・ロマノバ
+    kana: ねねろまのば
+    work: バブルガムクライシス
+    year: 1987
+    danbooru: nene_romanova
+    anilist: Nene Romanova
+
+  # --- 123巡目の補充の記録
+  # 1990年以前 13.50%（収録 1,556 名）。15% まで残り約 28 名。
+  #
+  # 作画年代のタグ（1980s_(style)・1970s_(style)）を limit 100 で引き、
+  # 未登録の人物タグ 82 件を拾って母数を測った。越えたのは 3 件だけ
+  # （キシリア・ザビ 46・プルツー 484・キャシャーン 109）。返り値の 7 割が
+  # メカのタグで、人物タグも大半がガンダム系の脇役（母数 6〜15）だった。
+  # limit を 60 から 100 へ増やして増えたのは 1 件。この引き方も天井に来た。
+  #
+  # 共演者から作品を当てる方法は効いた:
+  #   oka_megumi → voltes_v_(mecha) と共起 → ボルテスV の 岡めぐみ
+  #   kamikita_keiko → jin_kappei・kamie_uchuta・zambot_3 → ザンボット3 の 神北恵子
+  #   anice_farm（母数 92）→ 共演者が hibiki_ryou・chuck_sweagar・mory_ranghold で
+  #     どれも分からなかった。作品が当てられないので恒久的に見送る。
+  #
+  # 新しく出た母数（二度測らない）: ten_(urusei_yatsura) 1 ／ bright_noa 15
+  #   ramba_ral 7 ／ kai_shiden 10 ／ millia_jenius 8 ／ roy_focker 6
+  #   leina_ashta 6 ／ albert_heinrich 7 ／ katz_howan 0 ／ elchi_cargo 19
+  #   gaw_ha_leecee 19 ／ oka_megumi 34 ／ kamikita_keiko 24
+  #
+  # ★89期目は下限 20 の根拠を測るための実験枠。116巡目の根拠は収録済みの
+  # 記録しか見ていない（失敗した記録は収録されないので低い母数の失敗率が
+  # 分からない）生き残りバイアスがあった。母数 12〜19 の 14 名を入れて、
+  # 要素ゼロが何件出るかを次巡で数える。ゼロ件なら下限を 12 へ下げられ、
+  # 1990年以前の候補が一気に広がる。母数 10 未満は 要判断.md (4) の帯なので
+  # 触らない。

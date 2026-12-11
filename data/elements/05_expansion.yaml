@@ -1941,3 +1941,39 @@
 # 当て直しの結果: ノエル red_rose 46%・アフロディーテ red_rose 37% の 2 名
 # ちょうどに付いた。「報告した人物のうちその見出し語を持っていない人数＝
 # 新しい実例の数」は 6 回連続で的中。
+
+# --- 123巡目
+- id: yousei
+  name: 妖精
+  kana: ようせい
+  aliases: [フェアリー, 小妖精]
+  axis: appearance.species
+  summary: 人より小さく翅のある種族。人の尺度の外側から人を見る。
+  effect: 大きさの違いがそのまま関係になる。寿命と倫理が人と噛み合わない。
+  pairs_with: [tsubasa, erufu]
+  contrasts_with: [jingai]
+  tags: [定番]
+
+- id: tegase
+  name: 手枷
+  kana: てかせ
+  aliases: [手錠, 鎖]
+  axis: appearance.item
+  summary: 手首に残る枷か鎖。繋がれていた事実を外した後も身に着けている。
+  effect: 封じられる側だった過去を一目で出せる。外す／引きちぎる仕草が効く。
+  pairs_with: [kinniku, kizuato]
+  contrasts_with: []
+  tags: [応用]
+
+# 123巡目の採否。収録 1,556 名。
+#   妖精（fairy・fairy_wings）… チャム・ファウ 0.84・クラウンピース 0.58 の
+#     2 作品。種族の軸に エルフ・人外・獣人・悪魔・竜・鬼・幽霊・ゾンビ・
+#     ドワーフ があって 妖精 が無かった。fairy_wings は翼ではなく種族のほうへ
+#     入れる（翅そのものが妖精の記号なので、こちらが情報量が多い）。+2 名。
+#   手枷（cuffs）… コーディー・トラヴァース 0.60・星熊勇儀 0.39・
+#     茨木華扇 0.40 の 3 作品。小物の軸に拘束具が無かった。+3 名。
+#
+# 却下: blue_leotard・red_helmet・blue_gloves・purple_gloves（色＋部位の
+#   言い換え。レオタードとヘルメットと手袋はもう入っている）→ GENERIC_TAGS。
+# 実例は増えないが報告を黙らせるために足した綴り: マフラー ← black_scarf
+#   （沖田総司 0.36・リュウ・ハヤブサ 0.62 はどちらも既に持っている）。

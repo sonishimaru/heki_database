@@ -474,7 +474,7 @@ elements:
 
   # --- 6 巡目 ---
   mafuraa:
-    tags: [scarf, red_scarf]
+    tags: [scarf, red_scarf, black_scarf]
   gakki:
     tags: [instrument, violin, piano, guitar, holding_instrument, flute, holding_flute,
       grand_piano]
@@ -859,3 +859,12 @@ elements:
     # ノエル 0.46・アフロディーテ 0.37 の 2 作品。小物の軸に花が無かった。
     # rose は背景の花にも付くので入れない。
     tags: [red_rose]
+
+  # --- 123巡目
+  yousei:
+    # チャム・ファウ 0.84・クラウンピース 0.58 の 2 作品。種族の軸に無かった。
+    # fairy_wings は 翼 ではなくここへ入れる（翅が妖精の記号そのもの）。
+    tags: [fairy, fairy_wings]
+  tegase:
+    # コーディー・トラヴァース 0.60・星熊勇儀 0.39・茨木華扇 0.40 の 3 作品。
+    tags: [cuffs]
