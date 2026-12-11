@@ -3586,18 +3586,10 @@
   name: チャム・ファウ
   date: '2026-12-11'
   unmapped_danbooru:
-  - tag: fairy
-    frequency: 0.8444
-  - tag: fairy_wings
-    frequency: 0.7333
-  - tag: blue_leotard
-    frequency: 0.7111
   - tag: sleeved_leotard
     frequency: 0.6889
   - tag: gloved_sleeves
     frequency: 0.6
-  - tag: blue_gloves
-    frequency: 0.4
   near_miss:
   - id: hinnyuu
     tag: small_breasts
@@ -4140,28 +4132,26 @@
   new_tag_proposals: []
 - id: clownpiece
   name: クラウンピース
-  date: '2026-12-07'
+  date: '2026-12-11'
   unmapped_danbooru:
   - tag: jester_cap
-    frequency: 0.8832
+    frequency: 0.8831
   - tag: american_flag_dress
-    frequency: 0.6776
+    frequency: 0.6775
   - tag: american_flag_legwear
-    frequency: 0.6378
-  - tag: fairy_wings
-    frequency: 0.5809
+    frequency: 0.6373
   - tag: neck_ruff
-    frequency: 0.4778
+    frequency: 0.4782
   - tag: striped_pantyhose
-    frequency: 0.3952
+    frequency: 0.3955
   near_miss:
   - id: momoiro-no-me
     tag: pink_eyes
-    frequency: 0.2003
+    frequency: 0.2006
     threshold: 0.35
   - id: kusekke
     tag: hair_between_eyes
-    frequency: 0.1708
+    frequency: 0.1706
     threshold: 0.5
   new_tag_proposals: []
 - id: cobra
@@ -4192,8 +4182,6 @@
   name: コーディー・トラヴァース
   date: '2026-12-11'
   unmapped_danbooru:
-  - tag: cuffs
-    frequency: 0.6
   - tag: handcuffs
     frequency: 0.6
   - tag: prison_clothes
@@ -8980,14 +8968,12 @@
   new_tag_proposals: []
 - id: hoshiguma-yuugi
   name: 星熊勇儀
-  date: '2026-12-06'
-  unmapped_danbooru:
-  - tag: cuffs
-    frequency: 0.3873
+  date: '2026-12-11'
+  unmapped_danbooru: []
   near_miss:
   - id: kyonyuu
     tag: large_breasts
-    frequency: 0.4366
+    frequency: 0.437
     threshold: 0.5
   - id: erufu
     tag: pointy_ears
@@ -9496,28 +9482,26 @@
   new_tag_proposals: []
 - id: ibaraki-kasen
   name: 茨木華扇
-  date: '2026-12-07'
+  date: '2026-12-11'
   unmapped_danbooru:
   - tag: tabard
-    frequency: 0.5518
-  - tag: cuffs
-    frequency: 0.4038
+    frequency: 0.5519
   near_miss:
   - id: kyonyuu
     tag: large_breasts
-    frequency: 0.3256
+    frequency: 0.3255
     threshold: 0.5
   - id: akame
     tag: red_eyes
-    frequency: 0.2621
+    frequency: 0.262
     threshold: 0.35
   - id: chuukafuku
     tag: chinese_clothes
-    frequency: 0.2582
+    frequency: 0.2581
     threshold: 0.35
   - id: kusekke
     tag: hair_between_eyes
-    frequency: 0.1645
+    frequency: 0.1647
     threshold: 0.5
   new_tag_proposals: []
 - id: ibuki-suika
