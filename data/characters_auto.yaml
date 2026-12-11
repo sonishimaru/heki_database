@@ -1519,6 +1519,25 @@
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 86%（共有 44% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: andromeda-shun
+  name: アンドロメダ瞬
+  kana: あんどろめだしゅん
+  work: 聖闘士星矢
+  year: 1986
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-11'
+    作例: 35
+    作画: '1boy 86%'
+  elements:
+    - {id: kishi, weight: core, note: 'danbooru armor 63%', src: danbooru}
+    - {id: midorigami, weight: core, note: 'danbooru green_hair 83%', src: danbooru}
+    - {id: yoroi, weight: core, note: 'danbooru armor 63%', src: danbooru}
+    - {id: midori-no-me, weight: sub, note: 'danbooru green_eyes 51%', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 49%（共有 44% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: angel-devil
   name: 天使の悪魔
   kana: てんしのあくま
@@ -2128,6 +2147,27 @@
     - {id: akame, weight: sub, note: 'danbooru red_eyes 85%（共有 14% のため比重を下げた）', src: danbooru}
     - {id: seifuku, weight: sub, note: 'danbooru school_uniform 63%（共有 16% のため比重を下げた）', src: danbooru}
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 91%（共有 44% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: asagiri-youko
+  name: 朝霧陽子
+  kana: あさぎりようこ
+  work: 幻夢戦記レダ
+  year: 1985
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-11'
+    作例: 182
+    作画: '1girl 100%'
+  elements:
+    - {id: kishi, weight: core, note: 'danbooru armor 96%', src: danbooru}
+    - {id: piasu, weight: core, note: 'danbooru earrings 62%', src: danbooru}
+    - {id: yoroi, weight: core, note: 'danbooru armor 96%', src: danbooru}
+    - {id: akagami, weight: sub, note: 'danbooru red_hair 66%（共有 9% のため比重を下げた）', src: danbooru}
+    - {id: buki, weight: sub, note: 'danbooru weapon 47%', src: danbooru}
+    - {id: ponytail, weight: sub, note: 'danbooru side_ponytail 73%（共有 9% のため比重を下げた）', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 77%（共有 44% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: asahina-mikuru
@@ -3796,6 +3836,23 @@
     - {id: yoroi, weight: sub, note: 'danbooru armor 39%', src: danbooru, confidence: low}
     - {id: kurokami, weight: spice, note: 'danbooru black_hair 44%（共有 26% のため比重を下げた）', src: danbooru, confidence: low}
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 78%（共有 38% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: casshern
+  name: キャシャーン
+  kana: きゃしゃーん
+  work: 新造人間キャシャーン
+  year: 1973
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-11'
+    作例: 109
+    作画: '1boy 99%'
+  elements:
+    - {id: chapatsu, weight: sub, note: 'danbooru brown_hair 37%', src: danbooru, confidence: low}
+    - {id: aome, weight: spice, note: 'danbooru blue_eyes 52%（共有 23% のため比重を下げた）', src: danbooru}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 44%（共有 38% のため比重を下げた）', src: danbooru, confidence: low}
   patterns: []
 
 - id: cassidy-overwatch
@@ -7672,6 +7729,24 @@
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 35%（共有 44% のため比重を下げた）', src: danbooru, confidence: low}
   patterns: []
 
+- id: gemini-saga
+  name: サガ
+  kana: さが
+  work: 聖闘士星矢
+  year: 1986
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-11'
+    作例: 21
+    作画: '1boy 81%'
+  elements:
+    - {id: kishi, weight: core, note: 'danbooru armor 76%', src: danbooru}
+    - {id: yoroi, weight: core, note: 'danbooru armor 76%', src: danbooru}
+    - {id: aogami, weight: sub, note: 'danbooru blue_hair 48%', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 90%（共有 44% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: genkai
   name: 幻海
   kana: げんかい
@@ -11141,6 +11216,25 @@
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 76%（共有 44% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: iczer-1
+  name: イクサー1
+  kana: いくさーわん
+  work: '冒険!イクサー1'
+  year: 1985
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-11'
+    作例: 23
+    作画: '1girl 100%'
+  elements:
+    - {id: erufu, weight: core, note: 'danbooru pointy_ears 78%', src: danbooru}
+    - {id: akame, weight: sub, note: 'danbooru red_eyes 39%', src: danbooru, confidence: low}
+    - {id: kinpatsu, weight: sub, note: 'danbooru blonde_hair 83%（共有 16% のため比重を下げた）', src: danbooru}
+    - {id: tate-rooru, weight: sub, note: 'danbooru drill_hair 52%', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 91%（共有 44% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: ieiri-shouko
   name: 家入硝子
   kana: いえいりしょうこ
@@ -12841,6 +12935,23 @@
     - {id: murasaki-no-me, weight: core, note: 'danbooru purple_eyes 62%', src: danbooru}
     - {id: keikan, weight: sub, note: 'danbooru police 35%', src: danbooru, confidence: low}
     - {id: shippo, weight: sub, note: 'danbooru tail 43%', src: danbooru, confidence: low}
+  patterns: []
+
+- id: jun-the-swan
+  name: 白鳥のジュン
+  kana: しらとりのじゅん
+  work: 科学忍者隊ガッチャマン
+  year: 1972
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-11'
+    作例: 47
+    作画: '1girl 100%'
+  elements:
+    - {id: gaitou, weight: core, note: 'danbooru cape 74%', src: danbooru}
+    - {id: helmet, weight: core, note: 'danbooru helmet 89%', src: danbooru}
+    - {id: tebukuro, weight: sub, note: 'danbooru gloves 83%（共有 16% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: jung-freud
@@ -17351,6 +17462,28 @@
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 47%（共有 38% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: kycilia-zabi
+  name: キシリア・ザビ
+  kana: きしりあざび
+  work: 機動戦士ガンダム
+  year: 1979
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/35020.jpg'
+    page: 'https://anilist.co/character/35020'
+    credit: AniList
+    media: '機動戦士ガンダム / Kidou Senshi Gundam / 機動戦士Gundam GQuuuuuuX / Kidou Senshi Gundam GQuuuuuuX / 機動戦士ガンダムTHE ORIGIN / Kidou Senshi Gundam: THE ORIGIN / 機動戦士ガンダムⅠ / Kidou Senshi Gundam I / 機動戦士ガンダムⅢ　めぐりあい宇宙編 /'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-11'
+    作例: 46
+    作画: '1girl 93%'
+  elements:
+    - {id: akagami, weight: sub, note: 'danbooru orange_hair 37%', src: danbooru, confidence: low}
+    - {id: gunpuku, weight: sub, note: 'danbooru military_uniform 39%', src: danbooru, confidence: low}
+    - {id: tebukuro, weight: sub, note: 'danbooru gloves 43%', src: danbooru, confidence: low}
+  patterns: []
+
 - id: kyo-kusanagi
   name: 草薙京
   kana: くさなぎきょう
@@ -18394,6 +18527,28 @@
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 87%（共有 44% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: magami-eiko
+  name: 真神英子
+  kana: まがみえいこ
+  work: プロジェクトA子
+  year: 1986
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/12405.jpg'
+    page: 'https://anilist.co/character/12405'
+    credit: AniList
+    media: 'プロジェクトA子 / Project A-Ko / PROJECT A-KO 2 大徳寺財閥の陰謀 / PROJECT A-KO 2: Daitokuji Zaibatsu no Inbou / プロジェクトA子3 シンデレララプソディ / Project A-Ko 3: Cinderella Rhapsody / プロジェクトA子 -FINAL- / Project A-Ko: FINAL /'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-11'
+    作例: 22
+    作画: '1girl 100%'
+  elements:
+    - {id: akagami, weight: sub, note: 'danbooru red_hair 77%（共有 9% のため比重を下げた）', src: danbooru}
+    - {id: seifuku, weight: sub, note: 'danbooru school_uniform 77%（共有 13% のため比重を下げた）', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 91%（共有 44% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: mahito
   name: 真人
   kana: まひと
@@ -18866,6 +19021,30 @@
   elements:
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 80%（共有 44% のため比重を下げた）', src: danbooru}
     - {id: kurokami, weight: spice, note: 'danbooru black_hair 45%（共有 26% のため比重を下げた）', src: danbooru, confidence: low}
+  patterns: []
+
+- id: maria-grace-fleed
+  name: マリア・グレース・フリード
+  kana: まりあぐれーすふりーど
+  work: UFOロボ グレンダイザー
+  year: 1975
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/42644.jpg'
+    page: 'https://anilist.co/character/42644'
+    credit: AniList
+    media: ＵＦＯロボグレンダイザー / UFO Robo Grendizer / グレンダイザーU / Grendizer U / 真マジンガーZERO vs 暗黒大将軍 / Shin Mazinger Zero vs. Ankoku Daishougun / マジンガーエンジェル / Mazinger Angel / マジンガーエンジェルZ / Mazinger Angel Z
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-11'
+    作例: 40
+    作画: '1girl 100%'
+  elements:
+    - {id: chapatsu, weight: sub, note: 'danbooru brown_hair 85%（共有 19% のため比重を下げた）', src: danbooru}
+    - {id: keshou, weight: sub, note: 'danbooru makeup 38%', src: danbooru, confidence: low}
+    - {id: tebukuro, weight: sub, note: 'danbooru gloves 42%', src: danbooru, confidence: low}
+    - {id: aome, weight: spice, note: 'danbooru blue_eyes 98%（共有 23% のため比重を下げた）', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 92%（共有 44% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: maria-tachibana
@@ -22031,6 +22210,28 @@
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 77%（共有 44% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: nanbara-chizuru
+  name: 南原ちづる
+  kana: なんばらちづる
+  work: 超電磁ロボ コン・バトラーV
+  year: 1976
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/28973.jpg'
+    page: 'https://anilist.co/character/28973'
+    credit: AniList
+    media: 超電磁ロボ コン・バトラーV / Chou Denji Robo Combattler V
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-11'
+    作例: 75
+    作画: '1girl 100%'
+  elements:
+    - {id: midorigami, weight: sub, note: 'danbooru green_hair 49%', src: danbooru}
+    - {id: tebukuro, weight: sub, note: 'danbooru gloves 77%（共有 16% のため比重を下げた）', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 87%（共有 44% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: naoe-riki
   name: 直枝理樹
   kana: なおえりき
@@ -23485,6 +23686,29 @@
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 50%（共有 44% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: oka-megumi
+  name: 岡めぐみ
+  kana: おかめぐみ
+  work: 超電磁マシーン ボルテスV
+  year: 1977
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/21121.jpg'
+    page: 'https://anilist.co/character/21121'
+    credit: AniList
+    media: 超電磁マシーン ボルテスV / Chou Denji Machine Voltes V
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-11'
+    作例: 34
+    作画: '1girl 100%'
+  elements:
+    - {id: aogami, weight: sub, note: 'danbooru blue_hair 35%', src: danbooru, confidence: low}
+    - {id: ponytail, weight: sub, note: 'danbooru ponytail 41%', src: danbooru, confidence: low}
+    - {id: tebukuro, weight: sub, note: 'danbooru gloves 65%（共有 16% のため比重を下げた）', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 47%（共有 44% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: okabe-rintarou
   name: 岡部倫太郎
   kana: おかべりんたろう
@@ -24789,6 +25013,24 @@
     - {id: megane, weight: core, note: 'danbooru sunglasses 64%', src: danbooru}
     - {id: hakui, weight: sub, note: 'danbooru lab_coat 49%', src: danbooru}
     - {id: kinniku, weight: sub, note: 'danbooru muscular 47%', src: danbooru}
+  patterns: []
+
+- id: puru-two
+  name: プルツー
+  kana: ぷるつー
+  work: 機動戦士ガンダムZZ
+  year: 1986
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-11'
+    作例: 484
+    作画: '1girl 100%'
+  elements:
+    - {id: akagami, weight: sub, note: 'danbooru orange_hair 87%（共有 9% のため比重を下げた）', src: danbooru}
+    - {id: tebukuro, weight: sub, note: 'danbooru gloves 44%', src: danbooru, confidence: low}
+    - {id: aome, weight: spice, note: 'danbooru blue_eyes 41%（共有 23% のため比重を下げた）', src: danbooru, confidence: low}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 77%（共有 38% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: pyra
