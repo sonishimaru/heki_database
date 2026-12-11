@@ -932,6 +932,24 @@
     - {id: kinpatsu, weight: sub, note: 'danbooru blonde_hair 61%（共有 15% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: alfin
+  name: アルフィン
+  kana: あるふぃん
+  work: クラッシャージョウ
+  year: 1983
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-11'
+    作例: 20
+    作画: '1girl 100%'
+  elements:
+    - {id: kinpatsu, weight: sub, note: 'danbooru blonde_hair 95%（共有 16% のため比重を下げた）', src: danbooru}
+    - {id: tebukuro, weight: sub, note: 'danbooru gloves 55%', src: danbooru}
+    - {id: aome, weight: spice, note: 'danbooru blue_eyes 80%（共有 23% のため比重を下げた）', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 100%（共有 43% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: alhaitham
   name: アルハイゼン
   kana: あるはいぜん
@@ -3854,6 +3872,30 @@
     - {id: kurokami, weight: spice, note: 'danbooru black_hair 86%（共有 26% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: cham-fau
+  name: チャム・ファウ
+  kana: ちゃむふぁう
+  work: 聖戦士ダンバイン
+  year: 1983
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/19048.jpg'
+    page: 'https://anilist.co/character/19048'
+    credit: AniList
+    media: 聖戦士ダンバイン / Seisenshi Dunbine
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-11'
+    作例: 45
+    作画: '1girl 98%'
+  elements:
+    - {id: tsubasa, weight: core, note: 'danbooru wings 89%', src: danbooru}
+    - {id: midori-no-me, weight: sub, note: 'danbooru green_eyes 60%（共有 9% のため比重を下げた）', src: danbooru}
+    - {id: pinku-gami, weight: sub, note: 'danbooru pink_hair 40%', src: danbooru, confidence: low}
+    - {id: tebukuro, weight: sub, note: 'danbooru gloves 44%', src: danbooru, confidence: low}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 87%（共有 43% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: changli
   name: 長離
   kana: ちゃんりー
@@ -4331,6 +4373,27 @@
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 75%（共有 38% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: ciela-lapana
+  name: シーラ・ラパーナ
+  kana: しーららぱーな
+  work: 聖戦士ダンバイン
+  year: 1983
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/35965.jpg'
+    page: 'https://anilist.co/character/35965'
+    credit: AniList
+    media: 聖戦士ダンバイン / Seisenshi Dunbine
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-11'
+    作例: 20
+    作画: '1girl 100%'
+  elements:
+    - {id: aogami, weight: sub, note: 'danbooru aqua_hair 45%', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 95%（共有 43% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: cinnabar
   name: シンシャ
   kana: しんしゃ
@@ -4458,6 +4521,25 @@
   elements:
     - {id: buki, weight: sub, note: 'danbooru weapon 66%（共有 8% のため比重を下げた）', src: danbooru}
     - {id: kinpatsu, weight: sub, note: 'danbooru blonde_hair 51%', src: danbooru}
+  patterns: []
+
+- id: cody-travers
+  name: コーディー・トラヴァース
+  kana: こーでぃーとらヴぁーす
+  work: ファイナルファイト
+  year: 1989
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-11'
+    作例: 30
+    作画: '1boy 100%'
+  elements:
+    - {id: bushouhige, weight: sub, note: 'danbooru stubble 43%', src: danbooru, confidence: low}
+    - {id: kinniku, weight: sub, note: 'danbooru muscular 53%', src: danbooru}
+    - {id: kinpatsu, weight: sub, note: 'danbooru blonde_hair 83%（共有 16% のため比重を下げた）', src: danbooru}
+    - {id: aome, weight: spice, note: 'danbooru blue_eyes 57%（共有 23% のため比重を下げた）', src: danbooru}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 37%（共有 38% のため比重を下げた）', src: danbooru, confidence: low}
   patterns: []
 
 - id: columbina
@@ -21334,6 +21416,23 @@
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 63%（共有 38% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: nagare-ryoma
+  name: 流竜馬
+  kana: ながれりょうま
+  work: ゲッターロボ
+  year: 1974
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-11'
+    作例: 37
+    作画: '1boy 68%'
+  elements:
+    - {id: mafuraa, weight: sub, note: 'danbooru scarf 46%', src: danbooru}
+    - {id: kurokami, weight: spice, note: 'danbooru black_hair 43%（共有 25% のため比重を下げた）', src: danbooru, confidence: low}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 46%（共有 38% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: nagato-yuki
   name: 長門有希
   kana: ながとゆき
@@ -22311,6 +22410,26 @@
     - {id: kusekke, weight: sub, note: 'danbooru hair_between_eyes 54%', src: danbooru}
     - {id: shirogami, weight: sub, note: 'danbooru white_hair 57%', src: danbooru}
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 49%（共有 38% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: nei
+  name: ネイ
+  kana: ねい
+  work: ファンタシースターII
+  year: 1989
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-11'
+    作例: 58
+    作画: '1girl 100%'
+  elements:
+    - {id: choker, weight: core, note: 'danbooru choker 67%', src: danbooru}
+    - {id: erufu, weight: core, note: 'danbooru pointy_ears 98%', src: danbooru}
+    - {id: murasaki-gami, weight: core, note: 'danbooru purple_hair 86%', src: danbooru}
+    - {id: akame, weight: sub, note: 'danbooru red_eyes 43%', src: danbooru, confidence: low}
+    - {id: tebukuro, weight: sub, note: 'danbooru gloves 71%（共有 16% のため比重を下げた）', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 86%（共有 43% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: nekomusume
@@ -24460,6 +24579,25 @@
     - {id: aome, weight: spice, note: 'danbooru blue_eyes 64%（共有 23% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: poison
+  name: ポイズン
+  kana: ぽいずん
+  work: ファイナルファイト
+  year: 1989
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-11'
+    作例: 452
+    作画: '1girl 99%'
+  elements:
+    - {id: gunpuku, weight: core, note: 'danbooru peaked_cap 67%', src: danbooru}
+    - {id: pinku-gami, weight: core, note: 'danbooru pink_hair 80%', src: danbooru}
+    - {id: kyonyuu, weight: sub, note: 'danbooru large_breasts 62%（共有 8% のため比重を下げた）', src: danbooru}
+    - {id: aome, weight: spice, note: 'danbooru blue_eyes 59%（共有 23% のため比重を下げた）', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 70%（共有 43% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: portgas-d-ace
   name: ポートガス・D・エース
   kana: ぽーとがすでぃーえーす
@@ -25722,6 +25860,29 @@
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 76%（共有 43% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: roppongi-akemi
+  name: 六本木朱美
+  kana: ろっぽんぎあけみ
+  work: めぞん一刻
+  year: 1980
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/4754.jpg'
+    page: 'https://anilist.co/character/4754'
+    credit: AniList
+    media: 'めぞん一刻 / Maison Ikkoku / めぞん一刻 完結篇 / Maison Ikkoku: Kanketsu-hen / めぞん一刻番外編 一刻島ナンパ始末記 / Maison Ikkoku: Bangai-hen Ikkoku-tou Nanpa Shimatsu ki'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-11'
+    作例: 22
+    作画: '1girl 95%'
+  elements:
+    - {id: akagami, weight: sub, note: 'danbooru red_hair 100%（共有 9% のため比重を下げた）', src: danbooru}
+    - {id: chairo-no-me, weight: sub, note: 'danbooru brown_eyes 50%', src: danbooru}
+    - {id: tabako, weight: sub, note: 'danbooru cigarette 41%', src: danbooru, confidence: low}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 36%（共有 43% のため比重を下げた）', src: danbooru, confidence: low}
+  patterns: []
+
 - id: roronoa-zoro
   name: ロロノア・ゾロ
   kana: ろろのあぞろ
@@ -26100,6 +26261,32 @@
     - {id: sakadachi-gami, weight: core, note: 'danbooru spiked_hair 76%', src: danbooru}
     - {id: aogami, weight: sub, note: 'danbooru blue_hair 60%', src: danbooru}
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 48%（共有 43% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: ryu-hayabusa
+  name: リュウ・ハヤブサ
+  kana: りゅうはやぶさ
+  work: 忍者龍剣伝
+  year: 1988
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/18368.jpg'
+    page: 'https://anilist.co/character/18368'
+    credit: AniList
+    media: '忍者龍剣伝 / Ninja Ryuukenden / DEAD OR ALIVE 2コミックアンソロジー / Dead or Alive 2 Comic Anthology / ゲームギャグ1Pコミック―デッドオアアライブ編 / Game Gag 1P Comic: Dead or Alive-hen / デッドオアアライブ３ アンソロジーコミック / Dead or Alive 3 Anthol'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-11'
+    作例: 39
+    作画: '1boy 92%'
+  elements:
+    - {id: kamen, weight: core, note: 'danbooru mask 82%', src: danbooru}
+    - {id: mafuraa, weight: core, note: 'danbooru scarf 74%', src: danbooru}
+    - {id: ninja, weight: core, note: 'danbooru ninja 85%', src: danbooru}
+    - {id: buki, weight: sub, note: 'danbooru weapon 74%（共有 8% のため比重を下げた）', src: danbooru}
+    - {id: kinniku, weight: sub, note: 'danbooru muscular 51%', src: danbooru}
+    - {id: midori-no-me, weight: sub, note: 'danbooru green_eyes 51%', src: danbooru}
+    - {id: tebukuro, weight: sub, note: 'danbooru gloves 41%', src: danbooru, confidence: low}
   patterns: []
 
 - id: ryu-sf
@@ -26797,6 +26984,28 @@
     - {id: mahou-shoujo, weight: sub, note: 'danbooru magical_girl 38%', src: danbooru, confidence: low}
     - {id: ponytail, weight: sub, note: 'danbooru ponytail 69%（共有 9% のため比重を下げた）', src: danbooru}
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 94%（共有 43% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: sakura-mami
+  name: 佐倉魔美
+  kana: さくらまみ
+  work: エスパー魔美
+  year: 1977
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b28129-tLr8HpvpDtVe.png'
+    page: 'https://anilist.co/character/28129'
+    credit: AniList
+    media: エスパー魔美 / Esper Mami / エスパー魔美 (2027) / Esper Mami (2027) / エスパー魔美 パイロットフィルム / Esper Mami Pilot Film
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-11'
+    作例: 36
+    作画: '1girl 100%'
+  elements:
+    - {id: chapatsu, weight: sub, note: 'danbooru brown_hair 42%', src: danbooru, confidence: low}
+    - {id: seifuku, weight: sub, note: 'danbooru school_uniform 36%', src: danbooru, confidence: low}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 86%（共有 38% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: sakura-miko
@@ -33287,6 +33496,24 @@
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 81%（共有 43% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: vampire-hunter-d
+  name: D
+  kana: でぃー
+  work: 吸血鬼ハンターD
+  year: 1983
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-11'
+    作例: 41
+    作画: '1boy 100%'
+  elements:
+    - {id: gaitou, weight: sub, note: 'danbooru cape 37%', src: danbooru, confidence: low}
+    - {id: irojiro, weight: sub, note: 'danbooru pale_skin 44%', src: danbooru, confidence: low}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 88%（共有 43% のため比重を下げた）', src: danbooru}
+    - {id: kurokami, weight: spice, note: 'danbooru black_hair 37%（共有 25% のため比重を下げた）', src: danbooru, confidence: low}
+  patterns: []
+
 - id: vane-granblue
   name: ヴェイン
   kana: うぇいん
@@ -34072,6 +34299,29 @@
     - {id: kyonyuu, weight: sub, note: 'danbooru large_breasts 53%', src: danbooru}
     - {id: wasou, weight: sub, note: 'danbooru japanese_clothes 43%', src: danbooru, confidence: low}
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 89%（共有 44% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: yagami-ibuki
+  name: 八神いぶき
+  kana: やがみいぶき
+  work: めぞん一刻
+  year: 1980
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b4756-37Hkxdqx3Ib3.png'
+    page: 'https://anilist.co/character/4756'
+    credit: AniList
+    media: 'めぞん一刻 / Maison Ikkoku / めぞん一刻 完結篇 / Maison Ikkoku: Kanketsu-hen'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-11'
+    作例: 22
+    作画: '1girl 100%'
+  elements:
+    - {id: twintail, weight: core, note: 'danbooru twintails 86%', src: danbooru}
+    - {id: chairo-no-me, weight: sub, note: 'danbooru brown_eyes 82%（共有 12% のため比重を下げた）', src: danbooru}
+    - {id: chapatsu, weight: sub, note: 'danbooru brown_hair 91%（共有 19% のため比重を下げた）', src: danbooru}
+    - {id: seifuku, weight: sub, note: 'danbooru sailor_collar 55%', src: danbooru}
   patterns: []
 
 - id: yagami-light
