@@ -3639,6 +3639,27 @@
     - {id: tebukuro, weight: sub, note: 'danbooru gloves 69%（共有 14% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: bright-noa
+  name: ブライト・ノア
+  kana: ぶらいとのあ
+  work: 機動戦士ガンダム
+  year: 1979
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b1337-1Onnawv89DVo.png'
+    page: 'https://anilist.co/character/1337'
+    credit: AniList
+    media: '機動戦士ガンダム / Kidou Senshi Gundam / 機動戦士Ζガンダム / Kidou Senshi Ζ Gundam / 機動戦士ガンダムUC / Kidou Senshi Gundam UC / 機動戦士ガンダムⅠ / Kidou Senshi Gundam I / 機動戦士ガンダム 逆襲のシャア / Kidou Senshi Gundam: Gyakushuu no Char'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-12'
+    作例: 15
+    作画: '1boy 87%'
+  elements:
+    - {id: gunpuku, weight: core, note: 'danbooru military_uniform 67%', src: danbooru}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 47%（共有 38% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: broly
   name: ブロリー
   kana: ぶろりー
@@ -3813,6 +3834,24 @@
     - {id: tebukuro, weight: sub, note: 'danbooru gloves 69%（共有 14% のため比重を下げた）', src: danbooru}
     - {id: aome, weight: spice, note: 'danbooru blue_eyes 70%（共有 23% のため比重を下げた）', src: danbooru}
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 67%（共有 44% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: candice-white-ardlay
+  name: キャンディス・ホワイト・アードレー
+  kana: きゃんでぃすほわいとあーどれー
+  work: キャンディ・キャンディ
+  year: 1975
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-12'
+    作例: 17
+    作画: '1girl 100%'
+  elements:
+    - {id: kinpatsu, weight: sub, note: 'danbooru blonde_hair 94%（共有 15% のため比重を下げた）', src: danbooru}
+    - {id: midori-no-me, weight: sub, note: 'danbooru green_eyes 65%（共有 9% のため比重を下げた）', src: danbooru}
+    - {id: sobakasu, weight: sub, note: 'danbooru freckles 35%', src: danbooru, confidence: low}
+    - {id: twintail, weight: sub, note: 'danbooru twintails 59%', src: danbooru}
   patterns: []
 
 - id: casca
@@ -5290,6 +5329,25 @@
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 83%（共有 37% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: dola-laputa
+  name: ドーラ
+  kana: どーら
+  work: 天空の城ラピュタ
+  year: 1986
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-12'
+    作例: 15
+    作画: '1girl 100%'
+  elements:
+    - {id: mitsuami, weight: core, note: 'danbooru braid 80%', src: danbooru}
+    - {id: buki, weight: sub, note: 'danbooru weapon 73%（共有 8% のため比重を下げた）', src: danbooru}
+    - {id: chapatsu, weight: sub, note: 'danbooru brown_hair 47%', src: danbooru}
+    - {id: kodomo, weight: sub, note: 'danbooru aged_down 53%', src: danbooru}
+    - {id: roujin, weight: sub, note: 'danbooru old 40%', src: danbooru, confidence: low}
+  patterns: []
+
 - id: donquixote-rocinante
   name: ドンキホーテ・ロシナンテ
   kana: どんきほーてろしなんて
@@ -5748,6 +5806,24 @@
     - {id: shirogami, weight: sub, note: 'danbooru white_hair 48%', src: danbooru}
     - {id: aome, weight: spice, note: 'danbooru blue_eyes 59%（共有 23% のため比重を下げた）', src: danbooru}
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 90%（共有 44% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: elchi-cargo
+  name: エルチ・カーゴ
+  kana: えるちかーご
+  work: 戦闘メカ ザブングル
+  year: 1982
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-12'
+    作例: 19
+    作画: '1girl 100%'
+  elements:
+    - {id: buki, weight: sub, note: 'danbooru knife 47%', src: danbooru}
+    - {id: midorigami, weight: sub, note: 'danbooru green_hair 53%', src: danbooru}
+    - {id: aome, weight: spice, note: 'danbooru blue_eyes 74%（共有 23% のため比重を下げた）', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 68%（共有 44% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: elesa
@@ -7703,6 +7779,23 @@
     - {id: yaeba, weight: sub, note: 'danbooru fangs 43%', src: danbooru, confidence: low}
   patterns: []
 
+- id: gaw-ha-leecee
+  name: ガウ・ハ・レッシィ
+  kana: がうはれっしぃ
+  work: 重戦機エルガイム
+  year: 1984
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-12'
+    作例: 19
+    作画: '1girl 100%'
+  elements:
+    - {id: akagami, weight: sub, note: 'danbooru red_hair 84%（共有 9% のため比重を下げた）', src: danbooru}
+    - {id: tebukuro, weight: sub, note: 'danbooru gloves 53%', src: danbooru}
+    - {id: aome, weight: spice, note: 'danbooru blue_eyes 47%（共有 23% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: gawr-gura
   name: がうる・ぐら
   kana: がうるぐら
@@ -8262,6 +8355,28 @@
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 87%（共有 44% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: gourry-gabriev
+  name: ガウリイ・ガブリエフ
+  kana: がうりいがぶりえふ
+  work: スレイヤーズ
+  year: 1989
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b3411-zHqHMWiwic7a.png'
+    page: 'https://anilist.co/character/3411'
+    credit: AniList
+    media: 'スレイヤーズ / Slayers / スレイヤーズ NEXT / Slayers NEXT / スレイヤーズ TRY / Slayers TRY / スレイヤーズ REVOLUTION / Slayers REVOLUTION / スレイヤーズ EVOLUTION-R / Slayers EVOLUTION-R'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-12'
+    作例: 18
+    作画: '1girl 56%'
+  elements:
+    - {id: kinpatsu, weight: sub, note: 'danbooru blonde_hair 61%（共有 15% のため比重を下げた）', src: danbooru}
+    - {id: aome, weight: spice, note: 'danbooru blue_eyes 39%（共有 23% のため比重を下げた）', src: danbooru, confidence: low}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 61%（共有 44% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: graves-league
   name: グレイブス
   kana: ぐれいぶす
@@ -8623,6 +8738,31 @@
   elements:
     - {id: kinpatsu, weight: sub, note: 'danbooru blonde_hair 93%（共有 15% のため比重を下げた）', src: danbooru}
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 63%（共有 44% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: hanamura-benio
+  name: 花村紅緒
+  kana: はなむらべにお
+  work: はいからさんが通る
+  year: 1975
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/n16923-mRbPZ8JbDfcS.png'
+    page: 'https://anilist.co/character/16923'
+    credit: AniList
+    media: 'はいからさんが通る 前編 ～紅緒、花の17歳～ / Haikara-san ga Tooru: Benio, Hana no 17-sai / 劇場版 はいからさんが通る 後編 ～花の東京大ロマン～ / Haikara-san ga Tooru: Tokyo Dai Roman / はいからさんが通る / Haikara-san ga Tooru'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-12'
+    作例: 14
+    作画: '1girl 100%'
+  elements:
+    - {id: hakama, weight: core, note: 'danbooru hakama 71%', src: danbooru}
+    - {id: wasou, weight: core, note: 'danbooru japanese_clothes 100%', src: danbooru}
+    - {id: buki, weight: sub, note: 'danbooru weapon 43%', src: danbooru, confidence: low}
+    - {id: chairo-no-me, weight: sub, note: 'danbooru brown_eyes 57%', src: danbooru}
+    - {id: chapatsu, weight: sub, note: 'danbooru brown_hair 64%（共有 19% のため比重を下げた）', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 86%（共有 44% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: hanamura-yousuke
@@ -10963,6 +11103,23 @@
     - {id: bishounen, weight: sub, note: 'danbooru bishounen 38%', src: danbooru, confidence: low}
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 97%（共有 44% のため比重を下げた）', src: danbooru}
     - {id: kurokami, weight: spice, note: 'danbooru black_hair 91%（共有 26% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: hugo-andore
+  name: ヒューゴー
+  kana: ひゅーごー
+  work: ファイナルファイト
+  year: 1989
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-12'
+    作例: 17
+    作画: '1boy 65%'
+  elements:
+    - {id: kinniku, weight: sub, note: 'danbooru muscular 59%', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 35%（共有 44% のため比重を下げた）', src: danbooru, confidence: low}
+    - {id: kurokami, weight: spice, note: 'danbooru black_hair 65%（共有 25% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: hyuuga-hinata
@@ -13777,6 +13934,31 @@
     - {id: seifuku, weight: sub, note: 'danbooru school_uniform 58%', src: danbooru}
     - {id: kurokami, weight: spice, note: 'danbooru black_hair 62%（共有 26% のため比重を下げた）', src: danbooru}
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 38%（共有 38% のため比重を下げた）', src: danbooru, confidence: low}
+  patterns: []
+
+- id: kamikita-keiko
+  name: 神北恵子
+  kana: かみきたけいこ
+  work: 無敵超人ザンボット3
+  year: 1977
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/6560.jpg'
+    page: 'https://anilist.co/character/6560'
+    credit: AniList
+    media: 無敵超人ザンボット３ / Muteki Choujin Zambot 3
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-12'
+    作例: 24
+    作画: '1girl 100%'
+  elements:
+    - {id: helmet, weight: sub, note: 'danbooru helmet 38%', src: danbooru, confidence: low}
+    - {id: kinpatsu, weight: sub, note: 'danbooru blonde_hair 96%（共有 15% のため比重を下げた）', src: danbooru}
+    - {id: ponytail, weight: sub, note: 'danbooru ponytail 71%（共有 9% のため比重を下げた）', src: danbooru}
+    - {id: tebukuro, weight: sub, note: 'danbooru gloves 54%', src: danbooru}
+    - {id: aome, weight: spice, note: 'danbooru blue_eyes 75%（共有 23% のため比重を下げた）', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 83%（共有 44% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: kamille-bidan
@@ -19901,6 +20083,23 @@
     - {id: aome, weight: spice, note: 'danbooru blue_eyes 55%（共有 23% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: mike-haggar
+  name: マイク・ハガー
+  kana: まいくはがー
+  work: ファイナルファイト
+  year: 1989
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-12'
+    作例: 17
+    作画: '1boy 76%'
+  elements:
+    - {id: bushouhige, weight: core, note: 'danbooru facial_hair 71%', src: danbooru}
+    - {id: kinniku, weight: core, note: 'danbooru muscular 76%', src: danbooru}
+    - {id: kurokami, weight: spice, note: 'danbooru black_hair 35%（共有 25% のため比重を下げた）', src: danbooru, confidence: low}
+  patterns: []
+
 - id: miki-sayaka
   name: 美樹さやか
   kana: みきさやか
@@ -24493,6 +24692,27 @@
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 57%（共有 38% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: paptimus-scirocco
+  name: パプテマス・シロッコ
+  kana: ぱぷてますしろっこ
+  work: 機動戦士Zガンダム
+  year: 1985
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b1385-Cj38eDABJo3l.png'
+    page: 'https://anilist.co/character/1385'
+    credit: AniList
+    media: '機動戦士Ζガンダム / Kidou Senshi Ζ Gundam / 機動戦士Ζガンダム A New Translation -星を継ぐ者- / Kidou Senshi Ζ Gundam: A New Translation - Hoshi wo Tsugu Mono / 機動戦士ΖガンダムII A New Translation -恋人たち- / Kidou Senshi Ζ Gundam:'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-12'
+    作例: 18
+    作画: '1boy 61%'
+  elements:
+    - {id: murasaki-gami, weight: sub, note: 'danbooru purple_hair 56%', src: danbooru}
+    - {id: tebukuro, weight: sub, note: 'danbooru gloves 44%', src: danbooru, confidence: low}
+  patterns: []
+
 - id: patchouli-knowledge
   name: パチュリー・ノーレッジ
   kana: ぱちゅりーのーれっじ
@@ -27279,6 +27499,22 @@
     - {id: pinku-gami, weight: core, note: 'danbooru pink_hair 89%', src: danbooru}
     - {id: kuchiguse, weight: sub, note: '資料: 挨拶として「Nya-hello! It''s Sakura Miko!」を使用する。', src: gemini}
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 71%（共有 44% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: sakura-momoko
+  name: まる子
+  kana: まるこ
+  work: ちびまる子ちゃん
+  year: 1986
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-12'
+    作例: 14
+    作画: '1girl 100%'
+  elements:
+    - {id: kurokami, weight: spice, note: 'danbooru black_hair 57%（共有 25% のため比重を下げた）', src: danbooru}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 43%（共有 38% のため比重を下げた）', src: danbooru, confidence: low}
   patterns: []
 
 - id: sakura-urusei
