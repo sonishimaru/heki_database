@@ -1295,6 +1295,28 @@
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 66%（共有 44% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: amano-kazumi
+  name: アマノ・カズミ
+  kana: あまのかずみ
+  work: トップをねらえ！
+  year: 1988
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b3884-51XrejDbeVrj.jpg'
+    page: 'https://anilist.co/character/3884'
+    credit: AniList
+    media: 'トップをねらえ! GunBuster / Top wo Nerae! GunBuster / トップをねらえ！＆トップをねらえ２！合体劇場版!! / Top wo Nerae! & Top wo Nerae 2! Gattai Movie!! / トップをねらえ！科学講座 / Top wo Nerae! Gunbuster! Science Lesson / 帰ってきた トップをねらえ! 科学講座'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-12'
+    作例: 14
+    作画: '1girl 100%'
+  elements:
+    - {id: aogami, weight: sub, note: 'danbooru blue_hair 93%（共有 8% のため比重を下げた）', src: danbooru}
+    - {id: aome, weight: spice, note: 'danbooru blue_eyes 57%（共有 23% のため比重を下げた）', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 79%（共有 44% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: amayadori-machi
   name: 雨宿まち
   kana: あまやどりまち
@@ -9526,6 +9548,23 @@
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 58%（共有 38% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: hibiki-yuuta
+  name: 響裕太
+  kana: ひびきゆうた
+  work: SSSS.GRIDMAN
+  year: 2018
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-12'
+    作例: 45
+    作画: '1boy 84%'
+  elements:
+    - {id: akagami, weight: sub, note: 'danbooru red_hair 73%（共有 9% のため比重を下げた）', src: danbooru}
+    - {id: seifuku, weight: sub, note: 'danbooru school_uniform 49%', src: danbooru}
+    - {id: aome, weight: spice, note: 'danbooru blue_eyes 80%（共有 23% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: hibino-kafka
   name: 日比野カフカ
   kana: ひびのかふか
@@ -10224,6 +10263,25 @@
     - {id: kurokami, weight: spice, note: 'danbooru black_hair 68%（共有 26% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: hiro-franxx
+  name: ヒロ
+  kana: ひろ
+  work: ダーリン・イン・ザ・フランキス
+  year: 2018
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-12'
+    作例: 116
+    作画: '1boy 83%'
+  elements:
+    - {id: gunpuku, weight: sub, note: 'danbooru military_uniform 36%', src: danbooru, confidence: low}
+    - {id: jingai, weight: sub, note: 'danbooru horns 44%', src: danbooru, confidence: low}
+    - {id: tsuno, weight: sub, note: 'danbooru horns 44%', src: danbooru, confidence: low}
+    - {id: aome, weight: spice, note: 'danbooru blue_eyes 70%（共有 23% のため比重を下げた）', src: danbooru}
+    - {id: kurokami, weight: spice, note: 'danbooru black_hair 77%（共有 25% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: hiroi-kikuri
   name: 広井きくり
   kana: ひろいきくり
@@ -10350,6 +10408,29 @@
     - {id: toshishita, weight: sub, note: '資料: 雛森桃に対して自身が年下であり、護廷十三隊全体の中でも最年少の隊長である。', src: gemini}
     - {id: wasou, weight: sub, note: 'danbooru japanese_clothes 36%', src: danbooru, confidence: low}
     - {id: yakusoku, weight: spice, note: '資料: 始解達成後、約束により雛森からの呼び方が「シロちゃん」から「日番谷くん」に変わった。', src: gemini}
+  patterns: []
+
+- id: hiyama-hikaru
+  name: 檜山ひかる
+  kana: ひやまひかる
+  work: きまぐれオレンジ★ロード
+  year: 1984
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/12938.jpg'
+    page: 'https://anilist.co/character/12938'
+    credit: AniList
+    media: 'きまぐれオレンジ☆ロード / Kimagure Orange☆Road / きまぐれオレンジ☆ロード　あの日にかえりたい / Kimagure Orange☆Road: Ano Hi ni Kaeritai / 新きまぐれオレンジ☆ロード ～ そして、あの夏のはじまり / Shin Kimagure Orange☆Road: Soshite, Ano Natsu no Hajimari / Kim'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-12'
+    作例: 14
+    作画: '1girl 100%'
+  elements:
+    - {id: chapatsu, weight: sub, note: 'danbooru brown_hair 57%', src: danbooru}
+    - {id: namida-bokuro, weight: sub, note: 'danbooru mole_under_eye 50%', src: danbooru}
+    - {id: aome, weight: spice, note: 'danbooru blue_eyes 79%（共有 23% のため比重を下げた）', src: danbooru}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 79%（共有 37% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: hodaka-morishima
@@ -11240,6 +11321,23 @@
     - {id: tsuno, weight: core, note: 'danbooru horns 95%', src: danbooru}
     - {id: akagami, weight: sub, note: 'danbooru orange_hair 45%', src: danbooru, confidence: low}
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 83%（共有 44% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: ichigo-franxx
+  name: イチゴ
+  kana: いちご
+  work: ダーリン・イン・ザ・フランキス
+  year: 2018
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-12'
+    作例: 546
+    作画: '1girl 100%'
+  elements:
+    - {id: aogami, weight: sub, note: 'danbooru blue_hair 92%（共有 8% のため比重を下げた）', src: danbooru}
+    - {id: midori-no-me, weight: sub, note: 'danbooru green_eyes 86%（共有 9% のため比重を下げた）', src: danbooru}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 92%（共有 37% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: ichihara-yuuko
@@ -13034,6 +13132,26 @@
     - {id: koushinchou, weight: sub, note: '資料: 身長は195cm（6''5"）', src: gemini}
     - {id: mafuraa, weight: sub, note: 'danbooru scarf 50%', src: danbooru}
     - {id: tebukuro, weight: sub, note: 'danbooru gloves 58%', src: danbooru}
+  patterns: []
+
+- id: jougasaki-himeko
+  name: 城ヶ崎姫子
+  kana: じょうがさきひめこ
+  work: ちびまる子ちゃん
+  year: 1986
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-12'
+    作例: 15
+    作画: '1girl 100%'
+  elements:
+    - {id: pattsun, weight: core, note: 'danbooru blunt_bangs 100%', src: danbooru}
+    - {id: tate-rooru, weight: core, note: 'danbooru drill_hair 100%', src: danbooru}
+    - {id: twintail, weight: core, note: 'danbooru twintails 87%', src: danbooru}
+    - {id: chairo-no-me, weight: sub, note: 'danbooru brown_eyes 73%（共有 12% のため比重を下げた）', src: danbooru}
+    - {id: chapatsu, weight: sub, note: 'danbooru brown_hair 100%（共有 19% のため比重を下げた）', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 87%（共有 44% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: jougasaki-mika
@@ -16711,6 +16829,29 @@
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 96%（共有 44% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: konno-junko
+  name: 紺野純子
+  kana: こんのじゅんこ
+  work: ゾンビランドサガ
+  year: 2018
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b127541-NcdZV2sbKlDv.jpg'
+    page: 'https://anilist.co/character/127541'
+    credit: AniList
+    media: 'ゾンビランドサガ / Zombie Land Saga / ゾンビランドサガ リベンジ / Zombie Land Saga: Revenge / ゾンビランドサガ ゆめぎんがパラダイス / Zombie Land Saga: Yume Ginga Paradise / 佐賀事変 / Saga Jihen'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-12'
+    作例: 549
+    作画: '1girl 100%'
+  elements:
+    - {id: twintail, weight: core, note: 'danbooru twintails 79%', src: danbooru}
+    - {id: shirogami, weight: sub, note: 'danbooru white_hair 59%', src: danbooru}
+    - {id: aome, weight: spice, note: 'danbooru blue_eyes 54%（共有 23% のため比重を下げた）', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 70%（共有 44% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: konno-makoto
   name: 紺野真琴
   kana: こんのまこと
@@ -17508,6 +17649,24 @@
     - {id: seifuku, weight: sub, note: 'danbooru school_uniform 53%', src: danbooru}
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 92%（共有 44% のため比重を下げた）', src: danbooru}
     - {id: kurokami, weight: spice, note: 'danbooru black_hair 80%（共有 26% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: kurumi-lycoris
+  name: クルミ
+  kana: くるみ
+  work: リコリス・リコイル
+  year: 2022
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-12'
+    作例: 249
+    作画: '1girl 100%'
+  elements:
+    - {id: paakaa, weight: core, note: 'danbooru hoodie 63%', src: danbooru}
+    - {id: kinpatsu, weight: sub, note: 'danbooru blonde_hair 95%（共有 16% のため比重を下げた）', src: danbooru}
+    - {id: aome, weight: spice, note: 'danbooru blue_eyes 73%（共有 23% のため比重を下げた）', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 94%（共有 44% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: kusakabe-satsuki
@@ -21090,6 +21249,28 @@
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 38%（共有 44% のため比重を下げた）', src: danbooru, confidence: low}
   patterns: []
 
+- id: mizuno-ai
+  name: 水野愛
+  kana: みずのあい
+  work: ゾンビランドサガ
+  year: 2018
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b127539-u9SPsvkHmgCf.png'
+    page: 'https://anilist.co/character/127539'
+    credit: AniList
+    media: 'ゾンビランドサガ / Zombie Land Saga / ゾンビランドサガ リベンジ / Zombie Land Saga: Revenge / ゾンビランドサガ ゆめぎんがパラダイス / Zombie Land Saga: Yume Ginga Paradise / 佐賀事変 / Saga Jihen'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-12'
+    作例: 304
+    作画: '1girl 100%'
+  elements:
+    - {id: akame, weight: sub, note: 'danbooru red_eyes 71%（共有 14% のため比重を下げた）', src: danbooru}
+    - {id: kurokami, weight: spice, note: 'danbooru black_hair 69%（共有 25% のため比重を下げた）', src: danbooru}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 81%（共有 37% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: mizuno-ami
   name: 水野亜美
   kana: みずのあみ
@@ -22888,6 +23069,29 @@
     - {id: tebukuro, weight: sub, note: 'danbooru gloves 40%', src: danbooru, confidence: low}
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 52%（共有 44% のため比重を下げた）', src: danbooru}
     - {id: kurokami, weight: spice, note: 'danbooru black_hair 88%（共有 26% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: nene-romanova
+  name: ネネ・ロマノバ
+  kana: ねねろまのば
+  work: バブルガムクライシス
+  year: 1987
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b1696-DjaqYfc2UHOg.png'
+    page: 'https://anilist.co/character/1696'
+    credit: AniList
+    media: 'バブルガムクライシス / Bubblegum Crisis / バブルガムクライシス TOKYO2040 / Bubblegum Crisis TOKYO 2040 / バブルガムクラッシュ / Bubblegum Crash / スクランブル・ウォーズ　突っ走る！ゲノムトロフィーラリー / Scramble Wars: Tsuppashire! Genom Trophy Rally / GO!'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-12'
+    作例: 14
+    作画: '1girl 100%'
+  elements:
+    - {id: akagami, weight: sub, note: 'danbooru red_hair 36%', src: danbooru, confidence: low}
+    - {id: kishi, weight: sub, note: 'danbooru armor 43%', src: danbooru, confidence: low}
+    - {id: midori-no-me, weight: sub, note: 'danbooru green_eyes 43%', src: danbooru, confidence: low}
+    - {id: yoroi, weight: sub, note: 'danbooru armor 43%', src: danbooru, confidence: low}
   patterns: []
 
 - id: nero-claudius
@@ -24873,6 +25077,23 @@
     - {id: naasu, weight: sub, note: 'danbooru nurse_cap 44%', src: danbooru, confidence: low}
     - {id: tebukuro, weight: sub, note: 'danbooru gloves 41%', src: danbooru, confidence: low}
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 95%（共有 44% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: persia
+  name: ペルシャ
+  kana: ぺるしゃ
+  work: 魔法の妖精ペルシャ
+  year: 1984
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-12'
+    作例: 45
+    作画: '1girl 100%'
+  elements:
+    - {id: aogami, weight: sub, note: 'danbooru blue_hair 87%（共有 8% のため比重を下げた）', src: danbooru}
+    - {id: aome, weight: spice, note: 'danbooru blue_eyes 69%（共有 23% のため比重を下げた）', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 96%（共有 44% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: phosphophyllite
@@ -28087,6 +28308,31 @@
     - {id: tebukuro, weight: sub, note: 'danbooru gloves 65%（共有 16% のため比重を下げた）', src: danbooru}
     - {id: kurokami, weight: spice, note: 'danbooru black_hair 89%（共有 26% のため比重を下げた）', src: danbooru}
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 55%（共有 38% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: secelia-dote
+  name: セセリア・ドート
+  kana: せせりあどーと
+  work: 機動戦士ガンダム 水星の魔女
+  year: 2022
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b288851-dwwvhmBs6tow.png'
+    page: 'https://anilist.co/character/288851'
+    credit: AniList
+    media: '機動戦士ガンダム 水星の魔女 / Kidou Senshi Gundam: Suisei no Majo / 機動戦士ガンダム 水星の魔女 Season2 / Kidou Senshi Gundam: Suisei no Majo Season 2 / 機動戦士ガンダム 水星の魔女 青春フロンティア / Kidou Senshi Gundam: Suisei no Majo - Seishun F'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-12'
+    作例: 515
+    作画: '1girl 100%'
+  elements:
+    - {id: kasshoku, weight: core, note: 'danbooru dark_skin 90%', src: danbooru}
+    - {id: ahoge, weight: sub, note: 'danbooru ahoge 37%', src: danbooru, confidence: low}
+    - {id: kyonyuu, weight: sub, note: 'danbooru large_breasts 55%', src: danbooru}
+    - {id: seifuku, weight: sub, note: 'danbooru school_uniform 42%', src: danbooru, confidence: low}
+    - {id: shirogami, weight: sub, note: 'danbooru grey_hair 59%', src: danbooru}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 72%（共有 37% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: sendai-kancolle
