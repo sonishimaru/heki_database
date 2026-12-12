@@ -9947,7 +9947,7 @@ characters:
   - id: noelle-holiday
     name: ノエル・ホリデー
     kana: のえるほりでー
-    work: デルタルーン
+    work: DELTARUNE
     year: 2018
     danbooru: noelle_holiday
   - id: natsuiro-matsuri
@@ -12368,3 +12368,181 @@ characters:
   # 要素ゼロが何件出るかを次巡で数える。ゼロ件なら下限を 12 へ下げられ、
   # 1990年以前の候補が一気に広がる。母数 10 未満は 要判断.md (4) の帯なので
   # 触らない。
+
+  # --- 124巡目。★母数の下限を 20 から 12 へ下げる。根拠は失敗率ではなく頻度の形。
+  #
+  # 89期目の実験（母数 12〜19 の 14 名）のうち 11 名が入った。
+  #   母数の予測 11/11 一致 ／ 要素 平均 3.36 個 ／ 要素ゼロ 0 件 ／ 取り込み失敗 0 件
+  # ただし n=11 で失敗ゼロでも、失敗率の上限は 25% 前後までしか絞れない。
+  # 「20 未満では失敗しない」とは書けない。
+  #
+  # 失敗率ではなく、収録全体で帯ごとに「要素が何パーセントの頻度で採られたか」を
+  # 数えたら、低い帯だけ形が違っていた:
+  #   帯        要素数  平均頻度  頻度90%以上  頻度100%
+  #   1〜11      249    67.2%     26.1%      24.9%
+  #   12〜19     170    59.0%      7.6%       2.9%
+  #   20〜49     595    59.6%      4.7%       0.5%
+  #   50〜199   1351    62.5%      5.3%       0.1%
+  #   200以上   5306    66.5%     11.1%       0.0%
+  # 母数 1〜11 の帯は、要素の 4 分の 1 が「頻度 100%」で採られている。
+  # 母数が小さいと頻度が 1/1・1/2 の粗い分数になることは 87巡目に
+  # 要判断.md (4) へ書いてあった（「母数が 1 枚ならその絵のタグは全部 100%
+  # になり、閾値が効かない」）。今回新しいのは、それが帯ごとにどれだけ効いて
+  # いるかの実測で、1〜11 帯の 24.9% に対して 20〜49 帯は 0.5% だった。
+  # 1〜11 帯の要素数が 4.77 個と 12〜19 帯（3.77 個）より多いのは質ではなく
+  # この算術の産物で、帯の比較に要素数を使ってはいけないということでもある。
+  #
+  # 下限は「閾値 0.35 が何枚の絵の一致を要求するか」で決めるのが筋が通る:
+  #   母数  5 → 1.8 枚 ／ 母数  9 → 3.1 枚 ／ 母数 12 → 4.2 枚 ／ 母数 20 → 7.0 枚
+  # 3 枚以上の一致を「合意」の最低線とすると母数 9 以上。12〜19 帯の頻度の形は
+  # 上の帯とほぼ同じ（頻度100% が 2.9%、20〜49 帯は 0.5%）なので、12 を下限に
+  # する。これまでの 200 → 50 → 20 → 12 は、今回だけ測った根拠がある。
+  # 母数 10 未満は 要判断.md (4) で人に尋ねている帯なので、下げない。
+  #
+  # 代償は要素数。12〜19 帯は 3.36〜3.77 個で、20 以上の帯より 0.5〜0.8 個少ない。
+  # 要素 2 個の記録が 11 名中 3 名出た。薄い記録が増えることは受け入れる。
+
+  # --- 90期目。1990年以前の枠はここで打ち切る。下限 12 でも候補が出ない。
+  # 124巡目に 12 作品の人物を洗い出して 14 件の母数を測り、12 を越えたのは
+  # 2 件だけ（14%）。エルガイム・幻夢戦記レダ・コブラ・プロジェクトA子の
+  # 脇役はどれも solo が 1〜9 枚で、下限をどこに置いても届かない。
+  # 未処理の 3 名（アマノ・カズミ・檜山ひかる・ネネ・ロマノバ）と下の 2 名が
+  # 入れば 1990年以前は 15.08% で、120巡目に立てた目標に届く。
+  - id: persia
+    name: ペルシャ
+    kana: ぺるしゃ
+    work: 魔法の妖精ペルシャ
+    year: 1984
+    danbooru: persia_(mahou_no_yousei_persia)
+  - id: jougasaki-himeko
+    name: 城ヶ崎姫子
+    kana: じょうがさきひめこ
+    work: ちびまる子ちゃん
+    year: 1986
+    danbooru: jougasaki_himeko
+    anilist: Himeko Jougasaki
+  #
+  # 下限落ち（二度測らない）: fanneria_amu 3 ／ lilith_fau 9 ／ daba_myroad 1
+  #   yoni_(leda) 3 ／ lingam 2 ／ honami_tamae 5 ／ hanawa_kazuhiko 0
+  #   sasayama_kazuko 1 ／ oota_kouichirou 1 ／ crystal_boy 5 ／ jane_royal 8
+  #   lady_armaroid 3 ／ kotobuki_shiiko 5 ／ daitokuji_biko 6
+  # 作品が確定できず見送り: caron_(rall) 166 ／ hanazono_yumi 64 ／ anice_farm 92
+
+  # --- 91期目。2005年以降で記録が 2 件以下の作品から引いた。母数 20 件すべてが
+  # 下限 12 を越えた（100%）。1990年以前の 14〜47% と比べると、下限が効くのは
+  # 古い作品だけで、現代の作品では選び方の制約にならない。
+  - id: secelia-dote
+    name: セセリア・ドート
+    kana: せせりあどーと
+    work: 機動戦士ガンダム 水星の魔女
+    year: 2022
+    danbooru: secelia_dote
+    anilist: Secelia Dote
+  - id: kurumi-lycoris
+    name: クルミ
+    kana: くるみ
+    work: リコリス・リコイル
+    year: 2022
+    danbooru: kurumi_(lycoris_recoil)
+  - id: konno-junko
+    name: 紺野純子
+    kana: こんのじゅんこ
+    work: ゾンビランドサガ
+    year: 2018
+    danbooru: konno_junko
+    anilist: Junko Konno
+  - id: mizuno-ai
+    name: 水野愛
+    kana: みずのあい
+    work: ゾンビランドサガ
+    year: 2018
+    danbooru: mizuno_ai
+    anilist: Ai Mizuno
+  - id: hibiki-yuuta
+    name: 響裕太
+    kana: ひびきゆうた
+    work: SSSS.GRIDMAN
+    year: 2018
+    danbooru: hibiki_yuuta
+    anilist: Yuta Hibiki
+  - id: hiro-franxx
+    name: ヒロ
+    kana: ひろ
+    work: ダーリン・イン・ザ・フランキス
+    year: 2018
+    danbooru: hiro_(darling_in_the_franxx)
+  - id: ichigo-franxx
+    name: イチゴ
+    kana: いちご
+    work: ダーリン・イン・ザ・フランキス
+    year: 2018
+    danbooru: ichigo_(darling_in_the_franxx)
+  - id: mythra
+    name: ヒカリ
+    kana: ひかり
+    work: ゼノブレイド2
+    year: 2017
+    danbooru: mythra_(xenoblade)
+  - id: saijo-claudine
+    name: 西條クロディーヌ
+    kana: さいじょうくろでぃーぬ
+    work: 少女☆歌劇 レヴュースタァライト
+    year: 2017
+    danbooru: saijo_claudine
+    anilist: Claudine Saijo
+  - id: tamaki-iroha
+    name: 環いろは
+    kana: たまきいろは
+    work: マギアレコード
+    year: 2017
+    danbooru: tamaki_iroha
+    anilist: Iroha Tamaki
+  - id: nanami-yachiyo
+    name: 七海やちよ
+    kana: ななみやちよ
+    work: マギアレコード
+    year: 2017
+    danbooru: nanami_yachiyo
+    anilist: Yachiyo Nanami
+
+  # --- 92期目
+  - id: yuzuriha-jigokuraku
+    name: 杠
+    kana: ゆずりは
+    work: 地獄楽
+    year: 2018
+    danbooru: yuzuriha_(jigokuraku)
+  - id: yamada-asaemon-sagiri
+    name: 山田浅ェ門佐切
+    kana: やまだあさえもんさぎり
+    work: 地獄楽
+    year: 2018
+    danbooru: yamada_asaemon_sagiri
+    anilist: Sagiri Yamada Asaemon
+  - id: kohaku-dr-stone
+    name: コハク
+    kana: こはく
+    work: Dr.STONE
+    year: 2017
+    danbooru: kohaku_(dr._stone)
+  - id: asagiri-gen
+    name: 浅霧幻
+    kana: あさぎりげん
+    work: Dr.STONE
+    year: 2017
+    danbooru: asagiri_gen
+    anilist: Gen Asagiri
+  - id: chouno-hina
+    name: 蝶野雛
+    kana: ちょうのひな
+    work: アオのハコ
+    year: 2021
+    danbooru: chouno_hina
+    anilist: Hina Chouno
+  - id: sakamoto-taro
+    name: 坂本太郎
+    kana: さかもとたろう
+    work: SAKAMOTO DAYS
+    year: 2020
+    danbooru: sakamoto_taro
+    anilist: Taro Sakamoto
