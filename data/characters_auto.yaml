@@ -337,6 +337,30 @@
     - {id: kamen, weight: sub, note: 'danbooru mask 49%', src: danbooru}
   patterns: []
 
+- id: aina-ardebit
+  name: アイナ・アルデビット
+  kana: あいなあるでびっと
+  work: プロメア
+  year: 2019
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b134527-bIfQxoOoFvXG.jpg'
+    page: 'https://anilist.co/character/134527'
+    credit: AniList
+    media: 'プロメア / Promare / プロメア SIDE リオ / Promare: SIDE Lio / プロメア SIDE ガロ / Promare: SIDE Galo'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-13'
+    作例: 46
+    作画: '1girl 100%'
+  elements:
+    - {id: pinku-gami, weight: core, note: 'danbooru pink_hair 76%', src: danbooru}
+    - {id: ponytail, weight: sub, note: 'danbooru side_ponytail 70%（共有 9% のため比重を下げた）', src: danbooru}
+    - {id: tebukuro, weight: sub, note: 'danbooru gloves 70%（共有 17% のため比重を下げた）', src: danbooru}
+    - {id: aome, weight: spice, note: 'danbooru blue_eyes 70%（共有 23% のため比重を下げた）', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 39%（共有 44% のため比重を下げた）', src: danbooru, confidence: low}
+  patterns: []
+
 - id: aino-minako
   name: 愛野美奈子
   kana: あいのみなこ
@@ -1558,6 +1582,25 @@
     - {id: yoroi, weight: core, note: 'danbooru armor 63%', src: danbooru}
     - {id: midori-no-me, weight: sub, note: 'danbooru green_eyes 51%', src: danbooru}
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 49%（共有 44% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: andy-undead-unluck
+  name: アンディ
+  kana: あんでぃ
+  work: アンデッドアンラック
+  year: 2020
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-13'
+    作例: 16
+    作画: '1boy 94%'
+  elements:
+    - {id: kinniku, weight: core, note: 'danbooru muscular 62%', src: danbooru}
+    - {id: buki, weight: sub, note: 'danbooru weapon 50%', src: danbooru}
+    - {id: kizuato, weight: sub, note: 'danbooru scar 56%', src: danbooru}
+    - {id: shirogami, weight: sub, note: 'danbooru grey_hair 75%（共有 11% のため比重を下げた）', src: danbooru}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 69%（共有 37% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: angel-devil
@@ -5039,6 +5082,27 @@
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 89%（共有 44% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: david-martinez
+  name: デイビッド・マルティネス
+  kana: でいびっどまるてぃねす
+  work: サイバーパンク エッジランナーズ
+  year: 2022
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b284158-z1uGKC3IYVa1.png'
+    page: 'https://anilist.co/character/284158'
+    credit: AniList
+    media: 'サイバーパンク エッジランナーズ / Cyberpunk: Edgerunners / サイバーパンク: エッジランナーズ2 / Cyberpunk: Edgerunners 2'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-13'
+    作例: 107
+    作画: '1boy 72%'
+  elements:
+    - {id: jinzou, weight: sub, note: 'danbooru cyborg 36%', src: danbooru, confidence: low}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 48%（共有 37% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: dawn-pokemon
   name: ヒカリ
   kana: ひかり
@@ -5415,6 +5479,24 @@
     - {id: chapatsu, weight: sub, note: 'danbooru brown_hair 47%', src: danbooru}
     - {id: kodomo, weight: sub, note: 'danbooru aged_down 53%', src: danbooru}
     - {id: roujin, weight: sub, note: 'danbooru old 40%', src: danbooru, confidence: low}
+  patterns: []
+
+- id: don-quixote-limbus
+  name: ドンキホーテ
+  kana: どんきほーて
+  work: Limbus Company
+  year: 2023
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-13'
+    作例: 2475
+    作画: '1girl 99%'
+  elements:
+    - {id: gaitou, weight: sub, note: 'danbooru coat 36%', src: danbooru, confidence: low}
+    - {id: kin-no-me, weight: sub, note: 'danbooru yellow_eyes 52%', src: danbooru}
+    - {id: kinpatsu, weight: sub, note: 'danbooru blonde_hair 91%（共有 16% のため比重を下げた）', src: danbooru}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 59%（共有 37% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: donquixote-rocinante
@@ -6643,6 +6725,23 @@
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 92%（共有 44% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: faust-limbus
+  name: ファウスト
+  kana: ふぁうすと
+  work: Limbus Company
+  year: 2023
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-13'
+    作例: 2059
+    作画: '1girl 99%'
+  elements:
+    - {id: shirogami, weight: sub, note: 'danbooru white_hair 76%（共有 11% のため比重を下げた）', src: danbooru}
+    - {id: aome, weight: spice, note: 'danbooru blue_eyes 70%（共有 23% のため比重を下げた）', src: danbooru}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 51%（共有 37% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: faye-valentine
   name: フェイ・ヴァレンタイン
   kana: ふぇいゔぁれんたいん
@@ -7107,6 +7206,28 @@
     - {id: ponytail, weight: sub, note: 'danbooru ponytail 79%（共有 8% のため比重を下げた）', src: danbooru}
     - {id: seifuku, weight: sub, note: 'danbooru school_uniform 55%', src: danbooru}
     - {id: kurokami, weight: spice, note: 'danbooru black_hair 60%（共有 26% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: fubuki-wakagimi
+  name: 吹雪
+  kana: ふぶき
+  work: 逃げ上手の若君
+  year: 2021
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-13'
+    作例: 31
+    作画: '1boy 100%'
+  elements:
+    - {id: mekakure, weight: core, note: 'danbooru hair_over_one_eye 65%', src: danbooru}
+    - {id: aogami, weight: sub, note: 'danbooru blue_hair 81%（共有 8% のため比重を下げた）', src: danbooru}
+    - {id: furiru, weight: sub, note: 'danbooru frills 48%', src: danbooru}
+    - {id: ponytail, weight: sub, note: 'danbooru ponytail 77%（共有 9% のため比重を下げた）', src: danbooru}
+    - {id: tebukuro, weight: sub, note: 'danbooru gloves 39%', src: danbooru, confidence: low}
+    - {id: wasou, weight: sub, note: 'danbooru japanese_clothes 48%', src: danbooru}
+    - {id: aome, weight: spice, note: 'danbooru blue_eyes 84%（共有 23% のため比重を下げた）', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 77%（共有 44% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: fudou-akira
@@ -8740,6 +8861,25 @@
   elements:
     - {id: pinku-gami, weight: core, note: 'danbooru pink_hair 79%', src: danbooru}
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 65%（共有 38% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: han-sooyoung
+  name: ハン・スヨン
+  kana: はんすよん
+  work: 全知的な読者の視点から
+  year: 2018
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-13'
+    作例: 205
+    作画: '1girl 98%'
+  elements:
+    - {id: bob-cut, weight: sub, note: 'danbooru bob_cut 50%', src: danbooru}
+    - {id: kurome, weight: sub, note: 'danbooru black_eyes 51%', src: danbooru}
+    - {id: namida-bokuro, weight: sub, note: 'danbooru mole_under_eye 35%', src: danbooru, confidence: low}
+    - {id: kurokami, weight: spice, note: 'danbooru black_hair 88%（共有 25% のため比重を下げた）', src: danbooru}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 77%（共有 37% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: hanagaki-takemichi
@@ -11999,6 +12139,30 @@
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 67%（共有 43% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: inui-sajuna
+  name: 乾紗寿叶
+  kana: いぬいさじゅな
+  work: その着せ替え人形は恋をする
+  year: 2018
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b133677-PqshvUeVFB7u.jpg'
+    page: 'https://anilist.co/character/133677'
+    credit: AniList
+    media: その着せ替え人形は恋をする / Sono Bisque Doll wa Koi wo Suru / その着せ替え人形は恋をする Season 2 / Sono Bisque Doll wa Koi wo Suru Season 2 / 着せ替え人形でchu♡ / Bisque Doll de chu
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-13'
+    作例: 362
+    作画: '1girl 100%'
+  elements:
+    - {id: kusekke, weight: core, note: 'danbooru hair_between_eyes 62%', src: danbooru}
+    - {id: pinku-gami, weight: core, note: 'danbooru pink_hair 81%', src: danbooru}
+    - {id: momoiro-no-me, weight: sub, note: 'danbooru pink_eyes 38%', src: danbooru, confidence: low}
+    - {id: sakotsu, weight: sub, note: 'danbooru collarbone 43%', src: danbooru, confidence: low}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 83%（共有 44% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: inui-toko
   name: 戌亥とこ
   kana: いぬいとこ
@@ -12296,6 +12460,24 @@
     - {id: akame, weight: sub, note: 'danbooru red_eyes 72%（共有 14% のため比重を下げた）', src: danbooru}
     - {id: kurokami, weight: spice, note: 'danbooru black_hair 66%（共有 26% のため比重を下げた）', src: danbooru}
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 81%（共有 38% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: ishmael-limbus
+  name: イシュメール
+  kana: いしゅめーる
+  work: Limbus Company
+  year: 2023
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-13'
+    作例: 3678
+    作画: '1girl 99%'
+  elements:
+    - {id: akagami, weight: sub, note: 'danbooru orange_hair 88%（共有 9% のため比重を下げた）', src: danbooru}
+    - {id: midori-no-me, weight: sub, note: 'danbooru green_eyes 43%', src: danbooru, confidence: low}
+    - {id: sobakasu, weight: sub, note: 'danbooru freckles 46%', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 81%（共有 44% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: ishtar-fate
@@ -17543,6 +17725,25 @@
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 57%（共有 38% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: kuroe-shizuku
+  name: 黒江雫
+  kana: くろえしずく
+  work: その着せ替え人形は恋をする
+  year: 2018
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-13'
+    作例: 254
+    作画: '1girl 100%'
+  elements:
+    - {id: furiru, weight: core, note: 'danbooru lolita_fashion 61%', src: danbooru}
+    - {id: meido, weight: core, note: 'danbooru maid 91%', src: danbooru}
+    - {id: murasaki-no-me, weight: core, note: 'danbooru purple_eyes 75%', src: danbooru}
+    - {id: kyonyuu, weight: sub, note: 'danbooru large_breasts 70%（共有 8% のため比重を下げた）', src: danbooru}
+    - {id: murasaki-gami, weight: sub, note: 'danbooru purple_hair 57%', src: danbooru}
+  patterns: []
+
 - id: kurokami-medaka
   name: 黒神めだか
   kana: くろかみめだか
@@ -19807,6 +20008,30 @@
     - {id: chapatsu, weight: sub, note: 'danbooru brown_hair 90%（共有 19% のため比重を下げた）', src: danbooru}
     - {id: hachimaki, weight: sub, note: 'danbooru bandana 42%', src: danbooru, confidence: low}
     - {id: aome, weight: spice, note: 'danbooru blue_eyes 63%（共有 23% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: mayuzumi-fuyuko
+  name: 黛冬優子
+  kana: まゆずみふゆこ
+  work: アイドルマスター シャイニーカラーズ
+  year: 2018
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b222959-utrwFjEme03e.png'
+    page: 'https://anilist.co/character/222959'
+    credit: AniList
+    media: 'VOY@GER / アイドルマスター シャイニーカラーズ 2nd season / The iDOLM@STER: Shiny Colors 2nd season / アイドルマスター シャイニーカラーズ 2nd season SHHis / The iDOLM@STER: Shiny Colors 2nd season - SHHis / アイドルマスター シャイニーカラーズ / The iDO'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-13'
+    作例: 2195
+    作画: '1girl 100%'
+  elements:
+    - {id: chairo-no-me, weight: sub, note: 'danbooru brown_eyes 52%', src: danbooru}
+    - {id: pattsun, weight: sub, note: 'danbooru blunt_bangs 45%', src: danbooru, confidence: low}
+    - {id: twintail, weight: sub, note: 'danbooru two_side_up 52%', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 82%（共有 44% のため比重を下げた）', src: danbooru}
+    - {id: kurokami, weight: spice, note: 'danbooru black_hair 90%（共有 25% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: medusa-rider
@@ -30062,6 +30287,28 @@
     - {id: seifuku, weight: sub, note: 'danbooru school_uniform 55%', src: danbooru}
     - {id: yakusoku, weight: sub, note: '資料: 大人になったら結婚してほしいという天沢聖司の申し出を承諾し、将来の約束を交わしている。', src: gemini}
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 77%（共有 38% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: shizuku-wakagimi
+  name: 雫
+  kana: しずく
+  work: 逃げ上手の若君
+  year: 2021
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-13'
+    作例: 28
+    作画: '1girl 100%'
+  elements:
+    - {id: miko, weight: core, note: 'danbooru miko 75%', src: danbooru}
+    - {id: pattsun, weight: core, note: 'danbooru blunt_bangs 79%', src: danbooru}
+    - {id: wasou, weight: core, note: 'danbooru japanese_clothes 89%', src: danbooru}
+    - {id: hime-cut, weight: sub, note: 'danbooru hime_cut 39%', src: danbooru, confidence: low}
+    - {id: midori-no-me, weight: sub, note: 'danbooru green_eyes 71%（共有 9% のため比重を下げた）', src: danbooru}
+    - {id: ponytail, weight: sub, note: 'danbooru ponytail 57%', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 79%（共有 44% のため比重を下げた）', src: danbooru}
+    - {id: kurokami, weight: spice, note: 'danbooru black_hair 96%（共有 25% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: shu-arknights
