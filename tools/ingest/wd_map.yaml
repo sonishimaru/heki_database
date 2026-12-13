@@ -813,7 +813,10 @@ elements:
   oorubakku:
     # 尾形百之助 0.57・鶴見篤四郎 0.39・ザック・フェア 0.39 の 2 作品 3 件。
     # リーゼントは別の形なので傘にならない。
-    tags: [hair_slicked_back, slicked_back_hair]
+    tags: [hair_slicked_back, slicked_back_hair, hair_pulled_back]
+    # 125巡目に hair_pulled_back を足した（坂本太郎 0.43・八百万百 0.42 が
+    # この見出し語を持っていない）。3 名のうち 鷲羽 0.75 は後ろでまとめた髷で、
+    # 前髪を流した髪型ではない。程度差として許す代わりに、1 名は誤って付く。
   kebukai:
     # 両津勘吉 0.69・谷垣源次郎 0.36 の 2 作品 2 件。髭 は顔だけなので
     # 体毛を指す語が無かった。

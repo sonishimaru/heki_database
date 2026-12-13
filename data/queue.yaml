@@ -12546,3 +12546,228 @@ characters:
     year: 2020
     danbooru: sakamoto_taro
     anilist: Taro Sakamoto
+
+  # --- 93期目。125巡目の補充（キューが空になったので 31 名）。
+  # 2005年以降で記録の少ない作品から引いた。母数は 35 件測って 31 件が
+  # 下限 12 を越えた（89%）。1990年以前の 14〜47% とは別の世界。
+  - id: don-quixote-limbus
+    name: ドンキホーテ
+    kana: どんきほーて
+    work: Limbus Company
+    year: 2023
+    danbooru: don_quixote_(project_moon)
+  - id: ishmael-limbus
+    name: イシュメール
+    kana: いしゅめーる
+    work: Limbus Company
+    year: 2023
+    danbooru: ishmael_(project_moon)
+  - id: faust-limbus
+    name: ファウスト
+    kana: ふぁうすと
+    work: Limbus Company
+    year: 2023
+    danbooru: faust_(project_moon)
+  - id: david-martinez
+    name: デイビッド・マルティネス
+    kana: でいびっどまるてぃねす
+    work: サイバーパンク エッジランナーズ
+    year: 2022
+    danbooru: david_martinez
+    anilist: David Martinez
+  - id: fubuki-wakagimi
+    name: 吹雪
+    kana: ふぶき
+    work: 逃げ上手の若君
+    year: 2021
+    danbooru: fubuki_(nige_jouzu_no_wakagimi)
+  - id: shizuku-wakagimi
+    name: 雫
+    kana: しずく
+    work: 逃げ上手の若君
+    year: 2021
+    danbooru: shizuku_(nige_jouzu_no_wakagimi)
+  - id: andy-undead-unluck
+    name: アンディ
+    kana: あんでぃ
+    work: アンデッドアンラック
+    year: 2020
+    danbooru: andy_(undead_unluck)
+  - id: aina-ardebit
+    name: アイナ・アルデビット
+    kana: あいなあるでびっと
+    work: プロメア
+    year: 2019
+    danbooru: aina_ardebit
+    anilist: Aina Ardebit
+  - id: han-sooyoung
+    name: ハン・スヨン
+    kana: はんすよん
+    work: 全知的な読者の視点から
+    year: 2018
+    danbooru: han_sooyoung
+    anilist: Han Sooyoung
+  - id: inui-sajuna
+    name: 乾紗寿叶
+    kana: いぬいさじゅな
+    work: その着せ替え人形は恋をする
+    year: 2018
+    danbooru: inui_sajuna
+    anilist: Sajuna Inui
+  - id: kuroe-shizuku
+    name: 黒江雫
+    kana: くろえしずく
+    work: その着せ替え人形は恋をする
+    year: 2018
+    danbooru: kuroe_shizuku
+    anilist: Shizuku Kuroe
+  - id: mayuzumi-fuyuko
+    name: 黛冬優子
+    kana: まゆずみふゆこ
+    work: アイドルマスター シャイニーカラーズ
+    year: 2018
+    danbooru: mayuzumi_fuyuko
+    anilist: Fuyuko Mayuzumi
+
+  # --- 94期目
+  - id: asakura-toru
+    name: 浅倉透
+    kana: あさくらとおる
+    work: アイドルマスター シャイニーカラーズ
+    year: 2018
+    danbooru: asakura_toru
+    anilist: Toru Asakura
+  - id: sarashina-ruka
+    name: 更科瑠夏
+    kana: さらしなるか
+    work: 彼女、お借りします
+    year: 2017
+    danbooru: sarashina_ruka
+    anilist: Ruka Sarashina
+  - id: nanami-mami
+    name: 七海麻美
+    kana: ななみまみ
+    work: 彼女、お借りします
+    year: 2017
+    danbooru: nanami_mami
+    anilist: Mami Nanami
+  - id: vladilena-millize
+    name: ヴラディレーナ・ミリーゼ
+    kana: ヴらでぃれーなみりーぜ
+    work: 86―エイティシックス―
+    year: 2017
+    danbooru: vladilena_millize
+    anilist: Vladilena Milize
+  - id: shiro-senko
+    name: シロ
+    kana: しろ
+    work: 世話やき狐の仙狐さん
+    year: 2017
+    danbooru: shiro_(sewayaki_kitsune_no_senko-san)
+  - id: shi-qingxuan
+    name: 師青玄
+    kana: しせいげん
+    work: 天官賜福
+    year: 2017
+    danbooru: shi_qingxuan
+    anilist: Shi Qingxuan
+  - id: narberal-gamma
+    name: ナーベラル・ガンマ
+    kana: なーべらるがんま
+    work: オーバーロード
+    year: 2012
+    danbooru: narberal_gamma
+    anilist: Narberal Gamma
+  # 紫苑（shion_(tensura)、母数 143）は既収録の シオン
+  # （shion_(tensei_shitara_slime_datta_ken)）と同一人物なので入れない。
+  # 同じ人物に Danbooru のタグが 2 つあり、タグで照合すると気付けない。
+  - id: shuna-tensura
+    name: 朱菜
+    kana: しゅな
+    work: 転生したらスライムだった件
+    year: 2013
+    danbooru: shuna_(tensura)
+  - id: filo
+    name: フィーロ
+    kana: ふぃーろ
+    work: 盾の勇者の成り上がり
+    year: 2012
+    danbooru: filo_(tate_no_yuusha_no_nariagari)
+  - id: melty-q-melromarc
+    name: メルティ・メルロマルク
+    kana: めるてぃめるろまるく
+    work: 盾の勇者の成り上がり
+    year: 2012
+    danbooru: melty_q_melromarc
+    anilist: Melty Melromarc
+  - id: viktoriya-serebryakov
+    name: ヴィクトーリヤ・セレブリャコーフ
+    kana: ヴぃくとーりやせれぶりゃこーふ
+    work: 幼女戦記
+    year: 2013
+    danbooru: viktoriya_ivanovna_serebryakov
+    anilist: Viktoriya Ivanovna Serebryakov
+
+  # --- 95期目
+  - id: nagi-seishirou
+    name: 凪誠士郎
+    kana: なぎせいしろう
+    work: ブルーロック
+    year: 2018
+    danbooru: nagi_seishirou
+    anilist: Seishiro Nagi
+  - id: itoshi-rin
+    name: 糸師凛
+    kana: いとしりん
+    work: ブルーロック
+    year: 2018
+    danbooru: itoshi_rin
+    anilist: Rin Itoshi
+  - id: michael-kaiser
+    name: マイケル・カイザー
+    kana: まいけるかいざー
+    work: ブルーロック
+    year: 2018
+    danbooru: michael_kaiser
+    anilist: Michael Kaiser
+  - id: matsuno-chifuyu
+    name: 松野千冬
+    kana: まつのちふゆ
+    work: 東京卍リベンジャーズ
+    year: 2017
+    danbooru: matsuno_chifuyu
+    anilist: Chifuyu Matsuno
+  - id: hanemiya-kazutora
+    name: 羽宮一虎
+    kana: はねみやかずとら
+    work: 東京卍リベンジャーズ
+    year: 2017
+    danbooru: hanemiya_kazutora
+    anilist: Kazutora Hanemiya
+  - id: memcho
+    name: MEMちょ
+    kana: めむちょ
+    work: 【推しの子】
+    year: 2020
+    danbooru: memcho
+  - id: ubel
+    name: ユーベル
+    kana: ゆーべる
+    work: 葬送のフリーレン
+    year: 2020
+    danbooru: ubel_(sousou_no_frieren)
+  #
+  # 下限落ち（二度測らない）: suwa_yorishige 11 ／ murashige_yuzuki 8
+  #   hachiouji_naoto 8 ／ xiaolan_(kusuriya_no_hitorigoto) 7
+
+  # --- 125巡目の記録
+  # 取り込み 13 名すべて母数の予測が一致、失敗 0 件。1990年以前は 14.92%。
+  # 120巡目に立てた「1990年以前を 15%」は、現代の作品を足すたびに分母が増えて
+  # 押し戻される。14.92% で実質届いたと見て、比率を追うのはここで止める。
+  # 今後 15% に貼り付けるには、現代の作品 6 名につき 1 名を 1990年以前から
+  # 入れ続けることになり、それは目的ではない。
+  #
+  # 同じ人物に Danbooru のタグが 2 つある例をまた踏んだ（紫苑 ＝ シオン、
+  # shion_(tensura) と shion_(tensei_shitara_slime_datta_ken)）。タグで
+  # 照合すると気付けないので、名前でも db.json と突き合わせること。
+  # 110巡目のヴァイ、117巡目のロード・エルメロイII世 に続いて 3 例目。
