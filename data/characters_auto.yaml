@@ -1711,6 +1711,29 @@
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 94%（共有 44% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: annie-leonhart
+  name: アニ・レオンハート
+  kana: あにれおんはーと
+  work: 進撃の巨人
+  year: 2009
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b46490-tan274Ifc1Jf.jpg'
+    page: 'https://anilist.co/character/46490'
+    credit: AniList
+    media: '進撃の巨人 / Shingeki no Kyojin / 進撃の巨人 Season２ / Shingeki no Kyojin Season 2 / 進撃の巨人 The Final Season / Shingeki no Kyojin: The Final Season / 進撃の巨人 Season３ Part.2 / Shingeki no Kyojin Season 3 Part 2 / 進'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-14'
+    作例: 314
+    作画: '1girl 100%'
+  elements:
+    - {id: kinpatsu, weight: sub, note: 'danbooru blonde_hair 91%（共有 16% のため比重を下げた）', src: danbooru}
+    - {id: paakaa, weight: sub, note: 'danbooru hood 45%', src: danbooru, confidence: low}
+    - {id: aome, weight: spice, note: 'danbooru blue_eyes 75%（共有 23% のため比重を下げた）', src: danbooru}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 61%（共有 37% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: anya-forger
   name: アーニャ・フォージャー
   kana: あーにゃふぉーじゃー
@@ -6199,6 +6222,25 @@
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 92%（共有 43% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: emilico
+  name: エミリコ
+  kana: えみりこ
+  work: シャドーハウス
+  year: 2018
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-14'
+    作例: 127
+    作画: '1girl 100%'
+  elements:
+    - {id: twintail, weight: core, note: 'danbooru two_side_up 75%', src: danbooru}
+    - {id: kinpatsu, weight: sub, note: 'danbooru blonde_hair 92%（共有 16% のため比重を下げた）', src: danbooru}
+    - {id: pattsun, weight: sub, note: 'danbooru blunt_bangs 43%', src: danbooru, confidence: low}
+    - {id: aome, weight: spice, note: 'danbooru blue_eyes 64%（共有 23% のため比重を下げた）', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 90%（共有 44% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: emiya-archer
   name: アーチャー
   kana: あーちゃー
@@ -6726,6 +6768,27 @@
     - {id: kinpatsu, weight: sub, note: 'danbooru blonde_hair 67%（共有 15% のため比重を下げた）', src: danbooru}
     - {id: tsubasa, weight: sub, note: 'danbooru wings 44%', src: danbooru, confidence: low}
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 69%（共有 38% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: faputa
+  name: ファプタ
+  kana: ふぁぷた
+  work: メイドインアビス
+  year: 2012
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-14'
+    作例: 475
+    作画: '1girl 98%'
+  elements:
+    - {id: jingai, weight: core, note: 'danbooru monster_girl 67%', src: danbooru}
+    - {id: kagizume, weight: core, note: 'danbooru claws 73%', src: danbooru}
+    - {id: kasshoku, weight: core, note: 'danbooru dark_skin 90%', src: danbooru}
+    - {id: shippo, weight: core, note: 'danbooru tail 68%', src: danbooru}
+    - {id: kemomimi, weight: sub, note: 'danbooru animal_ears 54%', src: danbooru}
+    - {id: kin-no-me, weight: sub, note: 'danbooru yellow_eyes 59%', src: danbooru}
+    - {id: shirogami, weight: sub, note: 'danbooru white_hair 82%（共有 11% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: fate-testarossa
@@ -9062,6 +9125,32 @@
     - {id: seifuku, weight: sub, note: 'danbooru school_uniform 35%', src: danbooru, confidence: low}
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 70%（共有 44% のため比重を下げた）', src: danbooru}
     - {id: kurokami, weight: spice, note: 'danbooru black_hair 49%（共有 26% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: hanemiya-kazutora
+  name: 羽宮一虎
+  kana: はねみやかずとら
+  work: 東京卍リベンジャーズ
+  year: 2017
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b167846-k6G44c97MOug.jpg'
+    page: 'https://anilist.co/character/167846'
+    credit: AniList
+    media: '東京リベンジャーズ / Tokyo Revengers / 東京リベンジャーズ 聖夜決戦編 / Tokyo Revengers: Seiya Kessen-hen / 東京卍リベンジャーズ / Tokyo卍Revengers / 東京リベンジャーズ 三天戦争編 / Tokyo Revengers: Santen Sensou-hen / 東京リベンジャーズ　番外編 / Tokyo Revenger'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-14'
+    作例: 122
+    作画: '1boy 99%'
+  elements:
+    - {id: kin-no-me, weight: core, note: 'danbooru yellow_eyes 63%', src: danbooru}
+    - {id: kokuin, weight: core, note: 'danbooru tattoo 65%', src: danbooru}
+    - {id: messhu, weight: core, note: 'danbooru multicolored_hair 76%', src: danbooru}
+    - {id: namida-bokuro, weight: core, note: 'danbooru mole_under_eye 68%', src: danbooru}
+    - {id: kinpatsu, weight: sub, note: 'danbooru blonde_hair 61%（共有 16% のため比重を下げた）', src: danbooru}
+    - {id: piasu, weight: sub, note: 'danbooru earrings 52%', src: danbooru}
+    - {id: kurokami, weight: spice, note: 'danbooru black_hair 75%（共有 24% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: hange-zoe
@@ -12617,6 +12706,27 @@
     - {id: nouryokusha, weight: sub, note: '資料: 職業・肩書きに「呪術師（Sorcerer）」と明記されている。', src: gemini}
     - {id: paakaa, weight: sub, note: 'danbooru hood 39%', src: danbooru, confidence: low}
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 86%（共有 38% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: itoshi-rin
+  name: 糸師凛
+  kana: いとしりん
+  work: ブルーロック
+  year: 2018
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b169395-oYTkJnimI3Eu.png'
+    page: 'https://anilist.co/character/169395'
+    credit: AniList
+    media: 'ブルーロック / Blue Lock / ブルーロック VS. U-20 JAPAN / Blue Lock VS. U-20 JAPAN / ブルーロック -EPISODE 凪- / Blue Lock: EPISODE Nagi / ブルーロック-EPISODE 凪-'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-14'
+    作例: 146
+    作画: '1boy 99%'
+  elements:
+    - {id: kurokami, weight: spice, note: 'danbooru black_hair 41%（共有 24% のため比重を下げた）', src: danbooru, confidence: low}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 90%（共有 37% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: itoshiki-nozomu
@@ -19976,6 +20086,31 @@
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 75%（共有 44% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: matsuno-chifuyu
+  name: 松野千冬
+  kana: まつのちふゆ
+  work: 東京卍リベンジャーズ
+  year: 2017
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b145344-q4BqRljEBYNc.png'
+    page: 'https://anilist.co/character/145344'
+    credit: AniList
+    media: '東京リベンジャーズ / Tokyo Revengers / 東京リベンジャーズ 聖夜決戦編 / Tokyo Revengers: Seiya Kessen-hen / 東京卍リベンジャーズ / Tokyo卍Revengers / 東京リベンジャーズ 天竺編 / Tokyo Revengers: Tenjiku-hen / 東京リベンジャーズ 三天戦争編 / Tokyo Revengers: San'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-14'
+    作例: 118
+    作画: '1boy 100%'
+  elements:
+    - {id: piasu, weight: core, note: 'danbooru earrings 68%', src: danbooru}
+    - {id: kinpatsu, weight: sub, note: 'danbooru blonde_hair 81%（共有 16% のため比重を下げた）', src: danbooru}
+    - {id: kusekke, weight: sub, note: 'danbooru hair_between_eyes 50%', src: danbooru}
+    - {id: aome, weight: spice, note: 'danbooru blue_eyes 50%（共有 23% のため比重を下げた）', src: danbooru}
+    - {id: kurokami, weight: spice, note: 'danbooru black_hair 50%（共有 24% のため比重を下げた）', src: danbooru}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 85%（共有 37% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: matsuno-karamatsu
   name: 松野カラ松
   kana: まつのからまつ
@@ -20304,6 +20439,29 @@
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 65%（共有 44% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: memcho
+  name: MEMちょ
+  kana: めむちょ
+  work: 【推しの子】
+  year: 2020
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-14'
+    作例: 232
+    作画: '1girl 100%'
+  elements:
+    - {id: jingai, weight: core, note: 'danbooru horns 85%', src: danbooru}
+    - {id: messhu, weight: core, note: 'danbooru multicolored_hair 84%', src: danbooru}
+    - {id: tsuno, weight: core, note: 'danbooru horns 85%', src: danbooru}
+    - {id: akuma, weight: sub, note: 'danbooru demon_horns 57%', src: danbooru}
+    - {id: kinpatsu, weight: sub, note: 'danbooru blonde_hair 90%（共有 16% のため比重を下げた）', src: danbooru}
+    - {id: knit, weight: sub, note: 'danbooru sweater 39%', src: danbooru, confidence: low}
+    - {id: yaeba, weight: sub, note: 'danbooru fang 41%', src: danbooru, confidence: low}
+    - {id: aome, weight: spice, note: 'danbooru blue_eyes 69%（共有 23% のため比重を下げた）', src: danbooru}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 73%（共有 37% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: mendou-shutarou
   name: 面堂終太郎
   kana: めんどうしゅうたろう
@@ -20371,6 +20529,31 @@
     - {id: tebukuro, weight: sub, note: 'danbooru gloves 40%', src: danbooru, confidence: low}
     - {id: tsubasa, weight: sub, note: 'danbooru wings 36%', src: danbooru, confidence: low}
     - {id: yoroi, weight: sub, note: 'danbooru armor 57%', src: danbooru}
+  patterns: []
+
+- id: michael-kaiser
+  name: マイケル・カイザー
+  kana: まいけるかいざー
+  work: ブルーロック
+  year: 2018
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b268963-0i8SgRcs6ibf.png'
+    page: 'https://anilist.co/character/268963'
+    credit: AniList
+    media: 'ブルーロック VS. U-20 JAPAN / Blue Lock VS. U-20 JAPAN / ブルーロック / Blue Lock / ブルーロック ネオ・エゴイストリーグ / Blue Lock: NEO EGOIST LEAGUE'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-14'
+    作例: 214
+    作画: '1boy 94%'
+  elements:
+    - {id: kokuin, weight: core, note: 'danbooru tattoo 68%', src: danbooru}
+    - {id: messhu, weight: core, note: 'danbooru multicolored_hair 73%', src: danbooru}
+    - {id: aogami, weight: sub, note: 'danbooru blue_hair 69%（共有 8% のため比重を下げた）', src: danbooru}
+    - {id: kinpatsu, weight: sub, note: 'danbooru blonde_hair 78%（共有 16% のため比重を下げた）', src: danbooru}
+    - {id: aome, weight: spice, note: 'danbooru blue_eyes 71%（共有 23% のため比重を下げた）', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 36%（共有 44% のため比重を下げた）', src: danbooru, confidence: low}
   patterns: []
 
 - id: midna
@@ -25345,6 +25528,28 @@
     - {id: wasou, weight: sub, note: 'danbooru japanese_clothes 52%', src: danbooru}
     - {id: aome, weight: spice, note: 'danbooru blue_eyes 42%（共有 23% のため比重を下げた）', src: danbooru, confidence: low}
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 77%（共有 43% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: ozen
+  name: オーゼン
+  kana: おーぜん
+  work: メイドインアビス
+  year: 2012
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-14'
+    作例: 301
+    作画: '1girl 98%'
+  elements:
+    - {id: kurome, weight: core, note: 'danbooru black_eyes 62%', src: danbooru}
+    - {id: kusekke, weight: core, note: 'danbooru hair_between_eyes 67%', src: danbooru}
+    - {id: messhu, weight: core, note: 'danbooru multicolored_hair 86%', src: danbooru}
+    - {id: gaitou, weight: sub, note: 'danbooru cape 51%', src: danbooru}
+    - {id: shirogami, weight: sub, note: 'danbooru white_hair 70%（共有 11% のため比重を下げた）', src: danbooru}
+    - {id: tebukuro, weight: sub, note: 'danbooru gloves 49%', src: danbooru}
+    - {id: kurokami, weight: spice, note: 'danbooru black_hair 71%（共有 24% のため比重を下げた）', src: danbooru}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 58%（共有 37% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: pan-dragonball
@@ -34293,6 +34498,26 @@
     - {id: kurokami, weight: spice, note: 'danbooru black_hair 35%（共有 26% のため比重を下げた）', src: danbooru, confidence: low}
   patterns: []
 
+- id: ubel
+  name: ユーベル
+  kana: ゆーべる
+  work: 葬送のフリーレン
+  year: 2020
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-14'
+    作例: 1439
+    作画: '1girl 99%'
+  elements:
+    - {id: midorigami, weight: core, note: 'danbooru green_hair 85%', src: danbooru}
+    - {id: murasaki-no-me, weight: core, note: 'danbooru purple_eyes 78%', src: danbooru}
+    - {id: choker, weight: sub, note: 'danbooru choker 43%', src: danbooru, confidence: low}
+    - {id: ponytail, weight: sub, note: 'danbooru side_ponytail 74%（共有 9% のため比重を下げた）', src: danbooru}
+    - {id: tebukuro, weight: sub, note: 'danbooru gloves 39%', src: danbooru, confidence: low}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 58%（共有 44% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: uchiha-itachi
   name: うちはイタチ
   kana: うちはいたち
@@ -36476,6 +36701,26 @@
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 50%（作例 2 枚のみ）（共有 38% のため比重を下げた）', src: danbooru, confidence: low}
   patterns: []
 
+- id: yoshikawa-yuki
+  name: 吉川由紀
+  kana: よしかわゆき
+  work: ホリミヤ
+  year: 2011
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b66963-JBKCtpgwdgkG.png'
+    page: 'https://anilist.co/character/66963'
+    credit: AniList
+    media: 'ホリミヤ / Horimiya / ホリミヤ -piece- / Horimiya: piece / 堀さんと宮村くん / Hori-san to Miyamura-kun'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-14'
+    作例: 25
+    作画: '1girl 100%'
+  elements:
+    - {id: seifuku, weight: sub, note: 'danbooru school_uniform 44%', src: danbooru, confidence: low}
+  patterns: []
+
 - id: yoshioka-futaba
   name: 吉岡双葉
   kana: よしおかふたば
@@ -36847,6 +37092,28 @@
     - {id: shirogami, weight: sub, note: 'danbooru white_hair 71%（共有 9% のため比重を下げた）', src: danbooru}
     - {id: wasou, weight: sub, note: 'danbooru japanese_clothes 36%', src: danbooru, confidence: low}
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 80%（共有 44% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: yuri-briar
+  name: ユーリ・ブライア
+  kana: ゆーりぶらいあ
+  work: SPY×FAMILY
+  year: 2019
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b150425-mP852peLh9eS.jpg'
+    page: 'https://anilist.co/character/150425'
+    credit: AniList
+    media: SPY×FAMILY / SPY×FAMILY 第2クール / SPY×FAMILY Part 2 / SPY×FAMILY Season 2 / SPY×FAMILY Season 3
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-14'
+    作例: 66
+    作画: '1boy 89%'
+  elements:
+    - {id: akame, weight: sub, note: 'danbooru red_eyes 65%（共有 14% のため比重を下げた）', src: danbooru}
+    - {id: kusekke, weight: sub, note: 'danbooru hair_between_eyes 50%', src: danbooru}
+    - {id: kurokami, weight: spice, note: 'danbooru black_hair 79%（共有 24% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: yuri-dirty-pair
