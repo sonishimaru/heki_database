@@ -12771,3 +12771,126 @@ characters:
   # shion_(tensura) と shion_(tensei_shitara_slime_datta_ken)）。タグで
   # 照合すると気付けないので、名前でも db.json と突き合わせること。
   # 110巡目のヴァイ、117巡目のロード・エルメロイII世 に続いて 3 例目。
+
+  # --- 96期目。126巡目の補充。測った 19 件のうち 18 件が下限 12 を越えた。
+  - id: annie-leonhart
+    name: アニ・レオンハート
+    kana: あにれおんはーと
+    work: 進撃の巨人
+    year: 2009
+    danbooru: annie_leonhart
+    anilist: Annie Leonhart
+  - id: yuri-briar
+    name: ユーリ・ブライア
+    kana: ゆーりぶらいあ
+    work: SPY×FAMILY
+    year: 2019
+    danbooru: yuri_briar
+    anilist: Yuri Briar
+  - id: yoshikawa-yuki
+    name: 吉川由紀
+    kana: よしかわゆき
+    work: ホリミヤ
+    year: 2011
+    danbooru: yoshikawa_yuki_(hori-san_to_miyamura-kun)
+    anilist: Yuki Yoshikawa
+  - id: faputa
+    name: ファプタ
+    kana: ふぁぷた
+    work: メイドインアビス
+    year: 2012
+    danbooru: faputa
+  - id: ozen
+    name: オーゼン
+    kana: おーぜん
+    work: メイドインアビス
+    year: 2012
+    danbooru: ozen
+  - id: emilico
+    name: エミリコ
+    kana: えみりこ
+    work: シャドーハウス
+    year: 2018
+    danbooru: emilico_(shadows_house)
+  - id: kate-shadows-house
+    name: ケイト
+    kana: けいと
+    work: シャドーハウス
+    year: 2018
+    danbooru: kate_(shadows_house)
+  # トルフィン（thorfinn_thorsson、母数 71）は既収録。キューの既存エントリは
+  # タグが thorfinn で、同じ人物に 2 つのタグがある型をまた踏んだ（125巡目の
+  # 紫苑＝シオンに続いて 4 例目）。照合はタグだけでなく、キュー自身の
+  # 名前＋作品とも突き合わせること（db.json とだけ照合していて漏れた）。
+  - id: askeladd
+    name: アシェラッド
+    kana: あしぇらっど
+    work: ヴィンランド・サガ
+    year: 2005
+    danbooru: askeladd
+  - id: canute
+    name: クヌート
+    kana: くぬーと
+    work: ヴィンランド・サガ
+    year: 2005
+    danbooru: canute
+    # anilist は書かない。実在のクヌート大王の名。
+  - id: kageyama-ritsu
+    name: 影山律
+    kana: かげやまりつ
+    work: モブサイコ100
+    year: 2012
+    danbooru: kageyama_ritsu
+    anilist: Ritsu Kageyama
+  - id: iki-hiyori
+    name: 壱岐ひより
+    kana: いきひより
+    work: ノラガミ
+    year: 2010
+    danbooru: iki_hiyori
+    anilist: Hiyori Iki
+
+  # --- 97期目
+  - id: yukine
+    name: 雪音
+    kana: ゆきね
+    work: ノラガミ
+    year: 2010
+    danbooru: yukine_(noragami)
+  - id: bishamonten-noragami
+    name: 毘沙門天
+    kana: びしゃもんてん
+    work: ノラガミ
+    year: 2010
+    danbooru: bishamonten_(noragami)
+    # anilist は書かない。神仏の名。
+  - id: mash-burnedead
+    name: マッシュ・バーンデッド
+    kana: まっしゅばーんでっど
+    work: マッシュル
+    year: 2020
+    danbooru: mash_burnedead
+    anilist: Mash Burnedead
+  - id: finn-ames
+    name: フィン・エイムズ
+    kana: ふぃんえいむず
+    work: マッシュル
+    year: 2020
+    danbooru: finn_ames
+    anilist: Finn Ames
+  - id: lance-crown
+    name: ランス・クラウン
+    kana: らんすくらうん
+    work: マッシュル
+    year: 2020
+    danbooru: lance_crown
+    anilist: Lance Crown
+  - id: lemon-irvine
+    name: レモン・アーヴィン
+    kana: れもんあーヴぃん
+    work: マッシュル
+    year: 2020
+    danbooru: lemon_irvine
+    anilist: Lemon Irvine
+  #
+  # 下限落ち: shaun_(shadows_house) 5
