@@ -9302,13 +9302,9 @@ characters:
     year: 1997
     danbooru: donquixote_doflamingo
     anilist: Donquixote Doflamingo
-  - id: dimitri
-    name: ディミトリ
-    kana: でぃみとり
-    work: ファイアーエムブレム風花雪月
-    year: 2019
-    danbooru: dimitri_alexandre_blaiddyd_(timeskip)
-    anilist: Dimitri Alexandre Blaiddyd
+  # ディミトリは dimitri_alexandre_blaiddyd（母数 1306）の記録が別にあり、
+  # こちらは (timeskip)（母数 833）で同一人物の時間差だった。要素も 8 個で
+  # 完全に同じだったので、母数の大きいほうを残して 127巡目に消した。
   - id: guzma
     name: グズマ
     kana: ぐずま
@@ -12894,3 +12890,196 @@ characters:
     anilist: Lemon Irvine
   #
   # 下限落ち: shaun_(shadows_house) 5
+
+  # --- 98期目。127巡目の補充。20 作品から 29 件の母数を測り 27 件が下限 12 を
+  # 越えた（93%）。ヴァイオレット・エヴァーガーデンは既収録だったので外した。
+  - id: kashuu-kiyomitsu
+    name: 加州清光
+    kana: かしゅうきよみつ
+    work: 刀剣乱舞
+    year: 2015
+    danbooru: kashuu_kiyomitsu
+    anilist: Kashuu Kiyomitsu
+  - id: tsurumaru-kuninaga
+    name: 鶴丸国永
+    kana: つるまるくになが
+    work: 刀剣乱舞
+    year: 2015
+    danbooru: tsurumaru_kuninaga
+    anilist: Tsurumaru Kuninaga
+  - id: hk416
+    name: HK416
+    kana: えいちけーよんいちろく
+    work: ドールズフロントライン
+    year: 2016
+    danbooru: hk416_(girls'_frontline)
+  - id: ump45
+    name: UMP45
+    kana: ゆーえむぴーよんごー
+    work: ドールズフロントライン
+    year: 2016
+    danbooru: ump45_(girls'_frontline)
+  - id: wa2000
+    name: WA2000
+    kana: だぶりゅーえーにせん
+    work: ドールズフロントライン
+    year: 2016
+    danbooru: wa2000_(girls'_frontline)
+  - id: togawa-sakiko
+    name: 豊川祥子
+    kana: とがわさきこ
+    work: BanG Dream!
+    year: 2023
+    danbooru: togawa_sakiko
+    anilist: Sakiko Togawa
+  - id: chihaya-anon
+    name: 千早愛音
+    kana: ちはやあのん
+    work: BanG Dream!
+    year: 2023
+    danbooru: chihaya_anon
+    anilist: Anon Chihaya
+  - id: nagasaki-soyo
+    name: 長崎そよ
+    kana: ながさきそよ
+    work: BanG Dream!
+    year: 2023
+    danbooru: nagasaki_soyo
+    anilist: Soyo Nagasaki
+  - id: saotome-mary
+    name: 早乙女芽亜里
+    kana: さおとめめあり
+    work: 賭ケグルイ
+    year: 2014
+    danbooru: saotome_mary
+    anilist: Mary Saotome
+  - id: momobami-kirari
+    name: 桃喰綺羅莉
+    kana: ももばみきらり
+    work: 賭ケグルイ
+    year: 2014
+    danbooru: momobami_kirari
+    anilist: Kirari Momobami
+  - id: futaba-rio
+    name: 双葉理央
+    kana: ふたばりお
+    work: 青春ブタ野郎
+    year: 2014
+    danbooru: futaba_rio
+    anilist: Rio Futaba
+  - id: azusagawa-sakuta
+    name: 梓川咲太
+    kana: あずさがわさくた
+    work: 青春ブタ野郎
+    year: 2014
+    danbooru: azusagawa_sakuta
+    anilist: Sakuta Azusagawa
+  - id: mitsuba-sousuke
+    name: 三葉惣助
+    kana: みつばそうすけ
+    work: 地縛少年花子くん
+    year: 2014
+    danbooru: mitsuba_sousuke
+    anilist: Sousuke Mitsuba
+
+  # --- 99期目
+  - id: diana-cavendish
+    name: ダイアナ・キャベンディッシュ
+    kana: だいあなきゃべんでぃっしゅ
+    work: リトルウィッチアカデミア
+    year: 2013
+    danbooru: diana_cavendish
+    anilist: Diana Cavendish
+  - id: yukine-chris
+    name: 雪音クリス
+    kana: ゆきねくりす
+    work: 戦姫絶唱シンフォギア
+    year: 2012
+    danbooru: yukine_chris
+    anilist: Chris Yukine
+  - id: akatsuki-kirika
+    name: 暁切歌
+    kana: あかつききりか
+    work: 戦姫絶唱シンフォギア
+    year: 2013
+    danbooru: akatsuki_kirika
+    anilist: Kirika Akatsuki
+  # 狡噛慎也（kougami_shin'ya、母数 41）は既にキューにある（タグは
+  # kougami_shinya）。アポストロフィの有無で綴りが分かれる型。
+  - id: elizabeth-liones
+    name: エリザベス・リオネス
+    kana: えりざべすりおねす
+    work: 七つの大罪
+    year: 2012
+    danbooru: elizabeth_liones
+    anilist: Elizabeth Liones
+  - id: diane-nanatsu
+    name: ディアンヌ
+    kana: でぃあんぬ
+    work: 七つの大罪
+    year: 2012
+    danbooru: diane_(nanatsu_no_taizai)
+  - id: nakiri-alice
+    name: 薙切アリス
+    kana: なきりありす
+    work: 食戟のソーマ
+    year: 2012
+    danbooru: nakiri_alice
+    anilist: Alice Nakiri
+  - id: noelle-silva
+    name: ノエル・シルヴァ
+    kana: のえるしるヴぁ
+    work: ブラッククローバー
+    year: 2015
+    danbooru: noelle_silva
+    anilist: Noelle Silva
+  - id: ichinose-honami
+    name: 一之瀬帆波
+    kana: いちのせほなみ
+    work: ようこそ実力至上主義の教室へ
+    year: 2015
+    danbooru: ichinose_honami_(youjitsu)
+    anilist: Honami Ichinose
+  - id: kudelia-aina-bernstein
+    name: クーデリア・藍那・バーンスタイン
+    kana: くーでりああいなばーんすたいん
+    work: 機動戦士ガンダム 鉄血のオルフェンズ
+    year: 2015
+    danbooru: kudelia_aina_bernstein
+    anilist: Kudelia Aina Bernstein
+  - id: legoshi
+    name: レゴシ
+    kana: れごし
+    work: BEASTARS
+    year: 2016
+    danbooru: legoshi
+  - id: louis-beastars
+    name: ルイ
+    kana: るい
+    work: BEASTARS
+    year: 2016
+    danbooru: louis_(beastars)
+  - id: saya-majo-no-tabitabi
+    name: サヤ
+    kana: さや
+    work: 魔女の旅々
+    year: 2016
+    danbooru: saya_(majo_no_tabitabi)
+  #
+  # 下限落ち: minamoto_kou 11 ／ kunizuka_yayoi 9
+  # ヴァイオレット・エヴァーガーデン（violet_evergarden、母数 944）は既収録。
+  # 同じ人物に Danbooru のタグが 2 つある型の 5 例目。タグで照合すると
+  # 漏れるので、名前でも db.json とキュー自身の両方に当てること。
+
+  # --- 127巡目の記録
+  # 同じ人物を二度キューへ書く失敗が 125〜127巡目で 6 回続いた。Danbooru は
+  # 同じ人物に別綴りのタグを持つ（thorfinn と thorfinn_thorsson、
+  # shion_(tensura) と shion_(tensei_shitara_slime_datta_ken)、
+  # kougami_shinya と kougami_shin'ya、violet_evergarden）。タグを突き合わせても
+  # 気付けず、build.py が名前＋作品で弾くまで分からないので、母数を測る手間が
+  # 毎回無駄になっていた。report.py queue を足して、括弧・記号を落としたタグが
+  # 同じ作品の中で衝突する件を先に見えるようにした。
+  # 括弧を落とすだけだと別作品の同名（吹雪が 3 人、トキが 2 人、ハナコと花子くん）が
+  # 11 件出る。括弧の中身こそが別人の印なので、作品が同じ組だけを見る形にした。
+  # それで 1 件だけ残り、それは本物だった（ディミトリが base と (timeskip) で
+  # 二重に入っていて、要素 8 個も完全に同じ。母数の大きいほうを残して消した）。

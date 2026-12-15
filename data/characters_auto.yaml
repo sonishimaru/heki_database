@@ -5411,33 +5411,6 @@
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 87%（共有 44% のため比重を下げた）', src: danbooru}
   patterns: []
 
-- id: dimitri
-  name: ディミトリ
-  kana: でぃみとり
-  work: ファイアーエムブレム風花雪月
-  year: 2019
-  summary: （要記入）
-  image:
-    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b167300-GlzlvsexhP9r.png'
-    page: 'https://anilist.co/character/167300'
-    credit: AniList
-    media: 'ファイアーエムブレム ヒーローズ 英雄たちの日常 / Fire Emblem Heroes: Eiyuutachi no Nichijou'
-  analysis:
-    method: danbooru+auto
-    date: '2026-12-07'
-    作例: 833
-    作画: '1boy 98%'
-  elements:
-    - {id: gantai, weight: core, note: 'danbooru eyepatch 80%', src: danbooru}
-    - {id: kishi, weight: core, note: 'danbooru armor 73%', src: danbooru}
-    - {id: mekakure, weight: core, note: 'danbooru one_eye_covered 62%', src: danbooru}
-    - {id: yoroi, weight: core, note: 'danbooru armor 73%', src: danbooru}
-    - {id: gaitou, weight: sub, note: 'danbooru cape 53%', src: danbooru}
-    - {id: kinpatsu, weight: sub, note: 'danbooru blonde_hair 82%（共有 16% のため比重を下げた）', src: danbooru}
-    - {id: kusekke, weight: sub, note: 'danbooru hair_between_eyes 55%', src: danbooru}
-    - {id: aome, weight: spice, note: 'danbooru blue_eyes 69%（共有 23% のため比重を下げた）', src: danbooru}
-  patterns: []
-
 - id: dimitri-blaiddyd
   name: ディミトリ・アレクサンドル・ブレーダッド
   kana: でぃみとりあれくさんどるぶれーだっど

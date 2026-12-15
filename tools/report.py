@@ -131,6 +131,54 @@ def elements_by_id() -> dict[str, list[str]]:
     return {e["id"]: [x["id"] for x in e.get("elements") or []] for e in entries}
 
 
+def report_queue(db: dict) -> None:
+    """キューの重複を、タグの綴り違いまで含めて洗い出す。
+
+    125〜127巡目に 6 回、同じ人物を二度キューへ書いた。Danbooru は同じ人物に
+    別綴りのタグを持つことがあり（thorfinn と thorfinn_thorsson、
+    shion_(tensura) と shion_(tensei_shitara_slime_datta_ken)、
+    kougami_shinya と kougami_shin'ya）、タグをそのまま突き合わせても
+    気付けない。build.py は名前＋作品で弾いてくれるが、弾かれる前に
+    母数を測る手間が無駄になる。括弧とアポストロフィと下線を落として
+    比べると、その型のうち括弧違い・記号違いは先に見つかる。
+
+    名前が違う形（ヴァイオレット・エヴァーガーデンのように既収録の記録が
+    別タグを持つ）はここでは見つからないので、下の db との照合で見る。
+    """
+    queue_path = ROOT / "data" / "queue.yaml"
+    if not queue_path.exists():
+        return
+    entries = (yaml.safe_load(queue_path.read_text(encoding="utf-8")) or {}).get("characters") or []
+
+    def loose_tag(tag: str) -> str:
+        tag = re.sub(r"\([^)]*\)", "", tag or "")
+        return re.sub(r"[^a-z0-9]", "", tag.lower())
+
+    # 括弧を落とすだけだと、別作品の同名（吹雪が 3 人、トキが 2 人）が
+    # まとめて出る。括弧の中身こそが別人の印なので、作品が同じものだけを見る。
+    by_tag: dict[tuple[str, str], list[str]] = {}
+    for entry in entries:
+        tag = entry.get("danbooru")
+        if not tag:
+            continue
+        key = (loose_tag(tag), entry.get("work") or "")
+        by_tag.setdefault(key, []).append(f"{entry.get('name')}（{entry.get('danbooru')}）")
+    dup = {k: v for k, v in by_tag.items() if len(v) > 1}
+    print(f"\n■ キューの中で同じ作品の同じ人物を二度書いている件: {len(dup)}")
+    for who in dup.values():
+        print("    " + " ／ ".join(who))
+
+    names = {(c["name"], c.get("work")) for c in db["characters"]}
+    ids = {c["id"] for c in db["characters"]}
+    clash = [e for e in entries if e["id"] not in ids and (e.get("name"), e.get("work")) in names]
+    print(f"  既収録と名前＋作品が同じなのに id が違う件: {len(clash)}")
+    for entry in clash:
+        print(f"    {entry.get('name')}（{entry.get('work')}） id={entry['id']}")
+
+    todo = [e for e in entries if e["id"] not in ids and not e.get("skip")]
+    print(f"  未処理: {len(todo)} 件（skip を除く）")
+
+
 def report_orphans() -> None:
     """キューに無い自動記録。当て直しが永久に来ない記録を洗い出す。
 
@@ -810,6 +858,8 @@ def main() -> None:
         report_unmapped(suggestions)
     if which in ("all", "orphans"):
         report_orphans()
+    if which in ("all", "queue"):
+        report_queue(db)
     if which in ("all", "images"):
         report_images(db)
     if which in ("all", "thin"):
