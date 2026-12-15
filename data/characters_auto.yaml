@@ -2507,6 +2507,25 @@
     - {id: kurokami, weight: spice, note: 'danbooru black_hair 59%（共有 26% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: askeladd
+  name: アシェラッド
+  kana: あしぇらっど
+  work: ヴィンランド・サガ
+  year: 2005
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-15'
+    作例: 48
+    作画: '1boy 98%'
+  elements:
+    - {id: bushouhige, weight: core, note: 'danbooru facial_hair 85%', src: danbooru}
+    - {id: buki, weight: sub, note: 'danbooru weapon 44%', src: danbooru, confidence: low}
+    - {id: kinpatsu, weight: sub, note: 'danbooru blonde_hair 69%（共有 16% のため比重を下げた）', src: danbooru}
+    - {id: aome, weight: spice, note: 'danbooru blue_eyes 46%（共有 23% のため比重を下げた）', src: danbooru}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 62%（共有 37% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: asriel
   name: アズリエル
   kana: あずりえる
@@ -3561,6 +3580,24 @@
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 53%（共有 38% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: bishamonten-noragami
+  name: 毘沙門天
+  kana: びしゃもんてん
+  work: ノラガミ
+  year: 2010
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-15'
+    作例: 25
+    作画: '1girl 100%'
+  elements:
+    - {id: murasaki-no-me, weight: core, note: 'danbooru purple_eyes 68%', src: danbooru}
+    - {id: kinpatsu, weight: sub, note: 'danbooru blonde_hair 96%（共有 16% のため比重を下げた）', src: danbooru}
+    - {id: tebukuro, weight: sub, note: 'danbooru gloves 68%（共有 17% のため比重を下げた）', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 92%（共有 44% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: biwa-hayahide
   name: ビワハヤヒデ
   kana: びわはやひで
@@ -3990,6 +4027,23 @@
     - {id: midori-no-me, weight: sub, note: 'danbooru green_eyes 65%（共有 9% のため比重を下げた）', src: danbooru}
     - {id: sobakasu, weight: sub, note: 'danbooru freckles 35%', src: danbooru, confidence: low}
     - {id: twintail, weight: sub, note: 'danbooru twintails 59%', src: danbooru}
+  patterns: []
+
+- id: canute
+  name: クヌート
+  kana: くぬーと
+  work: ヴィンランド・サガ
+  year: 2005
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-15'
+    作例: 21
+    作画: '1boy 100%'
+  elements:
+    - {id: kinpatsu, weight: sub, note: 'danbooru blonde_hair 90%（共有 16% のため比重を下げた）', src: danbooru}
+    - {id: aome, weight: spice, note: 'danbooru blue_eyes 71%（共有 23% のため比重を下げた）', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 52%（共有 44% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: casca
@@ -6969,6 +7023,33 @@
     - {id: kinpatsu, weight: sub, note: 'danbooru blonde_hair 88%（共有 16% のため比重を下げた）', src: danbooru}
     - {id: aome, weight: spice, note: 'danbooru blue_eyes 78%（共有 23% のため比重を下げた）', src: danbooru}
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 89%（共有 44% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: finn-ames
+  name: フィン・エイムズ
+  kana: ふぃんえいむず
+  work: マッシュル
+  year: 2020
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b174368-tYxOTsrCDEk9.jpg'
+    page: 'https://anilist.co/character/174368'
+    credit: AniList
+    media: 'マッシュル-MASHLE- / MASHLE / マッシュル-MASHLE- 神覚者候補選抜試験編 / MASHLE: Kami Shinkakusha Kouho Senbatsu Shiken-hen / マッシュル-MASHLE- 三魔対争神覚者最終試験編 / MASHLE: Sanma Taisou Shinkakusha Saishuu Shiken-hen / マッシュル マッシュ・バ'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-15'
+    作例: 15
+    作画: '1boy 100%'
+  elements:
+    - {id: kin-no-me, weight: core, note: 'danbooru yellow_eyes 87%', src: danbooru}
+    - {id: messhu, weight: core, note: 'danbooru multicolored_hair 93%', src: danbooru}
+    - {id: sobakasu, weight: core, note: 'danbooru freckles 73%', src: danbooru}
+    - {id: kinpatsu, weight: sub, note: 'danbooru blonde_hair 47%', src: danbooru}
+    - {id: kokuin, weight: sub, note: 'danbooru facial_mark 47%', src: danbooru}
+    - {id: roobu, weight: sub, note: 'danbooru robe 47%', src: danbooru}
+    - {id: kurokami, weight: spice, note: 'danbooru black_hair 73%（共有 25% のため比重を下げた）', src: danbooru}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 53%（共有 37% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: fiona-frost
@@ -11951,6 +12032,30 @@
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 72%（共有 38% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: iki-hiyori
+  name: 壱岐ひより
+  kana: いきひより
+  work: ノラガミ
+  year: 2010
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b84679-GdMxvYy36M9H.png'
+    page: 'https://anilist.co/character/84679'
+    credit: AniList
+    media: ノラガミ / Noragami / ノラガミ ARAGOTO / Noragami ARAGOTO / ノラガミ OAD / Noragami OVA / ノラガミ ARAGOTO OAD / Noragami ARAGOTO OVA
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-15'
+    作例: 32
+    作画: '1girl 97%'
+  elements:
+    - {id: chapatsu, weight: sub, note: 'danbooru brown_hair 69%（共有 18% のため比重を下げた）', src: danbooru}
+    - {id: murasaki-no-me, weight: sub, note: 'danbooru purple_eyes 41%', src: danbooru, confidence: low}
+    - {id: seifuku, weight: sub, note: 'danbooru school_uniform 38%', src: danbooru, confidence: low}
+    - {id: shippo, weight: sub, note: 'danbooru tail 56%', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 94%（共有 44% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: ikusaba-mukuro
   name: 戦刃むくろ
   kana: いくさばむくろ
@@ -14049,6 +14154,28 @@
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 77%（共有 44% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: kageyama-ritsu
+  name: 影山律
+  kana: かげやまりつ
+  work: モブサイコ100
+  year: 2012
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b89618-iSTUyCdu1yZ8.png'
+    page: 'https://anilist.co/character/89618'
+    credit: AniList
+    media: 'モブサイコ100 / Mob Psycho 100 / モブサイコ100 II / Mob Psycho 100 II / モブサイコ100 Ⅲ / Mob Psycho 100 III / モブサイコ100 第一回霊とか相談所慰安旅行~ココロ満たす癒やしの旅~ / Mob Psycho 100: Daiikkai Rei toka Soudansho Ian Ryokou - Kokoro Mi'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-15'
+    作例: 84
+    作画: '1boy 93%'
+  elements:
+    - {id: seifuku, weight: sub, note: 'danbooru school_uniform 55%', src: danbooru}
+    - {id: kurokami, weight: spice, note: 'danbooru black_hair 76%（共有 25% のため比重を下げた）', src: danbooru}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 73%（共有 37% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: kageyama-shigeo
   name: 影山茂夫
   kana: かげやましげお
@@ -15087,6 +15214,23 @@
     - {id: seifuku, weight: sub, note: 'danbooru school_uniform 74%（共有 16% のため比重を下げた）', src: danbooru}
     - {id: aome, weight: spice, note: 'danbooru blue_eyes 42%（共有 23% のため比重を下げた）', src: danbooru, confidence: low}
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 61%（共有 38% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: kate-shadows-house
+  name: ケイト
+  kana: けいと
+  work: シャドーハウス
+  year: 2018
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-15'
+    作例: 25
+    作画: '1girl 100%'
+  elements:
+    - {id: bara, weight: core, note: 'danbooru red_rose 64%', src: danbooru}
+    - {id: twintail, weight: core, note: 'danbooru two_side_up 88%', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 80%（共有 44% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: katou-asuka
@@ -18470,6 +18614,32 @@
     - {id: kurokami, weight: spice, note: 'danbooru black_hair 93%（共有 26% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: lance-crown
+  name: ランス・クラウン
+  kana: らんすくらうん
+  work: マッシュル
+  year: 2020
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b172075-aOsZuM7D0bcW.jpg'
+    page: 'https://anilist.co/character/172075'
+    credit: AniList
+    media: 'マッシュル-MASHLE- / MASHLE / マッシュル-MASHLE- 神覚者候補選抜試験編 / MASHLE: Kami Shinkakusha Kouho Senbatsu Shiken-hen / マッシュル-MASHLE- 三魔対争神覚者最終試験編 / MASHLE: Sanma Taisou Shinkakusha Saishuu Shiken-hen / マッシュル マッシュ・バ'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-15'
+    作例: 14
+    作画: '1boy 100%'
+  elements:
+    - {id: kokuin, weight: core, note: 'danbooru facial_mark 64%', src: danbooru}
+    - {id: piasu, weight: core, note: 'danbooru earrings 71%', src: danbooru}
+    - {id: roobu, weight: core, note: 'danbooru robe 71%', src: danbooru}
+    - {id: aogami, weight: sub, note: 'danbooru blue_hair 57%', src: danbooru}
+    - {id: kusekke, weight: sub, note: 'danbooru hair_between_eyes 50%', src: danbooru}
+    - {id: aome, weight: spice, note: 'danbooru blue_eyes 50%（共有 23% のため比重を下げた）', src: danbooru}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 71%（共有 37% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: lappland-arknights
   name: ラップランド
   kana: らっぷらんど
@@ -18568,6 +18738,30 @@
     - {id: murasaki-no-me, weight: sub, note: 'danbooru purple_eyes 60%', src: danbooru}
     - {id: pairotto, weight: sub, note: '資料: 無頼、ガウェイン、蜃気楼、サザーランドなどのナイトメアフレームに搭乗する。', src: gemini}
     - {id: kurokami, weight: spice, note: 'danbooru black_hair 58%（共有 26% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: lemon-irvine
+  name: レモン・アーヴィン
+  kana: れもんあーヴぃん
+  work: マッシュル
+  year: 2020
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b167819-2pddKcJiApjD.jpg'
+    page: 'https://anilist.co/character/167819'
+    credit: AniList
+    media: 'マッシュル-MASHLE- / MASHLE / マッシュル-MASHLE- 神覚者候補選抜試験編 / MASHLE: Kami Shinkakusha Kouho Senbatsu Shiken-hen / マッシュル-MASHLE- 三魔対争神覚者最終試験編 / MASHLE: Sanma Taisou Shinkakusha Saishuu Shiken-hen / マッシュル マッシュ・バ'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-15'
+    作例: 21
+    作画: '1girl 100%'
+  elements:
+    - {id: kin-no-me, weight: core, note: 'danbooru yellow_eyes 67%', src: danbooru}
+    - {id: kinpatsu, weight: sub, note: 'danbooru blonde_hair 86%（共有 16% のため比重を下げた）', src: danbooru}
+    - {id: kokuin, weight: sub, note: 'danbooru facial_mark 57%', src: danbooru}
+    - {id: roobu, weight: sub, note: 'danbooru robe 48%', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 43%（共有 44% のため比重を下げた）', src: danbooru, confidence: low}
   patterns: []
 
 - id: lenalee-lee
@@ -19916,6 +20110,30 @@
     - {id: momoiro-no-me, weight: sub, note: 'danbooru pink_eyes 49%', src: danbooru}
     - {id: sobakasu, weight: sub, note: 'danbooru freckles 39%', src: danbooru, confidence: low}
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 70%（共有 43% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: mash-burnedead
+  name: マッシュ・バーンデッド
+  kana: まっしゅばーんでっど
+  work: マッシュル
+  year: 2020
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b158734-k8FAVIyXKdW1.jpg'
+    page: 'https://anilist.co/character/158734'
+    credit: AniList
+    media: 'マッシュル-MASHLE- / MASHLE / マッシュル-MASHLE- 神覚者候補選抜試験編 / MASHLE: Kami Shinkakusha Kouho Senbatsu Shiken-hen / マッシュル-MASHLE- 三魔対争神覚者最終試験編 / MASHLE: Sanma Taisou Shinkakusha Saishuu Shiken-hen / マッシュル マッシュ・バ'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-15'
+    作例: 37
+    作画: '1boy 92%'
+  elements:
+    - {id: kin-no-me, weight: core, note: 'danbooru yellow_eyes 70%', src: danbooru}
+    - {id: kokuin, weight: sub, note: 'danbooru facial_mark 54%', src: danbooru}
+    - {id: roobu, weight: sub, note: 'danbooru robe 35%', src: danbooru, confidence: low}
+    - {id: kurokami, weight: spice, note: 'danbooru black_hair 81%（共有 25% のため比重を下げた）', src: danbooru}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 76%（共有 37% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: mash-kyrielight
@@ -26807,7 +27025,7 @@
   summary: （要記入）
   analysis:
     method: danbooru+auto
-    date: '2026-12-13'
+    date: '2026-12-15'
     作例: 772
     作画: '1boy 97%'
   elements:
@@ -36947,6 +37165,21 @@
     - {id: aogami, weight: sub, note: 'danbooru blue_hair 48%', src: danbooru}
     - {id: hachimaki, weight: sub, note: 'danbooru headband 48%', src: danbooru}
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 41%（共有 38% のため比重を下げた）', src: danbooru, confidence: low}
+  patterns: []
+
+- id: yukine
+  name: 雪音
+  kana: ゆきね
+  work: ノラガミ
+  year: 2010
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-15'
+    作例: 18
+    作画: '1boy 94%'
+  elements:
+    - {id: kinpatsu, weight: sub, note: 'danbooru blonde_hair 72%（共有 16% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: yukinoshita-haruno
