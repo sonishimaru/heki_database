@@ -3083,6 +3083,29 @@
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 96%（共有 44% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: azusagawa-sakuta
+  name: 梓川咲太
+  kana: あずさがわさくた
+  work: 青春ブタ野郎
+  year: 2014
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/n127221-Wxg4xFtW4kaJ.png'
+    page: 'https://anilist.co/character/127221'
+    credit: AniList
+    media: 青春ブタ野郎はバニーガール先輩の夢を見ない / Seishun Buta Yarou wa Bunny Girl Senpai no Yume wo Minai / 青春ブタ野郎はゆめみる少女の夢を見ない / Seishun Buta Yarou wa Yumemiru Shoujo no Yume wo Minai / 青春ブタ野郎はサンタクロースの夢を見ない / Seishun Buta Ya
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-15'
+    作例: 20
+    作画: '1boy 60%'
+  elements:
+    - {id: chairo-no-me, weight: sub, note: 'danbooru brown_eyes 65%（共有 11% のため比重を下げた）', src: danbooru}
+    - {id: chapatsu, weight: sub, note: 'danbooru brown_hair 75%（共有 18% のため比重を下げた）', src: danbooru}
+    - {id: seifuku, weight: sub, note: 'danbooru school_uniform 40%', src: danbooru, confidence: low}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 55%（共有 37% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: baiken
   name: バイケン
   kana: ばいけん
@@ -4403,6 +4426,29 @@
     - {id: aogami, weight: core, note: 'danbooru blue_hair 85%', src: danbooru}
     - {id: chairo-no-me, weight: sub, note: 'danbooru brown_eyes 62%（共有 14% のため比重を下げた）', src: danbooru}
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 82%（共有 44% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: chihaya-anon
+  name: 千早愛音
+  kana: ちはやあのん
+  work: 'BanG Dream!'
+  year: 2023
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b302094-21hsstvSNs5w.png'
+    page: 'https://anilist.co/character/302094'
+    credit: AniList
+    media: 'BanG Dream! It''s MyGO!!!!! / BanG Dream! Ave Mujica / BanG Dream! MyGO!!!!! // Ave Mujica / 元祖！バンドリちゃん / Ganso! Bandori-chan / BanG Dream! It''s MyGO!!!!! 春の陽だまり、迷い猫 / BanG Dream! It''s MyGO!!!!!: Haru'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-15'
+    作例: 1895
+    作画: '1girl 100%'
+  elements:
+    - {id: haiiro-no-me, weight: core, note: 'danbooru grey_eyes 65%', src: danbooru}
+    - {id: pinku-gami, weight: core, note: 'danbooru pink_hair 92%', src: danbooru}
+    - {id: yaeba, weight: sub, note: 'danbooru fang 44%', src: danbooru, confidence: low}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 93%（共有 44% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: chilchuck
@@ -7831,6 +7877,32 @@
     - {id: kurokami, weight: spice, note: 'danbooru black_hair 100%（作例 1 枚のみ）（共有 26% のため比重を下げた）', src: danbooru, confidence: low}
   patterns: []
 
+- id: futaba-rio
+  name: 双葉理央
+  kana: ふたばりお
+  work: 青春ブタ野郎
+  year: 2014
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b127633-FcCwWK5sQRhK.png'
+    page: 'https://anilist.co/character/127633'
+    credit: AniList
+    media: 青春ブタ野郎はバニーガール先輩の夢を見ない / Seishun Buta Yarou wa Bunny Girl Senpai no Yume wo Minai / 青春ブタ野郎はゆめみる少女の夢を見ない / Seishun Buta Yarou wa Yumemiru Shoujo no Yume wo Minai / 青春ブタ野郎はサンタクロースの夢を見ない / Seishun Buta Ya
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-15'
+    作例: 188
+    作画: '1girl 100%'
+  elements:
+    - {id: megane, weight: core, note: 'danbooru glasses 81%', src: danbooru}
+    - {id: chairo-no-me, weight: sub, note: 'danbooru brown_eyes 57%', src: danbooru}
+    - {id: chapatsu, weight: sub, note: 'danbooru brown_hair 62%（共有 18% のため比重を下げた）', src: danbooru}
+    - {id: hakui, weight: sub, note: 'danbooru lab_coat 56%', src: danbooru}
+    - {id: kyonyuu, weight: sub, note: 'danbooru large_breasts 56%', src: danbooru}
+    - {id: seifuku, weight: sub, note: 'danbooru school_uniform 41%', src: danbooru, confidence: low}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 90%（共有 44% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: gaara
   name: 我愛羅
   kana: があら
@@ -10806,6 +10878,24 @@
     - {id: namida-bokuro, weight: sub, note: 'danbooru mole_under_eye 50%', src: danbooru}
     - {id: aome, weight: spice, note: 'danbooru blue_eyes 79%（共有 23% のため比重を下げた）', src: danbooru}
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 79%（共有 37% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: hk416
+  name: HK416
+  kana: えいちけーよんいちろく
+  work: ドールズフロントライン
+  year: 2016
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-15'
+    作例: 4122
+    作画: '1girl 100%'
+  elements:
+    - {id: kokuin, weight: core, note: 'danbooru facial_mark 63%', src: danbooru}
+    - {id: midori-no-me, weight: sub, note: 'danbooru green_eyes 90%（共有 9% のため比重を下げた）', src: danbooru}
+    - {id: shirogami, weight: sub, note: 'danbooru grey_hair 45%', src: danbooru, confidence: low}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 92%（共有 44% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: hodaka-morishima
@@ -15095,6 +15185,32 @@
     - {id: tebukuro, weight: sub, note: 'danbooru gloves 40%', src: danbooru, confidence: low}
     - {id: aome, weight: spice, note: 'danbooru blue_eyes 70%（共有 23% のため比重を下げた）', src: danbooru}
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 46%（共有 44% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: kashuu-kiyomitsu
+  name: 加州清光
+  kana: かしゅうきよみつ
+  work: 刀剣乱舞
+  year: 2015
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/121631-FW4PHezule9e.jpg'
+    page: 'https://anilist.co/character/121631'
+    credit: AniList
+    media: '刀剣乱舞-花丸- / Touken Ranbu: Hanamaru / 続刀剣乱舞-花丸- / Zoku Touken Ranbu: Hanamaru / 刀剣乱舞 廻 -虚伝 燃ゆる本能寺- / Touken Ranbu Kai: Kyoden Moyuru Honnouji / 特『刀剣乱舞-花丸-』～雪月華～ / Toku: Touken Ranbu - Hanamaru - Setsuge'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-15'
+    作例: 256
+    作画: '1boy 98%'
+  elements:
+    - {id: mafuraa, weight: core, note: 'danbooru scarf 63%', src: danbooru}
+    - {id: namida-bokuro, weight: core, note: 'danbooru mole_under_mouth 68%', src: danbooru}
+    - {id: akame, weight: sub, note: 'danbooru red_eyes 83%（共有 13% のため比重を下げた）', src: danbooru}
+    - {id: chapatsu, weight: sub, note: 'danbooru brown_hair 50%', src: danbooru}
+    - {id: piasu, weight: sub, note: 'danbooru earrings 59%', src: danbooru}
+    - {id: ponytail, weight: sub, note: 'danbooru ponytail 63%（共有 9% のため比重を下げた）', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 49%（共有 44% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: kasuga-ayumu
@@ -22070,6 +22186,30 @@
     - {id: kurokami, weight: spice, note: 'danbooru black_hair 45%（共有 26% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: momobami-kirari
+  name: 桃喰綺羅莉
+  kana: ももばみきらり
+  work: 賭ケグルイ
+  year: 2014
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b122693-qg2NIaq5h1VD.png'
+    page: 'https://anilist.co/character/122693'
+    credit: AniList
+    media: 賭ケグルイ / Kakegurui / 賭ケグルイ×× / Kakegurui ×× / 賭ケグルイ双 / Kakegurui Twin / Kakegurui Picture Drama
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-15'
+    作例: 47
+    作画: '1girl 100%'
+  elements:
+    - {id: keshou, weight: core, note: 'danbooru makeup 72%', src: danbooru}
+    - {id: mitsuami, weight: core, note: 'danbooru braid 85%', src: danbooru}
+    - {id: seifuku, weight: sub, note: 'danbooru school_uniform 77%（共有 13% のため比重を下げた）', src: danbooru}
+    - {id: shirogami, weight: sub, note: 'danbooru grey_hair 38%', src: danbooru, confidence: low}
+    - {id: aome, weight: spice, note: 'danbooru blue_eyes 45%（共有 23% のため比重を下げた）', src: danbooru, confidence: low}
+  patterns: []
+
 - id: momoi-blue-archive
   name: モモイ
   kana: ももい
@@ -22748,6 +22888,29 @@
     - {id: mafuraa, weight: sub, note: 'danbooru scarf 46%', src: danbooru}
     - {id: kurokami, weight: spice, note: 'danbooru black_hair 43%（共有 25% のため比重を下げた）', src: danbooru, confidence: low}
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 46%（共有 38% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: nagasaki-soyo
+  name: 長崎そよ
+  kana: ながさきそよ
+  work: 'BanG Dream!'
+  year: 2023
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b302093-4QQwhxd66WWn.png'
+    page: 'https://anilist.co/character/302093'
+    credit: AniList
+    media: 'BanG Dream! It''s MyGO!!!!! / BanG Dream! Ave Mujica / BanG Dream! MyGO!!!!! // Ave Mujica / BanG Dream! Morfonication / 元祖！バンドリちゃん / Ganso! Bandori-chan'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-15'
+    作例: 1250
+    作画: '1girl 99%'
+  elements:
+    - {id: chapatsu, weight: sub, note: 'danbooru brown_hair 82%（共有 18% のため比重を下げた）', src: danbooru}
+    - {id: seifuku, weight: sub, note: 'danbooru school_uniform 31%', src: danbooru, confidence: low}
+    - {id: aome, weight: spice, note: 'danbooru blue_eyes 70%（共有 23% のため比重を下げた）', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 91%（共有 44% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: nagato-yuki
@@ -28969,6 +29132,30 @@
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 65%（共有 44% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: saotome-mary
+  name: 早乙女芽亜里
+  kana: さおとめめあり
+  work: 賭ケグルイ
+  year: 2014
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b122687-jl1wk9rjO57e.png'
+    page: 'https://anilist.co/character/122687'
+    credit: AniList
+    media: 賭ケグルイ / Kakegurui / 賭ケグルイ×× / Kakegurui ×× / 賭ケグルイ双 / Kakegurui Twin / Kakegurui Picture Drama
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-15'
+    作例: 47
+    作画: '1girl 100%'
+  elements:
+    - {id: twintail, weight: core, note: 'danbooru twintails 85%', src: danbooru}
+    - {id: kin-no-me, weight: sub, note: 'danbooru yellow_eyes 38%', src: danbooru, confidence: low}
+    - {id: kinpatsu, weight: sub, note: 'danbooru blonde_hair 91%（共有 16% のため比重を下げた）', src: danbooru}
+    - {id: seifuku, weight: sub, note: 'danbooru school_uniform 72%（共有 13% のため比重を下げた）', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 85%（共有 44% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: saotome-ranma
   name: 早乙女乱馬
   kana: さおとめらんま
@@ -33774,6 +33961,28 @@
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 85%（共有 38% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: togawa-sakiko
+  name: 豊川祥子
+  kana: とがわさきこ
+  work: 'BanG Dream!'
+  year: 2023
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b312796-VwamX0i26tsP.jpg'
+    page: 'https://anilist.co/character/312796'
+    credit: AniList
+    media: 'BanG Dream! It''s MyGO!!!!! / BanG Dream! Ave Mujica / BanG Dream! MyGO!!!!! // Ave Mujica / BanG Dream! Ave Mujica prima aurora / BanG Dream! Ave Mujica: prima aurora / 元祖！バンドリちゃん / Ganso! Bandori-cha'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-15'
+    作例: 2661
+    作画: '1girl 100%'
+  elements:
+    - {id: kin-no-me, weight: core, note: 'danbooru yellow_eyes 72%', src: danbooru}
+    - {id: aogami, weight: sub, note: 'danbooru blue_hair 81%（共有 8% のため比重を下げた）', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 89%（共有 44% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: tohru
   name: トール
   kana: とーる
@@ -34619,6 +34828,31 @@
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 93%（共有 38% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: tsurumaru-kuninaga
+  name: 鶴丸国永
+  kana: つるまるくになが
+  work: 刀剣乱舞
+  year: 2015
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b122599-z77HtlFQ1Rnx.png'
+    page: 'https://anilist.co/character/122599'
+    credit: AniList
+    media: '活撃　刀剣乱舞 / Katsugeki Touken Ranbu / 刀剣乱舞-花丸- / Touken Ranbu: Hanamaru / 続刀剣乱舞-花丸- / Zoku Touken Ranbu: Hanamaru / 刀剣乱舞 廻 -虚伝 燃ゆる本能寺- / Touken Ranbu Kai: Kyoden Moyuru Honnouji / 特『刀剣乱舞-花丸-』～雪月華～ / Toku'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-15'
+    作例: 402
+    作画: '1boy 96%'
+  elements:
+    - {id: kin-no-me, weight: core, note: 'danbooru yellow_eyes 76%', src: danbooru}
+    - {id: wasou, weight: core, note: 'danbooru japanese_clothes 79%', src: danbooru}
+    - {id: buki, weight: sub, note: 'danbooru weapon 35%', src: danbooru, confidence: low}
+    - {id: paakaa, weight: sub, note: 'danbooru hood 47%', src: danbooru}
+    - {id: shirogami, weight: sub, note: 'danbooru white_hair 73%（共有 11% のため比重を下げた）', src: danbooru}
+    - {id: tebukuro, weight: sub, note: 'danbooru gloves 65%（共有 17% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: tsurumi-tokushirou
   name: 鶴見篤四郎
   kana: つるみとくしろう
@@ -34828,6 +35062,25 @@
     - {id: tebukuro, weight: sub, note: 'danbooru gloves 50%（作例 2 枚のみ）', src: danbooru, confidence: low}
     - {id: yaeba, weight: sub, note: 'danbooru fang 50%（作例 2 枚のみ）', src: danbooru, confidence: low}
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 100%（作例 2 枚のみ）（共有 38% のため比重を下げた）', src: danbooru, confidence: low}
+  patterns: []
+
+- id: ump45
+  name: UMP45
+  kana: ゆーえむぴーよんごー
+  work: ドールズフロントライン
+  year: 2016
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-15'
+    作例: 1978
+    作画: '1girl 100%'
+  elements:
+    - {id: kizuato, weight: core, note: 'danbooru scar 82%', src: danbooru}
+    - {id: chapatsu, weight: sub, note: 'danbooru brown_hair 65%（共有 18% のため比重を下げた）', src: danbooru}
+    - {id: kin-no-me, weight: sub, note: 'danbooru yellow_eyes 50%', src: danbooru}
+    - {id: ponytail, weight: sub, note: 'danbooru one_side_up 63%（共有 9% のため比重を下げた）', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 86%（共有 44% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: undyne
@@ -35647,6 +35900,26 @@
     - {id: shirogami, weight: sub, note: 'danbooru white_hair 59%', src: danbooru}
     - {id: tebukuro, weight: sub, note: 'danbooru gloves 52%', src: danbooru}
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 56%（共有 38% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: wa2000
+  name: WA2000
+  kana: だぶりゅーえーにせん
+  work: ドールズフロントライン
+  year: 2016
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-15'
+    作例: 1981
+    作画: '1girl 100%'
+  elements:
+    - {id: murasaki-gami, weight: core, note: 'danbooru purple_hair 83%', src: danbooru}
+    - {id: akame, weight: sub, note: 'danbooru red_eyes 83%（共有 13% のため比重を下げた）', src: danbooru}
+    - {id: kyonyuu, weight: sub, note: 'danbooru large_breasts 51%', src: danbooru}
+    - {id: ponytail, weight: sub, note: 'danbooru one_side_up 58%', src: danbooru}
+    - {id: tebukuro, weight: sub, note: 'danbooru gloves 45%', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 91%（共有 44% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: wakasagihime
