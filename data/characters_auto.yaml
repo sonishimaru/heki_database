@@ -1344,6 +1344,31 @@
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 66%（共有 44% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: amano-hina
+  name: 天野陽菜
+  kana: あまのひな
+  work: 天気の子
+  year: 2019
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b139710-EnN2wXd5YeDb.png'
+    page: 'https://anilist.co/character/139710'
+    credit: AniList
+    media: 天気の子 / Tenki no Ko
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-16'
+    作例: 220
+    作画: '1girl 100%'
+  elements:
+    - {id: paakaa, weight: core, note: 'danbooru hood 67%', src: danbooru}
+    - {id: twintail, weight: core, note: 'danbooru twintails 75%', src: danbooru}
+    - {id: choker, weight: sub, note: 'danbooru choker 52%', src: danbooru}
+    - {id: aome, weight: spice, note: 'danbooru blue_eyes 75%（共有 23% のため比重を下げた）', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 80%（共有 44% のため比重を下げた）', src: danbooru}
+    - {id: kurokami, weight: spice, note: 'danbooru black_hair 71%（共有 24% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: amano-kazumi
   name: アマノ・カズミ
   kana: あまのかずみ
@@ -3044,6 +3069,24 @@
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 48%（共有 38% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: ayin
+  name: アイン
+  kana: あいん
+  work: Lobotomy Corporation
+  year: 2018
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-16'
+    作例: 73
+    作画: '1boy 79%'
+  elements:
+    - {id: gaitou, weight: core, note: 'danbooru coat 71%', src: danbooru}
+    - {id: hakui, weight: core, note: 'danbooru lab_coat 67%', src: danbooru}
+    - {id: kin-no-me, weight: sub, note: 'danbooru yellow_eyes 58%', src: danbooru}
+    - {id: kurokami, weight: spice, note: 'danbooru black_hair 77%（共有 24% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: ayukawa-madoka
   name: 鮎川まどか
   kana: あゆかわまどか
@@ -4092,6 +4135,26 @@
     - {id: kinpatsu, weight: sub, note: 'danbooru blonde_hair 90%（共有 16% のため比重を下げた）', src: danbooru}
     - {id: aome, weight: spice, note: 'danbooru blue_eyes 71%（共有 23% のため比重を下げた）', src: danbooru}
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 52%（共有 44% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: carmen-project-moon
+  name: カルメン
+  kana: かるめん
+  work: Lobotomy Corporation
+  year: 2018
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-16'
+    作例: 335
+    作画: '1girl 99%'
+  elements:
+    - {id: gaitou, weight: core, note: 'danbooru coat 66%', src: danbooru}
+    - {id: hakui, weight: core, note: 'danbooru lab_coat 67%', src: danbooru}
+    - {id: akame, weight: sub, note: 'danbooru red_eyes 66%（共有 13% のため比重を下げた）', src: danbooru}
+    - {id: chapatsu, weight: sub, note: 'danbooru brown_hair 75%（共有 18% のため比重を下げた）', src: danbooru}
+    - {id: ponytail, weight: sub, note: 'danbooru ponytail 81%（共有 9% のため比重を下げた）', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 79%（共有 44% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: casca
@@ -11689,6 +11752,32 @@
     - {id: aome, weight: spice, note: 'danbooru blue_eyes 68%（共有 23% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: hozuki-momiji
+  name: 穂月もみじ
+  kana: ほづきもみじ
+  work: 'お兄ちゃんはおしまい!'
+  year: 2017
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b130821-atoZ7e2n5vdo.png'
+    page: 'https://anilist.co/character/130821'
+    credit: AniList
+    media: 'お兄ちゃんはおしまい！ / Onii-chan wa Oshimai! / お兄ちゃんはおしまい！ 公式アンソロジーコミック / Onii-chan wa Oshimai!: Koushiki Anthology Comic / お兄ちゃんはおしまい！描き下ろしコミック / Onii-chan wa Oshimai! Kaki Oroshi Comic / お兄ちゃんはおしまい！特別編 / Oni'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-16'
+    作例: 439
+    作画: '1girl 100%'
+  elements:
+    - {id: messhu, weight: core, note: 'danbooru multicolored_hair 84%', src: danbooru}
+    - {id: aogami, weight: sub, note: 'danbooru blue_hair 81%（共有 8% のため比重を下げた）', src: danbooru}
+    - {id: chairo-no-me, weight: sub, note: 'danbooru brown_eyes 60%', src: danbooru}
+    - {id: chapatsu, weight: sub, note: 'danbooru brown_hair 90%（共有 18% のため比重を下げた）', src: danbooru}
+    - {id: pattsun, weight: sub, note: 'danbooru blunt_bangs 53%', src: danbooru}
+    - {id: ponytail, weight: sub, note: 'danbooru ponytail 49%', src: danbooru}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 70%（共有 37% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: hu-tao
   name: 胡桃
   kana: フータオ
@@ -12736,6 +12825,23 @@
     - {id: shirogami, weight: sub, note: 'danbooru grey_hair 74%（共有 10% のため比重を下げた）', src: danbooru}
     - {id: tebukuro, weight: sub, note: 'danbooru gloves 65%（共有 16% のため比重を下げた）', src: danbooru}
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 77%（共有 44% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: irida
+  name: カイ
+  kana: かい
+  work: Pokémon LEGENDS アルセウス
+  year: 2022
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-16'
+    作例: 816
+    作画: '1girl 100%'
+  elements:
+    - {id: kinpatsu, weight: sub, note: 'danbooru blonde_hair 94%（共有 16% のため比重を下げた）', src: danbooru}
+    - {id: aome, weight: spice, note: 'danbooru blue_eyes 82%（共有 23% のため比重を下げた）', src: danbooru}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 55%（共有 37% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: iroha-samurai-spirits
@@ -21617,6 +21723,24 @@
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 76%（共有 44% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: mipha
+  name: ミファー
+  kana: みふぁー
+  work: ゼルダの伝説 ブレス オブ ザ ワイルド
+  year: 2017
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-16'
+    作例: 269
+    作画: '1girl 99%'
+  elements:
+    - {id: jingai, weight: core, note: 'danbooru fins 84%', src: danbooru}
+    - {id: kin-no-me, weight: core, note: 'danbooru yellow_eyes 70%', src: danbooru}
+    - {id: shippo, weight: core, note: 'danbooru tail 67%', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 36%（共有 44% のため比重を下げた）', src: danbooru, confidence: low}
+  patterns: []
+
 - id: miquella
   name: ミケラ
   kana: みけら
@@ -21970,6 +22094,28 @@
     - {id: chapatsu, weight: sub, note: 'danbooru brown_hair 70%（共有 19% のため比重を下げた）', src: danbooru}
     - {id: uniform, weight: sub, note: 'danbooru sportswear 38%', src: danbooru, confidence: low}
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 70%（共有 38% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: miyake-hinata
+  name: 三宅日向
+  kana: みやけひなた
+  work: 宇宙よりも遠い場所
+  year: 2018
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/n124547-6nbhiholxEve.jpg'
+    page: 'https://anilist.co/character/124547'
+    credit: AniList
+    media: 宇宙よりも遠い場所 / Sora yori mo Tooi Basho / Sora Yori Mo Tooi Basho
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-16'
+    作例: 47
+    作画: '1girl 100%'
+  elements:
+    - {id: chapatsu, weight: sub, note: 'danbooru brown_hair 72%（共有 18% のため比重を下げた）', src: danbooru}
+    - {id: haiiro-no-me, weight: sub, note: 'danbooru grey_eyes 47%', src: danbooru}
+    - {id: odango, weight: sub, note: 'danbooru hair_bun 53%', src: danbooru}
   patterns: []
 
 - id: miyake-shinobu
@@ -26216,6 +26362,25 @@
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 89%（共有 44% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: paya
+  name: パーヤ
+  kana: ぱーや
+  work: ゼルダの伝説 ブレス オブ ザ ワイルド
+  year: 2017
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-16'
+    作例: 194
+    作画: '1girl 99%'
+  elements:
+    - {id: erufu, weight: core, note: 'danbooru pointy_ears 90%', src: danbooru}
+    - {id: kokuin, weight: core, note: 'danbooru facial_mark 63%', src: danbooru}
+    - {id: chairo-no-me, weight: sub, note: 'danbooru brown_eyes 46%', src: danbooru}
+    - {id: shirogami, weight: sub, note: 'danbooru white_hair 60%', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 84%（共有 44% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: pazu
   name: パズー
   kana: ぱずー
@@ -29568,6 +29733,25 @@
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 82%（共有 44% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: saya-majo-no-tabitabi
+  name: サヤ
+  kana: さや
+  work: 魔女の旅々
+  year: 2016
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-16'
+    作例: 15
+    作画: '1girl 93%'
+  elements:
+    - {id: kusekke, weight: core, note: 'danbooru hair_between_eyes 60%', src: danbooru}
+    - {id: majo, weight: core, note: 'danbooru witch_hat 67%', src: danbooru}
+    - {id: aome, weight: spice, note: 'danbooru blue_eyes 60%（共有 23% のため比重を下げた）', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 40%（共有 44% のため比重を下げた）', src: danbooru, confidence: low}
+    - {id: kurokami, weight: spice, note: 'danbooru black_hair 47%（共有 24% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: sayla-mass
   name: セイラ・マス
   kana: せいらます
@@ -32315,6 +32499,29 @@
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 80%（共有 44% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: suga-natsumi
+  name: 須賀夏美
+  kana: すがなつみ
+  work: 天気の子
+  year: 2019
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b139705-65t4At2MN9q8.png'
+    page: 'https://anilist.co/character/139705'
+    credit: AniList
+    media: 天気の子 / Tenki no Ko
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-16'
+    作例: 16
+    作画: '1girl 100%'
+  elements:
+    - {id: namida-bokuro, weight: core, note: 'danbooru mole_under_eye 75%', src: danbooru}
+    - {id: chapatsu, weight: sub, note: 'danbooru brown_hair 56%', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 81%（共有 44% のため比重を下げた）', src: danbooru}
+    - {id: kurokami, weight: spice, note: 'danbooru black_hair 50%（共有 24% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: sugimoto-saichi
   name: 杉元佐一
   kana: すぎもとさいち
@@ -33297,6 +33504,29 @@
     - {id: paakaa, weight: sub, note: 'danbooru hood 46%', src: danbooru}
     - {id: tebukuro, weight: sub, note: 'danbooru gloves 47%', src: danbooru}
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 74%（共有 44% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: tamaki-mari
+  name: 玉木マリ
+  kana: たまきまり
+  work: 宇宙よりも遠い場所
+  year: 2018
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b124545-qwgoxY241muu.png'
+    page: 'https://anilist.co/character/124545'
+    credit: AniList
+    media: 宇宙よりも遠い場所 / Sora yori mo Tooi Basho / Sora Yori Mo Tooi Basho
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-16'
+    作例: 29
+    作画: '1girl 100%'
+  elements:
+    - {id: chairo-no-me, weight: sub, note: 'danbooru brown_eyes 66%（共有 11% のため比重を下げた）', src: danbooru}
+    - {id: chapatsu, weight: sub, note: 'danbooru brown_hair 93%（共有 18% のため比重を下げた）', src: danbooru}
+    - {id: pattsun, weight: sub, note: 'danbooru blunt_bangs 41%', src: danbooru, confidence: low}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 62%（共有 37% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: tamamo-no-mae
@@ -36122,6 +36352,23 @@
     - {id: haiiro-no-me, weight: sub, note: 'danbooru grey_eyes 44%', src: danbooru, confidence: low}
     - {id: shirogami, weight: sub, note: 'danbooru white_hair 45%', src: danbooru}
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 91%（共有 44% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: volo
+  name: ウォロ
+  kana: うぉろ
+  work: Pokémon LEGENDS アルセウス
+  year: 2022
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-16'
+    作例: 251
+    作画: '1boy 97%'
+  elements:
+    - {id: mekakure, weight: core, note: 'danbooru hair_over_one_eye 82%', src: danbooru}
+    - {id: haiiro-no-me, weight: sub, note: 'danbooru grey_eyes 39%', src: danbooru, confidence: low}
+    - {id: kinpatsu, weight: sub, note: 'danbooru blonde_hair 85%（共有 16% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: von-lycaon
