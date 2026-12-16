@@ -714,6 +714,31 @@
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 69%（共有 44% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: akatsuki-kirika
+  name: 暁切歌
+  kana: あかつききりか
+  work: 戦姫絶唱シンフォギア
+  year: 2013
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b86205-diDtvI54Iq72.jpg'
+    page: 'https://anilist.co/character/86205'
+    credit: AniList
+    media: 戦姫絶唱シンフォギアG / Senki Zesshou Symphogear G / 戦姫絶唱シンフォギアGX / Senki Zesshou Symphogear GX / 戦姫絶唱シンフォギアXV / Senki Zesshou Symphogear XV / 戦姫絶唱シンフォギア AXZ / Senki Zesshou Symphogear AXZ / 戦姫絶唱シンフォギアG 戦姫絶唱しない
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-16'
+    作例: 1105
+    作画: '1girl 100%'
+  elements:
+    - {id: jinzou, weight: sub, note: 'danbooru mechanical_magical_girl 41%', src: danbooru, confidence: low}
+    - {id: kinpatsu, weight: sub, note: 'danbooru blonde_hair 94%（共有 16% のため比重を下げた）', src: danbooru}
+    - {id: mahou-shoujo, weight: sub, note: 'danbooru magical_girl 41%', src: danbooru, confidence: low}
+    - {id: midori-no-me, weight: sub, note: 'danbooru green_eyes 91%（共有 9% のため比重を下げた）', src: danbooru}
+    - {id: tebukuro, weight: sub, note: 'danbooru gloves 37%', src: danbooru, confidence: low}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 82%（共有 37% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: akemi-homura
   name: 暁美ほむら
   kana: あけみほむら
@@ -5413,6 +5438,50 @@
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 84%（共有 38% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: diana-cavendish
+  name: ダイアナ・キャベンディッシュ
+  kana: だいあなきゃべんでぃっしゅ
+  work: リトルウィッチアカデミア
+  year: 2013
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/81709-N5Yff4r6geiM.png'
+    page: 'https://anilist.co/character/81709'
+    credit: AniList
+    media: 'リトルウィッチアカデミア (TV) / Little Witch Academia (TV) / リトルウィッチアカデミア / Little Witch Academia / リトルウィッチアカデミア 魔法仕掛けのパレード / Little Witch Academia: Mahou-jikake no Parade'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-16'
+    作例: 338
+    作画: '1girl 100%'
+  elements:
+    - {id: kinpatsu, weight: sub, note: 'danbooru blonde_hair 58%', src: danbooru}
+    - {id: messhu, weight: sub, note: 'danbooru multicolored_hair 43%', src: danbooru, confidence: low}
+    - {id: midorigami, weight: sub, note: 'danbooru green_hair 47%', src: danbooru}
+    - {id: aome, weight: spice, note: 'danbooru blue_eyes 80%（共有 23% のため比重を下げた）', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 79%（共有 44% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: diane-nanatsu
+  name: ディアンヌ
+  kana: でぃあんぬ
+  work: 七つの大罪
+  year: 2012
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-16'
+    作例: 149
+    作画: '1girl 99%'
+  elements:
+    - {id: murasaki-no-me, weight: core, note: 'danbooru purple_eyes 65%', src: danbooru}
+    - {id: twintail, weight: core, note: 'danbooru twintails 85%', src: danbooru}
+    - {id: chapatsu, weight: sub, note: 'danbooru brown_hair 68%（共有 19% のため比重を下げた）', src: danbooru}
+    - {id: kyonyuu, weight: sub, note: 'danbooru large_breasts 62%（共有 8% のため比重を下げた）', src: danbooru}
+    - {id: tebukuro, weight: sub, note: 'danbooru gloves 47%', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 54%（共有 44% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: diarmuid
   name: ディルムッド
   kana: でぃるむっど
@@ -6143,6 +6212,30 @@
   elements:
     - {id: jingai, weight: sub, note: 'danbooru horns 56%', src: danbooru}
     - {id: tsuno, weight: sub, note: 'danbooru horns 56%', src: danbooru}
+  patterns: []
+
+- id: elizabeth-liones
+  name: エリザベス・リオネス
+  kana: えりざべすりおねす
+  work: 七つの大罪
+  year: 2012
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b72923-Hidpb955mwMW.png'
+    page: 'https://anilist.co/character/72923'
+    credit: AniList
+    media: '七つの大罪 / Nanatsu no Taizai / 七つの大罪 戒めの復活 / Nanatsu no Taizai: Imashime no Fukkatsu / 七つの大罪 神々の逆鱗 / Nanatsu no Taizai: Kamigami no Gekirin / 七つの大罪 聖戦の予兆 / Nanatsu no Taizai: Seisen no Shirushi / 七つの大罪 憤'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-16'
+    作例: 228
+    作画: '1girl 99%'
+  elements:
+    - {id: mekakure, weight: core, note: 'danbooru hair_over_one_eye 81%', src: danbooru}
+    - {id: piasu, weight: core, note: 'danbooru earrings 76%', src: danbooru}
+    - {id: shirogami, weight: sub, note: 'danbooru white_hair 38%', src: danbooru, confidence: low}
+    - {id: aome, weight: spice, note: 'danbooru blue_eyes 68%（共有 23% のため比重を下げた）', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 91%（共有 44% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: elle-vianno
@@ -11915,6 +12008,30 @@
     - {id: juusha, weight: sub, note: '資料: 五番隊隊長であった藍染惣右介の副隊長を務めていた。', src: gemini}
     - {id: koushinchou, weight: sub, note: '資料: 身長が185cmと明記されている。', src: gemini}
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 56%（共有 38% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: ichinose-honami
+  name: 一之瀬帆波
+  kana: いちのせほなみ
+  work: ようこそ実力至上主義の教室へ
+  year: 2015
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b123216-N9tQZf2XIKu6.png'
+    page: 'https://anilist.co/character/123216'
+    credit: AniList
+    media: ようこそ実力至上主義の教室へ / Youkoso Jitsuryoku Shijou Shugi no Kyoushitsu e / ようこそ実力至上主義の教室へ 2nd Season / Youkoso Jitsuryoku Shijou Shugi no Kyoushitsu e 2nd Season / ようこそ実力至上主義の教室へ 3rd Season / Youkoso Jitsuryo
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-16'
+    作例: 118
+    作画: '1girl 100%'
+  elements:
+    - {id: pinku-gami, weight: core, note: 'danbooru pink_hair 85%', src: danbooru}
+    - {id: kyonyuu, weight: sub, note: 'danbooru large_breasts 62%（共有 8% のため比重を下げた）', src: danbooru}
+    - {id: seifuku, weight: sub, note: 'danbooru school_uniform 47%', src: danbooru}
+    - {id: aome, weight: spice, note: 'danbooru blue_eyes 71%（共有 23% のため比重を下げた）', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 97%（共有 44% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: ichinose-kotomi
@@ -17836,6 +17953,29 @@
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 54%（共有 38% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: kudelia-aina-bernstein
+  name: クーデリア・藍那・バーンスタイン
+  kana: くーでりああいなばーんすたいん
+  work: 機動戦士ガンダム 鉄血のオルフェンズ
+  year: 2015
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/89234-SyAxvFYeGm8p.jpg'
+    page: 'https://anilist.co/character/89234'
+    credit: AniList
+    media: '機動戦士ガンダム 鉄血のオルフェンズ / Kidou Senshi Gundam: Tekketsu no Orphans / 機動戦士ガンダム 鉄血のオルフェンズ 2 / Kidou Senshi Gundam: Tekketsu no Orphans 2'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-16'
+    作例: 214
+    作画: '1girl 100%'
+  elements:
+    - {id: murasaki-no-me, weight: core, note: 'danbooru purple_eyes 82%', src: danbooru}
+    - {id: kinpatsu, weight: sub, note: 'danbooru blonde_hair 93%（共有 16% のため比重を下げた）', src: danbooru}
+    - {id: ponytail, weight: sub, note: 'danbooru ponytail 53%', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 95%（共有 44% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: kudou-shinichi
   name: 工藤新一
   kana: くどうしんいち
@@ -18801,6 +18941,22 @@
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 96%（共有 44% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: legoshi
+  name: レゴシ
+  kana: れごし
+  work: BEASTARS
+  year: 2016
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-16'
+    作例: 44
+    作画: '1boy 86%'
+  elements:
+    - {id: juujin, weight: core, note: 'danbooru furry 84%', src: danbooru}
+    - {id: kemomimi, weight: core, note: 'danbooru wolf_boy 70%', src: danbooru}
+  patterns: []
+
 - id: lelouch-lamperouge
   name: ルルーシュ・ランペルージ
   kana: るるーしゅらんぺるーじ
@@ -19223,6 +19379,23 @@
     - {id: koushinchou, weight: sub, note: '資料: 公式プロフィールにおいて身長187cmと記載されている。', src: gemini}
     - {id: aome, weight: spice, note: 'danbooru blue_eyes 38%（共有 23% のため比重を下げた）', src: danbooru, confidence: low}
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 62%（共有 38% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: louis-beastars
+  name: ルイ
+  kana: るい
+  work: BEASTARS
+  year: 2016
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-16'
+    作例: 12
+    作画: '1boy 83%'
+  elements:
+    - {id: juujin, weight: core, note: 'danbooru furry 75%', src: danbooru}
+    - {id: jingai, weight: sub, note: 'danbooru horns 50%', src: danbooru}
+    - {id: tsuno, weight: sub, note: 'danbooru horns 50%', src: danbooru}
   patterns: []
 
 - id: louise
@@ -21687,6 +21860,31 @@
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 69%（共有 38% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: mitsuba-sousuke
+  name: 三葉惣助
+  kana: みつばそうすけ
+  work: 地縛少年花子くん
+  year: 2014
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b141671-ukMBUI4c2p53.png'
+    page: 'https://anilist.co/character/141671'
+    credit: AniList
+    media: '地縛少年 花子くん / Jibaku Shounen Hanako-kun / 地縛少年花子くん２ / Jibaku Shounen Hanako-kun 2 / 放課後少年花子くん / Houkago Shounen Hanako-kun / 地縛少年花子くん２ 後編 / Jibaku Shounen Hanako-kun 2 Part 2'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-16'
+    作例: 33
+    作画: '1boy 100%'
+  elements:
+    - {id: mekakure, weight: core, note: 'danbooru hair_over_one_eye 73%', src: danbooru}
+    - {id: pinku-gami, weight: core, note: 'danbooru pink_hair 67%', src: danbooru}
+    - {id: bukabuka, weight: sub, note: 'danbooru sleeves_past_wrists 48%', src: danbooru}
+    - {id: mafuraa, weight: sub, note: 'danbooru scarf 42%', src: danbooru, confidence: low}
+    - {id: momoiro-no-me, weight: sub, note: 'danbooru pink_eyes 55%', src: danbooru}
+    - {id: ponytail, weight: sub, note: 'danbooru ponytail 36%', src: danbooru, confidence: low}
+  patterns: []
+
 - id: mitsui-hisashi
   name: 三井寿
   kana: みついひさし
@@ -23289,6 +23487,29 @@
     - {id: aome, weight: spice, note: 'danbooru blue_eyes 82%（共有 23% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: nakiri-alice
+  name: 薙切アリス
+  kana: なきりありす
+  work: 食戟のソーマ
+  year: 2012
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b88956-RbwleCQc741G.png'
+    page: 'https://anilist.co/character/88956'
+    credit: AniList
+    media: '食戟のソーマ / Shokugeki no Souma / 食戟のソーマ 弍ノ皿 / Shokugeki no Souma: Ni no Sara / 食戟のソーマ 餐ノ皿 / Shokugeki no Souma: San no Sara / 食戟のソーマ 神ノ皿 / Shokugeki no Souma: Shin no Sara / 『食戟のソーマ 餐ノ皿』 遠月列車篇 / Shokugek'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-16'
+    作例: 129
+    作画: '1girl 100%'
+  elements:
+    - {id: akame, weight: sub, note: 'danbooru red_eyes 88%（共有 13% のため比重を下げた）', src: danbooru}
+    - {id: kyonyuu, weight: sub, note: 'danbooru large_breasts 68%（共有 8% のため比重を下げた）', src: danbooru}
+    - {id: shirogami, weight: sub, note: 'danbooru white_hair 53%', src: danbooru}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 81%（共有 37% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: nakiri-ayame
   name: 百鬼あやめ
   kana: なきりあやめ
@@ -24714,6 +24935,29 @@
     - {id: tsuno, weight: core, note: 'danbooru horns 92%', src: danbooru}
     - {id: kinpatsu, weight: sub, note: 'danbooru blonde_hair 79%（共有 15% のため比重を下げた）', src: danbooru}
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 73%（共有 44% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: noelle-silva
+  name: ノエル・シルヴァ
+  kana: のえるしるヴぁ
+  work: ブラッククローバー
+  year: 2015
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b123283-7nJHtKha0LSm.png'
+    page: 'https://anilist.co/character/123283'
+    credit: AniList
+    media: 'ブラッククローバー / Black Clover / ブラッククローバー 第2期 / Black Clover 2nd Season / ブラッククローバー 魔法帝の剣 / Black Clover: Mahou Tei no Ken / ブラッククローバー オール魔法騎士感謝祭 / Black Clover: All Mahou Kishi Kanshasai'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-16'
+    作例: 324
+    作画: '1girl 99%'
+  elements:
+    - {id: murasaki-no-me, weight: core, note: 'danbooru purple_eyes 66%', src: danbooru}
+    - {id: twintail, weight: core, note: 'danbooru twintails 87%', src: danbooru}
+    - {id: shirogami, weight: sub, note: 'danbooru grey_hair 68%（共有 11% のため比重を下げた）', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 53%（共有 44% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: nogami-saeko
@@ -37426,6 +37670,31 @@
     作画: '1boy 94%'
   elements:
     - {id: kinpatsu, weight: sub, note: 'danbooru blonde_hair 72%（共有 16% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: yukine-chris
+  name: 雪音クリス
+  kana: ゆきねくりす
+  work: 戦姫絶唱シンフォギア
+  year: 2012
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b55853-gHcVACnRc1gp.jpg'
+    page: 'https://anilist.co/character/55853'
+    credit: AniList
+    media: 戦姫絶唱シンフォギア / Senki Zesshou Symphogear / 戦姫絶唱シンフォギアG / Senki Zesshou Symphogear G / 戦姫絶唱シンフォギアGX / Senki Zesshou Symphogear GX / 戦姫絶唱シンフォギアXV / Senki Zesshou Symphogear XV / 戦姫絶唱シンフォギア AXZ / Senki Zess
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-16'
+    作例: 1754
+    作画: '1girl 100%'
+  elements:
+    - {id: ahoge, weight: core, note: 'danbooru ahoge 71%', src: danbooru}
+    - {id: murasaki-no-me, weight: core, note: 'danbooru purple_eyes 84%', src: danbooru}
+    - {id: twintail, weight: core, note: 'danbooru twintails 67%', src: danbooru}
+    - {id: kyonyuu, weight: sub, note: 'danbooru large_breasts 68%（共有 8% のため比重を下げた）', src: danbooru}
+    - {id: shirogami, weight: sub, note: 'danbooru grey_hair 40%', src: danbooru, confidence: low}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 85%（共有 44% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: yukinoshita-haruno
