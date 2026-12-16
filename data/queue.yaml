@@ -13083,3 +13083,236 @@ characters:
   # 11 件出る。括弧の中身こそが別人の印なので、作品が同じ組だけを見る形にした。
   # それで 1 件だけ残り、それは本物だった（ディミトリが base と (timeskip) で
   # 二重に入っていて、要素 8 個も完全に同じ。母数の大きいほうを残して消した）。
+
+  # --- 100期目。128巡目の補充。24 作品から 35 件の母数を測り 33 件が下限 12 を越えた。
+  - id: volo
+    name: ウォロ
+    kana: うぉろ
+    work: Pokémon LEGENDS アルセウス
+    year: 2022
+    danbooru: volo_(pokemon)
+  - id: irida
+    name: カイ
+    kana: かい
+    work: Pokémon LEGENDS アルセウス
+    year: 2022
+    danbooru: irida_(pokemon)
+  - id: amano-hina
+    name: 天野陽菜
+    kana: あまのひな
+    work: 天気の子
+    year: 2019
+    danbooru: amano_hina_(tenki_no_ko)
+    anilist: Hina Amano
+  - id: suga-natsumi
+    name: 須賀夏美
+    kana: すがなつみ
+    work: 天気の子
+    year: 2019
+    danbooru: suga_natsumi
+    anilist: Natsumi Suga
+  - id: carmen-project-moon
+    name: カルメン
+    kana: かるめん
+    work: Lobotomy Corporation
+    year: 2018
+    danbooru: carmen_(project_moon)
+  - id: ayin
+    name: アイン
+    kana: あいん
+    work: Lobotomy Corporation
+    year: 2018
+    danbooru: ayin_(project_moon)
+  - id: miyake-hinata
+    name: 三宅日向
+    kana: みやけひなた
+    work: 宇宙よりも遠い場所
+    year: 2018
+    danbooru: miyake_hinata
+    anilist: Hinata Miyake
+  - id: tamaki-mari
+    name: 玉木マリ
+    kana: たまきまり
+    work: 宇宙よりも遠い場所
+    year: 2018
+    danbooru: tamaki_mari
+    anilist: Mari Tamaki
+  - id: hozuki-momiji
+    name: 穂月もみじ
+    kana: ほづきもみじ
+    work: お兄ちゃんはおしまい!
+    year: 2017
+    danbooru: hozuki_momiji
+    anilist: Momiji Hozuki
+  - id: mipha
+    name: ミファー
+    kana: みふぁー
+    work: ゼルダの伝説 ブレス オブ ザ ワイルド
+    year: 2017
+    danbooru: mipha
+  - id: paya
+    name: パーヤ
+    kana: ぱーや
+    work: ゼルダの伝説 ブレス オブ ザ ワイルド
+    year: 2017
+    danbooru: paya_(zelda)
+  - id: uzaki-tsuki
+    name: 宇崎月
+    kana: うざきつき
+    work: 宇崎ちゃんは遊びたい!
+    year: 2017
+    danbooru: uzaki_tsuki
+    anilist: Tsuki Uzaki
+
+  # --- 101期目
+  - id: noctis-lucis-caelum
+    name: ノクティス・ルシス・チェラム
+    kana: のくてぃするしすちぇらむ
+    work: ファイナルファンタジーXV
+    year: 2016
+    danbooru: noctis_lucis_caelum
+    anilist: Noctis Lucis Caelum
+  - id: prompto-argentum
+    name: プロンプト・アージェンタム
+    kana: ぷろんぷとあーじぇんたむ
+    work: ファイナルファンタジーXV
+    year: 2016
+    danbooru: prompto_argentum
+    anilist: Prompto Argentum
+  - id: lunafreya-nox-fleuret
+    name: ルナフレーナ・ノックス・フルーレ
+    kana: るなふれーなのっくすふるーれ
+    work: ファイナルファンタジーXV
+    year: 2016
+    danbooru: lunafreya_nox_fleuret
+    anilist: Lunafreya Nox Fleuret
+  - id: dorothy-haze
+    name: ドロシー・ヘイズ
+    kana: どろしーへいず
+    work: VA-11 HALL-A
+    year: 2016
+    danbooru: dorothy_haze
+  - id: dana-zane
+    name: ダナ・ゼイン
+    kana: だなぜいん
+    work: VA-11 HALL-A
+    year: 2016
+    danbooru: dana_zane
+  # 勝生勇利（katsuki_yuri、母数 117）は既にキューにある（タグは katsuki_yuuri）。
+  # 長音の綴り違い。report.py queue の 2 つめの検査（既収録と名前＋作品が
+  # 同じなのに id が違う）が拾った。
+  - id: yuri-plisetsky
+    name: ユーリ・プリセツキー
+    kana: ゆーりぷりせつきー
+    work: ユーリ!!! on ICE
+    year: 2016
+    danbooru: yuri_plisetsky
+    anilist: Yuri Plisetsky
+  - id: komi-shuuko
+    name: 古見修子
+    kana: こみしゅうこ
+    work: 古見さんは、コミュ症です。
+    year: 2016
+    danbooru: komi_shuuko
+    anilist: Shuuko Komi
+  - id: osana-najimi
+    name: 長名なじみ
+    kana: おさななじみ
+    work: 古見さんは、コミュ症です。
+    year: 2016
+    danbooru: osana_najimi_(komi-san_wa_komyushou_desu)
+    anilist: Najimi Osana
+  - id: priestess-goblin-slayer
+    name: 女神官
+    kana: めがみかん
+    work: ゴブリンスレイヤー
+    year: 2016
+    danbooru: priestess_(goblin_slayer!)
+  - id: high-elf-archer
+    name: 妖精弓手
+    kana: ようせいゆみて
+    work: ゴブリンスレイヤー
+    year: 2016
+    danbooru: high_elf_archer_(goblin_slayer!)
+
+  # --- 102期目
+  - id: magilou
+    name: マギルゥ
+    kana: まぎるぅ
+    work: テイルズ オブ ベルセリア
+    year: 2016
+    danbooru: magilou_(tales)
+  - id: eizen
+    name: アイゼン
+    kana: あいぜん
+    work: テイルズ オブ ベルセリア
+    year: 2016
+    danbooru: eizen_(tales)
+  - id: camilla-fe
+    name: カミラ
+    kana: かみら
+    work: ファイアーエムブレムif
+    year: 2015
+    danbooru: camilla_(fire_emblem)
+  - id: elise-fe
+    name: エリーゼ
+    kana: えりーぜ
+    work: ファイアーエムブレムif
+    year: 2015
+    danbooru: elise_(fire_emblem)
+  - id: saeki-sayaka
+    name: 佐伯沙弥香
+    kana: さえきさやか
+    work: やがて君になる
+    year: 2015
+    danbooru: saeki_sayaka
+    anilist: Sayaka Saeki
+  - id: matsuno-ichimatsu
+    name: 松野一松
+    kana: まつのいちまつ
+    work: おそ松さん
+    year: 2015
+    danbooru: matsuno_ichimatsu
+    anilist: Ichimatsu Matsuno
+  - id: matsuno-jyushimatsu
+    name: 松野十四松
+    kana: まつのじゅうしまつ
+    work: おそ松さん
+    year: 2015
+    danbooru: matsuno_jyushimatsu
+    anilist: Jyushimatsu Matsuno
+  - id: platelet
+    name: 血小板
+    kana: けっしょうばん
+    work: はたらく細胞
+    year: 2015
+    danbooru: platelet_(hataraku_saibou)
+  - id: satanichia
+    name: サタニキア
+    kana: さたにきあ
+    work: ガヴリールドロップアウト
+    year: 2014
+    danbooru: satanichia_kurumizawa_mcdowell
+    anilist: Satanichia McDowell
+  - id: vignette
+    name: ヴィネット
+    kana: ヴぃねっと
+    work: ガヴリールドロップアウト
+    year: 2014
+    danbooru: vignette_tsukinose_april
+    anilist: Vignette April
+  #
+  # 下限落ち: amano_nagi 7 ／ sakurai_shin'ichi 2
+
+  # --- 128巡目の記録
+  # 二重登録の 7 例目（勝生勇利: katsuki_yuuri と katsuki_yuri）。昨日足した
+  # report.py queue の 2 つめの検査が拾った。1 つめ（括弧を落としたタグの衝突）は
+  # 長音の綴り違いを拾えなかったので、重なった母音と ou を潰すようにした。
+  # これで既知の 7 例のうち 4 例（勝生勇利・狡噛慎也・紫苑・古見修子の型）は
+  # 測る前に分かる。
+  # 「片方がもう片方の頭に入っている綴り」（thorfinn と thorfinn_thorsson）も
+  # 拾おうとしたが、やめた。同じ作品でもジャンヌ・ダルクとジャンヌ・ダルク
+  # 〔オルタ〕、空崎ヒナとヒナタのように頭が同じな別人がいて、本物 1 件に対して
+  # 偽陽性が 2 件出る。頭一致は人物の同一性を意味しない。
+  # 残る 2 例（thorfinn、violet_evergarden）は、名前を書いてから
+  # 名前＋作品で照合する 2 つめの検査で拾う。

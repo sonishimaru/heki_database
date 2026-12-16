@@ -152,7 +152,12 @@ def report_queue(db: dict) -> None:
 
     def loose_tag(tag: str) -> str:
         tag = re.sub(r"\([^)]*\)", "", tag or "")
-        return re.sub(r"[^a-z0-9]", "", tag.lower())
+        tag = re.sub(r"[^a-z0-9]", "", tag.lower())
+        # 128巡目。katsuki_yuuri と katsuki_yuri で 7 例目を踏んだ。Danbooru の
+        # ローマ字は長音の綴りが揺れる（yuuri／yuri、shuuko／shuko、
+        # kyou／kyo）ので、重なった母音と ou を潰してから比べる。
+        tag = re.sub(r"ou", "o", tag)
+        return re.sub(r"([aeiou])\1+", r"\1", tag)
 
     # 括弧を落とすだけだと、別作品の同名（吹雪が 3 人、トキが 2 人）が
     # まとめて出る。括弧の中身こそが別人の印なので、作品が同じものだけを見る。
@@ -164,6 +169,11 @@ def report_queue(db: dict) -> None:
         key = (loose_tag(tag), entry.get("work") or "")
         by_tag.setdefault(key, []).append(f"{entry.get('name')}（{entry.get('danbooru')}）")
     dup = {k: v for k, v in by_tag.items() if len(v) > 1}
+    # 128巡目に「片方がもう片方の頭に入っている綴り」（thorfinn と
+    # thorfinn_thorsson）も拾おうとしたが、やめた。同じ作品でも
+    # ジャンヌ・ダルクとジャンヌ・ダルク〔オルタ〕、空崎ヒナとヒナタのように
+    # 頭が同じな別人がいて、本物 1 件に対して偽陽性が 2 件出る。
+    # 頭一致は人物の同一性を意味しない。
     print(f"\n■ キューの中で同じ作品の同じ人物を二度書いている件: {len(dup)}")
     for who in dup.values():
         print("    " + " ／ ".join(who))
