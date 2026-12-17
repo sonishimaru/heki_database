@@ -4082,6 +4082,27 @@
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 78%（共有 44% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: camilla-fe
+  name: カミラ
+  kana: かみら
+  work: ファイアーエムブレムif
+  year: 2015
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-17'
+    作例: 1646
+    作画: '1girl 100%'
+  elements:
+    - {id: mekakure, weight: core, note: 'danbooru hair_over_one_eye 89%', src: danbooru}
+    - {id: murasaki-gami, weight: core, note: 'danbooru purple_hair 94%', src: danbooru}
+    - {id: murasaki-no-me, weight: core, note: 'danbooru purple_eyes 72%', src: danbooru}
+    - {id: kusekke, weight: sub, note: 'danbooru wavy_hair 52%', src: danbooru}
+    - {id: kyonyuu, weight: sub, note: 'danbooru large_breasts 73%（共有 8% のため比重を下げた）', src: danbooru}
+    - {id: oukan, weight: sub, note: 'danbooru tiara 36%', src: danbooru, confidence: low}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 92%（共有 44% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: cammy-white
   name: キャミィ
   kana: きゃみぃ
@@ -6226,6 +6247,24 @@
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 70%（共有 38% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: eizen
+  name: アイゼン
+  kana: あいぜん
+  work: テイルズ オブ ベルセリア
+  year: 2016
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-17'
+    作例: 68
+    作画: '1boy 93%'
+  elements:
+    - {id: kinpatsu, weight: sub, note: 'danbooru blonde_hair 99%（共有 16% のため比重を下げた）', src: danbooru}
+    - {id: tebukuro, weight: sub, note: 'danbooru gloves 68%（共有 16% のため比重を下げた）', src: danbooru}
+    - {id: aome, weight: spice, note: 'danbooru blue_eyes 88%（共有 23% のため比重を下げた）', src: danbooru}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 51%（共有 37% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: elaina
   name: イレイナ
   kana: いれいな
@@ -6313,6 +6352,27 @@
   elements:
     - {id: jingai, weight: sub, note: 'danbooru horns 56%', src: danbooru}
     - {id: tsuno, weight: sub, note: 'danbooru horns 56%', src: danbooru}
+  patterns: []
+
+- id: elise-fe
+  name: エリーゼ
+  kana: えりーぜ
+  work: ファイアーエムブレムif
+  year: 2015
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-17'
+    作例: 412
+    作画: '1girl 99%'
+  elements:
+    - {id: murasaki-no-me, weight: core, note: 'danbooru purple_eyes 76%', src: danbooru}
+    - {id: twintail, weight: core, note: 'danbooru twintails 72%', src: danbooru}
+    - {id: kinpatsu, weight: sub, note: 'danbooru blonde_hair 89%（共有 16% のため比重を下げた）', src: danbooru}
+    - {id: messhu, weight: sub, note: 'danbooru multicolored_hair 39%', src: danbooru, confidence: low}
+    - {id: murasaki-gami, weight: sub, note: 'danbooru purple_hair 56%', src: danbooru}
+    - {id: tate-rooru, weight: sub, note: 'danbooru drill_hair 53%', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 75%（共有 44% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: elizabeth-liones
@@ -20820,6 +20880,49 @@
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 85%（共有 37% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: matsuno-ichimatsu
+  name: 松野一松
+  kana: まつのいちまつ
+  work: おそ松さん
+  year: 2015
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b89280-sqBIW0hvVIcm.jpg'
+    page: 'https://anilist.co/character/89280'
+    credit: AniList
+    media: 'おそ松さん / Osomatsu-san / おそ松さん 第2期 / Osomatsu-san 2nd Season / おそ松さん 第3期 / Osomatsu-san 3rd Season / えいがのおそ松さん / Osomatsu-san The Movie / おそ松さん おうまでこばなし / Osomatsu-san: Ouma de Kobanashi'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-17'
+    作例: 132
+    作画: '1boy 93%'
+  elements:
+    - {id: paakaa, weight: sub, note: 'danbooru hood 39%', src: danbooru, confidence: low}
+    - {id: kurokami, weight: spice, note: 'danbooru black_hair 51%（共有 24% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: matsuno-jyushimatsu
+  name: 松野十四松
+  kana: まつのじゅうしまつ
+  work: おそ松さん
+  year: 2015
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/89279-cSBHMBqqOJLV.jpg'
+    page: 'https://anilist.co/character/89279'
+    credit: AniList
+    media: 'おそ松さん / Osomatsu-san / おそ松さん 第2期 / Osomatsu-san 2nd Season / おそ松さん 第3期 / Osomatsu-san 3rd Season / えいがのおそ松さん / Osomatsu-san The Movie / おそ松さん おうまでこばなし / Osomatsu-san: Ouma de Kobanashi'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-17'
+    作例: 107
+    作画: '1boy 96%'
+  elements:
+    - {id: bukabuka, weight: sub, note: 'danbooru sleeves_past_wrists 41%', src: danbooru, confidence: low}
+    - {id: paakaa, weight: sub, note: 'danbooru hood 44%', src: danbooru, confidence: low}
+    - {id: kurokami, weight: spice, note: 'danbooru black_hair 52%（共有 24% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: matsuno-karamatsu
   name: 松野カラ松
   kana: まつのからまつ
@@ -26855,6 +26958,23 @@
     - {id: aome, weight: spice, note: 'danbooru blue_eyes 64%（共有 23% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: platelet
+  name: 血小板
+  kana: けっしょうばん
+  work: はたらく細胞
+  year: 2015
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-17'
+    作例: 517
+    作画: '1girl 99%'
+  elements:
+    - {id: chairo-no-me, weight: sub, note: 'danbooru brown_eyes 76%（共有 11% のため比重を下げた）', src: danbooru}
+    - {id: chapatsu, weight: sub, note: 'danbooru brown_hair 83%（共有 19% のため比重を下げた）', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 94%（共有 44% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: poison
   name: ポイズン
   kana: ぽいずん
@@ -28774,6 +28894,30 @@
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 73%（共有 38% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: saeki-sayaka
+  name: 佐伯沙弥香
+  kana: さえきさやか
+  work: やがて君になる
+  year: 2015
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b123530-i2u0KClGP7IM.png'
+    page: 'https://anilist.co/character/123530'
+    credit: AniList
+    media: やがて君になる / Yagate Kimi ni Naru / やがて君になる 佐伯沙弥香について / Yagate Kimi ni Naru Saeki Sayaka ni Tsuite / やがて君になる 公式コミックアンソロジー / Yagate Kimi ni Naru Koushiki Comic Anthology
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-17'
+    作例: 54
+    作画: '1girl 100%'
+  elements:
+    - {id: chapatsu, weight: sub, note: 'danbooru brown_hair 67%（共有 19% のため比重を下げた）', src: danbooru}
+    - {id: midori-no-me, weight: sub, note: 'danbooru green_eyes 43%', src: danbooru, confidence: low}
+    - {id: mitsuami, weight: sub, note: 'danbooru braid 39%', src: danbooru, confidence: low}
+    - {id: seifuku, weight: sub, note: 'danbooru school_uniform 50%', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 83%（共有 44% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: sagara-sanosuke
   name: 相楽左之助
   kana: さがらさのすけ
@@ -29843,6 +29987,28 @@
     - {id: ponytail, weight: sub, note: 'danbooru ponytail 76%（共有 8% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: satanichia
+  name: サタニキア
+  kana: さたにきあ
+  work: ガヴリールドロップアウト
+  year: 2014
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b120939-Xl4FXBKS9kpE.png'
+    page: 'https://anilist.co/character/120939'
+    credit: AniList
+    media: ガヴリールドロップアウト / Gabriel Dropout / ガヴリールドロップアウト OVA / Gabriel Dropout OVA / ヴィネットドロップアウト / Vignette Dropout
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-17'
+    作例: 469
+    作画: '1girl 100%'
+  elements:
+    - {id: akagami, weight: sub, note: 'danbooru red_hair 88%（共有 8% のため比重を下げた）', src: danbooru}
+    - {id: murasaki-no-me, weight: sub, note: 'danbooru purple_eyes 38%', src: danbooru, confidence: low}
+    - {id: yaeba, weight: sub, note: 'danbooru fang 59%', src: danbooru}
+  patterns: []
+
 - id: satonaka-chie
   name: 里中千枝
   kana: さとなかちえ
@@ -29893,6 +30059,28 @@
     - {id: tenshin, weight: sub, note: '通説: 裏表のない真っ直ぐな性格で、人間や種族を問わず誰とでもすぐに打ち解ける。', src: knowledge}
     - {id: kurokami, weight: spice, note: 'danbooru black_hair 50%（共有 26% のため比重を下げた）', src: danbooru}
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 48%（共有 38% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: satou-kazuma
+  name: 佐藤和真
+  kana: さとうかずま
+  work: 'この素晴らしい世界に祝福を!'
+  year: 2013
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b89364-7Th8Tv1XKJtt.png'
+    page: 'https://anilist.co/character/89364'
+    credit: AniList
+    media: 'この素晴らしい世界に祝福を！ / Kono Subarashii Sekai ni Shukufuku wo! / この素晴らしい世界に祝福を！2 / Kono Subarashii Sekai ni Shukufuku wo! 2 / この素晴らしい世界に祝福を！紅伝説 / Kono Subarashii Sekai ni Shukufuku wo! Kurenai Densetsu / この素'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-17'
+    作例: 173
+    作画: '1boy 62%'
+  elements:
+    - {id: chapatsu, weight: sub, note: 'danbooru brown_hair 74%（共有 19% のため比重を下げた）', src: danbooru}
+    - {id: midori-no-me, weight: sub, note: 'danbooru green_eyes 47%', src: danbooru}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 59%（共有 37% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: sawada-tsunayoshi
@@ -36477,6 +36665,28 @@
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 70%（共有 38% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: vignette
+  name: ヴィネット
+  kana: ヴぃねっと
+  work: ガヴリールドロップアウト
+  year: 2014
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b120940-QKqf88jKvUbh.png'
+    page: 'https://anilist.co/character/120940'
+    credit: AniList
+    media: ガヴリールドロップアウト / Gabriel Dropout / ガヴリールドロップアウト OVA / Gabriel Dropout OVA / ヴィネットドロップアウト / Vignette Dropout
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-17'
+    作例: 216
+    作画: '1girl 100%'
+  elements:
+    - {id: murasaki-gami, weight: core, note: 'danbooru purple_hair 65%', src: danbooru}
+    - {id: murasaki-no-me, weight: core, note: 'danbooru purple_eyes 82%', src: danbooru}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 49%（共有 37% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: viktoriya-serebryakov
   name: ヴィクトーリヤ・セレブリャコーフ
   kana: ヴぃくとーりやせれぶりゃこーふ
@@ -36964,6 +37174,26 @@
     作画: '1girl 57%'
   elements:
     - {id: shirogami, weight: sub, note: 'danbooru grey_hair 45%', src: danbooru, confidence: low}
+  patterns: []
+
+- id: wiz-konosuba
+  name: ウィズ
+  kana: うぃず
+  work: 'この素晴らしい世界に祝福を!'
+  year: 2013
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-17'
+    作例: 567
+    作画: '1girl 100%'
+  elements:
+    - {id: ahoge, weight: core, note: 'danbooru ahoge 86%', src: danbooru}
+    - {id: mekakure, weight: core, note: 'danbooru hair_over_one_eye 80%', src: danbooru}
+    - {id: chairo-no-me, weight: sub, note: 'danbooru brown_eyes 58%', src: danbooru}
+    - {id: chapatsu, weight: sub, note: 'danbooru brown_hair 94%（共有 19% のため比重を下げた）', src: danbooru}
+    - {id: kyonyuu, weight: sub, note: 'danbooru large_breasts 73%（共有 8% のため比重を下げた）', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 91%（共有 44% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: wolf-odonnell
@@ -38322,6 +38552,26 @@
     - {id: shirogami, weight: sub, note: 'danbooru white_hair 71%（共有 9% のため比重を下げた）', src: danbooru}
     - {id: wasou, weight: sub, note: 'danbooru japanese_clothes 36%', src: danbooru, confidence: low}
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 80%（共有 44% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: yunyun
+  name: ゆんゆん
+  kana: ゆんゆん
+  work: 'この素晴らしい世界に祝福を!'
+  year: 2013
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-17'
+    作例: 611
+    作画: '1girl 100%'
+  elements:
+    - {id: mitsuami, weight: core, note: 'danbooru braid 62%', src: danbooru}
+    - {id: akame, weight: sub, note: 'danbooru red_eyes 84%（共有 13% のため比重を下げた）', src: danbooru}
+    - {id: chapatsu, weight: sub, note: 'danbooru brown_hair 55%', src: danbooru}
+    - {id: kyonyuu, weight: sub, note: 'danbooru large_breasts 76%（共有 8% のため比重を下げた）', src: danbooru}
+    - {id: twintail, weight: sub, note: 'danbooru twintails 39%', src: danbooru, confidence: low}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 59%（共有 44% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: yuri-briar
