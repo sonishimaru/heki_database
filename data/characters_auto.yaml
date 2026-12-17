@@ -5230,6 +5230,25 @@
     - {id: kurokami, weight: spice, note: 'danbooru black_hair 83%（共有 26% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: dana-zane
+  name: ダナ・ゼイン
+  kana: だなぜいん
+  work: 'VA-11 HALL-A'
+  year: 2016
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-17'
+    作例: 51
+    作画: '1girl 100%'
+  elements:
+    - {id: ahoge, weight: core, note: 'danbooru ahoge 80%', src: danbooru}
+    - {id: akame, weight: sub, note: 'danbooru red_eyes 61%（共有 13% のため比重を下げた）', src: danbooru}
+    - {id: gishi, weight: sub, note: 'danbooru mechanical_arms 45%', src: danbooru}
+    - {id: shirogami, weight: sub, note: 'danbooru white_hair 71%（共有 11% のため比重を下げた）', src: danbooru}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 67%（共有 37% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: dante-dmc
   name: ダンテ
   kana: だんて
@@ -5824,6 +5843,25 @@
     - {id: tebukuro, weight: sub, note: 'danbooru gloves 72%（共有 14% のため比重を下げた）', src: danbooru}
     - {id: aome, weight: spice, note: 'danbooru blue_eyes 52%（共有 23% のため比重を下げた）', src: danbooru}
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 86%（共有 44% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: dorothy-haze
+  name: ドロシー・ヘイズ
+  kana: どろしーへいず
+  work: 'VA-11 HALL-A'
+  year: 2016
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-17'
+    作例: 146
+    作画: '1girl 99%'
+  elements:
+    - {id: jinzou, weight: core, note: 'danbooru android 92%', src: danbooru}
+    - {id: akagami, weight: sub, note: 'danbooru red_hair 55%', src: danbooru}
+    - {id: akame, weight: sub, note: 'danbooru red_eyes 50%', src: danbooru}
+    - {id: pinku-gami, weight: sub, note: 'danbooru pink_hair 36%', src: danbooru, confidence: low}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 85%（共有 37% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: dr-eggman
@@ -10261,6 +10299,26 @@
     - {id: regent, weight: core, note: 'danbooru pompadour 88%', src: danbooru}
     - {id: seifuku, weight: sub, note: 'danbooru school_uniform 65%（共有 16% のため比重を下げた）', src: danbooru}
     - {id: kurokami, weight: spice, note: 'danbooru black_hair 45%（共有 26% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: high-elf-archer
+  name: 妖精弓手
+  kana: ようせいゆみて
+  work: ゴブリンスレイヤー
+  year: 2016
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-17'
+    作例: 320
+    作画: '1girl 99%'
+  elements:
+    - {id: erufu, weight: core, note: 'danbooru pointy_ears 98%', src: danbooru}
+    - {id: midorigami, weight: core, note: 'danbooru green_hair 84%', src: danbooru}
+    - {id: hinnyuu, weight: sub, note: 'danbooru small_breasts 52%', src: danbooru}
+    - {id: midori-no-me, weight: sub, note: 'danbooru green_eyes 84%（共有 9% のため比重を下げた）', src: danbooru}
+    - {id: tebukuro, weight: sub, note: 'danbooru gloves 40%', src: danbooru, confidence: low}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 76%（共有 44% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: higuchi-madoka
@@ -17645,6 +17703,28 @@
     - {id: kurokami, weight: spice, note: 'danbooru black_hair 67%（共有 26% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: komi-shuuko
+  name: 古見修子
+  kana: こみしゅうこ
+  work: 古見さんは、コミュ症です。
+  year: 2016
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b130867-cdy2mWlQhiX9.png'
+    page: 'https://anilist.co/character/130867'
+    credit: AniList
+    media: '古見さんは、コミュ症です。 / Komi-san wa, Komyushou desu. / 古見さんは、コミュ症です。2 / Komi-san wa, Komyushou desu. 2'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-17'
+    作例: 133
+    作画: '1girl 100%'
+  elements:
+    - {id: kurome, weight: sub, note: 'danbooru black_eyes 46%', src: danbooru}
+    - {id: kurokami, weight: spice, note: 'danbooru black_hair 69%（共有 24% のため比重を下げた）', src: danbooru}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 87%（共有 37% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: kongou-kancolle
   name: 金剛
   kana: こんごう
@@ -19708,6 +19788,29 @@
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 84%（共有 44% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: lunafreya-nox-fleuret
+  name: ルナフレーナ・ノックス・フルーレ
+  kana: るなふれーなのっくすふるーれ
+  work: ファイナルファンタジーXV
+  year: 2016
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b142871-CWHSPHhyqBQw.png'
+    page: 'https://anilist.co/character/142871'
+    credit: AniList
+    media: 'BROTHERHOOD FINAL FANTASY XV / Kingsglaive Final Fantasy XV / 小説 FINAL FANTASY XV -The Dawn Of The Future- / Shousetsu Final Fantasy XV: The Dawn Of The Future / ファイナルファンタジーXV 公式コミックアンソロジー / Final Fan'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-17'
+    作例: 84
+    作画: '1girl 100%'
+  elements:
+    - {id: kinpatsu, weight: sub, note: 'danbooru blonde_hair 88%（共有 16% のため比重を下げた）', src: danbooru}
+    - {id: mitsuami, weight: sub, note: 'danbooru braid 57%', src: danbooru}
+    - {id: ponytail, weight: sub, note: 'danbooru ponytail 52%', src: danbooru}
+    - {id: aome, weight: spice, note: 'danbooru blue_eyes 62%（共有 23% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: lupin-iii
   name: ルパン三世
   kana: るぱんさんせい
@@ -19876,6 +19979,25 @@
     - {id: akagami, weight: sub, note: 'danbooru red_hair 77%（共有 9% のため比重を下げた）', src: danbooru}
     - {id: seifuku, weight: sub, note: 'danbooru school_uniform 77%（共有 13% のため比重を下げた）', src: danbooru}
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 91%（共有 44% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: magilou
+  name: マギルゥ
+  kana: まぎるぅ
+  work: テイルズ オブ ベルセリア
+  year: 2016
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-17'
+    作例: 159
+    作画: '1girl 99%'
+  elements:
+    - {id: erufu, weight: core, note: 'danbooru pointy_ears 85%', src: danbooru}
+    - {id: kinpatsu, weight: sub, note: 'danbooru blonde_hair 88%（共有 16% のため比重を下げた）', src: danbooru}
+    - {id: majo, weight: sub, note: 'danbooru witch_hat 50%', src: danbooru}
+    - {id: midori-no-me, weight: sub, note: 'danbooru green_eyes 79%（共有 9% のため比重を下げた）', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 93%（共有 44% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: mahito
@@ -25017,6 +25139,28 @@
     - {id: kurokami, weight: spice, note: 'danbooru black_hair 53%（共有 26% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: noctis-lucis-caelum
+  name: ノクティス・ルシス・チェラム
+  kana: のくてぃするしすちぇらむ
+  work: ファイナルファンタジーXV
+  year: 2016
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/n121313-ceRcU6wm8gtH.png'
+    page: 'https://anilist.co/character/121313'
+    credit: AniList
+    media: 'BROTHERHOOD FINAL FANTASY XV / Kingsglaive Final Fantasy XV / 小説 FINAL FANTASY XV -The Dawn Of The Future- / Shousetsu Final Fantasy XV: The Dawn Of The Future / ファイナルファンタジーXV 公式コミックアンソロジー / Final Fan'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-17'
+    作例: 188
+    作画: '1boy 98%'
+  elements:
+    - {id: aome, weight: spice, note: 'danbooru blue_eyes 51%（共有 23% のため比重を下げた）', src: danbooru}
+    - {id: kurokami, weight: spice, note: 'danbooru black_hair 79%（共有 24% のため比重を下げた）', src: danbooru}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 38%（共有 37% のため比重を下げた）', src: danbooru, confidence: low}
+  patterns: []
+
 - id: noda-megumi
   name: 野田恵
   kana: のだめぐみ
@@ -26017,6 +26161,29 @@
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 85%（共有 44% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: osana-najimi
+  name: 長名なじみ
+  kana: おさななじみ
+  work: 古見さんは、コミュ症です。
+  year: 2016
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b126825-J4GTiz4OHDa5.png'
+    page: 'https://anilist.co/character/126825'
+    credit: AniList
+    media: '古見さんは、コミュ症です。 / Komi-san wa, Komyushou desu. / 古見さんは、コミュ症です。2 / Komi-san wa, Komyushou desu. 2'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-17'
+    作例: 38
+  elements:
+    - {id: ahoge, weight: sub, note: 'danbooru antenna_hair 53%', src: danbooru}
+    - {id: chuuseiteki, weight: sub, note: 'danbooru androgynous 50%', src: danbooru}
+    - {id: murasaki-gami, weight: sub, note: 'danbooru purple_hair 55%', src: danbooru}
+    - {id: seifuku, weight: sub, note: 'danbooru school_uniform 76%（共有 13% のため比重を下げた）', src: danbooru}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 63%（共有 37% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: oscar-de-jarjayes
   name: オスカル
   kana: おすかる
@@ -26769,6 +26936,24 @@
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 85%（共有 44% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: priestess-goblin-slayer
+  name: 女神官
+  kana: めがみかん
+  work: ゴブリンスレイヤー
+  year: 2016
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-17'
+    作例: 324
+    作画: '1girl 99%'
+  elements:
+    - {id: buki, weight: sub, note: 'danbooru staff 40%', src: danbooru, confidence: low}
+    - {id: kinpatsu, weight: sub, note: 'danbooru blonde_hair 93%（共有 16% のため比重を下げた）', src: danbooru}
+    - {id: aome, weight: spice, note: 'danbooru blue_eyes 88%（共有 23% のため比重を下げた）', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 94%（共有 44% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: princess-bubblegum
   name: バブルガム王女
   kana: ばぶるがむおうじょ
@@ -26897,6 +27082,30 @@
     - {id: megane, weight: core, note: 'danbooru sunglasses 64%', src: danbooru}
     - {id: hakui, weight: sub, note: 'danbooru lab_coat 49%', src: danbooru}
     - {id: kinniku, weight: sub, note: 'danbooru muscular 47%', src: danbooru}
+  patterns: []
+
+- id: prompto-argentum
+  name: プロンプト・アージェンタム
+  kana: ぷろんぷとあーじぇんたむ
+  work: ファイナルファンタジーXV
+  year: 2016
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/121316-srp1j13dvrtn.png'
+    page: 'https://anilist.co/character/121316'
+    credit: AniList
+    media: 'BROTHERHOOD FINAL FANTASY XV / Kingsglaive Final Fantasy XV / 小説 FINAL FANTASY XV -The Dawn Of The Future- / Shousetsu Final Fantasy XV: The Dawn Of The Future / ファイナルファンタジーXV 公式コミックアンソロジー / Final Fan'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-17'
+    作例: 102
+    作画: '1boy 94%'
+  elements:
+    - {id: kinpatsu, weight: sub, note: 'danbooru blonde_hair 84%（共有 16% のため比重を下げた）', src: danbooru}
+    - {id: sobakasu, weight: sub, note: 'danbooru freckles 41%', src: danbooru, confidence: low}
+    - {id: tebukuro, weight: sub, note: 'danbooru gloves 46%', src: danbooru}
+    - {id: aome, weight: spice, note: 'danbooru blue_eyes 56%（共有 23% のため比重を下げた）', src: danbooru}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 50%（共有 37% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: puru-two
@@ -35923,6 +36132,29 @@
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 87%（共有 38% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: uzaki-tsuki
+  name: 宇崎月
+  kana: うざきつき
+  work: '宇崎ちゃんは遊びたい!'
+  year: 2017
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b157997-fZeKqGCRkyWj.jpg'
+    page: 'https://anilist.co/character/157997'
+    credit: AniList
+    media: '宇崎ちゃんは遊びたい！ / Uzaki-chan wa Asobitai! / 宇崎ちゃんは遊びたい！ω（だぶる） / Uzaki-chan wa Asobitai! ω / 外宇崎 / Soto Uzaki'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-17'
+    作例: 473
+    作画: '1girl 100%'
+  elements:
+    - {id: itome, weight: core, note: 'danbooru closed_eyes 78%', src: danbooru}
+    - {id: kyonyuu, weight: sub, note: 'danbooru huge_breasts 55%', src: danbooru}
+    - {id: shirogami, weight: sub, note: 'danbooru grey_hair 89%（共有 11% のため比重を下げた）', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 65%（共有 44% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: uzui-tengen
   name: 宇髄天元
   kana: うずいてんげん
@@ -38127,6 +38359,24 @@
     - {id: tebukuro, weight: sub, note: 'danbooru gloves 60%', src: danbooru}
     - {id: aome, weight: spice, note: 'danbooru blue_eyes 69%（共有 22% のため比重を下げた）', src: danbooru}
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 91%（共有 43% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: yuri-plisetsky
+  name: ユーリ・プリセツキー
+  kana: ゆーりぷりせつきー
+  work: 'ユーリ!!! on ICE'
+  year: 2016
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-17'
+    作例: 164
+    作画: '1boy 98%'
+  elements:
+    - {id: kinpatsu, weight: sub, note: 'danbooru blonde_hair 83%（共有 16% のため比重を下げた）', src: danbooru}
+    - {id: mekakure, weight: sub, note: 'danbooru hair_over_one_eye 48%', src: danbooru}
+    - {id: midori-no-me, weight: sub, note: 'danbooru green_eyes 58%', src: danbooru}
+    - {id: paakaa, weight: sub, note: 'danbooru hood 44%', src: danbooru, confidence: low}
   patterns: []
 
 - id: yuria-hokuto
