@@ -4292,6 +4292,26 @@
     - {id: kurokami, weight: spice, note: 'danbooru black_hair 86%（共有 26% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: celty-sturluson
+  name: セルティ・ストゥルルソン
+  kana: せるてぃすとぅるるそん
+  work: 'デュラララ!!'
+  year: 2004
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b28331-At0Nz4p6qZHx.jpg'
+    page: 'https://anilist.co/character/28331'
+    credit: AniList
+    media: 'デュラララ!! / Durarara!! / デュラララ!!×２ 承 / Durarara!!×2 Shou / デュラララ!!×２ 転 / Durarara!!×2 Ten / デュラララ!!×２ 結 / Durarara!!×2 Ketsu / Durarara!! Specials'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-17'
+    作例: 165
+    作画: '1girl 98%'
+  elements:
+    - {id: helmet, weight: core, note: 'danbooru helmet 78%', src: danbooru}
+  patterns: []
+
 - id: cham-fau
   name: チャム・ファウ
   kana: ちゃむふぁう
@@ -10602,6 +10622,30 @@
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 78%（共有 43% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: himejima-akeno
+  name: 姫島朱乃
+  kana: ひめじまあけの
+  work: ハイスクールD×D
+  year: 2008
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b51347-YMb9fndAriXd.png'
+    page: 'https://anilist.co/character/51347'
+    credit: AniList
+    media: ハイスクールDxD / High School DxD / ハイスクールDxD NEW / High School DxD NEW / ハイスクールDxD BorN / High School DxD BorN / ハイスクールDxD HERO / High School DxD HERO / ハイスクールDxD OVA / High School DxD OVA
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-17'
+    作例: 832
+    作画: '1girl 100%'
+  elements:
+    - {id: murasaki-no-me, weight: core, note: 'danbooru purple_eyes 85%', src: danbooru}
+    - {id: kyonyuu, weight: sub, note: 'danbooru large_breasts 81%（共有 8% のため比重を下げた）', src: danbooru}
+    - {id: ponytail, weight: sub, note: 'danbooru ponytail 87%（共有 9% のため比重を下げた）', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 91%（共有 44% のため比重を下げた）', src: danbooru}
+    - {id: kurokami, weight: spice, note: 'danbooru black_hair 86%（共有 24% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: himemiya-anthy
   name: 姫宮アンシー
   kana: ひめみやあんしー
@@ -13282,6 +13326,30 @@
     - {id: kurome, weight: sub, note: 'danbooru black_eyes 43%', src: danbooru, confidence: low}
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 85%（共有 44% のため比重を下げた）', src: danbooru}
     - {id: kurokami, weight: spice, note: 'danbooru black_hair 72%（共有 26% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: itsuka-kotori
+  name: 五河琴里
+  kana: いつかことり
+  work: デート・ア・ライブ
+  year: 2011
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b65263-SsnYAtOtAiDK.png'
+    page: 'https://anilist.co/character/65263'
+    credit: AniList
+    media: 'デート・ア・ライブ / Date A Live / デート・ア・ライブⅡ / Date A Live II / デート・ア・ライブⅢ / Date A Live III / デート・ア・ライブIV / Date A Live IV / デート・ア・ライブ DATE TO DATE / Date A Live: DATE TO DATE'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-17'
+    作例: 415
+    作画: '1girl 100%'
+  elements:
+    - {id: twintail, weight: core, note: 'danbooru twintails 75%', src: danbooru}
+    - {id: ahoge, weight: sub, note: 'danbooru ahoge 57%', src: danbooru}
+    - {id: akagami, weight: sub, note: 'danbooru red_hair 94%（共有 8% のため比重を下げた）', src: danbooru}
+    - {id: akame, weight: sub, note: 'danbooru red_eyes 90%（共有 13% のため比重を下げた）', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 90%（共有 44% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: itsumi-erika
@@ -16552,6 +16620,28 @@
     - {id: kurome, weight: sub, note: 'danbooru black_eyes 58%', src: danbooru}
     - {id: tebukuro, weight: sub, note: 'danbooru gloves 40%', src: danbooru, confidence: low}
     - {id: kurokami, weight: spice, note: 'danbooru black_hair 86%（共有 26% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: kirigaya-suguha
+  name: 桐ヶ谷直葉
+  kana: きりがやすぐは
+  work: ソードアート・オンライン
+  year: 2009
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b36831-JfyFU7gPPVmr.png'
+    page: 'https://anilist.co/character/36831'
+    credit: AniList
+    media: 'ソードアート・オンライン / Sword Art Online / ソードアート・オンライン II / Sword Art Online II / ソードアート・オンライン アリシゼーション / Sword Art Online: Alicization / ソードアート・オンライン アリシゼーション War of Underworld / Sword Art Online: Alicizatio'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-17'
+    作例: 1101
+    作画: '1girl 100%'
+  elements:
+    - {id: kyonyuu, weight: sub, note: 'danbooru large_breasts 63%（共有 8% のため比重を下げた）', src: danbooru}
+    - {id: kurokami, weight: spice, note: 'danbooru black_hair 92%（共有 24% のため比重を下げた）', src: danbooru}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 82%（共有 37% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: kirigiri-kyouko
@@ -30009,6 +30099,29 @@
     - {id: yaeba, weight: sub, note: 'danbooru fang 59%', src: danbooru}
   patterns: []
 
+- id: saten-ruiko
+  name: 佐天涙子
+  kana: さてんるいこ
+  work: とある魔術の禁書目録
+  year: 2007
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b20626-D0dUPNEER66L.jpg'
+    page: 'https://anilist.co/character/20626'
+    credit: AniList
+    media: 'とある科学の超電磁砲 / Toaru Kagaku no Railgun / とある科学の超電磁砲S / Toaru Kagaku no Railgun S / とある科学の一方通行【アクセラレータ】 / Toaru Kagaku no Accelerator / とある科学の超電磁砲T / Toaru Kagaku no Railgun T / オオカミさんと七人の仲間たち / Ookami-s'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-17'
+    作例: 1231
+    作画: '1girl 100%'
+  elements:
+    - {id: seifuku, weight: sub, note: 'danbooru school_uniform 53%', src: danbooru}
+    - {id: aome, weight: spice, note: 'danbooru blue_eyes 54%（共有 23% のため比重を下げた）', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 93%（共有 44% のため比重を下げた）', src: danbooru}
+    - {id: kurokami, weight: spice, note: 'danbooru black_hair 90%（共有 24% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: satonaka-chie
   name: 里中千枝
   kana: さとなかちえ
@@ -31924,6 +32037,32 @@
     - {id: kurokami, weight: spice, note: 'danbooru black_hair 96%（共有 25% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: shokuhou-misaki
+  name: 食蜂操祈
+  kana: しょくほうみさき
+  work: とある魔術の禁書目録
+  year: 2007
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b40136-m9mT3WAabqXa.png'
+    page: 'https://anilist.co/character/40136'
+    credit: AniList
+    media: とある科学の超電磁砲S / Toaru Kagaku no Railgun S / とある科学の超電磁砲T / Toaru Kagaku no Railgun T / とある暗部の少女共棲 / Toaru Anbu no ITEM / とある魔術の禁書目録 / Toaru Majutsu no Index / とある科学の超電磁砲 / Toaru Kagaku no Railgun
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-17'
+    作例: 2048
+    作画: '1girl 100%'
+  elements:
+    - {id: chairo-no-me, weight: sub, note: 'danbooru brown_eyes 36%', src: danbooru, confidence: low}
+    - {id: kin-no-me, weight: sub, note: 'danbooru yellow_eyes 55%', src: danbooru}
+    - {id: kinpatsu, weight: sub, note: 'danbooru blonde_hair 95%（共有 16% のため比重を下げた）', src: danbooru}
+    - {id: kyonyuu, weight: sub, note: 'danbooru large_breasts 74%（共有 8% のため比重を下げた）', src: danbooru}
+    - {id: seifuku, weight: sub, note: 'danbooru school_uniform 48%', src: danbooru}
+    - {id: tebukuro, weight: sub, note: 'danbooru gloves 77%（共有 16% のため比重を下げた）', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 97%（共有 44% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: shu-arknights
   name: 煌
   kana: こう
@@ -32151,6 +32290,27 @@
     - {id: kin-no-me, weight: core, note: 'danbooru yellow_eyes 73%', src: danbooru}
     - {id: kinpatsu, weight: sub, note: 'danbooru blonde_hair 86%（共有 15% のため比重を下げた）', src: danbooru}
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 48%（共有 38% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: sinon
+  name: シノン
+  kana: しのん
+  work: ソードアート・オンライン
+  year: 2009
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-17'
+    作例: 1485
+    作画: '1girl 100%'
+  elements:
+    - {id: aogami, weight: sub, note: 'danbooru blue_hair 59%', src: danbooru}
+    - {id: buki, weight: sub, note: 'danbooru weapon 40%', src: danbooru, confidence: low}
+    - {id: kusekke, weight: sub, note: 'danbooru hair_between_eyes 54%', src: danbooru}
+    - {id: mafuraa, weight: sub, note: 'danbooru scarf 40%', src: danbooru, confidence: low}
+    - {id: tebukuro, weight: sub, note: 'danbooru gloves 48%', src: danbooru}
+    - {id: aome, weight: spice, note: 'danbooru blue_eyes 60%（共有 23% のため比重を下げた）', src: danbooru}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 51%（共有 37% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: sirene
@@ -34711,6 +34871,28 @@
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 80%（共有 38% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: tobiichi-origami
+  name: 鳶一折紙
+  kana: とびいちおりがみ
+  work: デート・ア・ライブ
+  year: 2011
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b65261-VebXn2wCS8K8.png'
+    page: 'https://anilist.co/character/65261'
+    credit: AniList
+    media: 'デート・ア・ライブ / Date A Live / デート・ア・ライブⅡ / Date A Live II / デート・ア・ライブⅢ / Date A Live III / デート・ア・ライブIV / Date A Live IV / デート・ア・ライブ DATE TO DATE / Date A Live: DATE TO DATE'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-17'
+    作例: 413
+    作画: '1girl 100%'
+  elements:
+    - {id: shirogami, weight: sub, note: 'danbooru white_hair 74%（共有 11% のため比重を下げた）', src: danbooru}
+    - {id: aome, weight: spice, note: 'danbooru blue_eyes 92%（共有 23% のため比重を下げた）', src: danbooru}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 58%（共有 37% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: todo-aoi
   name: 東堂葵
   kana: とうどうあおい
@@ -35221,6 +35403,28 @@
     - {id: twintail, weight: sub, note: 'danbooru twintails 45%', src: danbooru, confidence: low}
     - {id: wasou, weight: sub, note: 'danbooru japanese_clothes 53%', src: danbooru}
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 38%（共有 38% のため比重を下げた）', src: danbooru, confidence: low}
+  patterns: []
+
+- id: toujou-koneko
+  name: 塔城小猫
+  kana: とうじょうこねこ
+  work: ハイスクールD×D
+  year: 2008
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b51343-pt1UDTRvAXfY.png'
+    page: 'https://anilist.co/character/51343'
+    credit: AniList
+    media: ハイスクールDxD / High School DxD / ハイスクールDxD NEW / High School DxD NEW / ハイスクールDxD BorN / High School DxD BorN / ハイスクールDxD HERO / High School DxD HERO / ハイスクールDxD OVA / High School DxD OVA
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-17'
+    作例: 468
+    作画: '1girl 100%'
+  elements:
+    - {id: kin-no-me, weight: core, note: 'danbooru yellow_eyes 92%', src: danbooru}
+    - {id: shirogami, weight: sub, note: 'danbooru white_hair 80%（共有 11% のため比重を下げた）', src: danbooru}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 66%（共有 37% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: toujou-nozomi
@@ -37257,6 +37461,31 @@
     - {id: jinzou, weight: sub, note: 'danbooru android 57%', src: danbooru}
   patterns: []
 
+- id: xenovia-quarta
+  name: ゼノヴィア
+  kana: ぜのヴぃあ
+  work: ハイスクールD×D
+  year: 2008
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b51337-QcbPyLiXoxB4.png'
+    page: 'https://anilist.co/character/51337'
+    credit: AniList
+    media: 'ハイスクールDxD NEW / High School DxD NEW / ハイスクールDxD BorN / High School DxD BorN / ハイスクールDxD HERO / High School DxD HERO / ハイスクールDxD NEW OVA おっぱい、包みます！ / High School DxD NEW OVA Oppai, Tsutsumimasu! / ハイスク'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-17'
+    作例: 513
+    作画: '1girl 100%'
+  elements:
+    - {id: kin-no-me, weight: core, note: 'danbooru yellow_eyes 88%', src: danbooru}
+    - {id: messhu, weight: core, note: 'danbooru multicolored_hair 81%', src: danbooru}
+    - {id: midorigami, weight: core, note: 'danbooru green_hair 73%', src: danbooru}
+    - {id: aogami, weight: sub, note: 'danbooru blue_hair 91%（共有 8% のため比重を下げた）', src: danbooru}
+    - {id: kyonyuu, weight: sub, note: 'danbooru large_breasts 72%（共有 8% のため比重を下げた）', src: danbooru}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 86%（共有 37% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: xiao
   name: 魈
   kana: しょう
@@ -37847,6 +38076,29 @@
     - {id: uniform, weight: sub, note: 'danbooru track_suit 39%', src: danbooru, confidence: low}
     - {id: aome, weight: spice, note: 'danbooru blue_eyes 83%（共有 23% のため比重を下げた）', src: danbooru}
     - {id: kurokami, weight: spice, note: 'danbooru black_hair 50%（共有 26% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: yatogami-tohka
+  name: 夜刀神十香
+  kana: やとがみとおか
+  work: デート・ア・ライブ
+  year: 2011
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b65259-rKR5JNNWyRC0.jpg'
+    page: 'https://anilist.co/character/65259'
+    credit: AniList
+    media: 'デート・ア・ライブ / Date A Live / デート・ア・ライブⅡ / Date A Live II / デート・ア・ライブⅢ / Date A Live III / デート・ア・ライブIV / Date A Live IV / デート・ア・ライブ DATE TO DATE / Date A Live: DATE TO DATE'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-17'
+    作例: 415
+    作画: '1girl 100%'
+  elements:
+    - {id: murasaki-gami, weight: core, note: 'danbooru purple_hair 85%', src: danbooru}
+    - {id: murasaki-no-me, weight: core, note: 'danbooru purple_eyes 86%', src: danbooru}
+    - {id: ponytail, weight: sub, note: 'danbooru ponytail 39%', src: danbooru, confidence: low}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 95%（共有 44% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: yazawa-nico
@@ -38735,6 +38987,28 @@
     - {id: seifuku, weight: sub, note: 'danbooru school_uniform 70%（共有 15% のため比重を下げた）', src: danbooru}
     - {id: aome, weight: spice, note: 'danbooru blue_eyes 69%（共有 24% のため比重を下げた）', src: danbooru}
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 57%（共有 37% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: yuuki-sao
+  name: ユウキ
+  kana: ゆうき
+  work: ソードアート・オンライン
+  year: 2009
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-17'
+    作例: 994
+    作画: '1girl 100%'
+  elements:
+    - {id: ahoge, weight: core, note: 'danbooru ahoge 70%', src: danbooru}
+    - {id: erufu, weight: core, note: 'danbooru pointy_ears 78%', src: danbooru}
+    - {id: murasaki-gami, weight: core, note: 'danbooru purple_hair 90%', src: danbooru}
+    - {id: akame, weight: sub, note: 'danbooru red_eyes 83%（共有 13% のため比重を下げた）', src: danbooru}
+    - {id: kishi, weight: sub, note: 'danbooru armor 51%', src: danbooru}
+    - {id: tebukuro, weight: sub, note: 'danbooru gloves 54%', src: danbooru}
+    - {id: yoroi, weight: sub, note: 'danbooru armor 51%', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 95%（共有 44% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: yuzuki-choco
