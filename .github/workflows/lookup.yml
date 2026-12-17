@@ -52,16 +52,23 @@ jobs:
           # 103巡目。字種を広げた。Danbooru の実タグには : ! / + が入っていて
           # （honkai:_star_rail、princess_connect!、ranma_1/2、persona_3_portable+）、
           # 元の許可集合では測れなかった。シャンプー・キャル・ヘルタで実際に
-          # 止まっている。* ? ; | $ ` 空白 は入れない（展開と glob を避ける）。
+          # 止まっている。
+          # 129巡目。? と ; も足した。steins;gate と
+          # gochuumon_wa_usagi_desu_ka? で止まっていた。どちらも Danbooru の
+          # 実在のタグ。103巡目はこの 2 字を「展開と glob を避ける」ために
+          # 外していたが、変数の展開でメタ文字が再解釈されることはないので
+          # ; でコマンドが増えることはない。残る危険は ? の glob だけなので、
+          # set -f でファイル名展開を切ってから渡す。* | $ ` 空白 は入れない。
+          set -f
           for t in $TAGS; do
             case "$t" in
-              *[!a-zA-Z0-9_.\'\(\):!/+-]*)
+              *[!a-zA-Z0-9_.\'\(\):!?\;/+-]*)
                 echo "::error::タグ名に使えない字が入っています: $t"; exit 1;;
             esac
           done
           for t in $SOLO; do
             case "$t" in
-              *[!a-zA-Z0-9_.\'\(\):!/+-]*)
+              *[!a-zA-Z0-9_.\'\(\):!?\;/+-]*)
                 echo "::error::タグ名に使えない字が入っています: $t"; exit 1;;
             esac
           done
