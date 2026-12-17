@@ -13316,3 +13316,187 @@ characters:
   # 偽陽性が 2 件出る。頭一致は人物の同一性を意味しない。
   # 残る 2 例（thorfinn、violet_evergarden）は、名前を書いてから
   # 名前＋作品で照合する 2 つめの検査で拾う。
+
+  # --- 103期目。129巡目の補充。16 作品から 26 件の母数を測り全件が下限 12 を
+  # 越えた（93〜2048 枚）。2000年代後半〜2010年代前半のラノベ・漫画原作は
+  # 脇役まで母数がある。
+  - id: yunyun
+    name: ゆんゆん
+    kana: ゆんゆん
+    work: この素晴らしい世界に祝福を!
+    year: 2013
+    danbooru: yunyun_(konosuba)
+  - id: wiz-konosuba
+    name: ウィズ
+    kana: うぃず
+    work: この素晴らしい世界に祝福を!
+    year: 2013
+    danbooru: wiz_(konosuba)
+  - id: satou-kazuma
+    name: 佐藤和真
+    kana: さとうかずま
+    work: この素晴らしい世界に祝福を!
+    year: 2013
+    danbooru: satou_kazuma
+    anilist: Kazuma Satou
+  - id: sinon
+    name: シノン
+    kana: しのん
+    work: ソードアート・オンライン
+    year: 2009
+    danbooru: sinon
+  - id: kirigaya-suguha
+    name: 桐ヶ谷直葉
+    kana: きりがやすぐは
+    work: ソードアート・オンライン
+    year: 2009
+    danbooru: kirigaya_suguha
+    anilist: Suguha Kirigaya
+  - id: yuuki-sao
+    name: ユウキ
+    kana: ゆうき
+    work: ソードアート・オンライン
+    year: 2009
+    danbooru: yuuki_(sao)
+  - id: shokuhou-misaki
+    name: 食蜂操祈
+    kana: しょくほうみさき
+    work: とある魔術の禁書目録
+    year: 2007
+    danbooru: shokuhou_misaki
+    anilist: Misaki Shokuhou
+  - id: saten-ruiko
+    name: 佐天涙子
+    kana: さてんるいこ
+    work: とある魔術の禁書目録
+    year: 2007
+    danbooru: saten_ruiko
+    anilist: Ruiko Saten
+  - id: yatogami-tohka
+    name: 夜刀神十香
+    kana: やとがみとおか
+    work: デート・ア・ライブ
+    year: 2011
+    danbooru: yatogami_tohka
+    anilist: Tohka Yatogami
+  - id: itsuka-kotori
+    name: 五河琴里
+    kana: いつかことり
+    work: デート・ア・ライブ
+    year: 2011
+    danbooru: itsuka_kotori
+    anilist: Kotori Itsuka
+  - id: tobiichi-origami
+    name: 鳶一折紙
+    kana: とびいちおりがみ
+    work: デート・ア・ライブ
+    year: 2011
+    danbooru: tobiichi_origami
+    anilist: Origami Tobiichi
+  - id: himejima-akeno
+    name: 姫島朱乃
+    kana: ひめじまあけの
+    work: ハイスクールD×D
+    year: 2008
+    danbooru: himejima_akeno
+    anilist: Akeno Himejima
+  - id: xenovia-quarta
+    name: ゼノヴィア
+    kana: ぜのヴぃあ
+    work: ハイスクールD×D
+    year: 2008
+    danbooru: xenovia_quarta
+    anilist: Xenovia Quarta
+
+  # --- 104期目
+  - id: toujou-koneko
+    name: 塔城小猫
+    kana: とうじょうこねこ
+    work: ハイスクールD×D
+    year: 2008
+    danbooru: toujou_koneko
+    anilist: Koneko Toujou
+  - id: celty-sturluson
+    name: セルティ・ストゥルルソン
+    kana: せるてぃすとぅるるそん
+    work: デュラララ!!
+    year: 2004
+    danbooru: celty_sturluson
+    anilist: Celty Sturluson
+  - id: hiyajou-maho
+    name: 比屋定真帆
+    kana: ひやじょうまほ
+    work: STEINS;GATE
+    year: 2009
+    danbooru: hiyajou_maho
+    anilist: Maho Hiyajou
+  - id: jakuzure-nonon
+    name: 蛇崩乃音
+    kana: じゃくずれののん
+    work: キルラキル
+    year: 2013
+    danbooru: jakuzure_nonon
+    anilist: Nonon Jakuzure
+  - id: tsugumi-seishirou
+    name: 鶫誠士郎
+    kana: つぐみせいしろう
+    work: ニセコイ
+    year: 2011
+    danbooru: tsugumi_seishirou
+    anilist: Seishirou Tsugumi
+  - id: kasumigaoka-utaha
+    name: 霞ヶ丘詩羽
+    kana: かすみがおかうたは
+    work: 冴えない彼女の育てかた
+    year: 2012
+    danbooru: kasumigaoka_utaha
+    anilist: Utaha Kasumigaoka
+  - id: sawamura-spencer-eriri
+    name: 澤村・スペンサー・英梨々
+    kana: さわむらすぺんさーえりり
+    work: 冴えない彼女の育てかた
+    year: 2012
+    danbooru: sawamura_spencer_eriri
+    anilist: Eriri Spencer Sawamura
+  - id: suzukaze-aoba
+    name: 涼風青葉
+    kana: すずかぜあおば
+    work: NEW GAME!
+    year: 2013
+    danbooru: suzukaze_aoba
+    anilist: Aoba Suzukaze
+  - id: takimoto-hifumi
+    name: 滝本ひふみ
+    kana: たきもとひふみ
+    work: NEW GAME!
+    year: 2013
+    danbooru: takimoto_hifumi
+    anilist: Hifumi Takimoto
+  - id: yagami-kou
+    name: 八神コウ
+    kana: やがみこう
+    work: NEW GAME!
+    year: 2013
+    danbooru: yagami_kou
+    anilist: Kou Yagami
+  - id: komichi-aya
+    name: 小路綾
+    kana: こみちあや
+    work: きんいろモザイク
+    year: 2010
+    danbooru: komichi_aya
+    anilist: Aya Komichi
+  - id: koshigaya-komari
+    name: 越谷小鞠
+    kana: こしがやこまり
+    work: のんのんびより
+    year: 2009
+    danbooru: koshigaya_komari
+    anilist: Komari Koshigaya
+  - id: yoroizuka-mizore
+    name: 鎧塚みぞれ
+    kana: よろいづかみぞれ
+    work: 響け!ユーフォニアム
+    year: 2013
+    danbooru: yoroizuka_mizore
+    anilist: Mizore Yoroizuka
