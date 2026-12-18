@@ -13500,3 +13500,126 @@ characters:
     year: 2013
     danbooru: yoroizuka_mizore
     anilist: Mizore Yoroizuka
+
+  # --- 105期目。130巡目の補充。18 作品から 18 件の母数を測り 17 件が下限 12 を
+  # 越えた。候補 40 件のうち 21 件は既にキューにあり、この帯の作品もだいぶ掘った。
+  - id: suzuya-juuzou
+    name: 鈴屋什造
+    kana: すずやじゅうぞう
+    work: 東京喰種トーキョーグール
+    year: 2011
+    danbooru: suzuya_juuzou
+    anilist: Juuzou Suzuya
+  - id: miyu-edelfelt
+    name: 美遊・エーデルフェルト
+    kana: みゆえーでるふぇると
+    work: Fate/kaleid liner プリズマ☆イリヤ
+    year: 2007
+    danbooru: miyu_edelfelt
+    anilist: Miyu Edelfelt
+  - id: yumi-senran-kagura
+    name: 雪泉
+    kana: せっせん
+    work: 閃乱カグラ
+    year: 2011
+    danbooru: yumi_(senran_kagura)
+  - id: karina-lyle
+    name: カリーナ・ライル
+    kana: かりーならいる
+    work: TIGER & BUNNY
+    year: 2011
+    danbooru: karina_lyle
+    anilist: Karina Lyle
+  - id: filia
+    name: フィリア
+    kana: ふぃりあ
+    work: スカルガールズ
+    year: 2012
+    danbooru: filia_(skullgirls)
+  - id: squigly
+    name: スクイグリー
+    kana: すくいぐりー
+    work: スカルガールズ
+    year: 2012
+    danbooru: squigly_(skullgirls)
+  - id: yang-xiao-long
+    name: ヤン・シャオロン
+    kana: やんしゃおろん
+    work: RWBY
+    year: 2013
+    danbooru: yang_xiao_long
+    anilist: Yang Xiao Long
+  - id: blake-belladonna
+    name: ブレイク・ベラドンナ
+    kana: ぶれいくべらどんな
+    work: RWBY
+    year: 2013
+    danbooru: blake_belladonna
+    anilist: Blake Belladonna
+  - id: anjou-naruko
+    name: 安城鳴子
+    kana: あんじょうなるこ
+    work: あの日見た花の名前を僕達はまだ知らない。
+    year: 2011
+    danbooru: anjou_naruko
+    anilist: Naruko Anjou
+  - id: tsurumi-chiriko
+    name: 鶴見知利子
+    kana: つるみちりこ
+    work: あの日見た花の名前を僕達はまだ知らない。
+    year: 2011
+    danbooru: tsurumi_chiriko
+    anilist: Chiriko Tsurumi
+  - id: ueno-naoka
+    name: 植野直花
+    kana: うえのなおか
+    work: 聲の形
+    year: 2013
+    danbooru: ueno_naoka
+    anilist: Naoka Ueno
+  - id: senju-muramasa
+    name: 千寿村正
+    kana: せんじゅむらまさ
+    work: エロマンガ先生
+    year: 2013
+    danbooru: senju_muramasa
+    anilist: Muramasa Senju
+
+  # --- 106期目
+  - id: yano-erika
+    name: 矢野エリカ
+    kana: やのえりか
+    work: SHIROBAKO
+    year: 2014
+    danbooru: yano_erika
+    anilist: Erika Yano
+  - id: yasuhara-ema
+    name: 安原絵麻
+    kana: やすはらえま
+    work: SHIROBAKO
+    year: 2014
+    danbooru: yasuhara_ema
+    anilist: Ema Yasuhara
+  - id: ryu-lion
+    name: リュー・リオン
+    kana: りゅーりおん
+    work: ダンジョンに出会いを求めるのは間違っているだろうか
+    year: 2013
+    danbooru: ryu_lion
+    anilist: Ryuu Lion
+  - id: hagimura-suzu
+    name: 萩村スズ
+    kana: はぎむらすず
+    work: 生徒会役員共
+    year: 2007
+    danbooru: hagimura_suzu
+    anilist: Suzu Hagimura
+  - id: amakusa-shino
+    name: 天草シノ
+    kana: あまくさしの
+    work: 生徒会役員共
+    year: 2007
+    danbooru: amakusa_shino
+    anilist: Shino Amakusa
+  #
+  # 下限落ち: karanomori_shion 10（唐之杜志恩、PSYCHO-PASS）
