@@ -49,28 +49,22 @@ jobs:
           case "$LIMIT" in
             ""|*[!0-9]*) echo "::error::limit は数字で指定してください: $LIMIT"; exit 1;;
           esac
-          # 103巡目。字種を広げた。Danbooru の実タグには : ! / + が入っていて
-          # （honkai:_star_rail、princess_connect!、ranma_1/2、persona_3_portable+）、
-          # 元の許可集合では測れなかった。シャンプー・キャル・ヘルタで実際に
-          # 止まっている。
-          # 129巡目。? と ; も足した。steins;gate と
-          # gochuumon_wa_usagi_desu_ka? で止まっていた。どちらも Danbooru の
-          # 実在のタグ。103巡目はこの 2 字を「展開と glob を避ける」ために
-          # 外していたが、変数の展開でメタ文字が再解釈されることはないので
-          # ; でコマンドが増えることはない。残る危険は ? の glob だけなので、
-          # set -f でファイル名展開を切ってから渡す。* | $ ` 空白 は入れない。
+          # Danbooru の実タグに使われる字は広い。103巡目に : ! / + を、
+          # 129巡目に ? と ; を、そのたびに 1 字ずつ足してきたが、130巡目に
+          # tiger_&_bunny でまた止まったので、許可集合の形を変えた。
+          # 危ないのは「展開した結果がコマンドとして読み直されること」だが、
+          # 変数の展開ではメタ文字は再解釈されない（$ も ` も ; も & も、
+          # 値の中にあるだけなら文字のまま Python の argv へ渡る）。
+          # 実際に残る危険はファイル名展開だけなので set -f で切る。
+          # そのうえで、万一引用の仕方を変えたときに効く字
+          # （* | $ ` < > " \ と空白）だけを弾く。case のブラケットだと
+          # ] と - の位置に気を遣うので、tr で残りが出るかを見る形にした。
           set -f
-          for t in $TAGS; do
-            case "$t" in
-              *[!a-zA-Z0-9_.\'\(\):!?\;/+-]*)
-                echo "::error::タグ名に使えない字が入っています: $t"; exit 1;;
-            esac
-          done
-          for t in $SOLO; do
-            case "$t" in
-              *[!a-zA-Z0-9_.\'\(\):!?\;/+-]*)
-                echo "::error::タグ名に使えない字が入っています: $t"; exit 1;;
-            esac
+          ALLOWED="a-zA-Z0-9_.()':!?;/+&=~#@%-"
+          for t in $TAGS $SOLO; do
+            if [ -n "$(printf '%s' "$t" | tr -d "$ALLOWED")" ]; then
+              echo "::error::タグ名に使えない字が入っています: $t"; exit 1
+            fi
           done
           if [ -z "$TAGS" ] && [ -z "$SOLO" ]; then
             echo "::error::tags か solo のどちらかは指定してください"; exit 1
