@@ -1498,6 +1498,28 @@
     frequency: 0.1812
     threshold: 0.35
   new_tag_proposals: []
+- id: anjou-naruko
+  name: 安城鳴子
+  date: '2026-12-18'
+  unmapped_danbooru: []
+  near_miss:
+  - id: kyonyuu
+    tag: large_breasts
+    frequency: 0.3617
+    threshold: 0.5
+  - id: piasu
+    tag: earrings
+    frequency: 0.2628
+    threshold: 0.5
+  - id: kin-no-me
+    tag: orange_eyes
+    frequency: 0.2273
+    threshold: 0.35
+  - id: seifuku
+    tag: school_uniform
+    frequency: 0.1601
+    threshold: 0.3
+  new_tag_proposals: []
 - id: anya-forger
   name: アーニャ・フォージャー
   date: '2026-12-07'
@@ -3388,6 +3410,16 @@
   - id: akagami
     tag: red_hair
     frequency: 0.1546
+    threshold: 0.35
+  new_tag_proposals: []
+- id: blake-belladonna
+  name: ブレイク・ベラドンナ
+  date: '2026-12-18'
+  unmapped_danbooru: []
+  near_miss:
+  - id: buki
+    tag: weapon
+    frequency: 0.2329
     threshold: 0.35
   new_tag_proposals: []
 - id: blue-pikmin
@@ -6479,6 +6511,14 @@
     tag: coat
     frequency: 0.1837
     threshold: 0.35
+  new_tag_proposals: []
+- id: filia
+  name: フィリア
+  date: '2026-12-18'
+  unmapped_danbooru:
+  - tag: prehensile_hair
+    frequency: 0.4081
+  near_miss: []
   new_tag_proposals: []
 - id: filo
   name: フィーロ
@@ -13424,6 +13464,28 @@
     frequency: 0.1605
     threshold: 0.5
   new_tag_proposals: []
+- id: karina-lyle
+  name: カリーナ・ライル
+  date: '2026-12-18'
+  unmapped_danbooru:
+  - tag: crystal_earrings
+    frequency: 0.5952
+  - tag: superhero_costume
+    frequency: 0.5646
+  near_miss:
+  - id: buki
+    tag: weapon
+    frequency: 0.3469
+    threshold: 0.35
+  - id: chouhatsu
+    tag: long_hair
+    frequency: 0.1905
+    threshold: 0.35
+  - id: kinpatsu
+    tag: blonde_hair
+    frequency: 0.1701
+    threshold: 0.35
+  new_tag_proposals: []
 - id: karna
   name: カルナ
   date: '2026-12-06'
@@ -19873,6 +19935,32 @@
   - id: kusekke
     tag: hair_between_eyes
     frequency: 0.1922
+    threshold: 0.5
+  new_tag_proposals: []
+- id: miyu-edelfelt
+  name: 美遊・エーデルフェルト
+  date: '2026-12-18'
+  unmapped_danbooru: []
+  near_miss:
+  - id: mahou-shoujo
+    tag: magical_girl
+    frequency: 0.2498
+    threshold: 0.35
+  - id: kin-no-me
+    tag: yellow_eyes
+    frequency: 0.2081
+    threshold: 0.35
+  - id: tebukuro
+    tag: gloves
+    frequency: 0.1965
+    threshold: 0.35
+  - id: kemomimi
+    tag: animal_ears
+    frequency: 0.1944
+    threshold: 0.35
+  - id: kusekke
+    tag: hair_between_eyes
+    frequency: 0.1569
     threshold: 0.5
   new_tag_proposals: []
 - id: mizuhara-chizuru
@@ -26444,6 +26532,24 @@
     frequency: 0.2261
     threshold: 0.35
   new_tag_proposals: []
+- id: senju-muramasa
+  name: 千寿村正
+  date: '2026-12-18'
+  unmapped_danbooru: []
+  near_miss:
+  - id: sakotsu
+    tag: collarbone
+    frequency: 0.2975
+    threshold: 0.35
+  - id: kyonyuu
+    tag: large_breasts
+    frequency: 0.2066
+    threshold: 0.5
+  - id: seifuku
+    tag: school_uniform
+    frequency: 0.1818
+    threshold: 0.3
+  new_tag_proposals: []
 - id: senko
   name: 仙狐
   date: '2026-12-06'
@@ -28670,6 +28776,28 @@
     tag: expressionless
     frequency: 0.1951
     threshold: 0.35
+  new_tag_proposals: []
+- id: squigly
+  name: スクイグリー
+  date: '2026-12-18'
+  unmapped_danbooru:
+  - tag: stitched_mouth
+    frequency: 0.7256
+  - tag: object_through_head
+    frequency: 0.6907
+  - tag: striped_sleeves
+    frequency: 0.5581
+  - tag: skull
+    frequency: 0.4907
+  near_miss:
+  - id: murasaki-gami
+    tag: purple_hair
+    frequency: 0.1698
+    threshold: 0.35
+  - id: kyonyuu
+    tag: large_breasts
+    frequency: 0.1628
+    threshold: 0.5
   new_tag_proposals: []
 - id: stark
   name: シュタルク
@@ -31153,6 +31281,20 @@
     frequency: 0.2811
     threshold: 0.35
   new_tag_proposals: []
+- id: tsurumi-chiriko
+  name: 鶴見知利子
+  date: '2026-12-18'
+  unmapped_danbooru: []
+  near_miss:
+  - id: midori-no-me
+    tag: green_eyes
+    frequency: 0.3
+    threshold: 0.35
+  - id: tanpatsu
+    tag: short_hair
+    frequency: 0.2167
+    threshold: 0.35
+  new_tag_proposals: []
 - id: tsurumi-tokushirou
   name: 鶴見篤四郎
   date: '2026-12-08'
@@ -31309,6 +31451,28 @@
   - id: furiru
     tag: frills
     frequency: 0.17
+    threshold: 0.35
+  new_tag_proposals: []
+- id: ueno-naoka
+  name: 植野直花
+  date: '2026-12-18'
+  unmapped_danbooru:
+  - tag: open_cardigan
+    frequency: 0.5517
+  - tag: brown_cardigan
+    frequency: 0.5172
+  near_miss:
+  - id: murasaki-no-me
+    tag: purple_eyes
+    frequency: 0.3448
+    threshold: 0.35
+  - id: kusekke
+    tag: hair_between_eyes
+    frequency: 0.2414
+    threshold: 0.5
+  - id: kemomimi
+    tag: animal_ears
+    frequency: 0.2414
     threshold: 0.35
   new_tag_proposals: []
 - id: uesugi-fuutarou
@@ -33171,6 +33335,46 @@
     frequency: 0.1714
     threshold: 0.35
   new_tag_proposals: []
+- id: yang-xiao-long
+  name: ヤン・シャオロン
+  date: '2026-12-18'
+  unmapped_danbooru: []
+  near_miss:
+  - id: gishi
+    tag: prosthesis
+    frequency: 0.2892
+    threshold: 0.35
+  - id: kusekke
+    tag: wavy_hair
+    frequency: 0.2004
+    threshold: 0.5
+  - id: mafuraa
+    tag: scarf
+    frequency: 0.1658
+    threshold: 0.35
+  new_tag_proposals: []
+- id: yano-erika
+  name: 矢野エリカ
+  date: '2026-12-18'
+  unmapped_danbooru: []
+  near_miss:
+  - id: tanpatsu
+    tag: short_hair
+    frequency: 0.3122
+    threshold: 0.35
+  - id: kurome
+    tag: black_eyes
+    frequency: 0.1902
+    threshold: 0.35
+  - id: hinnyuu
+    tag: small_breasts
+    frequency: 0.1854
+    threshold: 0.5
+  - id: sakotsu
+    tag: collarbone
+    frequency: 0.1561
+    threshold: 0.35
+  new_tag_proposals: []
 - id: yaoyorozu-momo
   name: 八百万百
   date: '2026-12-17'
@@ -33939,6 +34143,20 @@
   - id: chairo-no-me
     tag: brown_eyes
     frequency: 0.1887
+    threshold: 0.35
+  new_tag_proposals: []
+- id: yumi-senran-kagura
+  name: 雪泉
+  date: '2026-12-18'
+  unmapped_danbooru: []
+  near_miss:
+  - id: wasou
+    tag: japanese_clothes
+    frequency: 0.3114
+    threshold: 0.35
+  - id: sakotsu
+    tag: collarbone
+    frequency: 0.2885
     threshold: 0.35
   new_tag_proposals: []
 - id: yuna-ff10

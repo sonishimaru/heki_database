@@ -1761,6 +1761,30 @@
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 94%（共有 44% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: anjou-naruko
+  name: 安城鳴子
+  kana: あんじょうなるこ
+  work: あの日見た花の名前を僕達はまだ知らない。
+  year: 2011
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b40593-3N05kRft0s8d.jpg'
+    page: 'https://anilist.co/character/40593'
+    credit: AniList
+    media: あの日見た花の名前を僕達はまだ知らない。 / Ano Hi Mita Hana no Namae wo Bokutachi wa Mada Shiranai. / 劇場版 あの日見た花の名前を僕達はまだ知らない。 / Ano Hi Mita Hana no Namae wo Bokutachi wa Mada Shiranai. Movie / あの日見た花の名前を僕達はまだ知らない。「めんまへの
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-18'
+    作例: 506
+    作画: '1girl 100%'
+  elements:
+    - {id: twintail, weight: core, note: 'danbooru twintails 81%', src: danbooru}
+    - {id: akagami, weight: sub, note: 'danbooru orange_hair 37%', src: danbooru, confidence: low}
+    - {id: chairo-no-me, weight: sub, note: 'danbooru brown_eyes 58%', src: danbooru}
+    - {id: chapatsu, weight: sub, note: 'danbooru brown_hair 56%', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 47%（共有 44% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: annie-leonhart
   name: アニ・レオンハート
   kana: あにれおんはーと
@@ -3787,6 +3811,29 @@
     - {id: mekakure, weight: sub, note: 'danbooru hair_over_one_eye 41%', src: danbooru, confidence: low}
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 86%（共有 44% のため比重を下げた）', src: danbooru}
     - {id: kurokami, weight: spice, note: 'danbooru black_hair 47%（共有 26% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: blake-belladonna
+  name: ブレイク・ベラドンナ
+  kana: ぶれいくべらどんな
+  work: RWBY
+  year: 2013
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b132314-vU4jW5oDsyVg.jpg'
+    page: 'https://anilist.co/character/132314'
+    credit: AniList
+    media: 'RWBY 氷雪帝国 / RWBY: Hyousetsu Teikoku / RWBY / RWBY: Official Manga Anthology / RWBY: The Official Manga / RWBY 氷雪帝国 THE COMIC / RWBY: Hyousetsu Teikoku THE COMIC'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-18'
+    作例: 777
+    作画: '1girl 100%'
+  elements:
+    - {id: kin-no-me, weight: core, note: 'danbooru yellow_eyes 84%', src: danbooru}
+    - {id: kemomimi, weight: sub, note: 'danbooru animal_ears 48%', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 77%（共有 44% のため比重を下げた）', src: danbooru}
+    - {id: kurokami, weight: spice, note: 'danbooru black_hair 88%（共有 24% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: blue-pikmin
@@ -7297,6 +7344,25 @@
     - {id: nagaremono, weight: sub, note: '資料: パーティの一員として旅に同行しているため。', src: gemini}
     - {id: pattsun, weight: sub, note: 'danbooru blunt_bangs 58%', src: danbooru}
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 90%（共有 44% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: filia
+  name: フィリア
+  kana: ふぃりあ
+  work: スカルガールズ
+  year: 2012
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-18'
+    作例: 495
+    作画: '1girl 100%'
+  elements:
+    - {id: akame, weight: sub, note: 'danbooru red_eyes 79%（共有 14% のため比重を下げた）', src: danbooru}
+    - {id: kyonyuu, weight: sub, note: 'danbooru large_breasts 56%', src: danbooru}
+    - {id: seifuku, weight: sub, note: 'danbooru school_uniform 34%', src: danbooru, confidence: low}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 77%（共有 44% のため比重を下げた）', src: danbooru}
+    - {id: kurokami, weight: spice, note: 'danbooru black_hair 72%（共有 24% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: filo
@@ -15521,6 +15587,31 @@
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 59%（共有 44% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: karina-lyle
+  name: カリーナ・ライル
+  kana: かりーならいる
+  work: 'TIGER & BUNNY'
+  year: 2011
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b40853-EvH5hUUfhDm2.png'
+    page: 'https://anilist.co/character/40853'
+    credit: AniList
+    media: 'TIGER & BUNNY / 劇場版 TIGER & BUNNY -The Rising- / TIGER & BUNNY: The Rising / TIGER & BUNNY 2 / 劇場版 TIGER & BUNNY -The Beginning- / TIGER & BUNNY: The Beginning / TIGER & BUNNY 2 パート2 / TIGER & BUNNY 2'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-18'
+    作例: 294
+    作画: '1girl 99%'
+  elements:
+    - {id: keshou, weight: core, note: 'danbooru makeup 75%', src: danbooru}
+    - {id: piasu, weight: core, note: 'danbooru earrings 73%', src: danbooru}
+    - {id: aogami, weight: sub, note: 'danbooru blue_hair 76%（共有 8% のため比重を下げた）', src: danbooru}
+    - {id: tebukuro, weight: sub, note: 'danbooru gloves 71%（共有 16% のため比重を下げた）', src: danbooru}
+    - {id: aome, weight: spice, note: 'danbooru blue_eyes 75%（共有 23% のため比重を下げた）', src: danbooru}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 64%（共有 37% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: karna
   name: カルナ
   kana: かるな
@@ -22805,6 +22896,30 @@
     - {id: seifuku, weight: sub, note: 'danbooru school_uniform 56%', src: danbooru}
     - {id: aome, weight: spice, note: 'danbooru blue_eyes 51%（共有 23% のため比重を下げた）', src: danbooru}
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 93%（共有 44% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: miyu-edelfelt
+  name: 美遊・エーデルフェルト
+  kana: みゆえーでるふぇると
+  work: Fate/kaleid liner プリズマ☆イリヤ
+  year: 2007
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b21728-CmrlcSHNEAW9.png'
+    page: 'https://anilist.co/character/21728'
+    credit: AniList
+    media: 'Fate/kaleid liner プリズマ☆イリヤ / Fate/kaleid liner Prisma☆Illya / Fate/kaleid linerプリズマ☆イリヤ ツヴァイ！ / Fate/kaleid liner Prisma☆Illya 2wei! / Fate/kaleid liner プリズマ☆イリヤ ツヴァイ ヘルツ！ / Fate/kaleid liner Prisma☆I'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-18'
+    作例: 1389
+    作画: '1girl 100%'
+  elements:
+    - {id: hinnyuu, weight: core, note: 'danbooru small_breasts 62%', src: danbooru}
+    - {id: chairo-no-me, weight: sub, note: 'danbooru brown_eyes 61%（共有 11% のため比重を下げた）', src: danbooru}
+    - {id: twintail, weight: sub, note: 'danbooru twintails 37%', src: danbooru, confidence: low}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 65%（共有 44% のため比重を下げた）', src: danbooru}
+    - {id: kurokami, weight: spice, note: 'danbooru black_hair 86%（共有 24% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: mizuhara-chizuru
@@ -30622,6 +30737,30 @@
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 84%（共有 44% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: senju-muramasa
+  name: 千寿村正
+  kana: せんじゅむらまさ
+  work: エロマンガ先生
+  year: 2013
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b121475-i1shEqZnVGzl.png'
+    page: 'https://anilist.co/character/121475'
+    credit: AniList
+    media: エロマンガ先生 / Eromanga Sensei / エロマンガ先生 OVA / Eromanga Sensei OVA
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-18'
+    作例: 121
+    作画: '1girl 100%'
+  elements:
+    - {id: murasaki-gami, weight: core, note: 'danbooru purple_hair 82%', src: danbooru}
+    - {id: murasaki-no-me, weight: core, note: 'danbooru purple_eyes 94%', src: danbooru}
+    - {id: houtai, weight: sub, note: 'danbooru bandages 38%', src: danbooru, confidence: low}
+    - {id: pattsun, weight: sub, note: 'danbooru blunt_bangs 45%', src: danbooru}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 98%（共有 37% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: senko
   name: 仙狐
   kana: せんこ
@@ -33127,6 +33266,28 @@
     - {id: tebukuro, weight: sub, note: 'danbooru gloves 46%', src: danbooru}
     - {id: aome, weight: spice, note: 'danbooru blue_eyes 70%（共有 23% のため比重を下げた）', src: danbooru}
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 71%（共有 38% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: squigly
+  name: スクイグリー
+  kana: すくいぐりー
+  work: スカルガールズ
+  year: 2012
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-18'
+    作例: 430
+    作画: '1girl 100%'
+  elements:
+    - {id: aoi-hada, weight: core, note: 'danbooru blue_skin 79%', src: danbooru}
+    - {id: mekakure, weight: core, note: 'danbooru hair_over_one_eye 80%', src: danbooru}
+    - {id: zonbi, weight: core, note: 'danbooru zombie 79%', src: danbooru}
+    - {id: akame, weight: sub, note: 'danbooru red_eyes 81%（共有 14% のため比重を下げた）', src: danbooru}
+    - {id: aogami, weight: sub, note: 'danbooru blue_hair 52%', src: danbooru}
+    - {id: kin-no-me, weight: sub, note: 'danbooru yellow_eyes 47%', src: danbooru}
+    - {id: ponytail, weight: sub, note: 'danbooru side_ponytail 70%（共有 9% のため比重を下げた）', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 54%（共有 44% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: stark
@@ -36163,6 +36324,31 @@
     - {id: tebukuro, weight: sub, note: 'danbooru gloves 65%（共有 17% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: tsurumi-chiriko
+  name: 鶴見知利子
+  kana: つるみちりこ
+  work: あの日見た花の名前を僕達はまだ知らない。
+  year: 2011
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b40595-WWFvfCf4C8If.jpg'
+    page: 'https://anilist.co/character/40595'
+    credit: AniList
+    media: あの日見た花の名前を僕達はまだ知らない。 / Ano Hi Mita Hana no Namae wo Bokutachi wa Mada Shiranai. / 劇場版 あの日見た花の名前を僕達はまだ知らない。 / Ano Hi Mita Hana no Namae wo Bokutachi wa Mada Shiranai. Movie / あの日見た花の名前を僕達はまだ知らない。「めんまへの
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-18'
+    作例: 60
+    作画: '1girl 100%'
+  elements:
+    - {id: megane, weight: core, note: 'danbooru glasses 85%', src: danbooru}
+    - {id: aogami, weight: sub, note: 'danbooru blue_hair 43%', src: danbooru, confidence: low}
+    - {id: seifuku, weight: sub, note: 'danbooru school_uniform 37%', src: danbooru, confidence: low}
+    - {id: aome, weight: spice, note: 'danbooru blue_eyes 40%（共有 23% のため比重を下げた）', src: danbooru, confidence: low}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 57%（共有 44% のため比重を下げた）', src: danbooru}
+    - {id: kurokami, weight: spice, note: 'danbooru black_hair 40%（共有 24% のため比重を下げた）', src: danbooru, confidence: low}
+  patterns: []
+
 - id: tsurumi-tokushirou
   name: 鶴見篤四郎
   kana: つるみとくしろう
@@ -36326,6 +36512,29 @@
     - {id: midori-no-me, weight: sub, note: 'danbooru green_eyes 39%', src: danbooru, confidence: low}
     - {id: pinku-gami, weight: sub, note: 'danbooru pink_hair 41%', src: danbooru, confidence: low}
     - {id: regent, weight: sub, note: 'danbooru swept_bangs 38%', src: danbooru, confidence: low}
+  patterns: []
+
+- id: ueno-naoka
+  name: 植野直花
+  kana: うえのなおか
+  work: 聲の形
+  year: 2013
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/124026-KcQmX7heg7im.jpg'
+    page: 'https://anilist.co/character/124026'
+    credit: AniList
+    media: 聲の形 / Koe no Katachi
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-18'
+    作例: 29
+    作画: '1girl 100%'
+  elements:
+    - {id: seifuku, weight: sub, note: 'danbooru school_uniform 86%（共有 13% のため比重を下げた）', src: danbooru}
+    - {id: aome, weight: spice, note: 'danbooru blue_eyes 41%（共有 23% のため比重を下げた）', src: danbooru, confidence: low}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 93%（共有 44% のため比重を下げた）', src: danbooru}
+    - {id: kurokami, weight: spice, note: 'danbooru black_hair 93%（共有 24% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: uesugi-fuutarou
@@ -38261,6 +38470,54 @@
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 46%（共有 38% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: yang-xiao-long
+  name: ヤン・シャオロン
+  kana: やんしゃおろん
+  work: RWBY
+  year: 2013
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b132223-AL1MpFbrASpk.png'
+    page: 'https://anilist.co/character/132223'
+    credit: AniList
+    media: 'RWBY 氷雪帝国 / RWBY: Hyousetsu Teikoku / RWBY / RWBY: Official Manga Anthology / RWBY: The Official Manga / RWBY 氷雪帝国 THE COMIC / RWBY: Hyousetsu Teikoku THE COMIC'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-18'
+    作例: 1013
+    作画: '1girl 100%'
+  elements:
+    - {id: murasaki-no-me, weight: core, note: 'danbooru purple_eyes 74%', src: danbooru}
+    - {id: ahoge, weight: sub, note: 'danbooru ahoge 56%', src: danbooru}
+    - {id: kinpatsu, weight: sub, note: 'danbooru blonde_hair 93%（共有 16% のため比重を下げた）', src: danbooru}
+    - {id: kyonyuu, weight: sub, note: 'danbooru large_breasts 52%', src: danbooru}
+    - {id: tebukuro, weight: sub, note: 'danbooru gloves 39%', src: danbooru, confidence: low}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 92%（共有 44% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: yano-erika
+  name: 矢野エリカ
+  kana: やのえりか
+  work: SHIROBAKO
+  year: 2014
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b89309-HXAX53T1A8Py.jpg'
+    page: 'https://anilist.co/character/89309'
+    credit: AniList
+    media: SHIROBAKO / 劇場版 SHIROBAKO / SHIROBAKO Movie
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-18'
+    作例: 205
+    作画: '1girl 100%'
+  elements:
+    - {id: namida-bokuro, weight: core, note: 'danbooru mole_under_eye 74%', src: danbooru}
+    - {id: twintail, weight: core, note: 'danbooru twintails 94%', src: danbooru}
+    - {id: haiiro-no-me, weight: sub, note: 'danbooru grey_eyes 40%', src: danbooru, confidence: low}
+    - {id: kinpatsu, weight: sub, note: 'danbooru blonde_hair 90%（共有 16% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: yaoyorozu-momo
   name: 八百万百
   kana: やおよろずもも
@@ -39036,6 +39293,25 @@
     - {id: chapatsu, weight: sub, note: 'danbooru brown_hair 55%', src: danbooru}
     - {id: jinzou, weight: sub, note: 'danbooru robot 56%', src: danbooru}
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 42%（共有 44% のため比重を下げた）', src: danbooru, confidence: low}
+  patterns: []
+
+- id: yumi-senran-kagura
+  name: 雪泉
+  kana: せっせん
+  work: 閃乱カグラ
+  year: 2011
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-18'
+    作例: 1352
+    作画: '1girl 100%'
+  elements:
+    - {id: kyonyuu, weight: sub, note: 'danbooru large_breasts 80%（共有 9% のため比重を下げた）', src: danbooru}
+    - {id: semi-long, weight: sub, note: 'danbooru medium_hair 43%', src: danbooru, confidence: low}
+    - {id: shirogami, weight: sub, note: 'danbooru grey_hair 80%（共有 11% のため比重を下げた）', src: danbooru}
+    - {id: aome, weight: spice, note: 'danbooru blue_eyes 93%（共有 23% のため比重を下げた）', src: danbooru}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 38%（共有 37% のため比重を下げた）', src: danbooru, confidence: low}
   patterns: []
 
 - id: yuna-ff10
