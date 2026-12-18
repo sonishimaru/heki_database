@@ -11176,6 +11176,32 @@
     - {id: yakusoku, weight: spice, note: '資料: 始解達成後、約束により雛森からの呼び方が「シロちゃん」から「日番谷くん」に変わった。', src: gemini}
   patterns: []
 
+- id: hiyajou-maho
+  name: 比屋定真帆
+  kana: ひやじょうまほ
+  work: STEINS;GATE
+  year: 2009
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b83419-p2gjgTL37GTU.jpg'
+    page: 'https://anilist.co/character/83419'
+    credit: AniList
+    media: 'シュタインズ・ゲート ゼロ / Steins;Gate 0 / シュタインズ・ゲート ゼロ 結晶多形のバレンタイン / Steins;Gate 0: Kesshou Takei no Valentine - Bittersweet Day / シュタインズ・ゲート・ゼロ / STEINS;GATE 永劫回帰のパンドラ / Steins;Gate: Eigou Kaiki no Pandora /'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-18'
+    作例: 806
+    作画: '1girl 100%'
+  elements:
+    - {id: kusekke, weight: core, note: 'danbooru messy_hair 81%', src: danbooru}
+    - {id: midorigami, weight: core, note: 'danbooru green_hair 78%', src: danbooru}
+    - {id: pattsun, weight: core, note: 'danbooru blunt_bangs 80%', src: danbooru}
+    - {id: choker, weight: sub, note: 'danbooru collar 52%', src: danbooru}
+    - {id: midori-no-me, weight: sub, note: 'danbooru green_eyes 79%（共有 9% のため比重を下げた）', src: danbooru}
+    - {id: sakotsu, weight: sub, note: 'danbooru collarbone 58%', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 96%（共有 44% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: hiyama-hikaru
   name: 檜山ひかる
   kana: ひやまひかる
@@ -13649,6 +13675,27 @@
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 61%（共有 44% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: jakuzure-nonon
+  name: 蛇崩乃音
+  kana: じゃくずれののん
+  work: キルラキル
+  year: 2013
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/87606-3A51LUnRuyHf.png'
+    page: 'https://anilist.co/character/87606'
+    credit: AniList
+    media: 'キルラキル / Kill la Kill / キルラキル 特別編 / Kill la Kill Tokubetsu-hen'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-18'
+    作例: 793
+    作画: '1girl 99%'
+  elements:
+    - {id: momoiro-no-me, weight: core, note: 'danbooru pink_eyes 69%', src: danbooru}
+    - {id: pinku-gami, weight: core, note: 'danbooru pink_hair 86%', src: danbooru}
+  patterns: []
+
 - id: james-moriarty
   name: ジェームズ・モリアーティ
   kana: じぇーむずもりあーてぃ
@@ -15688,6 +15735,29 @@
     - {id: ponytail, weight: sub, note: 'danbooru side_ponytail 90%（共有 8% のため比重を下げた）', src: danbooru}
     - {id: shirogami, weight: sub, note: 'danbooru grey_hair 89%（共有 10% のため比重を下げた）', src: danbooru}
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 82%（共有 43% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: kasumigaoka-utaha
+  name: 霞ヶ丘詩羽
+  kana: かすみがおかうたは
+  work: 冴えない彼女の育てかた
+  year: 2012
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b88750-s7ZxVssLyP0p.png'
+    page: 'https://anilist.co/character/88750'
+    credit: AniList
+    media: 冴えない彼女の育てかた / Saenai Heroine no Sodatekata / 冴えない彼女の育てかた ♭ / Saenai Heroine no Sodatekata ♭ / 冴えない彼女の育てかた Fine / Saenai Heroine no Sodatekata Fine / 冴えない彼女の育てかた 恋するメトロノーム / Saenai Heroine no Sodatekat
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-18'
+    作例: 542
+    作画: '1girl 100%'
+  elements:
+    - {id: akame, weight: sub, note: 'danbooru red_eyes 70%（共有 13% のため比重を下げた）', src: danbooru}
+    - {id: seifuku, weight: sub, note: 'danbooru school_uniform 43%', src: danbooru, confidence: low}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 96%（共有 44% のため比重を下げた）', src: danbooru}
+    - {id: kurokami, weight: spice, note: 'danbooru black_hair 69%（共有 24% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: kataoka-yuuki
@@ -17876,6 +17946,30 @@
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 87%（共有 37% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: komichi-aya
+  name: 小路綾
+  kana: こみちあや
+  work: きんいろモザイク
+  year: 2010
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b50229-NH5a453G9VTS.png'
+    page: 'https://anilist.co/character/50229'
+    credit: AniList
+    media: 'きんいろモザイク / Kiniro Mosaic / ハロー!!きんいろモザイク / Hello!! Kiniro Mosaic / きんいろモザイク Pretty Days / Kiniro Mosaic: Pretty Days / きんいろモザイク Thank you!! / Kiniro Mosaic: Thank you!!'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-18'
+    作例: 138
+    作画: '1girl 100%'
+  elements:
+    - {id: twintail, weight: core, note: 'danbooru twintails 91%', src: danbooru}
+    - {id: aogami, weight: sub, note: 'danbooru blue_hair 81%（共有 8% のため比重を下げた）', src: danbooru}
+    - {id: seifuku, weight: sub, note: 'danbooru school_uniform 47%', src: danbooru}
+    - {id: aome, weight: spice, note: 'danbooru blue_eyes 81%（共有 23% のため比重を下げた）', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 88%（共有 44% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: kongou-kancolle
   name: 金剛
   kana: こんごう
@@ -18014,6 +18108,30 @@
   elements:
     - {id: aogami, weight: sub, note: 'danbooru blue_hair 38%', src: danbooru, confidence: low}
     - {id: aome, weight: spice, note: 'danbooru blue_eyes 38%（共有 23% のため比重を下げた）', src: danbooru, confidence: low}
+  patterns: []
+
+- id: koshigaya-komari
+  name: 越谷小鞠
+  kana: こしがやこまり
+  work: のんのんびより
+  year: 2009
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b54149-JsepdZLKa9BP.jpg'
+    page: 'https://anilist.co/character/54149'
+    credit: AniList
+    media: 'のんのんびより / Non Non Biyori / のんのんびより りぴーと / Non Non Biyori: Repeat / のんのんびより のんすとっぷ / Non Non Biyori: Nonstop / 劇場版 のんのんびより ばけーしょん / Non Non Biyori: Vacation / のんのんびより 沖縄へ行くことになった / Non Non Biyori: Okin'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-18'
+    作例: 152
+    作画: '1girl 100%'
+  elements:
+    - {id: ahoge, weight: sub, note: 'danbooru antenna_hair 41%', src: danbooru, confidence: low}
+    - {id: chapatsu, weight: sub, note: 'danbooru brown_hair 84%（共有 19% のため比重を下げた）', src: danbooru}
+    - {id: midori-no-me, weight: sub, note: 'danbooru green_eyes 75%（共有 9% のため比重を下げた）', src: danbooru}
+    - {id: seifuku, weight: sub, note: 'danbooru school_uniform 35%', src: danbooru, confidence: low}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 91%（共有 44% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: koshigaya-natsumi
@@ -30223,6 +30341,30 @@
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 45%（共有 38% のため比重を下げた）', src: danbooru, confidence: low}
   patterns: []
 
+- id: sawamura-spencer-eriri
+  name: 澤村・スペンサー・英梨々
+  kana: さわむらすぺんさーえりり
+  work: 冴えない彼女の育てかた
+  year: 2012
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b88749-loy0rBIbAcIC.png'
+    page: 'https://anilist.co/character/88749'
+    credit: AniList
+    media: 冴えない彼女の育てかた / Saenai Heroine no Sodatekata / 冴えない彼女の育てかた ♭ / Saenai Heroine no Sodatekata ♭ / 冴えない彼女の育てかた Fine / Saenai Heroine no Sodatekata Fine
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-18'
+    作例: 504
+    作画: '1girl 100%'
+  elements:
+    - {id: twintail, weight: core, note: 'danbooru twintails 88%', src: danbooru}
+    - {id: kinpatsu, weight: sub, note: 'danbooru blonde_hair 96%（共有 16% のため比重を下げた）', src: danbooru}
+    - {id: seifuku, weight: sub, note: 'danbooru school_uniform 45%', src: danbooru}
+    - {id: aome, weight: spice, note: 'danbooru blue_eyes 90%（共有 23% のため比重を下げた）', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 92%（共有 44% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: sawatari-makoto
   name: 沢渡真琴
   kana: さわたりまこと
@@ -33358,6 +33500,29 @@
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 66%（共有 44% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: suzukaze-aoba
+  name: 涼風青葉
+  kana: すずかぜあおば
+  work: 'NEW GAME!'
+  year: 2013
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b89641-nVvsn6uqzt2z.png'
+    page: 'https://anilist.co/character/89641'
+    credit: AniList
+    media: 'NEW GAME! / NEW GAME!! / NEW GAME! 私、社員旅行って初めてなので… / NEW GAME!: Watashi, Shainryokoutte Hajimete na no de... / きららファンタジア / Kirara Fantasia'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-18'
+    作例: 536
+    作画: '1girl 100%'
+  elements:
+    - {id: murasaki-gami, weight: core, note: 'danbooru purple_hair 90%', src: danbooru}
+    - {id: murasaki-no-me, weight: core, note: 'danbooru purple_eyes 87%', src: danbooru}
+    - {id: twintail, weight: core, note: 'danbooru twintails 84%', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 89%（共有 44% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: suzuki-sonoko
   name: 鈴木園子
   kana: すずきそのこ
@@ -33433,6 +33598,27 @@
     - {id: koukishin, weight: sub, note: '資料: 宇宙人、時間旅行者、超能力者を見つける目的でSOS団を創設した点に現れている。', src: gemini}
     - {id: seifuku, weight: sub, note: 'danbooru school_uniform 48%', src: danbooru}
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 40%（共有 38% のため比重を下げた）', src: danbooru, confidence: low}
+  patterns: []
+
+- id: suzuya-juuzou
+  name: 鈴屋什造
+  kana: すずやじゅうぞう
+  work: 東京喰種トーキョーグール
+  year: 2011
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b88412-sIOJUnIkyFRe.png'
+    page: 'https://anilist.co/character/88412'
+    credit: AniList
+    media: '東京喰種 トーキョーグール / Tokyo Ghoul / 東京喰種[トーキョーグール]√A / Tokyo Ghoul √A / 東京喰種-トーキョーグール-:re / Tokyo Ghoul:re / 東京喰種-トーキョーグール-:re 2 / Tokyo Ghoul:re 2'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-18'
+    作例: 180
+    作画: '1boy 97%'
+  elements:
+    - {id: akame, weight: sub, note: 'danbooru red_eyes 51%', src: danbooru}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 61%（共有 37% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: sword-maiden
@@ -34035,6 +34221,30 @@
     作画: '1boy 100%'
   elements:
     - {id: seifuku, weight: sub, note: 'danbooru school_uniform 100%（作例 1 枚のみ）（共有 16% のため比重を下げた）', src: danbooru, confidence: low}
+  patterns: []
+
+- id: takimoto-hifumi
+  name: 滝本ひふみ
+  kana: たきもとひふみ
+  work: 'NEW GAME!'
+  year: 2013
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b89644-p8wdh7nlI17S.png'
+    page: 'https://anilist.co/character/89644'
+    credit: AniList
+    media: 'ブレンド・S / Blend S / NEW GAME! / NEW GAME!! / NEW GAME! 私、社員旅行って初めてなので… / NEW GAME!: Watashi, Shainryokoutte Hajimete na no de...'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-18'
+    作例: 395
+    作画: '1girl 100%'
+  elements:
+    - {id: chapatsu, weight: sub, note: 'danbooru brown_hair 55%', src: danbooru}
+    - {id: kyonyuu, weight: sub, note: 'danbooru large_breasts 55%', src: danbooru}
+    - {id: ponytail, weight: sub, note: 'danbooru ponytail 54%', src: danbooru}
+    - {id: aome, weight: spice, note: 'danbooru blue_eyes 88%（共有 23% のため比重を下げた）', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 89%（共有 44% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: tamaki-iroha
@@ -35628,6 +35838,29 @@
     - {id: hanyou, weight: sub, note: '資料: 種族は半人間・半サイヤ人（Half-Human, Half-Saiyan）である。', src: gemini}
     - {id: murasaki-gami, weight: sub, note: 'danbooru purple_hair 45%', src: danbooru}
     - {id: aome, weight: spice, note: 'danbooru blue_eyes 59%（共有 23% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: tsugumi-seishirou
+  name: 鶫誠士郎
+  kana: つぐみせいしろう
+  work: ニセコイ
+  year: 2011
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b58885-w07G5SNbFBBW.png'
+    page: 'https://anilist.co/character/58885'
+    credit: AniList
+    media: 'ニセコイ / Nisekoi / ニセコイ： / Nisekoi: / ニセコイ OVA / Nisekoi OVA / ニセコイ: OAD / Nisekoi: OVA'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-18'
+    作例: 129
+    作画: '1girl 100%'
+  elements:
+    - {id: namida-bokuro, weight: core, note: 'danbooru mole_under_eye 63%', src: danbooru}
+    - {id: akame, weight: sub, note: 'danbooru red_eyes 81%（共有 13% のため比重を下げた）', src: danbooru}
+    - {id: aogami, weight: sub, note: 'danbooru blue_hair 84%（共有 8% のため比重を下げた）', src: danbooru}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 88%（共有 37% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: tsujimoto-natsumi
@@ -37621,6 +37854,29 @@
     - {id: seifuku, weight: sub, note: 'danbooru sailor_collar 55%', src: danbooru}
   patterns: []
 
+- id: yagami-kou
+  name: 八神コウ
+  kana: やがみこう
+  work: 'NEW GAME!'
+  year: 2013
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b89642-NLyJWTmHPwMD.jpg'
+    page: 'https://anilist.co/character/89642'
+    credit: AniList
+    media: 'NEW GAME! / NEW GAME!! / NEW GAME! 私、社員旅行って初めてなので… / NEW GAME!: Watashi, Shainryokoutte Hajimete na no de... / NEW GAME! アンソロジーコミック / NEW GAME! Anthology Comic'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-18'
+    作例: 93
+    作画: '1girl 100%'
+  elements:
+    - {id: kinpatsu, weight: sub, note: 'danbooru blonde_hair 100%（共有 16% のため比重を下げた）', src: danbooru}
+    - {id: sakotsu, weight: sub, note: 'danbooru collarbone 40%', src: danbooru, confidence: low}
+    - {id: aome, weight: spice, note: 'danbooru blue_eyes 84%（共有 23% のため比重を下げた）', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 95%（共有 44% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: yagami-light
   name: 夜神月
   kana: やがみらいと
@@ -38302,6 +38558,29 @@
     - {id: shirogami, weight: sub, note: 'danbooru white_hair 70%（共有 9% のため比重を下げた）', src: danbooru}
     - {id: tebukuro, weight: sub, note: 'danbooru gloves 53%', src: danbooru}
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 75%（共有 38% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: yoroizuka-mizore
+  name: 鎧塚みぞれ
+  kana: よろいづかみぞれ
+  work: '響け!ユーフォニアム'
+  year: 2013
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b125960-sUJI3F13pRyr.png'
+    page: 'https://anilist.co/character/125960'
+    credit: AniList
+    media: '響け！ユーフォニアム / Hibike! Euphonium / 響け！ユーフォニアム 2 / Hibike! Euphonium 2 / リズと青い鳥 / Liz to Aoi Tori / 響け！ユーフォニアム３ / Hibike! Euphonium 3 / 劇場版 響け！ユーフォニアム～誓いのフィナーレ～ / Hibike! Euphonium: Chikai no Finale'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-18'
+    作例: 485
+    作画: '1girl 100%'
+  elements:
+    - {id: akame, weight: sub, note: 'danbooru red_eyes 54%', src: danbooru}
+    - {id: aogami, weight: sub, note: 'danbooru blue_hair 44%', src: danbooru, confidence: low}
+    - {id: seifuku, weight: sub, note: 'danbooru school_uniform 53%', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 91%（共有 44% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: yoru-chainsaw-man
