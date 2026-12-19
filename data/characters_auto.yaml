@@ -25483,18 +25483,19 @@
     media: 'ホロのぐらふぃてぃ / Holo no Graffiti / 『ホロライブ・オルタナティブ』 ティザーPVs / HOLOLIVE ALTERNATIVE Teaser PVs / マリン出航！！ / Marine Shukkou!! / ガールズ&パンツァー リボンの武者 / Girls und Panzer: Ribbon no Musha / UMISEA'
   analysis:
     method: danbooru+auto
-    date: '2026-12-05'
-    作例: 6912
+    date: '2026-12-19'
+    作例: 6943
     作画: '1girl 100%'
   elements:
     - {id: erufu, weight: core, note: 'danbooru pointy_ears 83%', src: danbooru}
+    - {id: jingai, weight: core, note: 'danbooru tentacle_hair 76%', src: danbooru}
     - {id: messhu, weight: core, note: 'danbooru multicolored_hair 69%', src: danbooru}
     - {id: murasaki-gami, weight: core, note: 'danbooru purple_hair 75%', src: danbooru}
     - {id: pattsun, weight: core, note: 'danbooru blunt_bangs 63%', src: danbooru}
     - {id: akagami, weight: sub, note: 'danbooru orange_hair 61%（共有 8% のため比重を下げた）', src: danbooru}
     - {id: namida-bokuro, weight: sub, note: 'danbooru mole_under_eye 47%', src: danbooru}
     - {id: aome, weight: spice, note: 'danbooru blue_eyes 42%（共有 23% のため比重を下げた）', src: danbooru, confidence: low}
-    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 74%（共有 44% のため比重を下げた）', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 74%（共有 45% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: nishikata
@@ -27166,15 +27167,16 @@
   summary: （要記入）
   analysis:
     method: danbooru+auto
-    date: '2026-12-07'
+    date: '2026-12-19'
     作例: 439
     作画: '1girl 99%'
   elements:
+    - {id: jingai, weight: core, note: 'danbooru tentacle_hair 82%', src: danbooru}
     - {id: messhu, weight: core, note: 'danbooru multicolored_hair 67%', src: danbooru}
     - {id: namida-bokuro, weight: core, note: 'danbooru mole_under_mouth 68%', src: danbooru}
-    - {id: oukan, weight: core, note: 'danbooru crown 66%', src: danbooru}
+    - {id: oukan, weight: core, note: 'danbooru crown 67%', src: danbooru}
     - {id: kin-no-me, weight: sub, note: 'danbooru yellow_eyes 60%', src: danbooru}
-    - {id: pinku-gami, weight: sub, note: 'danbooru pink_hair 58%', src: danbooru}
+    - {id: pinku-gami, weight: sub, note: 'danbooru pink_hair 57%', src: danbooru}
     - {id: semi-long, weight: sub, note: 'danbooru medium_hair 37%', src: danbooru, confidence: low}
     - {id: shirogami, weight: sub, note: 'danbooru white_hair 45%', src: danbooru}
     - {id: tebukuro, weight: sub, note: 'danbooru gloves 42%', src: danbooru, confidence: low}
@@ -32428,16 +32430,17 @@
   summary: （要記入）
   analysis:
     method: danbooru+auto
-    date: '2026-12-06'
-    作例: 1134
+    date: '2026-12-19'
+    作例: 1137
     作画: '1girl 100%'
   elements:
-    - {id: aogami, weight: core, note: 'danbooru blue_hair 72%', src: danbooru}
+    - {id: jingai, weight: core, note: 'danbooru tentacle_hair 91%', src: danbooru}
     - {id: mekakure, weight: core, note: 'danbooru hair_over_one_eye 69%', src: danbooru}
-    - {id: akame, weight: sub, note: 'danbooru red_eyes 81%（共有 14% のため比重を下げた）', src: danbooru}
+    - {id: akame, weight: sub, note: 'danbooru red_eyes 80%（共有 14% のため比重を下げた）', src: danbooru}
+    - {id: aogami, weight: sub, note: 'danbooru blue_hair 72%（共有 8% のため比重を下げた）', src: danbooru}
     - {id: futomayu, weight: sub, note: 'danbooru thick_eyebrows 36%', src: danbooru, confidence: low}
     - {id: piasu, weight: sub, note: 'danbooru earrings 58%', src: danbooru}
-    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 48%（共有 44% のため比重を下げた）', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 48%（共有 45% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: shizue

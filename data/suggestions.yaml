@@ -22059,30 +22059,28 @@
   new_tag_proposals: []
 - id: ninomae-inanis
   name: 一伊那尓栖
-  date: '2026-12-05'
-  unmapped_danbooru:
-  - tag: tentacle_hair
-    frequency: 0.7584
+  date: '2026-12-19'
+  unmapped_danbooru: []
   near_miss:
   - id: tebukuro
     tag: gloves
-    frequency: 0.2744
+    frequency: 0.2742
     threshold: 0.35
   - id: murasaki-no-me
     tag: purple_eyes
-    frequency: 0.26
+    frequency: 0.2606
     threshold: 0.35
   - id: hinnyuu
     tag: small_breasts
-    frequency: 0.2202
+    frequency: 0.2208
     threshold: 0.5
   - id: kurokami
     tag: black_hair
-    frequency: 0.2038
+    frequency: 0.2026
     threshold: 0.35
   - id: tsubasa
     tag: wings
-    frequency: 0.1714
+    frequency: 0.171
     threshold: 0.35
   new_tag_proposals: []
 - id: nishikata
@@ -23550,16 +23548,12 @@
   new_tag_proposals: []
 - id: pearl-splatoon
   name: パール
-  date: '2026-12-07'
-  unmapped_danbooru:
-  - tag: inkling
-    frequency: 0.8884
-  - tag: tentacle_hair
-    frequency: 0.8178
+  date: '2026-12-19'
+  unmapped_danbooru: []
   near_miss:
   - id: futomayu
     tag: thick_eyebrows
-    frequency: 0.3007
+    frequency: 0.2984
     threshold: 0.35
   - id: tanpatsu
     tag: short_hair
@@ -23571,7 +23565,7 @@
     threshold: 0.35
   - id: pattsun
     tag: blunt_bangs
-    frequency: 0.1754
+    frequency: 0.1777
     threshold: 0.4
   new_tag_proposals: []
 - id: pecorine
@@ -27984,42 +27978,38 @@
   new_tag_proposals: []
 - id: shiver-splatoon
   name: フウカ
-  date: '2026-12-06'
+  date: '2026-12-19'
   unmapped_danbooru:
-  - tag: octoling
-    frequency: 0.9418
-  - tag: tentacle_hair
-    frequency: 0.9101
   - tag: chest_sarashi
-    frequency: 0.4153
+    frequency: 0.4151
   - tag: cephalopod_eyes
-    frequency: 0.4101
+    frequency: 0.4099
   - tag: multiple_earrings
-    frequency: 0.3836
+    frequency: 0.3835
   near_miss:
   - id: sensu
     tag: hand_fan
-    frequency: 0.2734
+    frequency: 0.2735
     threshold: 0.3
   - id: semi-long
     tag: medium_hair
-    frequency: 0.2593
+    frequency: 0.2586
     threshold: 0.35
   - id: keshou
     tag: makeup
-    frequency: 0.2046
+    frequency: 0.204
     threshold: 0.35
   - id: sakotsu
     tag: collarbone
-    frequency: 0.1993
+    frequency: 0.1988
     threshold: 0.35
   - id: hinnyuu
     tag: small_breasts
-    frequency: 0.1764
+    frequency: 0.1768
     threshold: 0.5
   - id: messhu
     tag: multicolored_hair
-    frequency: 0.1596
+    frequency: 0.1592
     threshold: 0.35
   new_tag_proposals: []
 - id: shizue
