@@ -1225,6 +1225,29 @@
     - {id: kurokami, weight: spice, note: 'danbooru black_hair 62%（共有 26% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: amakusa-shino
+  name: 天草シノ
+  kana: あまくさしの
+  work: 生徒会役員共
+  year: 2007
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b32797-Fs04wkaeqwC3.png'
+    page: 'https://anilist.co/character/32797'
+    credit: AniList
+    media: 生徒会役員共 / Seitokai Yakuindomo / 生徒会役員共＊ / Seitokai Yakuindomo＊ / 生徒会役員共 OVA / Seitokai Yakuindomo OVA / 生徒会役員共＊ OVA / Seitokai Yakuindomo＊ OVA / 劇場版 生徒会役員共 / Seitokai Yakuindomo Movie
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-19'
+    作例: 23
+    作画: '1girl 100%'
+  elements:
+    - {id: chairo-no-me, weight: sub, note: 'danbooru brown_eyes 43%', src: danbooru, confidence: low}
+    - {id: seifuku, weight: sub, note: 'danbooru school_uniform 61%（共有 13% のため比重を下げた）', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 91%（共有 45% のため比重を下げた）', src: danbooru}
+    - {id: kurokami, weight: spice, note: 'danbooru black_hair 65%（共有 24% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: amami-haruka
   name: 天海春香
   kana: あまみはるか
@@ -1864,6 +1887,29 @@
     - {id: chapatsu, weight: sub, note: 'danbooru brown_hair 86%（共有 19% のため比重を下げた）', src: danbooru}
     - {id: randoseru, weight: sub, note: 'danbooru randoseru 45%', src: danbooru, confidence: low}
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 81%（共有 38% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: aoba-kokona
+  name: 青羽ここな
+  kana: あおばここな
+  work: ヤマノススメ
+  year: 2013
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b69505-YX09k9a6WapA.png'
+    page: 'https://anilist.co/character/69505'
+    credit: AniList
+    media: 'ヤマノススメ / Yama no Susume / ヤマノススメ セカンドシーズン / Yama no Susume: Second Season / ヤマノススメ サードシーズン / Yama no Susume: Third Season / ヤマノススメ Next Summit / Yama no Susume: Next Summit / ヤマノススメ 壁って怖くないの？ / Yama n'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-19'
+    作例: 171
+    作画: '1girl 100%'
+  elements:
+    - {id: mitsuami, weight: core, note: 'danbooru braid 77%', src: danbooru}
+    - {id: akame, weight: sub, note: 'danbooru red_eyes 51%', src: danbooru}
+    - {id: chapatsu, weight: sub, note: 'danbooru brown_hair 89%（共有 18% のため比重を下げた）', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 95%（共有 45% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: aomine-daiki
@@ -4695,6 +4741,28 @@
     - {id: seifuku, weight: sub, note: 'danbooru school_uniform 55%', src: danbooru}
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 90%（共有 44% のため比重を下げた）', src: danbooru}
     - {id: kurokami, weight: spice, note: 'danbooru black_hair 86%（共有 26% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: chiyoda-momo
+  name: 千代田桃
+  kana: ちよだもも
+  work: まちカドまぞく
+  year: 2014
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b141457-zbvICmxe7kgM.png'
+    page: 'https://anilist.co/character/141457'
+    credit: AniList
+    media: 'まちカドまぞく / Machikado Mazoku / まちカドまぞく 2丁目 / Machikado Mazoku: 2-Choume / まちカドまぞく みに / Machikado Mazoku Mini / まちカドまぞく 2丁目 みに / Machikado Mazoku: 2-Choume Mini'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-19'
+    作例: 437
+    作画: '1girl 100%'
+  elements:
+    - {id: pinku-gami, weight: core, note: 'danbooru pink_hair 86%', src: danbooru}
+    - {id: midori-no-me, weight: sub, note: 'danbooru green_eyes 37%', src: danbooru, confidence: low}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 51%（共有 37% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: chloe-von-einzbern
@@ -9322,6 +9390,30 @@
     - {id: kurokami, weight: spice, note: 'danbooru black_hair 57%（共有 26% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: hagimura-suzu
+  name: 萩村スズ
+  kana: はぎむらすず
+  work: 生徒会役員共
+  year: 2007
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b32799-Joy6EzMkPeRE.png'
+    page: 'https://anilist.co/character/32799'
+    credit: AniList
+    media: 生徒会役員共 / Seitokai Yakuindomo / 生徒会役員共＊ / Seitokai Yakuindomo＊ / 生徒会役員共 OVA / Seitokai Yakuindomo OVA / 生徒会役員共＊ OVA / Seitokai Yakuindomo＊ OVA / 劇場版 生徒会役員共 / Seitokai Yakuindomo Movie
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-19'
+    作例: 46
+    作画: '1girl 100%'
+  elements:
+    - {id: twintail, weight: core, note: 'danbooru twintails 93%', src: danbooru}
+    - {id: kin-no-me, weight: sub, note: 'danbooru yellow_eyes 39%', src: danbooru, confidence: low}
+    - {id: kinpatsu, weight: sub, note: 'danbooru blonde_hair 85%（共有 16% のため比重を下げた）', src: danbooru}
+    - {id: seifuku, weight: sub, note: 'danbooru school_uniform 61%（共有 13% のため比重を下げた）', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 61%（共有 45% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: haibara-ai
   name: 灰原哀
   kana: はいばらあい
@@ -11331,6 +11423,30 @@
     - {id: koushinchou, weight: spice, note: '資料: プロフィールに「身長は173cm超」との記述があるため。', src: gemini}
     - {id: kurokami, weight: spice, note: 'danbooru black_hair 100%（作例 4 枚のみ）（共有 26% のため比重を下げた）', src: danbooru, confidence: low}
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 100%（作例 4 枚のみ）（共有 38% のため比重を下げた）', src: danbooru, confidence: low}
+  patterns: []
+
+- id: hodaka-natsumi
+  name: 帆高夏海
+  kana: ほだかなつみ
+  work: 放課後ていぼう日誌
+  year: 2017
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b155608-qLvVutwWq1lj.png'
+    page: 'https://anilist.co/character/155608'
+    credit: AniList
+    media: 放課後ていぼう日誌 / Houkago Teibou Nisshi
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-19'
+    作例: 72
+    作画: '1girl 100%'
+  elements:
+    - {id: sakotsu, weight: sub, note: 'danbooru collarbone 39%', src: danbooru, confidence: low}
+    - {id: yaeba, weight: sub, note: 'danbooru fang 51%', src: danbooru}
+    - {id: aome, weight: spice, note: 'danbooru blue_eyes 81%（共有 23% のため比重を下げた）', src: danbooru}
+    - {id: kurokami, weight: spice, note: 'danbooru black_hair 76%（共有 24% のため比重を下げた）', src: danbooru}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 82%（共有 37% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: holo
@@ -18718,6 +18834,29 @@
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 68%（共有 38% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: kuraue-hinata
+  name: 倉上ひなた
+  kana: くらうえひなた
+  work: ヤマノススメ
+  year: 2013
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b69503-StrvAv5f0wZf.png'
+    page: 'https://anilist.co/character/69503'
+    credit: AniList
+    media: '上伊那ぼたん、酔へる姿は百合の花 / Kamiina Botan, Yoeru Sugata wa Yuri no Hana / ヤマノススメ / Yama no Susume / ヤマノススメ セカンドシーズン / Yama no Susume: Second Season / ヤマノススメ サードシーズン / Yama no Susume: Third Season / ヤマノススメ Next'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-19'
+    作例: 193
+    作画: '1girl 100%'
+  elements:
+    - {id: murasaki-no-me, weight: core, note: 'danbooru purple_eyes 75%', src: danbooru}
+    - {id: twintail, weight: core, note: 'danbooru twintails 88%', src: danbooru}
+    - {id: kurokami, weight: spice, note: 'danbooru black_hair 87%（共有 24% のため比重を下げた）', src: danbooru}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 48%（共有 37% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: kureiji-ollie
   name: クレイジー・オリー
   kana: くれいじーおりー
@@ -18816,6 +18955,29 @@
     - {id: murasaki-no-me, weight: core, note: 'danbooru purple_eyes 75%', src: danbooru}
     - {id: kyonyuu, weight: sub, note: 'danbooru large_breasts 70%（共有 8% のため比重を下げた）', src: danbooru}
     - {id: murasaki-gami, weight: sub, note: 'danbooru purple_hair 57%', src: danbooru}
+  patterns: []
+
+- id: kuroiwa-yuuki
+  name: 黒岩悠希
+  kana: くろいわゆうき
+  work: 放課後ていぼう日誌
+  year: 2017
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b155607-mgWRSbf1gMnz.png'
+    page: 'https://anilist.co/character/155607'
+    credit: AniList
+    media: 放課後ていぼう日誌 / Houkago Teibou Nisshi
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-19'
+    作例: 44
+    作画: '1girl 100%'
+  elements:
+    - {id: chairo-no-me, weight: sub, note: 'danbooru brown_eyes 57%', src: danbooru}
+    - {id: chapatsu, weight: sub, note: 'danbooru brown_hair 86%（共有 18% のため比重を下げた）', src: danbooru}
+    - {id: seifuku, weight: sub, note: 'danbooru school_uniform 70%（共有 13% のため比重を下げた）', src: danbooru}
+    - {id: twintail, weight: sub, note: 'danbooru twintails 45%', src: danbooru}
   patterns: []
 
 - id: kurokami-medaka
@@ -29068,6 +29230,31 @@
     - {id: tebukuro, weight: sub, note: 'danbooru gloves 41%', src: danbooru, confidence: low}
   patterns: []
 
+- id: ryu-lion
+  name: リュー・リオン
+  kana: りゅーりおん
+  work: ダンジョンに出会いを求めるのは間違っているだろうか
+  year: 2013
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b88890-lJFKK5czkH9E.jpg'
+    page: 'https://anilist.co/character/88890'
+    credit: AniList
+    media: ダンジョンに出会いを求めるのは間違っているだろうか / Dungeon ni Deai wo Motomeru no wa Machigatteiru Darou ka / ダンジョンに出会いを求めるのは間違っているだろうかⅡ / Dungeon ni Deai wo Motomeru no wa Machigatteiru Darou ka II / ダンジョンに出会いを求めるのは間違っているだ
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-19'
+    作例: 283
+    作画: '1girl 100%'
+  elements:
+    - {id: erufu, weight: core, note: 'danbooru pointy_ears 96%', src: danbooru}
+    - {id: kinpatsu, weight: sub, note: 'danbooru blonde_hair 55%', src: danbooru}
+    - {id: midorigami, weight: sub, note: 'danbooru green_hair 39%', src: danbooru, confidence: low}
+    - {id: tebukuro, weight: sub, note: 'danbooru gloves 42%', src: danbooru, confidence: low}
+    - {id: aome, weight: spice, note: 'danbooru blue_eyes 84%（共有 23% のため比重を下げた）', src: danbooru}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 55%（共有 37% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: ryu-sf
   name: リュウ
   kana: りゅう
@@ -36299,6 +36486,30 @@
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 93%（共有 38% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: tsurugi-hina
+  name: 鶴木陽渚
+  kana: つるぎひな
+  work: 放課後ていぼう日誌
+  year: 2017
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b155605-ijUjUOyRAqFj.png'
+    page: 'https://anilist.co/character/155605'
+    credit: AniList
+    media: 放課後ていぼう日誌 / Houkago Teibou Nisshi
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-19'
+    作例: 20
+    作画: '1girl 100%'
+  elements:
+    - {id: chairo-no-me, weight: sub, note: 'danbooru brown_eyes 80%（共有 11% のため比重を下げた）', src: danbooru}
+    - {id: chapatsu, weight: sub, note: 'danbooru brown_hair 80%（共有 18% のため比重を下げた）', src: danbooru}
+    - {id: pattsun, weight: sub, note: 'danbooru blunt_bangs 40%', src: danbooru, confidence: low}
+    - {id: seifuku, weight: sub, note: 'danbooru school_uniform 75%（共有 13% のため比重を下げた）', src: danbooru}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 80%（共有 37% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: tsurumaru-kuninaga
   name: 鶴丸国永
   kana: つるまるくになが
@@ -38566,6 +38777,29 @@
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 73%（共有 44% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: yasuhara-ema
+  name: 安原絵麻
+  kana: やすはらえま
+  work: SHIROBAKO
+  year: 2014
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/88653-M6AsX8k4aEM6.jpg'
+    page: 'https://anilist.co/character/88653'
+    credit: AniList
+    media: 'SHIROBAKO / 劇場版 SHIROBAKO / SHIROBAKO Movie / SHIROBAKO ～上山高校アニメーション同好会～ / SHIROBAKO: Kaminoyama Koukou Animation Doukoukai'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-19'
+    作例: 79
+    作画: '1girl 100%'
+  elements:
+    - {id: twintail, weight: core, note: 'danbooru twintails 84%', src: danbooru}
+    - {id: midori-no-me, weight: sub, note: 'danbooru green_eyes 73%（共有 9% のため比重を下げた）', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 61%（共有 45% のため比重を下げた）', src: danbooru}
+    - {id: kurokami, weight: spice, note: 'danbooru black_hair 82%（共有 24% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: yato-noragami
   name: 夜ト
   kana: やと
@@ -38909,6 +39143,35 @@
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 50%（作例 2 枚のみ）（共有 38% のため比重を下げた）', src: danbooru, confidence: low}
   patterns: []
 
+- id: yoshida-yuuko
+  name: 吉田優子
+  kana: よしだゆうこ
+  work: まちカドまぞく
+  year: 2014
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b141461-5ZkxFDzP408S.png'
+    page: 'https://anilist.co/character/141461'
+    credit: AniList
+    media: 'まちカドまぞく / Machikado Mazoku / まちカドまぞく 2丁目 / Machikado Mazoku: 2-Choume / まちカドまぞく みに / Machikado Mazoku Mini / まちカドまぞく 2丁目 みに / Machikado Mazoku: 2-Choume Mini'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-19'
+    作例: 1320
+    作画: '1girl 100%'
+  elements:
+    - {id: ahoge, weight: core, note: 'danbooru ahoge 66%', src: danbooru}
+    - {id: akuma, weight: core, note: 'danbooru demon_girl 93%', src: danbooru}
+    - {id: jingai, weight: core, note: 'danbooru horns 96%', src: danbooru}
+    - {id: shippo, weight: core, note: 'danbooru tail 85%', src: danbooru}
+    - {id: tsuno, weight: core, note: 'danbooru horns 96%', src: danbooru}
+    - {id: akagami, weight: sub, note: 'danbooru red_hair 37%', src: danbooru, confidence: low}
+    - {id: chairo-no-me, weight: sub, note: 'danbooru brown_eyes 53%', src: danbooru}
+    - {id: chapatsu, weight: sub, note: 'danbooru brown_hair 53%', src: danbooru}
+    - {id: yaeba, weight: sub, note: 'danbooru fang 38%', src: danbooru, confidence: low}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 92%（共有 45% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: yoshikawa-yuki
   name: 吉川由紀
   kana: よしかわゆき
@@ -39109,6 +39372,28 @@
     - {id: sakadachi-gami, weight: sub, note: 'danbooru spiked_hair 35%', src: danbooru, confidence: low}
     - {id: sakotsu, weight: sub, note: 'danbooru collarbone 46%', src: danbooru}
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 51%（共有 38% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: yukimura-aoi
+  name: 雪村あおい
+  kana: ゆきむらあおい
+  work: ヤマノススメ
+  year: 2013
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b69499-9VY5YTnspIxw.png'
+    page: 'https://anilist.co/character/69499'
+    credit: AniList
+    media: '上伊那ぼたん、酔へる姿は百合の花 / Kamiina Botan, Yoeru Sugata wa Yuri no Hana / ヤマノススメ / Yama no Susume / ヤマノススメ セカンドシーズン / Yama no Susume: Second Season / ヤマノススメ サードシーズン / Yama no Susume: Third Season / ヤマノススメ Next'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-19'
+    作例: 318
+    作画: '1girl 100%'
+  elements:
+    - {id: midori-no-me, weight: sub, note: 'danbooru green_eyes 85%（共有 9% のため比重を下げた）', src: danbooru}
+    - {id: shirogami, weight: sub, note: 'danbooru grey_hair 61%（共有 11% のため比重を下げた）', src: danbooru}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 75%（共有 37% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: yukimura-chizuru
