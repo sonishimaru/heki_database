@@ -13623,3 +13623,242 @@ characters:
     anilist: Shino Amakusa
   #
   # 下限落ち: karanomori_shion 10（唐之杜志恩、PSYCHO-PASS）
+
+  # --- 107期目。131巡目の補充。18 作品から 34 件の母数を測り 33 件が下限 12 を
+  # 越えた。日常もの・部活ものは主要人物の母数が十分ある。
+  - id: yukimura-aoi
+    name: 雪村あおい
+    kana: ゆきむらあおい
+    work: ヤマノススメ
+    year: 2013
+    danbooru: yukimura_aoi
+    anilist: Aoi Yukimura
+  - id: kuraue-hinata
+    name: 倉上ひなた
+    kana: くらうえひなた
+    work: ヤマノススメ
+    year: 2013
+    danbooru: kuraue_hinata
+    anilist: Hinata Kuraue
+  - id: aoba-kokona
+    name: 青羽ここな
+    kana: あおばここな
+    work: ヤマノススメ
+    year: 2013
+    danbooru: aoba_kokona
+    anilist: Kokona Aoba
+  - id: hodaka-natsumi
+    name: 帆高夏海
+    kana: ほだかなつみ
+    work: 放課後ていぼう日誌
+    year: 2017
+    danbooru: hodaka_natsumi
+    anilist: Natsumi Hodaka
+  - id: tsurugi-hina
+    name: 鶴木陽渚
+    kana: つるぎひな
+    work: 放課後ていぼう日誌
+    year: 2017
+    danbooru: tsurugi_hina
+    anilist: Hina Tsurugi
+  - id: kuroiwa-yuuki
+    name: 黒岩悠希
+    kana: くろいわゆうき
+    work: 放課後ていぼう日誌
+    year: 2017
+    danbooru: kuroiwa_yuuki
+    anilist: Yuuki Kuroiwa
+  - id: yoshida-yuuko
+    name: 吉田優子
+    kana: よしだゆうこ
+    work: まちカドまぞく
+    year: 2014
+    danbooru: yoshida_yuuko
+    anilist: Yuuko Yoshida
+  - id: chiyoda-momo
+    name: 千代田桃
+    kana: ちよだもも
+    work: まちカドまぞく
+    year: 2014
+    danbooru: chiyoda_momo
+    anilist: Momo Chiyoda
+  - id: lilith-machikado
+    name: リリス
+    kana: りりす
+    work: まちカドまぞく
+    year: 2014
+    danbooru: lilith_(machikado_mazoku)
+  - id: yoshinaga-koi
+    name: 吉永恋
+    kana: よしながこい
+    work: スローループ
+    year: 2018
+    danbooru: yoshinaga_koi
+    anilist: Koi Yoshinaga
+  - id: minagi-koharu
+    name: 海凪小春
+    kana: みなぎこはる
+    work: スローループ
+    year: 2018
+    danbooru: minagi_koharu
+    anilist: Koharu Minagi
+  - id: minagi-hiyori
+    name: 海凪ひより
+    kana: みなぎひより
+    work: スローループ
+    year: 2018
+    danbooru: minagi_hiyori
+    anilist: Hiyori Minagi
+
+  # --- 108期目
+  - id: himesaka-noa
+    name: 姫坂乃愛
+    kana: ひめさかのあ
+    work: 私に天使が舞い降りた！
+    year: 2016
+    danbooru: himesaka_noa
+    anilist: Noa Himesaka
+  - id: shirosaki-hana
+    name: 白咲花
+    kana: しろさきはな
+    work: 私に天使が舞い降りた！
+    year: 2016
+    danbooru: shirosaki_hana
+    anilist: Hana Shirosaki
+  - id: hoshino-miyako-wataten
+    name: 星野みやこ
+    kana: ほしのみやこ
+    work: 私に天使が舞い降りた！
+    year: 2016
+    danbooru: hoshino_miyako_(wataten)
+    anilist: Miyako Hoshino
+  - id: olivia-asobi
+    name: オリヴィア
+    kana: おりヴぃあ
+    work: あそびあそばせ
+    year: 2015
+    danbooru: olivia_(asobi_asobase)
+  - id: honda-hanako
+    name: 本田華子
+    kana: ほんだはなこ
+    work: あそびあそばせ
+    year: 2015
+    danbooru: honda_hanako
+    anilist: Hanako Honda
+  - id: nomura-kasumi
+    name: 野村香純
+    kana: のむらかすみ
+    work: あそびあそばせ
+    year: 2015
+    danbooru: nomura_kasumi
+    anilist: Kasumi Nomura
+  - id: kotegawa-chisa
+    name: 古手川千紗
+    kana: こてがわちさ
+    work: ぐらんぶる
+    year: 2014
+    danbooru: kotegawa_chisa
+    anilist: Chisa Kotegawa
+  - id: hamaoka-azusa
+    name: 浜岡梓
+    kana: はまおかあずさ
+    work: ぐらんぶる
+    year: 2014
+    danbooru: hamaoka_azusa
+    anilist: Azusa Hamaoka
+  - id: yuzaki-tsukasa
+    name: 由崎司
+    kana: ゆざきつかさ
+    work: トニカクカワイイ
+    year: 2018
+    danbooru: yuzaki_tsukasa
+    anilist: Tsukasa Yuzaki
+  - id: minase-nagisa
+    name: 水瀬渚
+    kana: みなせなぎさ
+    work: カノジョも彼女
+    year: 2020
+    danbooru: minase_nagisa
+    anilist: Nagisa Minase
+  - id: saki-saki
+    name: 佐木咲
+    kana: さきさき
+    work: カノジョも彼女
+    year: 2020
+    danbooru: saki_saki_(kanojo_mo_kanojo)
+    anilist: Saki Saki
+  - id: hoshizaki-rika
+    name: 星崎梨香
+    kana: ほしざきりか
+    work: カノジョも彼女
+    year: 2020
+    danbooru: hoshizaki_rika_(kanojo_mo_kanojo)
+    anilist: Rika Hoshizaki
+
+  # --- 109期目
+  - id: sakurasawa-sumi
+    name: 桜沢墨
+    kana: さくらさわすみ
+    work: 彼女、お借りします
+    year: 2017
+    danbooru: sakurasawa_sumi
+    anilist: Sumi Sakurasawa
+  - id: yaemori-mini
+    name: 八重森みに
+    kana: やえもりみに
+    work: 彼女、お借りします
+    year: 2017
+    danbooru: yaemori_mini
+    anilist: Mini Yaemori
+  - id: hinami-aoi
+    name: 日南葵
+    kana: ひなみあおい
+    work: 弱キャラ友崎くん
+    year: 2016
+    danbooru: hinami_aoi
+    anilist: Aoi Hinami
+  - id: nanami-minami
+    name: 七海みなみ
+    kana: ななみみなみ
+    work: 弱キャラ友崎くん
+    year: 2016
+    danbooru: nanami_minami
+    anilist: Minami Nanami
+  - id: kikuchi-fuuka
+    name: 菊池風香
+    kana: きくちふうか
+    work: 弱キャラ友崎くん
+    year: 2016
+    danbooru: kikuchi_fuuka
+    anilist: Fuuka Kikuchi
+  - id: ogiwara-sayu
+    name: 荻原沙優
+    kana: おぎわらさゆ
+    work: ひげを剃る。そして女子高生を拾う。
+    year: 2017
+    danbooru: ogiwara_sayu
+    anilist: Sayu Ogiwara
+  - id: yaguchi-yatora
+    name: 矢口八虎
+    kana: やぐちやとら
+    work: ブルーピリオド
+    year: 2017
+    danbooru: yaguchi_yatora
+    anilist: Yatora Yaguchi
+  - id: hashida-haruka
+    name: 橋田悠
+    kana: はしだはるか
+    work: ブルーピリオド
+    year: 2017
+    danbooru: hashida_haruka
+    anilist: Haruka Hashida
+  - id: ayukawa-ryuuji
+    name: 鮎川龍二
+    kana: あゆかわりゅうじ
+    work: ブルーピリオド
+    year: 2017
+    danbooru: ayukawa_ryuuji
+    anilist: Ryuuji Ayukawa
+  #
+  # 下限落ち: kotegawa_nanaka 1（古手川奈々華、ぐらんぶる）
+

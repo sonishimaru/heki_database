@@ -323,8 +323,13 @@ elements:
   jingai:
     # 121巡目に merfolk・head_fins を足した。mermaid・fins で既に付いている
     # 2 名（アンダイン・わかさぎ姫）の重複報告を黙らせるためで、実例は増えない。
+    # 131巡目に tentacle_hair を足した。一伊那尓栖 0.76・パール 0.82・
+    # フウカ 0.91 の 3 作品。121・123巡目は「触手髪」に通り語が無いという
+    # 理由で見出し語にしなかったが、新しい語を立てなくても、触手の髪は
+    # 「人でない部分」そのものなので傘の語で足りる。3 名とも 人外 を
+    # 持っていなかった。
     tags: [horns, monster_girl, slime_girl, lamia, mermaid, merfolk, red_horns, cone_horns, goat_horns, green_skin, antennae, crystal_hair,
-        single_horn, black_horns, antlers, shark_girl, fins, head_fins]
+        single_horn, black_horns, antlers, shark_girl, fins, head_fins, tentacle_hair]
   jinzou:
     tags: [android, robot, robot_joints, mechanical_parts, doll_joints, joints, cyborg, mechanical_magical_girl]
 
