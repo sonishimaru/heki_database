@@ -9530,6 +9530,31 @@
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 65%（共有 38% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: hamaoka-azusa
+  name: 浜岡梓
+  kana: はまおかあずさ
+  work: ぐらんぶる
+  year: 2014
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b123180-ryixZDXI8Wwe.png'
+    page: 'https://anilist.co/character/123180'
+    credit: AniList
+    media: ぐらんぶる / Grand Blue / ぐらんぶる Season 2 / Grand Blue Season 2 / ぐらんぶる Season 3 / Grand Blue Season 3 / ぐらんぶる Season 4 / Grand Blue Season 4
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-19'
+    作例: 12
+    作画: '1girl 100%'
+  elements:
+    - {id: murasaki-gami, weight: core, note: 'danbooru purple_hair 100%', src: danbooru}
+    - {id: murasaki-no-me, weight: core, note: 'danbooru purple_eyes 83%', src: danbooru}
+    - {id: kyonyuu, weight: sub, note: 'danbooru large_breasts 75%（共有 9% のため比重を下げた）', src: danbooru}
+    - {id: sakotsu, weight: sub, note: 'danbooru collarbone 42%', src: danbooru, confidence: low}
+    - {id: semi-long, weight: sub, note: 'danbooru medium_hair 50%', src: danbooru}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 50%（共有 37% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: han-sooyoung
   name: ハン・スヨン
   kana: はんすよん
@@ -10881,6 +10906,28 @@
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 81%（共有 38% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: himesaka-noa
+  name: 姫坂乃愛
+  kana: ひめさかのあ
+  work: 私に天使が舞い降りた！
+  year: 2016
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b131480-rVQJcpqGfcbJ.png'
+    page: 'https://anilist.co/character/131480'
+    credit: AniList
+    media: '私に天使が舞い降りた！ / Watashi ni Tenshi ga Maiorita! / 私に天使が舞い降りた！OVA / Watashi ni Tenshi ga Maiorita! OVA / 私に天使が舞い降りた！プレシャス・フレンズ / Watashi ni Tenshi ga Maiorita!: Precious Friends'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-19'
+    作例: 524
+    作画: '1girl 100%'
+  elements:
+    - {id: kinpatsu, weight: sub, note: 'danbooru blonde_hair 97%（共有 16% のため比重を下げた）', src: danbooru}
+    - {id: midori-no-me, weight: sub, note: 'danbooru green_eyes 74%（共有 9% のため比重を下げた）', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 88%（共有 45% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: himiko-fate
   name: 卑弥呼
   kana: ひみこ
@@ -11480,6 +11527,31 @@
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 93%（共有 44% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: honda-hanako
+  name: 本田華子
+  kana: ほんだはなこ
+  work: あそびあそばせ
+  year: 2015
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b126452-nYd3UoOQqk3n.png'
+    page: 'https://anilist.co/character/126452'
+    credit: AniList
+    media: あそびあそばせ / Asobi Asobase / あそびあそばせ (OAD) / Asobi Asobase OVA / あそびあそばせ ミニアニメ / Asobi Asobase Mini Anime
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-19'
+    作例: 16
+    作画: '1girl 100%'
+  elements:
+    - {id: twintail, weight: core, note: 'danbooru twintails 88%', src: danbooru}
+    - {id: chairo-no-me, weight: sub, note: 'danbooru brown_eyes 75%（共有 12% のため比重を下げた）', src: danbooru}
+    - {id: chapatsu, weight: sub, note: 'danbooru brown_hair 38%', src: danbooru, confidence: low}
+    - {id: seifuku, weight: sub, note: 'danbooru school_uniform 62%（共有 14% のため比重を下げた）', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 88%（共有 45% のため比重を下げた）', src: danbooru}
+    - {id: kurokami, weight: spice, note: 'danbooru black_hair 62%（共有 24% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: honda-tooru
   name: 本田透
   kana: ほんだとおる
@@ -11823,6 +11895,29 @@
     - {id: yaeba, weight: sub, note: 'danbooru fang 38%', src: danbooru, confidence: low}
     - {id: aome, weight: spice, note: 'danbooru blue_eyes 70%（共有 23% のため比重を下げた）', src: danbooru}
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 83%（共有 44% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: hoshino-miyako-wataten
+  name: 星野みやこ
+  kana: ほしのみやこ
+  work: 私に天使が舞い降りた！
+  year: 2016
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b131475-fxJuXXBhL86D.png'
+    page: 'https://anilist.co/character/131475'
+    credit: AniList
+    media: '私に天使が舞い降りた！ / Watashi ni Tenshi ga Maiorita! / 私に天使が舞い降りた！OVA / Watashi ni Tenshi ga Maiorita! OVA / 私に天使が舞い降りた！プレシャス・フレンズ / Watashi ni Tenshi ga Maiorita!: Precious Friends'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-19'
+    作例: 281
+    作画: '1girl 100%'
+  elements:
+    - {id: mekakure, weight: core, note: 'danbooru hair_over_one_eye 73%', src: danbooru}
+    - {id: akame, weight: sub, note: 'danbooru red_eyes 46%', src: danbooru}
+    - {id: chapatsu, weight: sub, note: 'danbooru brown_hair 75%（共有 19% のため比重を下げた）', src: danbooru}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 64%（共有 37% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: hoshino-ruby
@@ -18365,6 +18460,30 @@
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 51%（共有 44% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: kotegawa-chisa
+  name: 古手川千紗
+  kana: こてがわちさ
+  work: ぐらんぶる
+  year: 2014
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b123181-t0pV6LtaDUf6.png'
+    page: 'https://anilist.co/character/123181'
+    credit: AniList
+    media: ぐらんぶる / Grand Blue / ぐらんぶる Season 2 / Grand Blue Season 2 / ぐらんぶる Season 3 / Grand Blue Season 3 / ぐらんぶる Season 4 / Grand Blue Season 4
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-19'
+    作例: 39
+    作画: '1girl 100%'
+  elements:
+    - {id: chairo-no-me, weight: sub, note: 'danbooru brown_eyes 67%（共有 12% のため比重を下げた）', src: danbooru}
+    - {id: chapatsu, weight: sub, note: 'danbooru brown_hair 82%（共有 19% のため比重を下げた）', src: danbooru}
+    - {id: kusekke, weight: sub, note: 'danbooru hair_between_eyes 56%', src: danbooru}
+    - {id: sakotsu, weight: sub, note: 'danbooru collarbone 38%', src: danbooru, confidence: low}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 67%（共有 37% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: kotobuki-tsumugi
   name: 琴吹紬
   kana: ことぶきつむぎ
@@ -19917,6 +20036,27 @@
     - {id: tsubasa, weight: core, note: 'danbooru wings 94%', src: danbooru}
     - {id: akame, weight: sub, note: 'danbooru red_eyes 62%（共有 14% のため比重を下げた）', src: danbooru}
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 80%（共有 38% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: lilith-machikado
+  name: リリス
+  kana: りりす
+  work: まちカドまぞく
+  year: 2014
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-19'
+    作例: 378
+    作画: '1girl 100%'
+  elements:
+    - {id: ahoge, weight: core, note: 'danbooru ahoge 75%', src: danbooru}
+    - {id: akuma, weight: core, note: 'danbooru demon_tail 89%', src: danbooru}
+    - {id: jingai, weight: core, note: 'danbooru horns 95%', src: danbooru}
+    - {id: shippo, weight: core, note: 'danbooru tail 92%', src: danbooru}
+    - {id: tsuno, weight: core, note: 'danbooru horns 95%', src: danbooru}
+    - {id: murasaki-no-me, weight: sub, note: 'danbooru purple_eyes 35%', src: danbooru, confidence: low}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 95%（共有 45% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: lillie
@@ -22154,6 +22294,53 @@
     - {id: chapatsu, weight: sub, note: 'danbooru brown_hair 88%（共有 19% のため比重を下げた）', src: danbooru}
     - {id: kyonyuu, weight: sub, note: 'danbooru large_breasts 58%', src: danbooru}
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 76%（共有 38% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: minagi-hiyori
+  name: 海凪ひより
+  kana: みなぎひより
+  work: スローループ
+  year: 2018
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b200960-LX7duE9rhNgW.png'
+    page: 'https://anilist.co/character/200960'
+    credit: AniList
+    media: スローループ / Slow Loop
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-19'
+    作例: 31
+    作画: '1girl 100%'
+  elements:
+    - {id: aome, weight: spice, note: 'danbooru blue_eyes 90%（共有 23% のため比重を下げた）', src: danbooru}
+    - {id: kurokami, weight: spice, note: 'danbooru black_hair 61%（共有 24% のため比重を下げた）', src: danbooru}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 39%（共有 37% のため比重を下げた）', src: danbooru, confidence: low}
+  patterns: []
+
+- id: minagi-koharu
+  name: 海凪小春
+  kana: みなぎこはる
+  work: スローループ
+  year: 2018
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b200959-BiI8OiuSETnf.png'
+    page: 'https://anilist.co/character/200959'
+    credit: AniList
+    media: スローループ / Slow Loop
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-19'
+    作例: 52
+    作画: '1girl 100%'
+  elements:
+    - {id: twintail, weight: core, note: 'danbooru two_side_up 62%', src: danbooru}
+    - {id: akame, weight: sub, note: 'danbooru red_eyes 56%', src: danbooru}
+    - {id: chapatsu, weight: sub, note: 'danbooru brown_hair 54%', src: danbooru}
+    - {id: kinpatsu, weight: sub, note: 'danbooru blonde_hair 38%', src: danbooru, confidence: low}
+    - {id: kusekke, weight: sub, note: 'danbooru hair_between_eyes 56%', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 79%（共有 45% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: minami-kotori
@@ -25903,6 +26090,31 @@
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 79%（共有 43% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: nomura-kasumi
+  name: 野村香純
+  kana: のむらかすみ
+  work: あそびあそばせ
+  year: 2015
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b126453-Wqc4UCMocWbq.png'
+    page: 'https://anilist.co/character/126453'
+    credit: AniList
+    media: あそびあそばせ / Asobi Asobase / あそびあそばせ (OAD) / Asobi Asobase OVA / あそびあそばせ ミニアニメ / Asobi Asobase Mini Anime
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-19'
+    作例: 14
+    作画: '1girl 100%'
+  elements:
+    - {id: megane, weight: core, note: 'danbooru glasses 100%', src: danbooru}
+    - {id: chairo-no-me, weight: sub, note: 'danbooru brown_eyes 57%', src: danbooru}
+    - {id: kyonyuu, weight: sub, note: 'danbooru large_breasts 50%', src: danbooru}
+    - {id: sakotsu, weight: sub, note: 'danbooru collarbone 36%', src: danbooru, confidence: low}
+    - {id: kurokami, weight: spice, note: 'danbooru black_hair 71%（共有 24% のため比重を下げた）', src: danbooru}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 93%（共有 37% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: nonna
   name: ノンナ
   kana: のんな
@@ -26461,6 +26673,24 @@
     - {id: buki, weight: sub, note: 'danbooru weapon 38%', src: danbooru, confidence: low}
     - {id: aome, weight: spice, note: 'danbooru blue_eyes 50%（共有 23% のため比重を下げた）', src: danbooru}
     - {id: kurokami, weight: spice, note: 'danbooru black_hair 75%（共有 26% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: olivia-asobi
+  name: オリヴィア
+  kana: おりヴぃあ
+  work: あそびあそばせ
+  year: 2015
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-19'
+    作例: 33
+    作画: '1girl 100%'
+  elements:
+    - {id: kinpatsu, weight: sub, note: 'danbooru blonde_hair 100%（共有 16% のため比重を下げた）', src: danbooru}
+    - {id: seifuku, weight: sub, note: 'danbooru school_uniform 58%', src: danbooru}
+    - {id: aome, weight: spice, note: 'danbooru blue_eyes 79%（共有 23% のため比重を下げた）', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 82%（共有 45% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: omori
@@ -32391,6 +32621,30 @@
     - {id: semi-long, weight: sub, note: 'danbooru medium_hair 50%', src: danbooru}
     - {id: shirogami, weight: sub, note: 'danbooru grey_hair 88%（共有 9% のため比重を下げた）', src: danbooru}
     - {id: aome, weight: spice, note: 'danbooru blue_eyes 83%（共有 23% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: shirosaki-hana
+  name: 白咲花
+  kana: しろさきはな
+  work: 私に天使が舞い降りた！
+  year: 2016
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b131476-HRfGimXhxPBW.png'
+    page: 'https://anilist.co/character/131476'
+    credit: AniList
+    media: '私に天使が舞い降りた！ / Watashi ni Tenshi ga Maiorita! / 私に天使が舞い降りた！OVA / Watashi ni Tenshi ga Maiorita! OVA / 私に天使が舞い降りた！プレシャス・フレンズ / Watashi ni Tenshi ga Maiorita!: Precious Friends'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-19'
+    作例: 327
+    作画: '1girl 100%'
+  elements:
+    - {id: kusekke, weight: sub, note: 'danbooru hair_between_eyes 56%', src: danbooru}
+    - {id: seifuku, weight: sub, note: 'danbooru school_uniform 31%', src: danbooru, confidence: low}
+    - {id: aome, weight: spice, note: 'danbooru blue_eyes 64%（共有 23% のため比重を下げた）', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 94%（共有 45% のため比重を下げた）', src: danbooru}
+    - {id: kurokami, weight: spice, note: 'danbooru black_hair 88%（共有 24% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: shishio-makoto
@@ -39193,6 +39447,30 @@
     作画: '1girl 100%'
   elements:
     - {id: seifuku, weight: sub, note: 'danbooru school_uniform 44%', src: danbooru, confidence: low}
+  patterns: []
+
+- id: yoshinaga-koi
+  name: 吉永恋
+  kana: よしながこい
+  work: スローループ
+  year: 2018
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b202956-lF7ofdyWHzZi.png'
+    page: 'https://anilist.co/character/202956'
+    credit: AniList
+    media: スローループ / Slow Loop
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-19'
+    作例: 66
+    作画: '1girl 100%'
+  elements:
+    - {id: murasaki-no-me, weight: core, note: 'danbooru purple_eyes 85%', src: danbooru}
+    - {id: chapatsu, weight: sub, note: 'danbooru brown_hair 38%', src: danbooru, confidence: low}
+    - {id: shirogami, weight: sub, note: 'danbooru grey_hair 45%', src: danbooru}
+    - {id: twintail, weight: sub, note: 'danbooru twintails 55%', src: danbooru}
+    - {id: yaeba, weight: sub, note: 'danbooru fang 39%', src: danbooru, confidence: low}
   patterns: []
 
 - id: yoshioka-futaba
