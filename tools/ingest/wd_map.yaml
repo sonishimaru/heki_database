@@ -523,7 +523,9 @@ elements:
     threshold: 0.3
     note: 手に持つものなので指輪・扇子と同じ扱い。獄寺隼人 0.3421 が 0.35 のすぐ下
   keshou:
-    tags: [lipstick, makeup, red_lips, eyeliner]
+    # 131巡目に blue_lips を足した（桃喰綺羅莉 0.40・ウルボザ 0.77。どちらも
+    # 既に 化粧 を持っているので実例は増えない。報告を黙らせるため）。
+    tags: [lipstick, makeup, red_lips, eyeliner, blue_lips]
   gyaru:
     tags: [gyaru, kogal]
 
