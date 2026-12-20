@@ -3328,14 +3328,10 @@
   new_tag_proposals: []
 - id: bishamonten-noragami
   name: 毘沙門天
-  date: '2026-12-15'
+  date: '2026-12-20'
   unmapped_danbooru:
-  - tag: black_bikini
-    frequency: 0.64
   - tag: shrug_(clothing)
     frequency: 0.52
-  - tag: whip
-    frequency: 0.48
   - tag: black_boots
     frequency: 0.36
   near_miss:
@@ -3343,10 +3339,6 @@
     tag: large_breasts
     frequency: 0.4
     threshold: 0.5
-  - id: buki
-    tag: weapon
-    frequency: 0.32
-    threshold: 0.35
   - id: kusekke
     tag: hair_between_eyes
     frequency: 0.28
@@ -3950,18 +3942,16 @@
   new_tag_proposals: []
 - id: celestia-ludenberg
   name: セレスティア・ルーデンベルク
-  date: '2026-12-06'
-  unmapped_danbooru:
-  - tag: bonnet
-    frequency: 0.3966
+  date: '2026-12-20'
+  unmapped_danbooru: []
   near_miss:
   - id: piasu
     tag: earrings
-    frequency: 0.489
+    frequency: 0.4923
     threshold: 0.5
   - id: pattsun
     tag: blunt_bangs
-    frequency: 0.2052
+    frequency: 0.2031
     threshold: 0.4
   new_tag_proposals: []
 - id: celty-sturluson
@@ -6858,34 +6848,32 @@
   new_tag_proposals: []
 - id: fubuki-blue-archive
   name: 吹雪
-  date: '2026-12-06'
+  date: '2026-12-20'
   unmapped_danbooru:
   - tag: white_one-piece_swimsuit
-    frequency: 0.4767
-  - tag: whistle
-    frequency: 0.3645
+    frequency: 0.4754
   - tag: whistle_around_neck
-    frequency: 0.3573
+    frequency: 0.3575
   near_miss:
   - id: hinnyuu
     tag: small_breasts
-    frequency: 0.4183
+    frequency: 0.4173
     threshold: 0.5
   - id: shirogami
     tag: grey_hair
-    frequency: 0.3232
+    frequency: 0.3226
     threshold: 0.35
   - id: tanpatsu
     tag: short_hair
-    frequency: 0.2424
+    frequency: 0.2413
     threshold: 0.35
   - id: momoiro-no-me
     tag: pink_eyes
-    frequency: 0.2065
+    frequency: 0.2055
     threshold: 0.35
   - id: kusekke
     tag: hair_between_eyes
-    frequency: 0.1697
+    frequency: 0.1698
     threshold: 0.5
   new_tag_proposals: []
 - id: fubuki-kancolle
@@ -16434,14 +16422,12 @@
   new_tag_proposals: []
 - id: kuroe-shizuku
   name: 黒江雫
-  date: '2026-12-13'
+  date: '2026-12-20'
   unmapped_danbooru:
   - tag: leash
     frequency: 0.4921
   - tag: chain_leash
     frequency: 0.4685
-  - tag: bonnet
-    frequency: 0.3819
   near_miss:
   - id: semi-long
     tag: medium_hair
@@ -23666,16 +23652,14 @@
   new_tag_proposals: []
 - id: ozen
   name: オーゼン
-  date: '2026-12-14'
+  date: '2026-12-20'
   unmapped_danbooru:
-  - tag: whistle
-    frequency: 0.4319
   - tag: black_cape
-    frequency: 0.3987
+    frequency: 0.4052
   near_miss:
   - id: kyonyuu
     tag: large_breasts
-    frequency: 0.2824
+    frequency: 0.2778
     threshold: 0.5
   new_tag_proposals: []
 - id: pan-dragonball
