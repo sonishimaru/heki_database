@@ -9995,6 +9995,28 @@
     - {id: kurokami, weight: spice, note: 'danbooru black_hair 59%（共有 26% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: hashida-haruka
+  name: 橋田悠
+  kana: はしだはるか
+  work: ブルーピリオド
+  year: 2017
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b194203-CDlUmFQLqHyi.png'
+    page: 'https://anilist.co/character/194203'
+    credit: AniList
+    media: ブルーピリオド / Blue Period
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-20'
+    作例: 12
+    作画: '1boy 100%'
+  elements:
+    - {id: mitsuami, weight: core, note: 'danbooru braid 100%', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 100%（共有 45% のため比重を下げた）', src: danbooru}
+    - {id: kurokami, weight: spice, note: 'danbooru black_hair 67%（共有 24% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: hashida-itaru
   name: 橋田至
   kana: はしだいたる
@@ -11035,6 +11057,29 @@
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 91%（共有 44% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: hinami-aoi
+  name: 日南葵
+  kana: ひなみあおい
+  work: 弱キャラ友崎くん
+  year: 2016
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b136977-xjr9aml0CrIb.png'
+    page: 'https://anilist.co/character/136977'
+    credit: AniList
+    media: '弱キャラ友崎くん / Jaku-Chara Tomozaki-kun / 弱キャラ友崎くん 2nd STAGE / Jaku-Chara Tomozaki-kun 2nd STAGE / 弱キャラ友崎くんOVA / Jaku-Chara Tomozaki-kun OVA / 弱キャラ友崎くん-ＣＯＭＩＣ- / Jaku-Chara Tomozaki-kun Comic'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-20'
+    作例: 29
+    作画: '1girl 100%'
+  elements:
+    - {id: chapatsu, weight: sub, note: 'danbooru brown_hair 72%（共有 19% のため比重を下げた）', src: danbooru}
+    - {id: midori-no-me, weight: sub, note: 'danbooru green_eyes 79%（共有 9% のため比重を下げた）', src: danbooru}
+    - {id: seifuku, weight: sub, note: 'danbooru school_uniform 52%', src: danbooru}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 55%（共有 37% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: hinanawi-tenshi
   name: 比那名居天子
   kana: ひなないてんし
@@ -11998,6 +12043,32 @@
     - {id: mekakure, weight: sub, note: 'danbooru hair_over_one_eye 50%（作例 2 枚のみ）', src: danbooru, confidence: low}
     - {id: aome, weight: spice, note: 'danbooru blue_eyes 50%（作例 2 枚のみ）（共有 23% のため比重を下げた）', src: danbooru, confidence: low}
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 50%（作例 2 枚のみ）（共有 44% のため比重を下げた）', src: danbooru, confidence: low}
+  patterns: []
+
+- id: hoshizaki-rika
+  name: 星崎梨香
+  kana: ほしざきりか
+  work: カノジョも彼女
+  year: 2020
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b182020-Xc5ifcZlsIcV.png'
+    page: 'https://anilist.co/character/182020'
+    credit: AniList
+    media: カノジョも彼女 / Kanojo mo Kanojo / カノジョも彼女 Season 2 / Kanojo mo Kanojo Season 2 / カノジョも彼女 / ドリーム☆ジャンボ☆ガール / Dream☆Jumbo☆Girl / カノジョも彼女完結記念同人誌 / Kanojo mo Kanojo Kanketsu Kinen Doujinshi
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-20'
+    作例: 24
+    作画: '1girl 100%'
+  elements:
+    - {id: twintail, weight: core, note: 'danbooru twintails 79%', src: danbooru}
+    - {id: kinpatsu, weight: sub, note: 'danbooru blonde_hair 92%（共有 16% のため比重を下げた）', src: danbooru}
+    - {id: kyonyuu, weight: sub, note: 'danbooru large_breasts 50%', src: danbooru}
+    - {id: midori-no-me, weight: sub, note: 'danbooru green_eyes 71%（共有 9% のため比重を下げた）', src: danbooru}
+    - {id: seifuku, weight: sub, note: 'danbooru school_uniform 33%', src: danbooru, confidence: low}
+    - {id: yaeba, weight: sub, note: 'danbooru fangs 46%', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 54%（共有 45% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: hoshizora-rin
@@ -16640,6 +16711,31 @@
     - {id: majo, weight: sub, note: 'danbooru broom 56%', src: danbooru}
     - {id: kurokami, weight: spice, note: 'danbooru black_hair 37%（共有 26% のため比重を下げた）', src: danbooru, confidence: low}
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 55%（共有 38% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: kikuchi-fuuka
+  name: 菊池風香
+  kana: きくちふうか
+  work: 弱キャラ友崎くん
+  year: 2016
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b136979-KZW38ANA8Xsc.png'
+    page: 'https://anilist.co/character/136979'
+    credit: AniList
+    media: '弱キャラ友崎くん / Jaku-Chara Tomozaki-kun / 弱キャラ友崎くん 2nd STAGE / Jaku-Chara Tomozaki-kun 2nd STAGE / 弱キャラ友崎くんOVA / Jaku-Chara Tomozaki-kun OVA / 弱キャラ友崎くん-ＣＯＭＩＣ- / Jaku-Chara Tomozaki-kun Comic'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-20'
+    作例: 17
+    作画: '1girl 100%'
+  elements:
+    - {id: haiiro-no-me, weight: sub, note: 'danbooru grey_eyes 35%', src: danbooru, confidence: low}
+    - {id: kusekke, weight: sub, note: 'danbooru hair_between_eyes 53%', src: danbooru}
+    - {id: midori-no-me, weight: sub, note: 'danbooru green_eyes 47%', src: danbooru}
+    - {id: seifuku, weight: sub, note: 'danbooru school_uniform 35%', src: danbooru, confidence: low}
+    - {id: shirogami, weight: sub, note: 'danbooru grey_hair 88%（共有 11% のため比重を下げた）', src: danbooru}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 94%（共有 37% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: kikuchi-makoto
@@ -22457,6 +22553,30 @@
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 96%（共有 44% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: minase-nagisa
+  name: 水瀬渚
+  kana: みなせなぎさ
+  work: カノジョも彼女
+  year: 2020
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b162885-8teW99MU3TSJ.png'
+    page: 'https://anilist.co/character/162885'
+    credit: AniList
+    media: カノジョも彼女 / Kanojo mo Kanojo / カノジョも彼女 Season 2 / Kanojo mo Kanojo Season 2 / カノジョも彼女 / カノジョも彼女完結記念同人誌 / Kanojo mo Kanojo Kanketsu Kinen Doujinshi / 正々堂々、二股する話 / Seiseidoudou Futamata Suru Hanashi
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-20'
+    作例: 37
+    作画: '1girl 100%'
+  elements:
+    - {id: aogami, weight: sub, note: 'danbooru blue_hair 49%', src: danbooru}
+    - {id: ponytail, weight: sub, note: 'danbooru side_ponytail 57%', src: danbooru}
+    - {id: seifuku, weight: sub, note: 'danbooru school_uniform 41%', src: danbooru, confidence: low}
+    - {id: aome, weight: spice, note: 'danbooru blue_eyes 78%（共有 23% のため比重を下げた）', src: danbooru}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 57%（共有 37% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: minase-nayuki
   name: 水瀬名雪
   kana: みなせなゆき
@@ -24750,6 +24870,30 @@
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 78%（共有 37% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: nanami-minami
+  name: 七海みなみ
+  kana: ななみみなみ
+  work: 弱キャラ友崎くん
+  year: 2016
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b136976-y5omCGUoeQsO.png'
+    page: 'https://anilist.co/character/136976'
+    credit: AniList
+    media: '弱キャラ友崎くん / Jaku-Chara Tomozaki-kun / 弱キャラ友崎くん 2nd STAGE / Jaku-Chara Tomozaki-kun 2nd STAGE / 弱キャラ友崎くんOVA / Jaku-Chara Tomozaki-kun OVA / 弱キャラ友崎くん-ＣＯＭＩＣ- / Jaku-Chara Tomozaki-kun Comic'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-20'
+    作例: 20
+    作画: '1girl 100%'
+  elements:
+    - {id: aogami, weight: sub, note: 'danbooru blue_hair 95%（共有 8% のため比重を下げた）', src: danbooru}
+    - {id: ponytail, weight: sub, note: 'danbooru ponytail 65%（共有 9% のため比重を下げた）', src: danbooru}
+    - {id: seifuku, weight: sub, note: 'danbooru school_uniform 30%', src: danbooru, confidence: low}
+    - {id: aome, weight: spice, note: 'danbooru blue_eyes 85%（共有 23% のため比重を下げた）', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 100%（共有 45% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: nanami-touko
   name: 七海燈子
   kana: ななみとうこ
@@ -26388,6 +26532,30 @@
     - {id: ponytail, weight: sub, note: 'danbooru ponytail 73%（共有 8% のため比重を下げた）', src: danbooru}
     - {id: shujuu, weight: sub, note: '資料: 豚に変えられた両親を元に戻すため、湯婆婆の下で働くことになる。', src: gemini}
     - {id: yosomono, weight: sub, note: '資料: 引っ越しの途中で道を間違え、神々の油屋という異世界・外部の場所に迷い込んでいる。', src: gemini}
+  patterns: []
+
+- id: ogiwara-sayu
+  name: 荻原沙優
+  kana: おぎわらさゆ
+  work: ひげを剃る。そして女子高生を拾う。
+  year: 2017
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b127925-i0JAx5K81uDQ.png'
+    page: 'https://anilist.co/character/127925'
+    credit: AniList
+    media: 'ひげを剃る。そして女子高生を拾う。 / Hige wo Soru. Soshite Joshikousei wo Hirou. / ひげを剃る。そして女子高生を拾う。 Each Stories / Hige wo Soru. Soshite Joshikosei wo Hirou.: Each Stories / ひげを剃る。そして女子高生を拾う。Each Stories'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-20'
+    作例: 64
+    作画: '1girl 100%'
+  elements:
+    - {id: chairo-no-me, weight: sub, note: 'danbooru brown_eyes 53%', src: danbooru}
+    - {id: chapatsu, weight: sub, note: 'danbooru brown_hair 95%（共有 19% のため比重を下げた）', src: danbooru}
+    - {id: kin-no-me, weight: sub, note: 'danbooru yellow_eyes 42%', src: danbooru, confidence: low}
+    - {id: seifuku, weight: sub, note: 'danbooru school_uniform 55%', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 66%（共有 45% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: oguri-cap
@@ -30181,6 +30349,31 @@
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 39%（共有 38% のため比重を下げた）', src: danbooru, confidence: low}
   patterns: []
 
+- id: saki-saki
+  name: 佐木咲
+  kana: さきさき
+  work: カノジョも彼女
+  year: 2020
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b148749-1C6yejsYXWf1.png'
+    page: 'https://anilist.co/character/148749'
+    credit: AniList
+    media: 虚構推理 / Kyokou Suiri
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-20'
+    作例: 21
+    作画: '1girl 100%'
+  elements:
+    - {id: akagami, weight: sub, note: 'danbooru red_hair 52%', src: danbooru}
+    - {id: akame, weight: sub, note: 'danbooru red_eyes 43%', src: danbooru, confidence: low}
+    - {id: momoiro-no-me, weight: sub, note: 'danbooru pink_eyes 43%', src: danbooru, confidence: low}
+    - {id: pinku-gami, weight: sub, note: 'danbooru pink_hair 38%', src: danbooru, confidence: low}
+    - {id: seifuku, weight: sub, note: 'danbooru school_uniform 38%', src: danbooru, confidence: low}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 81%（共有 45% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: sakura-chiyo
   name: 佐倉千代
   kana: さくらちよ
@@ -30404,6 +30597,30 @@
     - {id: shisutaa, weight: sub, note: 'danbooru nun 59%', src: danbooru}
     - {id: tebukuro, weight: sub, note: 'danbooru gloves 52%', src: danbooru}
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 90%（共有 44% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: sakurasawa-sumi
+  name: 桜沢墨
+  kana: さくらさわすみ
+  work: 彼女、お借りします
+  year: 2017
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b144665-aPda7bPvOoYl.png'
+    page: 'https://anilist.co/character/144665'
+    credit: AniList
+    media: '彼女、お借りします / Kanojo, Okarishimasu / 彼女、お借りします 第2期 / Kanojo, Okarishimasu 2nd Season / 彼女、お借りします 第3期 / Kanojo, Okarishimasu 3rd Season / 彼女、お借りします 第4期 / Kanojo, Okarishimasu 4th Season'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-20'
+    作例: 148
+    作画: '1girl 100%'
+  elements:
+    - {id: futomayu, weight: core, note: 'danbooru thick_eyebrows 66%', src: danbooru}
+    - {id: mitsuami, weight: core, note: 'danbooru braid 80%', src: danbooru}
+    - {id: akagami, weight: sub, note: 'danbooru red_hair 51%', src: danbooru}
+    - {id: akame, weight: sub, note: 'danbooru red_eyes 47%', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 43%（共有 45% のため比重を下げた）', src: danbooru, confidence: low}
   patterns: []
 
 - id: sakurauchi-riko
@@ -38513,6 +38730,31 @@
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 89%（共有 44% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: yaemori-mini
+  name: 八重森みに
+  kana: やえもりみに
+  work: 彼女、お借りします
+  year: 2017
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b153703-KOLZ2Oz2sFDo.png'
+    page: 'https://anilist.co/character/153703'
+    credit: AniList
+    media: '彼女、お借りします 第3期 / Kanojo, Okarishimasu 3rd Season / 彼女、お借りします / Kanojo, Okarishimasu / 彼女、お借りします 第4期 / Kanojo, Okarishimasu 4th Season / 彼女、お借りします 第5期 / Kanojo, Okarishimasu 5th Season / 彼女、お借りします 第6期 /'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-20'
+    作例: 44
+    作画: '1girl 100%'
+  elements:
+    - {id: messhu, weight: core, note: 'danbooru multicolored_hair 95%', src: danbooru}
+    - {id: yaeba, weight: core, note: 'danbooru fang 73%', src: danbooru}
+    - {id: aogami, weight: sub, note: 'danbooru blue_hair 48%', src: danbooru}
+    - {id: momoiro-no-me, weight: sub, note: 'danbooru pink_eyes 36%', src: danbooru, confidence: low}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 70%（共有 45% のため比重を下げた）', src: danbooru}
+    - {id: kurokami, weight: spice, note: 'danbooru black_hair 86%（共有 24% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: yagami-ibuki
   name: 八神いぶき
   kana: やがみいぶき
@@ -38659,6 +38901,29 @@
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 84%（共有 44% のため比重を下げた）', src: danbooru}
     - {id: mitame-sabaku, weight: spice, note: '通説: 億単位の途方もない年月を生きているが、見た目は若い女性のまま', src: knowledge}
     - {id: uragiri, weight: spice, note: '資料: 輝夜が月に戻りたがっていないことを知り、過去の罪悪感から、輝夜を育てた地球人たちの前で他の使者全員を裏切って殺害した。', src: gemini}
+  patterns: []
+
+- id: yaguchi-yatora
+  name: 矢口八虎
+  kana: やぐちやとら
+  work: ブルーピリオド
+  year: 2017
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b144674-Y2Y6BlAPu22v.png'
+    page: 'https://anilist.co/character/144674'
+    credit: AniList
+    media: ブルーピリオド / Blue Period / BURBERRY ブルーピリオド / Burberry Blue Period
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-20'
+    作例: 13
+    作画: '1boy 100%'
+  elements:
+    - {id: kin-no-me, weight: sub, note: 'danbooru yellow_eyes 46%', src: danbooru}
+    - {id: kinpatsu, weight: sub, note: 'danbooru blonde_hair 38%', src: danbooru, confidence: low}
+    - {id: shirogami, weight: sub, note: 'danbooru white_hair 46%', src: danbooru}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 46%（共有 37% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: yakumo-ran
@@ -40135,6 +40400,29 @@
     - {id: tebukuro, weight: sub, note: 'danbooru gloves 54%', src: danbooru}
     - {id: yoroi, weight: sub, note: 'danbooru armor 51%', src: danbooru}
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 95%（共有 44% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: yuzaki-tsukasa
+  name: 由崎司
+  kana: ゆざきつかさ
+  work: トニカクカワイイ
+  year: 2018
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b131106-ZJOpYOpurcYS.png'
+    page: 'https://anilist.co/character/131106'
+    credit: AniList
+    media: 'トニカクカワイイ / Tonikaku Kawaii / トニカクカワイイ（シーズン2） / Tonikaku Kawaii Season 2 / トニカクカワイイ ～SNS～ / Tonikaku Kawaii: SNS / トニカクカワイイ ～制服～ / Tonikaku Kawaii: Seifuku'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-20'
+    作例: 58
+    作画: '1girl 100%'
+  elements:
+    - {id: pinku-gami, weight: core, note: 'danbooru pink_hair 91%', src: danbooru}
+    - {id: akame, weight: sub, note: 'danbooru red_eyes 84%（共有 14% のため比重を下げた）', src: danbooru}
+    - {id: kusekke, weight: sub, note: 'danbooru hair_between_eyes 57%', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 86%（共有 45% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: yuzuki-choco
