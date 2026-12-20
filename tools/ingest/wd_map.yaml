@@ -296,7 +296,7 @@ elements:
 
   # --- 小物 ---
   megane:
-    tags: [glasses, semi-rimless_eyewear, round_eyewear, rimless_eyewear, sunglasses, tinted_eyewear, green-tinted_eyewear, black-framed_eyewear, monocle, triangular_eyewear, red-framed_eyewear, eyewear_on_head]
+    tags: [glasses, semi-rimless_eyewear, round_eyewear, rimless_eyewear, sunglasses, tinted_eyewear, green-tinted_eyewear, black-framed_eyewear, monocle, triangular_eyewear, red-framed_eyewear, eyewear_on_head, under-rim_eyewear]
   tebukuro:
     tags: [gloves, fingerless_gloves, elbow_gloves, black_gloves, white_gloves, under-elbow_gloves, brown_gloves, boxing_gloves]
   choker:
@@ -314,7 +314,8 @@ elements:
     tags: [headphones, headset, earphones, headphones_around_neck, animal_ear_headphones, cat_ear_headphones]
   buki:
     tags: [holding_weapon, weapon, sword, katana, gun, spear, scythe, holding_sword, sheath, knife, shield, legendary_shield_(tate_no_yuusha_no_nariagari), holding_gun, rifle, assault_rifle, handgun, holding_scythe, galaxia_(sword), dagger, axe, boomerang, hiraikotsu,
-        holding_knife, monado, keyblade, sword_of_dios, dominator_(gun), arm_shield, staff, shakujou, dual_wielding]
+        holding_knife, monado, keyblade, sword_of_dios, dominator_(gun), arm_shield, staff, shakujou, dual_wielding,
+        whip, holding_staff]  # 132巡目。鞭は得物（毘沙門天 0.48）。holding_staff は staff の持ち姿
 
   # --- 種族（外見から確実に読める範囲だけ） ---
   kemomimi:
@@ -452,7 +453,8 @@ elements:
       65巡目の実測で 鳳翔 0.3386・真宮寺さくら 0.3384・綾瀬千早 0.3333・
       ユウナ 0.3317 が 4 作品から 0.33 台に並んだ
   roobu:
-    tags: [robe]
+    # 132巡目に black_robe を足した（3 名とも robe で既に付くので増えない）。
+    tags: [robe, black_robe]
   pattsun:
     # 117巡目に blunt_ends を足した（アリナ・グレイ 0.44・スカラマシュ 0.71 が持っていない）。
     tags: [blunt_bangs, blunt_ends]
@@ -878,3 +880,12 @@ elements:
   tegase:
     # コーディー・トラヴァース 0.60・星熊勇儀 0.39・茨木華扇 0.40 の 3 作品。
     tags: [cuffs]
+
+  # --- 132巡目
+  hoissuru:
+    # 吹雪 0.36・オーゼン 0.43 の 2 作品。小物の軸に笛が無かった。
+    tags: [whistle]
+  bonnetto:
+    # セレスティア・ルーデンベルク 0.40・黒江雫 0.38 の 2 作品。
+    # hat は GENERIC なので帽子の軸がそもそも無い。
+    tags: [bonnet]

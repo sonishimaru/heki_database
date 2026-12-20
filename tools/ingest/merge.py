@@ -75,6 +75,9 @@ def from_tags(tags_path: Path) -> tuple[list[dict], int]:
 
 # 見出し語の候補にならない汎用タグ（構図・ポーズ・背景・画面上の記号など）
 GENERIC_TAGS = {
+    # --- 132巡目。色＋部位の言い換えと、描画の質感
+    "yellow_jacket", "black_bikini", "bear_hair_ornament", "red_hairband",
+    "shiny_skin",
     # --- 125巡目。boots は前から GENERIC（履物は見分けに効かないと決めてある）。
     # thigh_boots（白鳥のジュン 0.36・岡めぐみ 0.35）も同じ扱いにする。
     "thigh_boots",
