@@ -13786,7 +13786,8 @@ characters:
     work: カノジョも彼女
     year: 2020
     danbooru: saki_saki_(kanojo_mo_kanojo)
-    anilist: Saki Saki
+    # anilist は書かない。133巡目に別人（虚構推理の人物）の肖像が付いた。
+    # 姓と名が同じ綴りになる名前（Saki Saki）は AniList の検索が当たらない。
   - id: hoshizaki-rika
     name: 星崎梨香
     kana: ほしざきりか
@@ -13861,4 +13862,204 @@ characters:
     anilist: Ryuuji Ayukawa
   #
   # 下限落ち: kotegawa_nanaka 1（古手川奈々華、ぐらんぶる）
+
+
+  # --- 133巡目。肖像の取り違えが 1 件出た（佐木咲に 虚構推理 の人物の顔）。
+  # これで anilist を書く条件にもう 1 つ足す:
+  #   姓と名が同じ綴りになる名前（Saki Saki）は書かない。AniList の検索が
+  #   当たらず、別作品の近い綴りを引く。これまでの条件は
+  #   「姓名が揃っている／実在・古典・神話でない／他作品が同名を翻案しない／
+  #    一語でない」で、佐木咲は全部通ってしまっていた。
+
+  # --- 110期目。133巡目の補充。18 作品から 31 件の母数を測り 29 件が下限 12 を
+  # 越えた。夏菲（xia_fei、母数 198、時光代理人）は日本語名に確信が持てないので外した。
+  - id: calem
+    name: カルム
+    kana: かるむ
+    work: ポケットモンスター X・Y
+    year: 2013
+    danbooru: calem_(pokemon)
+  - id: shauna
+    name: サナ
+    kana: さな
+    work: ポケットモンスター X・Y
+    year: 2013
+    danbooru: shauna_(pokemon)
+  - id: marina-splatoon
+    name: イイダ
+    kana: いいだ
+    work: スプラトゥーン2
+    year: 2017
+    danbooru: marina_(splatoon)
+  - id: agent-8
+    name: 8号
+    kana: はちごう
+    work: スプラトゥーン2
+    year: 2017
+    danbooru: agent_8_(splatoon)
+  - id: ayase-seiko
+    name: 綾瀬星子
+    kana: あやせせいこ
+    work: ダンダダン
+    year: 2021
+    danbooru: ayase_seiko
+    anilist: Seiko Ayase
+  - id: shiratori-aira
+    name: 白鳥愛羅
+    kana: しらとりあいら
+    work: ダンダダン
+    year: 2021
+    danbooru: shiratori_aira_(dandadan)
+    anilist: Aira Shiratori
+  - id: turbo-granny
+    name: ターボババア
+    kana: たーぼばばあ
+    work: ダンダダン
+    year: 2021
+    danbooru: turbo_granny_(dandadan)
+  - id: hishiro-chizuru
+    name: 日代千鶴
+    kana: ひしろちづる
+    work: ReLIFE
+    year: 2013
+    danbooru: hishiro_chizuru
+    anilist: Chizuru Hishiro
+  - id: fujinuma-satoru
+    name: 藤沼悟
+    kana: ふじぬまさとる
+    work: 僕だけがいない街
+    year: 2012
+    danbooru: fujinuma_satoru
+    anilist: Satoru Fujinuma
+  - id: kobayashi-kenya
+    name: 小林賢也
+    kana: こばやしけんや
+    work: 僕だけがいない街
+    year: 2012
+    danbooru: kobayashi_kenya
+    anilist: Kenya Kobayashi
+
+  # --- 111期目
+  # しずえ（isabelle_(animal_crossing)、母数 646）は既にキューにある。
+  # 英語名と日本語名でタグが分かれる型（8 例目）。括弧も綴りも違うので
+  # タグの照合では拾えず、report.py queue の名前＋作品の検査が拾った。
+  - id: ankha
+    name: ナイル
+    kana: ないる
+    work: どうぶつの森
+    year: 2001
+    danbooru: ankha_(animal_crossing)
+  - id: tharja
+    name: サーリャ
+    kana: さーりゃ
+    work: ファイアーエムブレム覚醒
+    year: 2012
+    danbooru: tharja_(fire_emblem)
+  - id: chrom
+    name: クロム
+    kana: くろむ
+    work: ファイアーエムブレム覚醒
+    year: 2012
+    danbooru: chrom_(fire_emblem)
+  - id: hilda-valentine-goneril
+    name: ヒルダ・ヴァレンティン・ゴネリル
+    kana: ひるだヴぁれんてぃんごねりる
+    work: ファイアーエムブレム風花雪月
+    year: 2019
+    danbooru: hilda_valentine_goneril
+    anilist: Hilda Valentine Goneril
+  - id: lysithea-von-ordelia
+    name: リシテア・フォン・コーデリア
+    kana: りしてあふぉんこーでりあ
+    work: ファイアーエムブレム風花雪月
+    year: 2019
+    danbooru: lysithea_von_ordelia
+    anilist: Lysithea von Ordelia
+  - id: kuonji-alice
+    name: 久遠寺有珠
+    kana: くおんじありす
+    work: 魔法使いの夜
+    year: 2012
+    danbooru: kuonji_alice
+    anilist: Alice Kuonji
+  - id: aozaki-touko
+    name: 蒼崎橙子
+    kana: あおざきとうこ
+    work: 魔法使いの夜
+    year: 2012
+    danbooru: aozaki_touko
+    anilist: Touko Aozaki
+  - id: amano-keita
+    name: 天野景太
+    kana: あまのけいた
+    work: 妖怪ウォッチ
+    year: 2013
+    danbooru: amano_keita
+    anilist: Keita Amano
+  - id: fubukihime
+    name: ふぶき姫
+    kana: ふぶきひめ
+    work: 妖怪ウォッチ
+    year: 2013
+    danbooru: fubukihime
+
+  # --- 112期目
+  - id: kise-yayoi
+    name: 黄瀬やよい
+    kana: きせやよい
+    work: スマイルプリキュア！
+    year: 2012
+    danbooru: kise_yayoi
+    anilist: Yayoi Kise
+  - id: aoki-reika
+    name: 青木れいか
+    kana: あおきれいか
+    work: スマイルプリキュア！
+    year: 2012
+    danbooru: aoki_reika
+    anilist: Reika Aoki
+  - id: hoshimiya-ichigo
+    name: 星宮いちご
+    kana: ほしみやいちご
+    work: アイカツ！
+    year: 2012
+    danbooru: hoshimiya_ichigo
+    anilist: Ichigo Hoshimiya
+  - id: kiriya-aoi
+    name: 霧矢あおい
+    kana: きりやあおい
+    work: アイカツ！
+    year: 2012
+    danbooru: kiriya_aoi
+    anilist: Aoi Kiriya
+  - id: todo-yurika
+    name: 藤堂ユリカ
+    kana: とうどうゆりか
+    work: アイカツ！
+    year: 2012
+    danbooru: todo_yurika
+    anilist: Yurika Todo
+  - id: manaka-laala
+    name: 真中らぁら
+    kana: まなからぁら
+    work: プリパラ
+    year: 2014
+    danbooru: manaka_laala
+    anilist: Laala Manaka
+  - id: kurosu-aroma
+    name: 黒須あろま
+    kana: くろすあろま
+    work: プリパラ
+    year: 2014
+    danbooru: kurosu_aroma
+    anilist: Aroma Kurosu
+  - id: minami-mirei
+    name: 南みれぃ
+    kana: みなみみれぃ
+    work: プリパラ
+    year: 2014
+    danbooru: minami_mirei
+    anilist: Mirei Minami
+  #
+  # 下限落ち: miyamizu_yotsuha 7 ／ onoya_an 9
 

@@ -30355,11 +30355,6 @@
   work: カノジョも彼女
   year: 2020
   summary: （要記入）
-  image:
-    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b148749-1C6yejsYXWf1.png'
-    page: 'https://anilist.co/character/148749'
-    credit: AniList
-    media: 虚構推理 / Kyokou Suiri
   analysis:
     method: danbooru+auto
     date: '2026-12-20'
