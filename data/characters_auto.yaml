@@ -1437,11 +1437,6 @@
   work: 妖怪ウォッチ
   year: 2013
   summary: （要記入）
-  image:
-    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b121826-1L2AmUmvFvtQ.png'
-    page: 'https://anilist.co/character/121826'
-    credit: AniList
-    media: 'ゲーマーズ! / Gamers! / ゲーマーズ！ / ゲーマーズ! DLC / Gamers! DLC'
   analysis:
     method: danbooru+auto
     date: '2026-12-22'

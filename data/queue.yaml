@@ -13995,7 +13995,9 @@ characters:
     work: 妖怪ウォッチ
     year: 2013
     danbooru: amano_keita
-    anilist: Keita Amano
+    # anilist は書かない。134巡目に ゲーマーズ! の 雨野景太 の顔が付いた。
+    # 読みが同じで字が違う別人が別作品にいる（天野／雨野）。翻案ではないので
+    # 「他作品が同名を翻案しない」では弾けなかった。
   - id: fubukihime
     name: ふぶき姫
     kana: ふぶきひめ
@@ -14062,4 +14064,221 @@ characters:
     anilist: Mirei Minami
   #
   # 下限落ち: miyamizu_yotsuha 7 ／ onoya_an 9
+
+
+  # --- 134巡目。肖像の取り違えがまた 1 件（天野景太に ゲーマーズ! の 雨野景太）。
+  # 読みが同じで字が違う別人が別作品にいる型で、「他作品が同名を翻案しない」
+  # では弾けない。133巡目の佐木咲と合わせて 2 日で 2 件。どちらも anilist の
+  # 名前検索が同音の別人を引いたもので、report.py images が翌日に拾っている。
+  # 取り込みの段で弾く案は見送る。蒼崎橙子（空の境界と人物を共有）のように
+  # 別題が正しい記録まで落としてしまうので、検出して直す今の形を続ける。
+
+  # --- 113期目。134巡目の補充。18 作品から 31 件の母数を測り 30 件が下限 12 を越えた。
+  - id: toshinou-kyouko
+    name: 歳納京子
+    kana: としのうきょうこ
+    work: ゆるゆり
+    year: 2008
+    danbooru: toshinou_kyouko
+    anilist: Kyouko Toshinou
+  - id: akaza-akari
+    name: 赤座あかり
+    kana: あかざあかり
+    work: ゆるゆり
+    year: 2008
+    danbooru: akaza_akari
+    anilist: Akari Akaza
+  - id: funami-yui
+    name: 船見結衣
+    kana: ふなみゆい
+    work: ゆるゆり
+    year: 2008
+    danbooru: funami_yui
+    anilist: Yui Funami
+  - id: sonya-kill-me-baby
+    name: ソーニャ
+    kana: そーにゃ
+    work: キルミーベイベー
+    year: 2008
+    danbooru: sonya_(kill_me_baby)
+  - id: oribe-yasuna
+    name: 折部やすな
+    kana: おりべやすな
+    work: キルミーベイベー
+    year: 2008
+    danbooru: oribe_yasuna
+    anilist: Yasuna Oribe
+  - id: goshiki-agiri
+    name: 五色あぎり
+    kana: ごしきあぎり
+    work: キルミーベイベー
+    year: 2008
+    danbooru: goshiki_agiri
+    anilist: Agiri Goshiki
+  - id: miniwa-tsumiki
+    name: 御庭つみき
+    kana: みにわつみき
+    work: あっちこっち
+    year: 2008
+    danbooru: miniwa_tsumiki
+    anilist: Tsumiki Miniwa
+  - id: yuno-hidamari
+    name: ゆの
+    kana: ゆの
+    work: ひだまりスケッチ
+    year: 2004
+    danbooru: yuno_(hidamari_sketch)
+  - id: miyako-hidamari
+    name: 宮子
+    kana: みやこ
+    work: ひだまりスケッチ
+    year: 2004
+    danbooru: miyako_(hidamari_sketch)
+  - id: sae-hidamari
+    name: 沙英
+    kana: さえ
+    work: ひだまりスケッチ
+    year: 2004
+    danbooru: sae_(hidamari_sketch)
+
+  # --- 114期目
+  - id: ichii-tooru
+    name: 一井透
+    kana: いちいとおる
+    work: Aチャンネル
+    year: 2008
+    danbooru: ichii_tooru
+    anilist: Tooru Ichii
+  - id: nishi-yuuko
+    name: 西裕子
+    kana: にしゆうこ
+    work: Aチャンネル
+    year: 2008
+    danbooru: nishi_yuuko
+    anilist: Yuuko Nishi
+  - id: momoki-run
+    name: 百木るん
+    kana: ももきるん
+    work: Aチャンネル
+    year: 2008
+    danbooru: momoki_run
+    anilist: Run Momoki
+  - id: kitashirakawa-tamako
+    name: 北白川たまこ
+    kana: きたしらかわたまこ
+    work: たまこまーけっと
+    year: 2013
+    danbooru: kitashirakawa_tamako
+    anilist: Tamako Kitashirakawa
+  - id: ooji-mochizou
+    name: 大路もち蔵
+    kana: おおじもちぞう
+    work: たまこまーけっと
+    year: 2013
+    danbooru: ooji_mochizou
+    anilist: Mochizou Ooji
+  - id: kitashirakawa-anko
+    name: 北白川あんこ
+    kana: きたしらかわあんこ
+    work: たまこまーけっと
+    year: 2013
+    danbooru: kitashirakawa_anko
+    anilist: Anko Kitashirakawa
+  - id: ibara-mayaka
+    name: 伊原摩耶花
+    kana: いばらまやか
+    work: 氷菓
+    year: 2001
+    danbooru: ibara_mayaka
+    anilist: Mayaka Ibara
+  # 丹生谷森夏は既にキューにある（同じタグ）。候補を絞り込んだ一覧ではなく
+  # 絞り込む前の一覧から書き起こしたせいで二重に書いた。report.py queue が拾った。
+  - id: hiradaira-chisaki
+    name: 比良平ちさき
+    kana: ひらだいらちさき
+    work: 凪のあすから
+    year: 2013
+    danbooru: hiradaira_chisaki
+    anilist: Chisaki Hiradaira
+  - id: mukaido-manaka
+    name: 向井戸まなか
+    kana: むかいどまなか
+    work: 凪のあすから
+    year: 2013
+    danbooru: mukaido_manaka
+    anilist: Manaka Mukaido
+
+  # --- 115期目
+  - id: shiodome-miuna
+    name: 潮留美海
+    kana: しおどめみうな
+    work: 凪のあすから
+    year: 2013
+    danbooru: shiodome_miuna
+    anilist: Miuna Shiodome
+  - id: kuriyama-mirai
+    name: 栗山未来
+    kana: くりやまみらい
+    work: 境界の彼方
+    year: 2011
+    danbooru: kuriyama_mirai
+    anilist: Mirai Kuriyama
+  - id: nase-mitsuki
+    name: 名瀬美月
+    kana: なせみつき
+    work: 境界の彼方
+    year: 2011
+    danbooru: nase_mitsuki
+    anilist: Mitsuki Nase
+  - id: sento-isuzu
+    name: 千斗いすず
+    kana: せんといすず
+    work: 甘城ブリリアントパーク
+    year: 2013
+    danbooru: sento_isuzu
+    anilist: Isuzu Sento
+  - id: latifa-fleuranza
+    name: ラティファ・フルランザ
+    kana: らてぃふぁふるらんざ
+    work: 甘城ブリリアントパーク
+    year: 2013
+    danbooru: latifa_fleuranza
+    anilist: Latifa Fleuranza
+  - id: machiko-ryou
+    name: 町子凛
+    kana: まちこりょう
+    work: 幸腹グラフィティ
+    year: 2012
+    danbooru: machiko_ryou
+    anilist: Ryou Machiko
+  - id: morino-kirin
+    name: 森野きりん
+    kana: もりのきりん
+    work: 幸腹グラフィティ
+    year: 2012
+    danbooru: morino_kirin
+    anilist: Kirin Morino
+  - id: kasaki-nozomi
+    name: 傘木希美
+    kana: かさきのぞみ
+    work: 響け!ユーフォニアム
+    year: 2013
+    danbooru: kasaki_nozomi
+    anilist: Nozomi Kasaki
+  - id: nakagawa-natsuki
+    name: 中川夏紀
+    kana: なかがわなつき
+    work: 響け!ユーフォニアム
+    year: 2013
+    danbooru: nakagawa_natsuki
+    anilist: Natsuki Nakagawa
+  - id: yoshikawa-yuuko
+    name: 吉川優子
+    kana: よしかわゆうこ
+    work: 響け!ユーフォニアム
+    year: 2013
+    danbooru: yoshikawa_yuuko
+    anilist: Yuuko Yoshikawa
+  #
+  # 下限落ち: otonashi_io 1（音無伊织、あっちこっち）
 
