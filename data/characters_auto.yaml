@@ -1431,6 +1431,28 @@
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 79%（共有 44% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: amano-keita
+  name: 天野景太
+  kana: あまのけいた
+  work: 妖怪ウォッチ
+  year: 2013
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b121826-1L2AmUmvFvtQ.png'
+    page: 'https://anilist.co/character/121826'
+    credit: AniList
+    media: 'ゲーマーズ! / Gamers! / ゲーマーズ！ / ゲーマーズ! DLC / Gamers! DLC'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-22'
+    作例: 49
+    作画: '1boy 96%'
+  elements:
+    - {id: chairo-no-me, weight: sub, note: 'danbooru brown_eyes 37%', src: danbooru, confidence: low}
+    - {id: chapatsu, weight: sub, note: 'danbooru brown_hair 82%（共有 19% のため比重を下げた）', src: danbooru}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 49%（共有 37% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: amayadori-machi
   name: 雨宿まち
   kana: あまやどりまち
@@ -1951,6 +1973,32 @@
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 95%（共有 45% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: aoki-reika
+  name: 青木れいか
+  kana: あおきれいか
+  work: スマイルプリキュア！
+  year: 2012
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b54017-W9Xs5FjZgOLY.png'
+    page: 'https://anilist.co/character/54017'
+    credit: AniList
+    media: 'スマイルプリキュア / Smile Precure! / HUGっと！プリキュア / HUGtto! Precure / スマイルプリキュア! 絵本の中はみんなチグハグ! / Smile Precure! Ehon no Naka wa Minna Chiguhagu! / ＨＵＧっと！プリキュア♡ふたりはプリキュア オールスターズメモリーズ / HUGtto! Precure ♡ Futari'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-22'
+    作例: 885
+    作画: '1girl 100%'
+  elements:
+    - {id: aogami, weight: sub, note: 'danbooru blue_hair 89%（共有 8% のため比重を下げた）', src: danbooru}
+    - {id: choker, weight: sub, note: 'danbooru choker 36%', src: danbooru, confidence: low}
+    - {id: mahou-shoujo, weight: sub, note: 'danbooru magical_girl 53%', src: danbooru}
+    - {id: oukan, weight: sub, note: 'danbooru tiara 44%', src: danbooru, confidence: low}
+    - {id: tsubasa, weight: sub, note: 'danbooru wings 38%', src: danbooru, confidence: low}
+    - {id: aome, weight: spice, note: 'danbooru blue_eyes 88%（共有 23% のため比重を下げた）', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 94%（共有 45% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: aomine-daiki
   name: 青峰大輝
   kana: あおみねだいき
@@ -2022,6 +2070,31 @@
     - {id: kyonyuu, weight: sub, note: 'danbooru large_breasts 54%', src: danbooru}
     - {id: aome, weight: spice, note: 'danbooru blue_eyes 88%（共有 23% のため比重を下げた）', src: danbooru}
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 91%（共有 44% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: aozaki-touko
+  name: 蒼崎橙子
+  kana: あおざきとうこ
+  work: 魔法使いの夜
+  year: 2012
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b5266-058UnUQ6pufZ.png'
+    page: 'https://anilist.co/character/5266'
+    credit: AniList
+    media: 'Fate/stay night[Heaven''s Feel] ⅠⅠⅠ.spring song / Fate/stay night [Heaven''s Feel] III. spring song / 空の境界 俯瞰風景 / Kara no Kyoukai: Fukan Fuukei / Fate/strange Fake / 空の境界 殺人考察(前) / Kara no Kyoukai: Sats'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-22'
+    作例: 236
+    作画: '1girl 99%'
+  elements:
+    - {id: akagami, weight: sub, note: 'danbooru red_hair 68%（共有 8% のため比重を下げた）', src: danbooru}
+    - {id: akame, weight: sub, note: 'danbooru red_eyes 61%（共有 14% のため比重を下げた）', src: danbooru}
+    - {id: megane, weight: sub, note: 'danbooru glasses 43%', src: danbooru, confidence: low}
+    - {id: ponytail, weight: sub, note: 'danbooru ponytail 39%', src: danbooru, confidence: low}
+    - {id: tabako, weight: sub, note: 'danbooru cigarette 47%', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 36%（共有 45% のため比重を下げた）', src: danbooru, confidence: low}
   patterns: []
 
 - id: aqua-konosuba
@@ -5018,6 +5091,27 @@
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 77%（共有 38% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: chrom
+  name: クロム
+  kana: くろむ
+  work: ファイアーエムブレム覚醒
+  year: 2012
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-22'
+    作例: 157
+    作画: '1boy 89%'
+  elements:
+    - {id: gaitou, weight: core, note: 'danbooru cape 62%', src: danbooru}
+    - {id: aogami, weight: sub, note: 'danbooru blue_hair 83%（共有 8% のため比重を下げた）', src: danbooru}
+    - {id: buki, weight: sub, note: 'danbooru weapon 59%', src: danbooru}
+    - {id: kishi, weight: sub, note: 'danbooru armor 45%', src: danbooru, confidence: low}
+    - {id: tebukuro, weight: sub, note: 'danbooru gloves 47%', src: danbooru}
+    - {id: yoroi, weight: sub, note: 'danbooru armor 45%', src: danbooru, confidence: low}
+    - {id: aome, weight: spice, note: 'danbooru blue_eyes 71%（共有 23% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: chun-li
   name: 春麗
   kana: しゅんりー
@@ -7953,6 +8047,26 @@
     - {id: wasou, weight: sub, note: 'danbooru japanese_clothes 48%', src: danbooru}
     - {id: aome, weight: spice, note: 'danbooru blue_eyes 84%（共有 23% のため比重を下げた）', src: danbooru}
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 77%（共有 44% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: fubukihime
+  name: ふぶき姫
+  kana: ふぶきひめ
+  work: 妖怪ウォッチ
+  year: 2013
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-22'
+    作例: 191
+    作画: '1girl 100%'
+  elements:
+    - {id: wasou, weight: core, note: 'danbooru japanese_clothes 69%', src: danbooru}
+    - {id: aogami, weight: sub, note: 'danbooru blue_hair 81%（共有 8% のため比重を下げた）', src: danbooru}
+    - {id: messhu, weight: sub, note: 'danbooru multicolored_hair 50%', src: danbooru}
+    - {id: ponytail, weight: sub, note: 'danbooru ponytail 52%', src: danbooru}
+    - {id: aome, weight: spice, note: 'danbooru blue_eyes 51%（共有 23% のため比重を下げた）', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 85%（共有 45% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: fudou-akira
@@ -10957,6 +11071,29 @@
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 78%（共有 43% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: hilda-valentine-goneril
+  name: ヒルダ・ヴァレンティン・ゴネリル
+  kana: ひるだヴぁれんてぃんごねりる
+  work: ファイアーエムブレム風花雪月
+  year: 2019
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b171978-MhvsimSXFHx3.png'
+    page: 'https://anilist.co/character/171978'
+    credit: AniList
+    media: 'ファイアーエムブレム ヒーローズ 英雄たちの日常 / Fire Emblem Heroes: Eiyuutachi no Nichijou'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-22'
+    作例: 1141
+    作画: '1girl 100%'
+  elements:
+    - {id: momoiro-no-me, weight: core, note: 'danbooru pink_eyes 86%', src: danbooru}
+    - {id: pinku-gami, weight: core, note: 'danbooru pink_hair 97%', src: danbooru}
+    - {id: twintail, weight: core, note: 'danbooru twintails 68%', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 85%（共有 45% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: himejima-akeno
   name: 姫島朱乃
   kana: ひめじまあけの
@@ -12016,6 +12153,28 @@
     - {id: kinpatsu, weight: sub, note: 'danbooru blonde_hair 94%（共有 16% のため比重を下げた）', src: danbooru}
     - {id: ponytail, weight: sub, note: 'danbooru side_ponytail 51%', src: danbooru}
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 87%（共有 44% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: hoshimiya-ichigo
+  name: 星宮いちご
+  kana: ほしみやいちご
+  work: アイカツ！
+  year: 2012
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b67451-83RAG4Solfdv.jpg'
+    page: 'https://anilist.co/character/67451'
+    credit: AniList
+    media: 'アイカツ! / Aikatsu! / アイカツ! 2 / Aikatsu! 2 / 劇場版 アイカツ！ / Aikatsu! Movie / アイカツ! 3 / Aikatsu! 3 / アイカツオンパレード！ / Aikatsu on Parade!'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-22'
+    作例: 879
+    作画: '1girl 100%'
+  elements:
+    - {id: akame, weight: sub, note: 'danbooru red_eyes 75%（共有 14% のため比重を下げた）', src: danbooru}
+    - {id: kinpatsu, weight: sub, note: 'danbooru blonde_hair 95%（共有 16% のため比重を下げた）', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 94%（共有 45% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: hoshino-ai
@@ -17453,6 +17612,29 @@
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 91%（共有 38% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: kiriya-aoi
+  name: 霧矢あおい
+  kana: きりやあおい
+  work: アイカツ！
+  year: 2012
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/n67453-hAzrBIlJBhvX.png'
+    page: 'https://anilist.co/character/67453'
+    credit: AniList
+    media: 'アイカツ! / Aikatsu! / アイカツ! 2 / Aikatsu! 2 / 劇場版 アイカツ！ / Aikatsu! Movie / アイカツ! 3 / Aikatsu! 3 / アイカツオンパレード！ / Aikatsu on Parade!'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-22'
+    作例: 629
+    作画: '1girl 100%'
+  elements:
+    - {id: aogami, weight: sub, note: 'danbooru blue_hair 89%（共有 8% のため比重を下げた）', src: danbooru}
+    - {id: ponytail, weight: sub, note: 'danbooru side_ponytail 81%（共有 9% のため比重を下げた）', src: danbooru}
+    - {id: aome, weight: spice, note: 'danbooru blue_eyes 87%（共有 23% のため比重を下げた）', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 58%（共有 45% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: kiriyama-rei
   name: 桐山零
   kana: きりやまれい
@@ -17669,6 +17851,30 @@
     - {id: kinpatsu, weight: sub, note: 'danbooru blonde_hair 85%（共有 15% のため比重を下げた）', src: danbooru}
     - {id: muri, weight: spice, note: '通説: 足の怪我を押して限界までパーフェクトコピーを続ける姿が涙を誘う。', src: knowledge}
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 75%（共有 38% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: kise-yayoi
+  name: 黄瀬やよい
+  kana: きせやよい
+  work: スマイルプリキュア！
+  year: 2012
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b53673-hD7tmBsozVL6.png'
+    page: 'https://anilist.co/character/53673'
+    credit: AniList
+    media: 'スマイルプリキュア / Smile Precure! / HUGっと！プリキュア / HUGtto! Precure / スマイルプリキュア! 絵本の中はみんなチグハグ! / Smile Precure! Ehon no Naka wa Minna Chiguhagu! / ＨＵＧっと！プリキュア♡ふたりはプリキュア オールスターズメモリーズ / HUGtto! Precure ♡ Futari'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-22'
+    作例: 1333
+    作画: '1girl 100%'
+  elements:
+    - {id: kin-no-me, weight: core, note: 'danbooru yellow_eyes 78%', src: danbooru}
+    - {id: choker, weight: sub, note: 'danbooru choker 42%', src: danbooru, confidence: low}
+    - {id: kinpatsu, weight: sub, note: 'danbooru blonde_hair 94%（共有 16% のため比重を下げた）', src: danbooru}
+    - {id: mahou-shoujo, weight: sub, note: 'danbooru magical_girl 55%', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 55%（共有 45% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: kishibe
@@ -19148,6 +19354,28 @@
     - {id: odango, weight: sub, note: 'danbooru hair_bun 56%', src: danbooru}
     - {id: seifuku, weight: sub, note: 'danbooru school_uniform 32%', src: danbooru, confidence: low}
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 95%（共有 44% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: kuonji-alice
+  name: 久遠寺有珠
+  kana: くおんじありす
+  work: 魔法使いの夜
+  year: 2012
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b61127-LemVV2jIZFb7.jpg'
+    page: 'https://anilist.co/character/61127'
+    credit: AniList
+    media: '魔法使いの夜 / Mahoutsukai no Yoru / Fate/Grand Order CMs / フェイト/エクストラ CCC FoxTail / Fate/Extra CCC: Fox Tail / 魔法使いの夜 続編 / Mahoutsukai no Yoru (Zoku-hen) / TYPE-MOON学園 ちびちゅき! / Type-Moon Gakuen: Chibichuki'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-22'
+    作例: 559
+    作画: '1girl 100%'
+  elements:
+    - {id: kurome, weight: core, note: 'danbooru black_eyes 74%', src: danbooru}
+    - {id: kurokami, weight: spice, note: 'danbooru black_hair 88%（共有 24% のため比重を下げた）', src: danbooru}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 81%（共有 37% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: kurama-yyh
@@ -20805,6 +21033,23 @@
     - {id: akagami, weight: sub, note: 'danbooru orange_hair 46%', src: danbooru}
     - {id: sakadachi-gami, weight: sub, note: 'danbooru spiked_hair 36%', src: danbooru, confidence: low}
     - {id: tebukuro, weight: sub, note: 'danbooru gloves 56%', src: danbooru}
+  patterns: []
+
+- id: lysithea-von-ordelia
+  name: リシテア・フォン・コーデリア
+  kana: りしてあふぉんこーでりあ
+  work: ファイアーエムブレム風花雪月
+  year: 2019
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-22'
+    作例: 1364
+    作画: '1girl 100%'
+  elements:
+    - {id: momoiro-no-me, weight: core, note: 'danbooru pink_eyes 78%', src: danbooru}
+    - {id: shirogami, weight: sub, note: 'danbooru white_hair 91%（共有 11% のため比重を下げた）', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 96%（共有 45% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: m16a1
@@ -35992,6 +36237,27 @@
     - {id: chairo-no-me, weight: sub, note: 'danbooru brown_eyes 50%（作例 6 枚のみ）', src: danbooru, confidence: low}
     - {id: chapatsu, weight: sub, note: 'danbooru brown_hair 100%（作例 6 枚のみ）（共有 19% のため比重を下げた）', src: danbooru, confidence: low}
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 83%（作例 6 枚のみ）（共有 38% のため比重を下げた）', src: danbooru, confidence: low}
+  patterns: []
+
+- id: tharja
+  name: サーリャ
+  kana: さーりゃ
+  work: ファイアーエムブレム覚醒
+  year: 2012
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-22'
+    作例: 1313
+    作画: '1girl 100%'
+  elements:
+    - {id: gaitou, weight: sub, note: 'danbooru cape 51%', src: danbooru}
+    - {id: kyonyuu, weight: sub, note: 'danbooru large_breasts 52%', src: danbooru}
+    - {id: oukan, weight: sub, note: 'danbooru tiara 45%', src: danbooru, confidence: low}
+    - {id: pattsun, weight: sub, note: 'danbooru blunt_bangs 47%', src: danbooru}
+    - {id: twintail, weight: sub, note: 'danbooru two_side_up 47%', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 82%（共有 45% のため比重を下げた）', src: danbooru}
+    - {id: kurokami, weight: spice, note: 'danbooru black_hair 81%（共有 24% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: theresa-apocalypse
