@@ -756,6 +756,31 @@
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 82%（共有 37% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: akaza-akari
+  name: 赤座あかり
+  kana: あかざあかり
+  work: ゆるゆり
+  year: 2008
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b35872-UDUICza8npWd.png'
+    page: 'https://anilist.co/character/35872'
+    credit: AniList
+    media: 'ゆるゆり / Yuru Yuri / ゆるゆり♪♪ / Yuru Yuri♪♪ / ゆるゆり さん☆はい！ / Yuru Yuri San☆Hai! / ゆるゆり　なちゅやちゅみ！ / Yuru Yuri Nachuyachumi! / ゆるゆり　なちゅやちゅみ！＋ / Yuru Yuri Nachuyachumi!+'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-22'
+    作例: 813
+    作画: '1girl 100%'
+  elements:
+    - {id: murasaki-no-me, weight: core, note: 'danbooru purple_eyes 65%', src: danbooru}
+    - {id: odango, weight: core, note: 'danbooru hair_bun 84%', src: danbooru}
+    - {id: ahoge, weight: sub, note: 'danbooru ahoge 57%', src: danbooru}
+    - {id: akagami, weight: sub, note: 'danbooru red_hair 81%（共有 8% のため比重を下げた）', src: danbooru}
+    - {id: seifuku, weight: sub, note: 'danbooru school_uniform 57%', src: danbooru}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 62%（共有 37% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: akemi-homura
   name: 暁美ほむら
   kana: あけみほむら
@@ -8377,6 +8402,29 @@
     - {id: chapatsu, weight: sub, note: 'danbooru brown_hair 59%', src: danbooru}
   patterns: []
 
+- id: funami-yui
+  name: 船見結衣
+  kana: ふなみゆい
+  work: ゆるゆり
+  year: 2008
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b35874-UQMOJBrjk4ZV.png'
+    page: 'https://anilist.co/character/35874'
+    credit: AniList
+    media: 'ゆるゆり / Yuru Yuri / ゆるゆり♪♪ / Yuru Yuri♪♪ / ゆるゆり さん☆はい！ / Yuru Yuri San☆Hai! / ゆるゆり　なちゅやちゅみ！ / Yuru Yuri Nachuyachumi! / ゆるゆり　なちゅやちゅみ！＋ / Yuru Yuri Nachuyachumi!+'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-22'
+    作例: 327
+    作画: '1girl 100%'
+  elements:
+    - {id: chairo-no-me, weight: sub, note: 'danbooru brown_eyes 75%（共有 12% のため比重を下げた）', src: danbooru}
+    - {id: chapatsu, weight: sub, note: 'danbooru brown_hair 57%', src: danbooru}
+    - {id: seifuku, weight: sub, note: 'danbooru school_uniform 47%', src: danbooru}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 82%（共有 37% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: furina
   name: フリーナ
   kana: ふりーな
@@ -9397,6 +9445,29 @@
     - {id: kinpatsu, weight: sub, note: 'danbooru blonde_hair 79%（共有 15% のため比重を下げた）', src: danbooru}
     - {id: tebukuro, weight: sub, note: 'danbooru gloves 57%', src: danbooru}
     - {id: aome, weight: spice, note: 'danbooru blue_eyes 36%（共有 22% のため比重を下げた）', src: danbooru, confidence: low}
+  patterns: []
+
+- id: goshiki-agiri
+  name: 五色あぎり
+  kana: ごしきあぎり
+  work: キルミーベイベー
+  year: 2008
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/33582.jpg'
+    page: 'https://anilist.co/character/33582'
+    credit: AniList
+    media: キルミーベイベー / Kill Me Baby / キルミーベイベー OAD / Kill Me Baby OVA
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-22'
+    作例: 153
+    作画: '1girl 100%'
+  elements:
+    - {id: murasaki-gami, weight: core, note: 'danbooru purple_hair 75%', src: danbooru}
+    - {id: murasaki-no-me, weight: core, note: 'danbooru purple_eyes 60%', src: danbooru}
+    - {id: seifuku, weight: sub, note: 'danbooru school_uniform 41%', src: danbooru, confidence: low}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 89%（共有 45% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: gotou-hitori
@@ -19746,6 +19817,29 @@
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 48%（共有 38% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: kurosu-aroma
+  name: 黒須あろま
+  kana: くろすあろま
+  work: プリパラ
+  year: 2014
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/n127784-MY4zjQo8guJT.png'
+    page: 'https://anilist.co/character/127784'
+    credit: AniList
+    media: アイドルタイムプリパラ / Idol Time PriPara / プリパラ 2ndシーズン / PriPara 2nd Season / プリパラ 3rdシーズン / PriPara 3rd Season / キラッとプリ☆チャン シーズン3 / Kiratto Pri☆Chan Season 3 / アイドルランドプリパラ / Idol Land PriPara
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-22'
+    作例: 205
+    作画: '1girl 100%'
+  elements:
+    - {id: chapatsu, weight: sub, note: 'danbooru brown_hair 88%（共有 19% のため比重を下げた）', src: danbooru}
+    - {id: yaeba, weight: sub, note: 'danbooru fang 37%', src: danbooru, confidence: low}
+    - {id: aome, weight: spice, note: 'danbooru blue_eyes 87%（共有 23% のため比重を下げた）', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 80%（共有 45% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: kurugaya-yuiko
   name: 来ヶ谷唯湖
   kana: くるがやゆいこ
@@ -21478,6 +21572,30 @@
     - {id: kurokami, weight: spice, note: 'danbooru black_hair 61%（共有 26% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: manaka-laala
+  name: 真中らぁら
+  kana: まなからぁら
+  work: プリパラ
+  year: 2014
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/n88927-u0LjjmO70eTt.jpg'
+    page: 'https://anilist.co/character/88927'
+    credit: AniList
+    media: プリパラ / PriPara / アイドルタイムプリパラ / Idol Time PriPara / プリパラ 2ndシーズン / PriPara 2nd Season / プリパラ 3rdシーズン / PriPara 3rd Season / キラッとプリ☆チャン シーズン3 / Kiratto Pri☆Chan Season 3
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-22'
+    作例: 949
+    作画: '1girl 100%'
+  elements:
+    - {id: ahoge, weight: core, note: 'danbooru ahoge 60%', src: danbooru}
+    - {id: murasaki-gami, weight: core, note: 'danbooru purple_hair 93%', src: danbooru}
+    - {id: twintail, weight: core, note: 'danbooru twintails 71%', src: danbooru}
+    - {id: midori-no-me, weight: sub, note: 'danbooru green_eyes 63%（共有 9% のため比重を下げた）', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 77%（共有 45% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: manhattan-cafe
   name: マンハッタンカフェ
   kana: まんはったんかふぇ
@@ -22907,6 +23025,31 @@
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 97%（共有 44% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: minami-mirei
+  name: 南みれぃ
+  kana: みなみみれぃ
+  work: プリパラ
+  year: 2014
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b88929-L4PD2aR3ZoVc.png'
+    page: 'https://anilist.co/character/88929'
+    credit: AniList
+    media: プリパラ / PriPara / アイドルタイムプリパラ / Idol Time PriPara / プリパラ 2ndシーズン / PriPara 2nd Season / プリパラ 3rdシーズン / PriPara 3rd Season / キラッとプリ☆チャン シーズン3 / Kiratto Pri☆Chan Season 3
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-22'
+    作例: 262
+    作画: '1girl 99%'
+  elements:
+    - {id: odango, weight: core, note: 'danbooru hair_bun 66%', src: danbooru}
+    - {id: aidoru, weight: sub, note: 'danbooru idol_clothes 36%', src: danbooru, confidence: low}
+    - {id: kinpatsu, weight: sub, note: 'danbooru blonde_hair 67%（共有 16% のため比重を下げた）', src: danbooru}
+    - {id: pattsun, weight: sub, note: 'danbooru blunt_bangs 57%', src: danbooru}
+    - {id: aome, weight: spice, note: 'danbooru blue_eyes 62%（共有 23% のため比重を下げた）', src: danbooru}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 60%（共有 37% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: minamoto-no-raikou
   name: 源頼光
   kana: みなもとのらいこう
@@ -23091,6 +23234,33 @@
     - {id: kyonyuu, weight: sub, note: 'danbooru large_breasts 59%', src: danbooru}
     - {id: muhoumono, weight: sub, note: '資料: 泥棒としての技術がルパンに匹敵するとされている。', src: gemini}
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 75%（共有 44% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: miniwa-tsumiki
+  name: 御庭つみき
+  kana: みにわつみき
+  work: あっちこっち
+  year: 2008
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b55839-Yh2Uw1liMo0X.jpg'
+    page: 'https://anilist.co/character/55839'
+    credit: AniList
+    media: 'あっちこっち / Acchi Kocchi / あっちこっち 第13話(未放送)「PLACE=PRINCESS」 / Acchi Kocchi: PLACE=PRINCESS / あっちこっち 幼稚園 / Acchi Kocchi Youchien / あっちこっち　アンソロジーコミック / Acchi Kocchi Anthology Comic'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-22'
+    作例: 71
+    作画: '1girl 100%'
+  elements:
+    - {id: ahoge, weight: core, note: 'danbooru ahoge 68%', src: danbooru}
+    - {id: kemomimi, weight: core, note: 'danbooru animal_ears 68%', src: danbooru}
+    - {id: aogami, weight: sub, note: 'danbooru blue_hair 69%（共有 9% のため比重を下げた）', src: danbooru}
+    - {id: murasaki-no-me, weight: sub, note: 'danbooru purple_eyes 45%', src: danbooru}
+    - {id: ponytail, weight: sub, note: 'danbooru low-tied_long_hair 39%', src: danbooru, confidence: low}
+    - {id: seifuku, weight: sub, note: 'danbooru school_uniform 49%', src: danbooru}
+    - {id: aome, weight: spice, note: 'danbooru blue_eyes 45%（共有 23% のため比重を下げた）', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 92%（共有 45% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: minky-momo
@@ -27547,6 +27717,29 @@
     - {id: sakadachi-gami, weight: sub, note: 'danbooru spiked_hair 48%', src: danbooru}
     - {id: shirogami, weight: sub, note: 'danbooru white_hair 48%', src: danbooru}
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 59%（共有 38% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: oribe-yasuna
+  name: 折部やすな
+  kana: おりべやすな
+  work: キルミーベイベー
+  year: 2008
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b33584-P0yASEERKxcO.png'
+    page: 'https://anilist.co/character/33584'
+    credit: AniList
+    media: キルミーベイベー / Kill Me Baby / キルミーベイベー OAD / Kill Me Baby OVA / きららファンタジア / Kirara Fantasia
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-22'
+    作例: 168
+    作画: '1girl 100%'
+  elements:
+    - {id: chairo-no-me, weight: sub, note: 'danbooru brown_eyes 58%', src: danbooru}
+    - {id: chapatsu, weight: sub, note: 'danbooru brown_hair 82%（共有 19% のため比重を下げた）', src: danbooru}
+    - {id: seifuku, weight: sub, note: 'danbooru school_uniform 44%', src: danbooru, confidence: low}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 72%（共有 37% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: orihara-izaya
@@ -34139,6 +34332,25 @@
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 91%（共有 44% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: sonya-kill-me-baby
+  name: ソーニャ
+  kana: そーにゃ
+  work: キルミーベイベー
+  year: 2008
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-22'
+    作例: 326
+    作画: '1girl 100%'
+  elements:
+    - {id: twintail, weight: core, note: 'danbooru twintails 89%', src: danbooru}
+    - {id: kinpatsu, weight: sub, note: 'danbooru blonde_hair 86%（共有 16% のため比重を下げた）', src: danbooru}
+    - {id: seifuku, weight: sub, note: 'danbooru school_uniform 37%', src: danbooru, confidence: low}
+    - {id: aome, weight: spice, note: 'danbooru blue_eyes 50%（共有 23% のため比重を下げた）', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 72%（共有 45% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: sophie-hatter
   name: ソフィー・ハッター
   kana: そふぃーはったー
@@ -36449,6 +36661,27 @@
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 94%（共有 38% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: todo-yurika
+  name: 藤堂ユリカ
+  kana: とうどうゆりか
+  work: アイカツ！
+  year: 2012
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-22'
+    作例: 636
+    作画: '1girl 100%'
+  elements:
+    - {id: kinpatsu, weight: sub, note: 'danbooru blonde_hair 51%', src: danbooru}
+    - {id: midori-no-me, weight: sub, note: 'danbooru green_eyes 39%', src: danbooru, confidence: low}
+    - {id: pattsun, weight: sub, note: 'danbooru blunt_bangs 53%', src: danbooru}
+    - {id: tate-rooru, weight: sub, note: 'danbooru drill_hair 55%', src: danbooru}
+    - {id: twintail, weight: sub, note: 'danbooru twintails 43%', src: danbooru, confidence: low}
+    - {id: yaeba, weight: sub, note: 'danbooru fang 42%', src: danbooru, confidence: low}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 67%（共有 45% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: todoroki-shouto
   name: 轟焦凍
   kana: とどろきしょうと
@@ -36894,6 +37127,29 @@
     - {id: aogami, weight: core, note: 'danbooru blue_hair 91%', src: danbooru}
     - {id: kinniku, weight: core, note: 'danbooru muscular 64%', src: danbooru}
     - {id: kizuato, weight: core, note: 'danbooru scar 82%', src: danbooru}
+  patterns: []
+
+- id: toshinou-kyouko
+  name: 歳納京子
+  kana: としのうきょうこ
+  work: ゆるゆり
+  year: 2008
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b35871-3HaZzNNNGqjT.png'
+    page: 'https://anilist.co/character/35871'
+    credit: AniList
+    media: 'ゆるゆり / Yuru Yuri / ゆるゆり♪♪ / Yuru Yuri♪♪ / ゆるゆり さん☆はい！ / Yuru Yuri San☆Hai! / ゆるゆり　なちゅやちゅみ！ / Yuru Yuri Nachuyachumi! / ゆるゆり　なちゅやちゅみ！＋ / Yuru Yuri Nachuyachumi!+'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-22'
+    作例: 678
+    作画: '1girl 100%'
+  elements:
+    - {id: kinpatsu, weight: sub, note: 'danbooru blonde_hair 92%（共有 16% のため比重を下げた）', src: danbooru}
+    - {id: seifuku, weight: sub, note: 'danbooru school_uniform 57%', src: danbooru}
+    - {id: aome, weight: spice, note: 'danbooru blue_eyes 78%（共有 23% のため比重を下げた）', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 87%（共有 45% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: toudou-jinpachi
@@ -40681,6 +40937,24 @@
     - {id: wasou, weight: sub, note: 'danbooru japanese_clothes 59%', src: danbooru}
     - {id: aome, weight: spice, note: 'danbooru blue_eyes 57%（共有 23% のため比重を下げた）', src: danbooru}
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 54%（共有 38% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: yuno-hidamari
+  name: ゆの
+  kana: ゆの
+  work: ひだまりスケッチ
+  year: 2004
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-22'
+    作例: 648
+    作画: '1girl 100%'
+  elements:
+    - {id: chairo-no-me, weight: sub, note: 'danbooru brown_eyes 56%', src: danbooru}
+    - {id: chapatsu, weight: sub, note: 'danbooru brown_hair 73%（共有 19% のため比重を下げた）', src: danbooru}
+    - {id: seifuku, weight: sub, note: 'danbooru school_uniform 53%', src: danbooru}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 70%（共有 37% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: yunohana-yuuna
