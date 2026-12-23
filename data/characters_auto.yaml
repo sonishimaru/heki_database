@@ -11567,6 +11567,30 @@
     - {id: kurokami, weight: spice, note: 'danbooru black_hair 75%（共有 26% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: hiradaira-chisaki
+  name: 比良平ちさき
+  kana: ひらだいらちさき
+  work: 凪のあすから
+  year: 2013
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/86227-drZqN1A9SIxG.png'
+    page: 'https://anilist.co/character/86227'
+    credit: AniList
+    media: 凪のあすから / Nagi no Asukara / Nagi no Asu Kara
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-23'
+    作例: 198
+    作画: '1girl 100%'
+  elements:
+    - {id: aogami, weight: sub, note: 'danbooru blue_hair 77%（共有 9% のため比重を下げた）', src: danbooru}
+    - {id: ponytail, weight: sub, note: 'danbooru side_ponytail 56%', src: danbooru}
+    - {id: seifuku, weight: sub, note: 'danbooru school_uniform 57%', src: danbooru}
+    - {id: aome, weight: spice, note: 'danbooru blue_eyes 86%（共有 23% のため比重を下げた）', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 93%（共有 45% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: hirasawa-yui
   name: 平沢唯
   kana: ひらさわゆい
@@ -12814,6 +12838,29 @@
     - {id: kurokami, weight: spice, note: 'danbooru black_hair 65%（共有 26% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: ibara-mayaka
+  name: 伊原摩耶花
+  kana: いばらまやか
+  work: 氷菓
+  year: 2001
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b55137-PO5CLLnbTwyg.png'
+    page: 'https://anilist.co/character/55137'
+    credit: AniList
+    media: '氷菓 / Hyouka / 氷菓 持つべきものは / Hyouka: Motsubeki Mono wa / 愚者のエンドロール / Gusha no Endroll'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-23'
+    作例: 111
+    作画: '1girl 100%'
+  elements:
+    - {id: akame, weight: sub, note: 'danbooru red_eyes 44%', src: danbooru, confidence: low}
+    - {id: chapatsu, weight: sub, note: 'danbooru brown_hair 90%（共有 19% のため比重を下げた）', src: danbooru}
+    - {id: seifuku, weight: sub, note: 'danbooru school_uniform 41%', src: danbooru, confidence: low}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 87%（共有 37% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: ibaraki-douji
   name: 茨木童子
   kana: いばらきどうじ
@@ -12927,6 +12974,30 @@
     - {id: wasou, weight: sub, note: 'danbooru japanese_clothes 40%', src: danbooru, confidence: low}
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 91%（共有 44% のため比重を下げた）', src: danbooru}
     - {id: kurokami, weight: spice, note: 'danbooru black_hair 86%（共有 26% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: ichii-tooru
+  name: 一井透
+  kana: いちいとおる
+  work: Aチャンネル
+  year: 2008
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b38904-6Gp3fekOw3sF.png'
+    page: 'https://anilist.co/character/38904'
+    credit: AniList
+    media: 'Aチャンネル / A-Channel / Aチャンネル +smile / A-Channel: A-Channel+smile / +Aチャンネル / A-Channel: +A-Channel / Aチャンネル 鍋を食べよう / A-Channel: Nabe wo Tabeyou'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-23'
+    作例: 126
+    作画: '1girl 100%'
+  elements:
+    - {id: akame, weight: sub, note: 'danbooru red_eyes 60%（共有 13% のため比重を下げた）', src: danbooru}
+    - {id: bukabuka, weight: sub, note: 'danbooru sleeves_past_wrists 56%', src: danbooru}
+    - {id: seifuku, weight: sub, note: 'danbooru school_uniform 54%', src: danbooru}
+    - {id: kurokami, weight: spice, note: 'danbooru black_hair 68%（共有 24% のため比重を下げた）', src: danbooru}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 86%（共有 37% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: ichijou-hikaru
@@ -18104,6 +18175,53 @@
     - {id: mekakure, weight: core, note: 'danbooru hair_over_one_eye 61%', src: danbooru}
     - {id: chapatsu, weight: sub, note: 'danbooru brown_hair 54%', src: danbooru}
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 73%（共有 38% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: kitashirakawa-anko
+  name: 北白川あんこ
+  kana: きたしらかわあんこ
+  work: たまこまーけっと
+  year: 2013
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b75184-IDcZnlkjhzg0.png'
+    page: 'https://anilist.co/character/75184'
+    credit: AniList
+    media: たまこまーけっと / Tamako Market / たまこラブストーリー / Tamako Love Story
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-23'
+    作例: 132
+    作画: '1girl 99%'
+  elements:
+    - {id: chairo-no-me, weight: sub, note: 'danbooru brown_eyes 79%（共有 12% のため比重を下げた）', src: danbooru}
+    - {id: ponytail, weight: sub, note: 'danbooru one_side_up 90%（共有 9% のため比重を下げた）', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 90%（共有 45% のため比重を下げた）', src: danbooru}
+    - {id: kurokami, weight: spice, note: 'danbooru black_hair 92%（共有 24% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: kitashirakawa-tamako
+  name: 北白川たまこ
+  kana: きたしらかわたまこ
+  work: たまこまーけっと
+  year: 2013
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b74850-D8ksLbb9p9cw.png'
+    page: 'https://anilist.co/character/74850'
+    credit: AniList
+    media: たまこまーけっと / Tamako Market / たまこラブストーリー / Tamako Love Story / たまこまーけっと ぺったんこアニメ / Tamako Market Specials
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-23'
+    作例: 208
+    作画: '1girl 100%'
+  elements:
+    - {id: twintail, weight: core, note: 'danbooru twintails 66%', src: danbooru}
+    - {id: seifuku, weight: sub, note: 'danbooru school_uniform 39%', src: danbooru, confidence: low}
+    - {id: aome, weight: spice, note: 'danbooru blue_eyes 83%（共有 23% のため比重を下げた）', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 80%（共有 45% のため比重を下げた）', src: danbooru}
+    - {id: kurokami, weight: spice, note: 'danbooru black_hair 90%（共有 24% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: kiyohime
@@ -23747,6 +23865,24 @@
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 60%（共有 38% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: miyako-hidamari
+  name: 宮子
+  kana: みやこ
+  work: ひだまりスケッチ
+  year: 2004
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-23'
+    作例: 256
+    作画: '1girl 100%'
+  elements:
+    - {id: kin-no-me, weight: sub, note: 'danbooru yellow_eyes 44%', src: danbooru, confidence: low}
+    - {id: kinpatsu, weight: sub, note: 'danbooru blonde_hair 87%（共有 16% のため比重を下げた）', src: danbooru}
+    - {id: seifuku, weight: sub, note: 'danbooru school_uniform 35%', src: danbooru, confidence: low}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 40%（共有 45% のため比重を下げた）', src: danbooru, confidence: low}
+  patterns: []
+
 - id: miyamizu-mitsuha
   name: 宮水三葉
   kana: みやみずみつは
@@ -24204,6 +24340,29 @@
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 50%（共有 37% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: momoki-run
+  name: 百木るん
+  kana: ももきるん
+  work: Aチャンネル
+  year: 2008
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b38905-y0gnXEwYzbih.png'
+    page: 'https://anilist.co/character/38905'
+    credit: AniList
+    media: 'Aチャンネル / A-Channel / Aチャンネル +smile / A-Channel: A-Channel+smile / +Aチャンネル / A-Channel: +A-Channel / Aチャンネル 鍋を食べよう / A-Channel: Nabe wo Tabeyou'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-23'
+    作例: 37
+    作画: '1girl 100%'
+  elements:
+    - {id: ahoge, weight: sub, note: 'danbooru ahoge 46%', src: danbooru}
+    - {id: kinpatsu, weight: sub, note: 'danbooru blonde_hair 81%（共有 16% のため比重を下げた）', src: danbooru}
+    - {id: seifuku, weight: sub, note: 'danbooru school_uniform 35%', src: danbooru, confidence: low}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 62%（共有 37% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: momose-narumi
   name: 桃瀬成海
   kana: ももせなるみ
@@ -24655,6 +24814,29 @@
     - {id: bushouhige, weight: sub, note: 'danbooru facial_hair 38%', src: danbooru, confidence: low}
     - {id: piasu, weight: sub, note: 'danbooru earrings 50%', src: danbooru}
     - {id: kurokami, weight: spice, note: 'danbooru black_hair 44%（共有 26% のため比重を下げた）', src: danbooru, confidence: low}
+  patterns: []
+
+- id: mukaido-manaka
+  name: 向井戸まなか
+  kana: むかいどまなか
+  work: 凪のあすから
+  year: 2013
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/73065-L4IYVvAgX0sj.png'
+    page: 'https://anilist.co/character/73065'
+    credit: AniList
+    media: 凪のあすから / Nagi no Asukara / Nagi no Asu Kara
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-23'
+    作例: 205
+    作画: '1girl 100%'
+  elements:
+    - {id: chapatsu, weight: sub, note: 'danbooru brown_hair 89%（共有 19% のため比重を下げた）', src: danbooru}
+    - {id: seifuku, weight: sub, note: 'danbooru school_uniform 79%（共有 14% のため比重を下げた）', src: danbooru}
+    - {id: aome, weight: spice, note: 'danbooru blue_eyes 85%（共有 23% のため比重を下げた）', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 96%（共有 45% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: musashi-kancolle
@@ -26441,6 +26623,28 @@
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 74%（共有 45% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: nishi-yuuko
+  name: 西裕子
+  kana: にしゆうこ
+  work: Aチャンネル
+  year: 2008
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b37787-mtejvPTIZ9z7.png'
+    page: 'https://anilist.co/character/37787'
+    credit: AniList
+    media: 'Aチャンネル / A-Channel / Aチャンネル +smile / A-Channel: A-Channel+smile / +Aチャンネル / A-Channel: +A-Channel / Aチャンネル 鍋を食べよう / A-Channel: Nabe wo Tabeyou'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-23'
+    作例: 85
+    作画: '1girl 100%'
+  elements:
+    - {id: seifuku, weight: sub, note: 'danbooru school_uniform 31%', src: danbooru, confidence: low}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 93%（共有 45% のため比重を下げた）', src: danbooru}
+    - {id: kurokami, weight: spice, note: 'danbooru black_hair 82%（共有 24% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: nishikata
   name: 西片
   kana: にしかた
@@ -27612,6 +27816,27 @@
     - {id: akame, weight: sub, note: 'danbooru red_eyes 71%（共有 14% のため比重を下げた）', src: danbooru}
     - {id: buki, weight: sub, note: 'danbooru scythe 54%', src: danbooru}
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 48%（共有 38% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: ooji-mochizou
+  name: 大路もち蔵
+  kana: おおじもちぞう
+  work: たまこまーけっと
+  year: 2013
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b75186-DlCvXVmZ7xQV.png'
+    page: 'https://anilist.co/character/75186'
+    credit: AniList
+    media: たまこまーけっと / Tamako Market / たまこラブストーリー / Tamako Love Story
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-23'
+    作例: 15
+    作画: '1boy 80%'
+  elements:
+    - {id: chairo-no-me, weight: sub, note: 'danbooru brown_eyes 53%', src: danbooru}
+    - {id: chapatsu, weight: sub, note: 'danbooru brown_hair 67%（共有 19% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: ootori-kyouya
@@ -30422,6 +30647,24 @@
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 93%（共有 44% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: sae-hidamari
+  name: 沙英
+  kana: さえ
+  work: ひだまりスケッチ
+  year: 2004
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-23'
+    作例: 89
+    作画: '1girl 100%'
+  elements:
+    - {id: megane, weight: core, note: 'danbooru glasses 89%', src: danbooru}
+    - {id: aogami, weight: sub, note: 'danbooru blue_hair 52%', src: danbooru}
+    - {id: aome, weight: spice, note: 'danbooru blue_eyes 38%（共有 23% のため比重を下げた）', src: danbooru, confidence: low}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 71%（共有 37% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: saeba-ryou
   name: 冴羽獠
   kana: さえばりょう
@@ -33113,6 +33356,30 @@
     - {id: aome, weight: spice, note: 'danbooru blue_eyes 63%（共有 23% のため比重を下げた）', src: danbooru}
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 92%（共有 44% のため比重を下げた）', src: danbooru}
     - {id: kurokami, weight: spice, note: 'danbooru black_hair 70%（共有 26% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: shiodome-miuna
+  name: 潮留美海
+  kana: しおどめみうな
+  work: 凪のあすから
+  year: 2013
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b88070-bjMZmlKBqGPV.png'
+    page: 'https://anilist.co/character/88070'
+    credit: AniList
+    media: 凪のあすから / Nagi no Asukara / Nagi no Asu Kara
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-23'
+    作例: 136
+    作画: '1girl 100%'
+  elements:
+    - {id: seifuku, weight: sub, note: 'danbooru school_uniform 47%', src: danbooru}
+    - {id: twintail, weight: sub, note: 'danbooru twintails 57%', src: danbooru}
+    - {id: aome, weight: spice, note: 'danbooru blue_eyes 79%（共有 23% のため比重を下げた）', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 84%（共有 45% のため比重を下げた）', src: danbooru}
+    - {id: kurokami, weight: spice, note: 'danbooru black_hair 93%（共有 24% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: shion-tensura
