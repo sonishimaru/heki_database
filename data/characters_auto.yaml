@@ -4336,6 +4336,24 @@
     - {id: tebukuro, weight: sub, note: 'danbooru gloves 59%', src: danbooru}
   patterns: []
 
+- id: caiman
+  name: カイマン
+  kana: かいまん
+  work: ドロヘドロ
+  year: 2000
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-23'
+    作例: 127
+    作画: '1boy 95%'
+  elements:
+    - {id: buki, weight: sub, note: 'danbooru knife 38%', src: danbooru, confidence: low}
+    - {id: kamen, weight: sub, note: 'danbooru mask 49%', src: danbooru}
+    - {id: kinniku, weight: sub, note: 'danbooru muscular 42%', src: danbooru, confidence: low}
+    - {id: kokuin, weight: sub, note: 'danbooru facial_mark 60%', src: danbooru}
+  patterns: []
+
 - id: caitlyn-league
   name: ケイトリン
   kana: けいとりん
@@ -16422,6 +16440,30 @@
     - {id: kurokami, weight: spice, note: 'danbooru black_hair 91%（共有 26% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: kasaki-nozomi
+  name: 傘木希美
+  kana: かさきのぞみ
+  work: '響け!ユーフォニアム'
+  year: 2013
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b120724-RpJC4wcv8mWc.jpg'
+    page: 'https://anilist.co/character/120724'
+    credit: AniList
+    media: '響け！ユーフォニアム / Hibike! Euphonium / 響け！ユーフォニアム 2 / Hibike! Euphonium 2 / リズと青い鳥 / Liz to Aoi Tori / 響け！ユーフォニアム３ / Hibike! Euphonium 3 / 劇場版 響け！ユーフォニアム～誓いのフィナーレ～ / Hibike! Euphonium: Chikai no Finale'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-23'
+    作例: 267
+    作画: '1girl 100%'
+  elements:
+    - {id: ponytail, weight: sub, note: 'danbooru ponytail 86%（共有 9% のため比重を下げた）', src: danbooru}
+    - {id: seifuku, weight: sub, note: 'danbooru school_uniform 63%（共有 15% のため比重を下げた）', src: danbooru}
+    - {id: aome, weight: spice, note: 'danbooru blue_eyes 74%（共有 24% のため比重を下げた）', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 61%（共有 45% のため比重を下げた）', src: danbooru}
+    - {id: kurokami, weight: spice, note: 'danbooru black_hair 63%（共有 24% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: kasane-teto
   name: 重音テト
   kana: かさねてと
@@ -19717,6 +19759,32 @@
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 36%（共有 38% のため比重を下げた）', src: danbooru, confidence: low}
   patterns: []
 
+- id: kuriyama-mirai
+  name: 栗山未来
+  kana: くりやまみらい
+  work: 境界の彼方
+  year: 2011
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b81751-nUEIrhRFlkKc.png'
+    page: 'https://anilist.co/character/81751'
+    credit: AniList
+    media: '境界の彼方 / Kyoukai no Kanata / 劇場版 境界の彼方 I''LL BE HERE 未来篇 / Kyoukai no Kanata: I''LL BE HERE - Mirai-hen / 劇場版 境界の彼方 I''LL BE HERE 過去篇 / Kyoukai no Kanata: I''LL BE HERE - Kako-hen / 境界の彼方＃0 東雲 / Kyoukai no'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-23'
+    作例: 396
+    作画: '1girl 100%'
+  elements:
+    - {id: megane, weight: core, note: 'danbooru glasses 95%', src: danbooru}
+    - {id: bob-cut, weight: sub, note: 'danbooru bob_cut 38%', src: danbooru, confidence: low}
+    - {id: chairo-no-me, weight: sub, note: 'danbooru brown_eyes 39%', src: danbooru, confidence: low}
+    - {id: chapatsu, weight: sub, note: 'danbooru brown_hair 44%', src: danbooru, confidence: low}
+    - {id: kin-no-me, weight: sub, note: 'danbooru yellow_eyes 40%', src: danbooru, confidence: low}
+    - {id: seifuku, weight: sub, note: 'danbooru school_uniform 68%（共有 15% のため比重を下げた）', src: danbooru}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 85%（共有 37% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: kuroba-kaito
   name: 黒羽快斗
   kana: くろばかいと
@@ -20449,6 +20517,29 @@
     - {id: shirogami, weight: sub, note: 'danbooru grey_hair 54%', src: danbooru}
     - {id: kurokami, weight: spice, note: 'danbooru black_hair 85%（共有 26% のため比重を下げた）', src: danbooru}
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 62%（共有 38% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: latifa-fleuranza
+  name: ラティファ・フルランザ
+  kana: らてぃふぁふるらんざ
+  work: 甘城ブリリアントパーク
+  year: 2013
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b88505-PpLNBOPtqrMr.png'
+    page: 'https://anilist.co/character/88505'
+    credit: AniList
+    media: '甘城ブリリアントパーク / Amagi Brilliant Park / 甘城ブリリアントパーク 「のんびりしている暇がない!」 / Amagi Brilliant Park: Nonbirishiteiru Hima ga Nai! / 甘城ブリリアントパーク「わくわくミニシアター らくがきバックステージ」 / Amagi Brilliant Park: Wakuwaku Mini Theate'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-23'
+    作例: 179
+    作画: '1girl 99%'
+  elements:
+    - {id: kinpatsu, weight: sub, note: 'danbooru blonde_hair 93%（共有 16% のため比重を下げた）', src: danbooru}
+    - {id: tate-rooru, weight: sub, note: 'danbooru drill_hair 50%', src: danbooru}
+    - {id: aome, weight: spice, note: 'danbooru blue_eyes 88%（共有 24% のため比重を下げた）', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 100%（共有 45% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: leafa
@@ -21302,6 +21393,29 @@
     - {id: chairo-no-me, weight: sub, note: 'danbooru brown_eyes 39%', src: danbooru, confidence: low}
     - {id: tebukuro, weight: sub, note: 'danbooru gloves 63%（共有 16% のため比重を下げた）', src: danbooru}
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 45%（共有 38% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: machiko-ryou
+  name: 町子凛
+  kana: まちこりょう
+  work: 幸腹グラフィティ
+  year: 2012
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b88620-1by8LL44n4XC.png'
+    page: 'https://anilist.co/character/88620'
+    credit: AniList
+    media: 幸腹グラフィティ / Koufuku Graffiti
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-23'
+    作例: 49
+    作画: '1girl 100%'
+  elements:
+    - {id: chapatsu, weight: sub, note: 'danbooru brown_hair 82%（共有 19% のため比重を下げた）', src: danbooru}
+    - {id: momoiro-no-me, weight: sub, note: 'danbooru pink_eyes 41%', src: danbooru, confidence: low}
+    - {id: murasaki-no-me, weight: sub, note: 'danbooru purple_eyes 43%', src: danbooru, confidence: low}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 73%（共有 45% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: maebara-keiichi
@@ -24605,6 +24719,31 @@
     - {id: hogosha, weight: spice, note: '通説: 実家を飛び出した魔理沙を預かった過去があり、今でも彼女たちから親戚のお兄さんのように扱われている。', src: knowledge}
   patterns: []
 
+- id: morino-kirin
+  name: 森野きりん
+  kana: もりのきりん
+  work: 幸腹グラフィティ
+  year: 2012
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b88621-yuVv7zOyVPGW.jpg'
+    page: 'https://anilist.co/character/88621'
+    credit: AniList
+    media: 幸腹グラフィティ / Koufuku Graffiti
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-23'
+    作例: 24
+    作画: '1girl 100%'
+  elements:
+    - {id: murasaki-gami, weight: core, note: 'danbooru purple_hair 79%', src: danbooru}
+    - {id: ahoge, weight: sub, note: 'danbooru ahoge 54%', src: danbooru}
+    - {id: murasaki-no-me, weight: sub, note: 'danbooru purple_eyes 50%', src: danbooru}
+    - {id: seifuku, weight: sub, note: 'danbooru school_uniform 42%', src: danbooru, confidence: low}
+    - {id: twintail, weight: sub, note: 'danbooru twintails 62%（共有 8% のため比重を下げた）', src: danbooru}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 67%（共有 37% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: morisawa-yuu
   name: 森沢優
   kana: もりさわゆう
@@ -25220,6 +25359,30 @@
     - {id: seifuku, weight: sub, note: 'danbooru school_uniform 46%', src: danbooru}
     - {id: tebukuro, weight: sub, note: 'danbooru gloves 60%（共有 16% のため比重を下げた）', src: danbooru}
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 56%（共有 37% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: nakagawa-natsuki
+  name: 中川夏紀
+  kana: なかがわなつき
+  work: '響け!ユーフォニアム'
+  year: 2013
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b88923-YR8ykPfq5bMV.png'
+    page: 'https://anilist.co/character/88923'
+    credit: AniList
+    media: '響け！ユーフォニアム / Hibike! Euphonium / 響け！ユーフォニアム 2 / Hibike! Euphonium 2 / リズと青い鳥 / Liz to Aoi Tori / 響け！ユーフォニアム３ / Hibike! Euphonium 3 / 劇場版 響け！ユーフォニアム～誓いのフィナーレ～ / Hibike! Euphonium: Chikai no Finale'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-23'
+    作例: 293
+    作画: '1girl 100%'
+  elements:
+    - {id: murasaki-no-me, weight: core, note: 'danbooru purple_eyes 77%', src: danbooru}
+    - {id: chapatsu, weight: sub, note: 'danbooru brown_hair 90%（共有 19% のため比重を下げた）', src: danbooru}
+    - {id: ponytail, weight: sub, note: 'danbooru ponytail 90%（共有 9% のため比重を下げた）', src: danbooru}
+    - {id: seifuku, weight: sub, note: 'danbooru school_uniform 58%', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 67%（共有 45% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: nakahara-chuuya
@@ -26017,6 +26180,30 @@
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 58%（共有 38% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: nase-mitsuki
+  name: 名瀬美月
+  kana: なせみつき
+  work: 境界の彼方
+  year: 2011
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b81753-lsPYVQvvD1TZ.png'
+    page: 'https://anilist.co/character/81753'
+    credit: AniList
+    media: '境界の彼方 / Kyoukai no Kanata / 劇場版 境界の彼方 I''LL BE HERE 未来篇 / Kyoukai no Kanata: I''LL BE HERE - Mirai-hen / 劇場版 境界の彼方 I''LL BE HERE 過去篇 / Kyoukai no Kanata: I''LL BE HERE - Kako-hen / 境界の彼方＃0 東雲 / Kyoukai no'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-23'
+    作例: 42
+    作画: '1girl 100%'
+  elements:
+    - {id: akame, weight: sub, note: 'danbooru red_eyes 48%', src: danbooru}
+    - {id: chairo-no-me, weight: sub, note: 'danbooru brown_eyes 38%', src: danbooru, confidence: low}
+    - {id: seifuku, weight: sub, note: 'danbooru school_uniform 76%（共有 15% のため比重を下げた）', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 95%（共有 45% のため比重を下げた）', src: danbooru}
+    - {id: kurokami, weight: spice, note: 'danbooru black_hair 74%（共有 24% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: natsu-dragneel
   name: ナツ・ドラグニル
   kana: なつどらぐにる
@@ -26550,6 +26737,30 @@
     - {id: seifuku, weight: sub, note: 'danbooru school_uniform 67%（共有 16% のため比重を下げた）', src: danbooru}
     - {id: shirogami, weight: sub, note: 'danbooru grey_hair 55%', src: danbooru}
     - {id: kurokami, weight: spice, note: 'danbooru black_hair 60%（共有 26% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: nikaidou-dorohedoro
+  name: 二階堂
+  kana: にかいどう
+  work: ドロヘドロ
+  year: 2000
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-23'
+    作例: 190
+    作画: '1girl 98%'
+  elements:
+    - {id: akame, weight: sub, note: 'danbooru red_eyes 50%', src: danbooru}
+    - {id: akuma, weight: sub, note: 'danbooru demon_tail 44%', src: danbooru, confidence: low}
+    - {id: jingai, weight: sub, note: 'danbooru horns 56%', src: danbooru}
+    - {id: kinpatsu, weight: sub, note: 'danbooru blonde_hair 75%（共有 16% のため比重を下げた）', src: danbooru}
+    - {id: kyonyuu, weight: sub, note: 'danbooru large_breasts 53%', src: danbooru}
+    - {id: ponytail, weight: sub, note: 'danbooru ponytail 47%', src: danbooru}
+    - {id: shippo, weight: sub, note: 'danbooru tail 48%', src: danbooru}
+    - {id: tebukuro, weight: sub, note: 'danbooru gloves 47%', src: danbooru}
+    - {id: tsuno, weight: sub, note: 'danbooru horns 56%', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 56%（共有 45% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: nilou
@@ -32330,6 +32541,31 @@
     - {id: jingai, weight: core, note: 'danbooru horns 71%', src: danbooru}
     - {id: tsuno, weight: core, note: 'danbooru horns 71%', src: danbooru}
     - {id: chapatsu, weight: sub, note: 'danbooru brown_hair 44%', src: danbooru, confidence: low}
+  patterns: []
+
+- id: sento-isuzu
+  name: 千斗いすず
+  kana: せんといすず
+  work: 甘城ブリリアントパーク
+  year: 2013
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b87970-MFZM2yLtEPPt.png'
+    page: 'https://anilist.co/character/87970'
+    credit: AniList
+    media: '甘城ブリリアントパーク / Amagi Brilliant Park / 甘城ブリリアントパーク 「のんびりしている暇がない!」 / Amagi Brilliant Park: Nonbirishiteiru Hima ga Nai! / 甘城ブリリアントパーク「わくわくミニシアター らくがきバックステージ」 / Amagi Brilliant Park: Wakuwaku Mini Theate'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-23'
+    作例: 751
+    作画: '1girl 100%'
+  elements:
+    - {id: ahoge, weight: core, note: 'danbooru antenna_hair 61%', src: danbooru}
+    - {id: chairo-no-me, weight: sub, note: 'danbooru brown_eyes 66%（共有 12% のため比重を下げた）', src: danbooru}
+    - {id: chapatsu, weight: sub, note: 'danbooru brown_hair 85%（共有 19% のため比重を下げた）', src: danbooru}
+    - {id: kyonyuu, weight: sub, note: 'danbooru large_breasts 71%（共有 9% のため比重を下げた）', src: danbooru}
+    - {id: ponytail, weight: sub, note: 'danbooru ponytail 66%（共有 9% のため比重を下げた）', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 94%（共有 45% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: sephiroth
@@ -40705,6 +40941,29 @@
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 50%（作例 2 枚のみ）（共有 38% のため比重を下げた）', src: danbooru, confidence: low}
   patterns: []
 
+- id: yoshida-kazumi
+  name: 吉田一美
+  kana: よしだかずみ
+  work: 灼眼のシャナ
+  year: 2002
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/1952.jpg'
+    page: 'https://anilist.co/character/1952'
+    credit: AniList
+    media: 灼眼のシャナ / Shakugan no Shana / 灼眼のシャナⅡ(Second) / Shakugan no Shana II (Second) / 灼眼のシャナIII (Final) / Shakugan no Shana III (Final) / 灼眼のシャナ S / Shakugan no Shana S / 劇場版 灼眼のシャナ / Shakugan no Shana Movie
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-23'
+    作例: 41
+    作画: '1girl 100%'
+  elements:
+    - {id: chairo-no-me, weight: sub, note: 'danbooru brown_eyes 76%（共有 12% のため比重を下げた）', src: danbooru}
+    - {id: chapatsu, weight: sub, note: 'danbooru brown_hair 80%（共有 19% のため比重を下げた）', src: danbooru}
+    - {id: seifuku, weight: sub, note: 'danbooru school_uniform 39%', src: danbooru, confidence: low}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 66%（共有 37% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: yoshida-yuuko
   name: 吉田優子
   kana: よしだゆうこ
@@ -40752,6 +41011,30 @@
     作画: '1girl 100%'
   elements:
     - {id: seifuku, weight: sub, note: 'danbooru school_uniform 44%', src: danbooru, confidence: low}
+  patterns: []
+
+- id: yoshikawa-yuuko
+  name: 吉川優子
+  kana: よしかわゆうこ
+  work: '響け!ユーフォニアム'
+  year: 2013
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b88916-9qVFfyCOBnku.jpg'
+    page: 'https://anilist.co/character/88916'
+    credit: AniList
+    media: '響け！ユーフォニアム / Hibike! Euphonium / 響け！ユーフォニアム 2 / Hibike! Euphonium 2 / リズと青い鳥 / Liz to Aoi Tori / 響け！ユーフォニアム３ / Hibike! Euphonium 3 / 劇場版 響け！ユーフォニアム～誓いのフィナーレ～ / Hibike! Euphonium: Chikai no Finale'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-23'
+    作例: 168
+    作画: '1girl 99%'
+  elements:
+    - {id: chapatsu, weight: sub, note: 'danbooru brown_hair 55%', src: danbooru}
+    - {id: kinpatsu, weight: sub, note: 'danbooru blonde_hair 45%', src: danbooru, confidence: low}
+    - {id: midori-no-me, weight: sub, note: 'danbooru green_eyes 65%（共有 9% のため比重を下げた）', src: danbooru}
+    - {id: seifuku, weight: sub, note: 'danbooru school_uniform 53%', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 83%（共有 45% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: yoshinaga-koi
