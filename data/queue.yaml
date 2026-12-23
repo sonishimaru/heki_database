@@ -14282,3 +14282,149 @@ characters:
   #
   # 下限落ち: otonashi_io 1（音無伊织、あっちこっち）
 
+
+  # --- 116期目。135巡目の補充。20 作品から 23 件の母数を測り 22 件が下限 12 を越えた。
+  - id: nikaidou-dorohedoro
+    name: 二階堂
+    kana: にかいどう
+    work: ドロヘドロ
+    year: 2000
+    danbooru: nikaidou_(dorohedoro)
+  - id: caiman
+    name: カイマン
+    kana: かいまん
+    work: ドロヘドロ
+    year: 2000
+    danbooru: caiman_(dorohedoro)
+  - id: yoshida-kazumi
+    name: 吉田一美
+    kana: よしだかずみ
+    work: 灼眼のシャナ
+    year: 2002
+    danbooru: yoshida_kazumi
+    anilist: Kazumi Yoshida
+  - id: wilhelmina-carmel
+    name: ヴィルヘルミナ・カルメル
+    kana: ヴぃるへるみなかるめる
+    work: 灼眼のシャナ
+    year: 2002
+    danbooru: wilhelmina_carmel
+    anilist: Wilhelmina Carmel
+  - id: shirayuki-mizore
+    name: 白雪みぞれ
+    kana: しらゆきみぞれ
+    work: ロザリオとバンパイア
+    year: 2004
+    danbooru: shirayuki_mizore
+    anilist: Mizore Shirayuki
+  - id: kurono-kurumu
+    name: 黒乃胡夢
+    kana: くろのくるむ
+    work: ロザリオとバンパイア
+    year: 2004
+    danbooru: kurono_kurumu
+    anilist: Kurumu Kurono
+  - id: morgiana
+    name: モルジアナ
+    kana: もるじあな
+    work: マギ
+    year: 2009
+    danbooru: morgiana
+  - id: kula-diamond
+    name: クーラ・ダイアモンド
+    kana: くーらだいあもんど
+    work: ザ・キング・オブ・ファイターズ
+    year: 2000
+    danbooru: kula_diamond
+    anilist: Kula Diamond
+  - id: katsura-hinagiku
+    name: 桂ヒナギク
+    kana: かつらひなぎく
+    work: ハヤテのごとく!
+    year: 2004
+    danbooru: katsura_hinagiku
+    anilist: Hinagiku Katsura
+  # 三千院ナギは既にキューにある（タグは sanzenin_nagi）。アポストロフィの
+  # 有無で分かれる型。
+  - id: maria-hayate
+    name: マリア
+    kana: まりあ
+    work: ハヤテのごとく!
+    year: 2004
+    danbooru: maria_(hayate_no_gotoku!)
+
+  # --- 117期目
+  - id: ooe-kanade
+    name: 大江奏
+    kana: おおえかなで
+    work: ちはやふる
+    year: 2007
+    danbooru: ooe_kanade
+    anilist: Kanade Ooe
+  - id: teletha-testarossa
+    name: テレサ・テスタロッサ
+    kana: てれさてすたろっさ
+    work: フルメタル・パニック!
+    year: 1998
+    danbooru: teletha_testarossa
+    anilist: Teletha Testarossa
+  - id: vergil
+    name: バージル
+    kana: ばーじる
+    work: デビル メイ クライ
+    year: 2001
+    danbooru: vergil_(devil_may_cry)
+  - id: yagami-hayate
+    name: 八神はやて
+    kana: やがみはやて
+    work: 魔法少女リリカルなのは
+    year: 2004
+    danbooru: yagami_hayate
+    anilist: Hayate Yagami
+  - id: vita-nanoha
+    name: ヴィータ
+    kana: ヴぃーた
+    work: 魔法少女リリカルなのは
+    year: 2005
+    danbooru: vita_(nanoha)
+  - id: edward-bebop
+    name: エド
+    kana: えど
+    work: カウボーイビバップ
+    year: 1998
+    danbooru: edward_wong_hau_pepelu_tivrusky_iv
+  - id: uryuu-minene
+    name: 雨流みねね
+    kana: うりゅうみねね
+    work: 未来日記
+    year: 2006
+    danbooru: uryuu_minene
+    anilist: Minene Uryuu
+  - id: aragaki-ayase
+    name: 新垣あやせ
+    kana: あらがきあやせ
+    work: 俺の妹がこんなに可愛いわけがない
+    year: 2008
+    danbooru: aragaki_ayase
+    anilist: Ayase Aragaki
+  # 本田透は既収録（別の id）。
+  # 草摩夾は既収録（id は souma-kyou、タグの綴りが souma／sohma で分かれる）。
+  - id: anezaki-mamori
+    name: 姉崎まもり
+    kana: あねざきまもり
+    work: アイシールド21
+    year: 2002
+    danbooru: anezaki_mamori
+    anilist: Mamori Anezaki
+  #
+  # 下限落ち: mashima_taichi 6（真島太一、ちはやふる）
+  #
+  # 135巡目に別の引き方も試した: 一般タグ（kimono・maid・military_uniform・
+  # eyepatch・lab_coat）を limit 50 で引き、返った人物タグから未登録を拾う。
+  # 231 種のうち未登録で総数 100 以上が 108 種と数は出たが、中身は
+  # 艦これ・原神・ブルアカ・東方・FGO に偏っていた。この 5 作品は収録でも
+  # 上位（52・37・35・24・18 名）なので、足すと作品の偏りが悪化する。
+  # Danbooru で絵の多い作品がそのまま返るので、一般タグからの逆引きは
+  # 「もう多い作品」を連れてくる。作品を名指しで掘るほうが偏りには良い。
+  # 別衣装のタグ（aris_(maid) など）も混ざるので照合の手間も増える。
+
