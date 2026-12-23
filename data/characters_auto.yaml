@@ -16716,6 +16716,29 @@
     - {id: kurokami, weight: spice, note: 'danbooru black_hair 88%（共有 26% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: katsura-hinagiku
+  name: 桂ヒナギク
+  kana: かつらひなぎく
+  work: 'ハヤテのごとく!'
+  year: 2004
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/2270.jpg'
+    page: 'https://anilist.co/character/2270'
+    credit: AniList
+    media: 'ハヤテのごとく！ / Hayate no Gotoku! / ハヤテのごとく！！ / Hayate no Gotoku!! / ハヤテのごとく! CAN''T TAKE MY EYES OFF YOU / Hayate no Gotoku!: CAN''T TAKE MY EYES OFF YOU / ハヤテのごとく！ Cuties / Hayate no Gotoku!: Cuties / 劇場版'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-23'
+    作例: 623
+    作画: '1girl 100%'
+  elements:
+    - {id: pinku-gami, weight: core, note: 'danbooru pink_hair 82%', src: danbooru}
+    - {id: kin-no-me, weight: sub, note: 'danbooru yellow_eyes 52%', src: danbooru}
+    - {id: seifuku, weight: sub, note: 'danbooru school_uniform 46%', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 81%（共有 45% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: katsura-kotonoha
   name: 桂言葉
   kana: かつらことのは
@@ -19582,6 +19605,29 @@
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 95%（共有 44% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: kula-diamond
+  name: クーラ・ダイアモンド
+  kana: くーらだいあもんど
+  work: ザ・キング・オブ・ファイターズ
+  year: 2000
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/19000.jpg'
+    page: 'https://anilist.co/character/19000'
+    credit: AniList
+    media: 'ザ・キング・オブ・ファイターズ アナザーデイ / King of Fighters: Another Day / THE KING OF FIGHTERS ～A NEW BEGINNING～ / THE KING OF FIGHTERS: A NEW BEGINNING / KOF XV スペシャルショートアニメーション / KOF XV: Special Animated Short'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-23'
+    作例: 799
+    作画: '1girl 100%'
+  elements:
+    - {id: akame, weight: sub, note: 'danbooru red_eyes 61%（共有 13% のため比重を下げた）', src: danbooru}
+    - {id: aogami, weight: sub, note: 'danbooru blue_hair 84%（共有 9% のため比重を下げた）', src: danbooru}
+    - {id: tebukuro, weight: sub, note: 'danbooru gloves 61%（共有 16% のため比重を下げた）', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 96%（共有 45% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: kuonji-alice
   name: 久遠寺有珠
   kana: くおんじありす
@@ -19948,6 +19994,30 @@
     - {id: kage-ga-usui, weight: core, note: '資料: 非常に存在感が薄く、相手に気づかれずにパスを回すことを専門としている。', src: gemini}
     - {id: aome, weight: spice, note: 'danbooru blue_eyes 73%（共有 23% のため比重を下げた）', src: danbooru}
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 79%（共有 38% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: kurono-kurumu
+  name: 黒乃胡夢
+  kana: くろのくるむ
+  work: ロザリオとバンパイア
+  year: 2004
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b3863-rh1xmY0wYLg9.png'
+    page: 'https://anilist.co/character/3863'
+    credit: AniList
+    media: 'ロザリオとバンパイア / Rosario to Vampire / ロザリオとバンパイア Capu2 / Rosario to Vampire Capu2 / ロザリオとバンパイア SeasonⅡ / Rosario to Vampire: Season II'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-23'
+    作例: 71
+    作画: '1girl 100%'
+  elements:
+    - {id: murasaki-no-me, weight: core, note: 'danbooru purple_eyes 65%', src: danbooru}
+    - {id: akuma, weight: sub, note: 'danbooru demon_girl 39%', src: danbooru, confidence: low}
+    - {id: aogami, weight: sub, note: 'danbooru blue_hair 86%（共有 9% のため比重を下げた）', src: danbooru}
+    - {id: seifuku, weight: sub, note: 'danbooru school_uniform 34%', src: danbooru, confidence: low}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 37%（共有 37% のため比重を下げた）', src: danbooru, confidence: low}
   patterns: []
 
 - id: kuronuma-sawako
@@ -22022,6 +22092,23 @@
     - {id: tebukuro, weight: sub, note: 'danbooru gloves 42%', src: danbooru, confidence: low}
     - {id: aome, weight: spice, note: 'danbooru blue_eyes 98%（共有 23% のため比重を下げた）', src: danbooru}
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 92%（共有 44% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: maria-hayate
+  name: マリア
+  kana: まりあ
+  work: 'ハヤテのごとく!'
+  year: 2004
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-23'
+    作例: 203
+    作画: '1girl 100%'
+  elements:
+    - {id: chapatsu, weight: sub, note: 'danbooru brown_hair 67%（共有 19% のため比重を下げた）', src: danbooru}
+    - {id: meido, weight: sub, note: 'danbooru maid 44%', src: danbooru, confidence: low}
+    - {id: ponytail, weight: sub, note: 'danbooru folded_ponytail 62%（共有 9% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: maria-tachibana
@@ -24639,6 +24726,24 @@
     - {id: shirogami, weight: sub, note: 'danbooru grey_hair 56%', src: danbooru}
     - {id: aome, weight: spice, note: 'danbooru blue_eyes 87%（共有 23% のため比重を下げた）', src: danbooru}
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 92%（共有 44% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: morgiana
+  name: モルジアナ
+  kana: もるじあな
+  work: マギ
+  year: 2009
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-23'
+    作例: 351
+    作画: '1girl 100%'
+  elements:
+    - {id: akagami, weight: sub, note: 'danbooru red_hair 84%（共有 8% のため比重を下げた）', src: danbooru}
+    - {id: akame, weight: sub, note: 'danbooru red_eyes 63%（共有 13% のため比重を下げた）', src: danbooru}
+    - {id: ponytail, weight: sub, note: 'danbooru one_side_up 62%（共有 9% のため比重を下げた）', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 46%（共有 45% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: mori-calliope
@@ -28027,6 +28132,30 @@
     - {id: akame, weight: sub, note: 'danbooru red_eyes 71%（共有 14% のため比重を下げた）', src: danbooru}
     - {id: buki, weight: sub, note: 'danbooru scythe 54%', src: danbooru}
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 48%（共有 38% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: ooe-kanade
+  name: 大江奏
+  kana: おおえかなで
+  work: ちはやふる
+  year: 2007
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/47169-OmlQ1Yrm8xBf.jpg'
+    page: 'https://anilist.co/character/47169'
+    credit: AniList
+    media: 'ちはやふる / Chihayafuru / ちはやふる 2 / Chihayafuru 2 / ちはやふる 3 / Chihayafuru 3 / ちはやふる２　わがみよにふるながめせしまに / Chihayafuru 2: Waga Mi Yo ni Furu Nagame Seshi Ma ni'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-23'
+    作例: 19
+    作画: '1girl 100%'
+  elements:
+    - {id: chairo-no-me, weight: sub, note: 'danbooru brown_eyes 63%（共有 12% のため比重を下げた）', src: danbooru}
+    - {id: chapatsu, weight: sub, note: 'danbooru brown_hair 79%（共有 19% のため比重を下げた）', src: danbooru}
+    - {id: seifuku, weight: sub, note: 'danbooru school_uniform 32%', src: danbooru, confidence: low}
+    - {id: twintail, weight: sub, note: 'danbooru twintails 79%（共有 8% のため比重を下げた）', src: danbooru}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 42%（共有 37% のため比重を下げた）', src: danbooru, confidence: low}
   patterns: []
 
 - id: ooji-mochizou
@@ -33868,6 +33997,28 @@
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 67%（共有 38% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: shirayuki-mizore
+  name: 白雪みぞれ
+  kana: しらゆきみぞれ
+  work: ロザリオとバンパイア
+  year: 2004
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/8129.jpg'
+    page: 'https://anilist.co/character/8129'
+    credit: AniList
+    media: 'ロザリオとバンパイア / Rosario to Vampire / ロザリオとバンパイア Capu2 / Rosario to Vampire Capu2 / ロザリオとバンパイア SeasonⅡ / Rosario to Vampire: Season II'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-23'
+    作例: 143
+    作画: '1girl 100%'
+  elements:
+    - {id: murasaki-gami, weight: core, note: 'danbooru purple_hair 85%', src: danbooru}
+    - {id: aome, weight: spice, note: 'danbooru blue_eyes 80%（共有 23% のため比重を下げた）', src: danbooru}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 59%（共有 37% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: shiro-ngnl
   name: 白
   kana: しろ
@@ -36659,6 +36810,28 @@
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 88%（共有 44% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: teletha-testarossa
+  name: テレサ・テスタロッサ
+  kana: てれさてすたろっさ
+  work: 'フルメタル・パニック!'
+  year: 1998
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b273-fCyaRnsggzeY.png'
+    page: 'https://anilist.co/character/273'
+    credit: AniList
+    media: 'フルメタル・パニック！ / Full Metal Panic! / フルメタル・パニック? ふもっふ / Full Metal Panic? Fumoffu / フルメタル パニック！The Second Raid / Full Metal Panic! The Second Raid / フルメタル・パニック！Invisible Victory / Full Metal Panic! Invis'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-23'
+    作例: 157
+    作画: '1girl 100%'
+  elements:
+    - {id: mitsuami, weight: core, note: 'danbooru braid 65%', src: danbooru}
+    - {id: shirogami, weight: sub, note: 'danbooru grey_hair 53%', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 54%（共有 45% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: tendo-maya
   name: 天堂真矢
   kana: てんどうまや
@@ -39214,6 +39387,27 @@
     - {id: kurokami, weight: spice, note: 'danbooru black_hair 85%（共有 26% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: vergil
+  name: バージル
+  kana: ばーじる
+  work: デビル メイ クライ
+  year: 2001
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-23'
+    作例: 497
+    作画: '1boy 84%'
+  elements:
+    - {id: buki, weight: core, note: 'danbooru weapon 63%', src: danbooru}
+    - {id: gaitou, weight: core, note: 'danbooru coat 65%', src: danbooru}
+    - {id: oorubakku, weight: sub, note: 'danbooru hair_slicked_back 45%', src: danbooru}
+    - {id: shirogami, weight: sub, note: 'danbooru white_hair 68%（共有 11% のため比重を下げた）', src: danbooru}
+    - {id: tebukuro, weight: sub, note: 'danbooru gloves 53%', src: danbooru}
+    - {id: aome, weight: spice, note: 'danbooru blue_eyes 59%（共有 23% のため比重を下げた）', src: danbooru}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 35%（共有 37% のため比重を下げた）', src: danbooru, confidence: low}
+  patterns: []
+
 - id: vi-league
   name: ヴァイ
   kana: ゔぁい
@@ -39367,6 +39561,27 @@
     - {id: tebukuro, weight: sub, note: 'danbooru gloves 44%', src: danbooru, confidence: low}
     - {id: aome, weight: spice, note: 'danbooru blue_eyes 80%（共有 23% のため比重を下げた）', src: danbooru}
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 36%（共有 38% のため比重を下げた）', src: danbooru, confidence: low}
+  patterns: []
+
+- id: vita-nanoha
+  name: ヴィータ
+  kana: ヴぃーた
+  work: 魔法少女リリカルなのは
+  year: 2005
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-23'
+    作例: 950
+    作画: '1girl 100%'
+  elements:
+    - {id: mitsuami, weight: core, note: 'danbooru braid 72%', src: danbooru}
+    - {id: ahoge, weight: sub, note: 'danbooru ahoge 52%', src: danbooru}
+    - {id: akagami, weight: sub, note: 'danbooru red_hair 57%', src: danbooru}
+    - {id: buki, weight: sub, note: 'danbooru weapon 39%', src: danbooru, confidence: low}
+    - {id: tebukuro, weight: sub, note: 'danbooru gloves 36%', src: danbooru, confidence: low}
+    - {id: aome, weight: spice, note: 'danbooru blue_eyes 59%（共有 23% のため比重を下げた）', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 42%（共有 45% のため比重を下げた）', src: danbooru, confidence: low}
   patterns: []
 
 - id: vlad-iii
@@ -39720,6 +39935,29 @@
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 57%（共有 44% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: wilhelmina-carmel
+  name: ヴィルヘルミナ・カルメル
+  kana: ヴぃるへるみなかるめる
+  work: 灼眼のシャナ
+  year: 2002
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/1938.jpg'
+    page: 'https://anilist.co/character/1938'
+    credit: AniList
+    media: 灼眼のシャナ / Shakugan no Shana / 灼眼のシャナⅡ(Second) / Shakugan no Shana II (Second) / 灼眼のシャナIII (Final) / Shakugan no Shana III (Final) / 灼眼のシャナ S / Shakugan no Shana S / 灼眼のシャナ スペシャル / Shakugan no Shana Spe
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-23'
+    作例: 72
+    作画: '1girl 100%'
+  elements:
+    - {id: meido, weight: core, note: 'danbooru maid 72%', src: danbooru}
+    - {id: pinku-gami, weight: core, note: 'danbooru pink_hair 72%', src: danbooru}
+    - {id: akame, weight: sub, note: 'danbooru red_eyes 50%', src: danbooru}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 58%（共有 37% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: winning-ticket
   name: ウイニングチケット
   kana: ういにんぐちけっと
@@ -40024,6 +40262,28 @@
     - {id: momoiro-no-me, weight: sub, note: 'danbooru pink_eyes 36%', src: danbooru, confidence: low}
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 70%（共有 45% のため比重を下げた）', src: danbooru}
     - {id: kurokami, weight: spice, note: 'danbooru black_hair 86%（共有 24% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: yagami-hayate
+  name: 八神はやて
+  kana: やがみはやて
+  work: 魔法少女リリカルなのは
+  year: 2004
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b2768-9rEOYlsdLfxL.jpg'
+    page: 'https://anilist.co/character/2768'
+    credit: AniList
+    media: '魔法少女リリカルなのはＡ’ｓ / Mahou Shoujo Lyrical Nanoha A''s / 魔法少女リリカルなのはStrikerS / Mahou Shoujo Lyrical Nanoha StrikerS / 魔法少女リリカルなのは EXCEEDS Gun Blaze Vengeance / Mahou Shoujo Lyrical Nanoha EXCEEDS Gun Blaze'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-23'
+    作例: 1486
+    作画: '1girl 100%'
+  elements:
+    - {id: chapatsu, weight: sub, note: 'danbooru brown_hair 70%（共有 19% のため比重を下げた）', src: danbooru}
+    - {id: aome, weight: spice, note: 'danbooru blue_eyes 67%（共有 23% のため比重を下げた）', src: danbooru}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 54%（共有 37% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: yagami-ibuki
