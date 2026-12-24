@@ -14428,3 +14428,157 @@ characters:
   # 「もう多い作品」を連れてくる。作品を名指しで掘るほうが偏りには良い。
   # 別衣装のタグ（aris_(maid) など）も混ざるので照合の手間も増える。
 
+
+  # --- 118期目。136巡目の補充。32 作品から 24 件の母数を測り全件が下限 12 を
+  # 越えた。タオ・ジュン（道潤）は日本語の表記に確信が持てないので外した。
+  - id: kuon-utawarerumono
+    name: クオン
+    kana: くおん
+    work: うたわれるもの
+    year: 2002
+    danbooru: kuon_(utawarerumono)
+  - id: kokutou-azaka
+    name: 黒桐鮮花
+    kana: こくとうあざか
+    work: 空の境界
+    year: 1998
+    danbooru: kokutou_azaka
+    anilist: Azaka Kokutou
+  - id: kyouyama-anna
+    name: 恐山アンナ
+    kana: おそれざんあんな
+    work: シャーマンキング
+    year: 1998
+    danbooru: kyouyama_anna
+    anilist: Anna Kyouyama
+  - id: tidus
+    name: ティーダ
+    kana: てぃーだ
+    work: ファイナルファンタジーX
+    year: 2001
+    danbooru: tidus
+  - id: rikku-ff10
+    name: リュック
+    kana: りゅっく
+    work: ファイナルファンタジーX
+    year: 2001
+    danbooru: rikku_(ff10)
+  - id: jeanne-bayonetta
+    name: ジャンヌ
+    kana: じゃんぬ
+    work: ベヨネッタ
+    year: 2009
+    danbooru: jeanne_(bayonetta)
+  - id: lucas-pokemon
+    name: コウキ
+    kana: こうき
+    work: ポケットモンスター ダイヤモンド・パール
+    year: 2006
+    danbooru: lucas_(pokemon)
+  - id: tachibana-chiaki
+    name: 橘千晶
+    kana: たちばなちあき
+    work: 真・女神転生III NOCTURNE
+    year: 2003
+    danbooru: tachibana_chiaki_(megami_tensei)
+  - id: kazemaru-ichirouta
+    name: 風丸一郎太
+    kana: かぜまるいちろうた
+    work: イナズマイレブン
+    year: 2008
+    danbooru: kazemaru_ichirouta
+    anilist: Ichirouta Kazemaru
+  - id: afuro-terumi
+    name: アフロディ
+    kana: あふろでぃ
+    work: イナズマイレブン
+    year: 2008
+    danbooru: afuro_terumi
+  - id: anemone-eureka
+    name: アネモネ
+    kana: あねもね
+    work: 交響詩篇エウレカセブン
+    year: 2005
+    danbooru: anemone_(eureka_seven)
+  - id: eiko-carol
+    name: エーコ・キャルオル
+    kana: えーこきゃるおる
+    work: ファイナルファンタジーIX
+    year: 2000
+    danbooru: eiko_carol
+
+  # --- 119期目
+  - id: yamada-ayumi
+    name: 山田あゆみ
+    kana: やまだあゆみ
+    work: ハチミツとクローバー
+    year: 2000
+    danbooru: yamada_ayumi
+    anilist: Ayumi Yamada
+  - id: misumaru-yurika
+    name: ミスマル・ユリカ
+    kana: みすまるゆりか
+    work: 機動戦艦ナデシコ
+    year: 1996
+    danbooru: misumaru_yurika
+    anilist: Yurika Misumaru
+  - id: ibuki-fuuko
+    name: 伊吹風子
+    kana: いぶきふうこ
+    work: CLANNAD
+    year: 2004
+    danbooru: ibuki_fuuko
+    anilist: Fuuko Ibuki
+  - id: toono-minagi
+    name: 遠野美凪
+    kana: とおのみなぎ
+    work: AIR
+    year: 2000
+    danbooru: toono_minagi
+    anilist: Minagi Tohno
+  - id: kannabi-no-mikoto
+    name: 神奈備命
+    kana: かんなびのみこと
+    work: AIR
+    year: 2000
+    danbooru: kannabi_no_mikoto
+  - id: noumi-kudryavka
+    name: 能美クドリャフカ
+    kana: のうみくどりゃふか
+    work: リトルバスターズ!
+    year: 2007
+    danbooru: noumi_kudryavka
+    anilist: Kudryavka Noumi
+  - id: kamikita-komari
+    name: 神北小毬
+    kana: かみきたこまり
+    work: リトルバスターズ!
+    year: 2007
+    danbooru: kamikita_komari
+    anilist: Komari Kamikita
+  - id: yui-angel-beats
+    name: ユイ
+    kana: ゆい
+    work: Angel Beats!
+    year: 2010
+    danbooru: yui_(angel_beats!)
+  - id: sakaki-azumanga
+    name: 榊
+    kana: さかき
+    work: あずまんが大王
+    year: 1999
+    danbooru: sakaki_(azumanga_daioh)
+  - id: mihama-chiyo
+    name: 美浜ちよ
+    kana: みはまちよ
+    work: あずまんが大王
+    year: 1999
+    danbooru: mihama_chiyo
+    anilist: Chiyo Mihama
+  - id: ikamusume
+    name: イカ娘
+    kana: いかむすめ
+    work: 侵略!イカ娘
+    year: 2007
+    danbooru: ikamusume
+
