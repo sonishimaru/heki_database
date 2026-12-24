@@ -1735,6 +1735,28 @@
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 69%（共有 37% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: anezaki-mamori
+  name: 姉崎まもり
+  kana: あねざきまもり
+  work: アイシールド21
+  year: 2002
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b2539-0skzJSnw9DCD.png'
+    page: 'https://anilist.co/character/2539'
+    credit: AniList
+    media: 'アイシールド21 / Eyeshield 21 / ジャンプスーパースターズ / Jump Super Stars / 【アイシールド21 】21st ANNIVERSARY PV / Eyeshield 21: 21st ANNIVERSARY PV'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-24'
+    作例: 41
+    作画: '1girl 100%'
+  elements:
+    - {id: chapatsu, weight: sub, note: 'danbooru brown_hair 63%（共有 19% のため比重を下げた）', src: danbooru}
+    - {id: aome, weight: spice, note: 'danbooru blue_eyes 44%（共有 24% のため比重を下げた）', src: danbooru, confidence: low}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 63%（共有 37% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: angel-devil
   name: 天使の悪魔
   kana: てんしのあくま
@@ -2139,6 +2161,29 @@
     - {id: yosomono, weight: sub, note: '資料: カズマと共に「異世界へ連れていかれることになった」「異世界へと引きずり込まれた」と記載されている。', src: gemini}
     - {id: aome, weight: spice, note: 'danbooru blue_eyes 79%（共有 23% のため比重を下げた）', src: danbooru}
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 92%（共有 44% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: aragaki-ayase
+  name: 新垣あやせ
+  kana: あらがきあやせ
+  work: 俺の妹がこんなに可愛いわけがない
+  year: 2008
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/n37302-LqFRWJ1Xxv3K.jpg'
+    page: 'https://anilist.co/character/37302'
+    credit: AniList
+    media: 俺の妹がこんなに可愛いわけがない / Ore no Imouto ga Konna ni Kawaii Wake ga Nai / 俺の妹がこんなに可愛いわけがない。 / Ore no Imouto ga Konna ni Kawaii Wake ga Nai. / 俺の妹がこんなに可愛いわけがない TRUE ROUTE / Ore no Imouto ga Konna ni Kawaii Wak
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-24'
+    作例: 493
+    作画: '1girl 100%'
+  elements:
+    - {id: seifuku, weight: sub, note: 'danbooru school_uniform 45%', src: danbooru}
+    - {id: aome, weight: spice, note: 'danbooru blue_eyes 69%（共有 24% のため比重を下げた）', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 90%（共有 45% のため比重を下げた）', src: danbooru}
+    - {id: kurokami, weight: spice, note: 'danbooru black_hair 68%（共有 24% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: aragaki-shinjirou
@@ -6536,6 +6581,24 @@
     - {id: aome, weight: spice, note: 'danbooru blue_eyes 68%（共有 23% のため比重を下げた）', src: danbooru}
     - {id: kurokami, weight: spice, note: 'danbooru black_hair 37%（共有 26% のため比重を下げた）', src: danbooru, confidence: low}
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 60%（共有 38% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: edward-bebop
+  name: エド
+  kana: えど
+  work: カウボーイビバップ
+  year: 1998
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-24'
+    作例: 110
+    作画: '1girl 99%'
+  elements:
+    - {id: googuru, weight: core, note: 'danbooru goggles 61%', src: danbooru}
+    - {id: kasshoku, weight: core, note: 'danbooru dark_skin 63%', src: danbooru}
+    - {id: akagami, weight: sub, note: 'danbooru red_hair 62%（共有 8% のため比重を下げた）', src: danbooru}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 66%（共有 37% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: edward-elric
@@ -14606,6 +14669,25 @@
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 43%（共有 38% のため比重を下げた）', src: danbooru, confidence: low}
   patterns: []
 
+- id: jeanne-bayonetta
+  name: ジャンヌ
+  kana: じゃんぬ
+  work: ベヨネッタ
+  year: 2009
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-24'
+    作例: 83
+    作画: '1girl 98%'
+  elements:
+    - {id: keshou, weight: core, note: 'danbooru makeup 63%', src: danbooru}
+    - {id: buki, weight: sub, note: 'danbooru weapon 42%', src: danbooru, confidence: low}
+    - {id: megane, weight: sub, note: 'danbooru eyewear_on_head 39%', src: danbooru, confidence: low}
+    - {id: shirogami, weight: sub, note: 'danbooru white_hair 45%', src: danbooru, confidence: low}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 51%（共有 45% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: jeanne-d-arc-fate
   name: ジャンヌ・ダルク
   kana: じゃんぬだるく
@@ -18811,6 +18893,29 @@
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 82%（共有 38% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: kokutou-azaka
+  name: 黒桐鮮花
+  kana: こくとうあざか
+  work: 空の境界
+  year: 1998
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b5268-9v9bSOTESyH0.png'
+    page: 'https://anilist.co/character/5268'
+    credit: AniList
+    media: '空の境界 俯瞰風景 / Kara no Kyoukai: Fukan Fuukei / 空の境界 痛覚残留 / Kara no Kyoukai: Tsuukaku Zanryuu / 空の境界 矛盾螺旋 / Kara no Kyoukai: Mujun Rasen / カーニバル・ファンタズム / Carnival Phantasm / 空の境界 殺人考察(後) / Kara no Kyoukai'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-24'
+    作例: 61
+    作画: '1girl 100%'
+  elements:
+    - {id: seifuku, weight: sub, note: 'danbooru school_uniform 41%', src: danbooru, confidence: low}
+    - {id: aome, weight: spice, note: 'danbooru blue_eyes 74%（共有 24% のため比重を下げた）', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 79%（共有 45% のため比重を下げた）', src: danbooru}
+    - {id: kurokami, weight: spice, note: 'danbooru black_hair 57%（共有 24% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: koleda-belobog
   name: コレダ・ベロボーグ
   kana: これだべろぼーぐ
@@ -19628,6 +19733,27 @@
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 96%（共有 45% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: kuon-utawarerumono
+  name: クオン
+  kana: くおん
+  work: うたわれるもの
+  year: 2002
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-24'
+    作例: 228
+    作画: '1girl 100%'
+  elements:
+    - {id: kemomimi, weight: core, note: 'danbooru animal_ears 88%', src: danbooru}
+    - {id: shippo, weight: core, note: 'danbooru tail 73%', src: danbooru}
+    - {id: chairo-no-me, weight: sub, note: 'danbooru brown_eyes 41%', src: danbooru, confidence: low}
+    - {id: kin-no-me, weight: sub, note: 'danbooru yellow_eyes 40%', src: danbooru, confidence: low}
+    - {id: ponytail, weight: sub, note: 'danbooru low-tied_long_hair 39%', src: danbooru, confidence: low}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 92%（共有 45% のため比重を下げた）', src: danbooru}
+    - {id: kurokami, weight: spice, note: 'danbooru black_hair 72%（共有 24% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: kuonji-alice
   name: 久遠寺有珠
   kana: くおんじありす
@@ -20349,6 +20475,28 @@
     - {id: sakotsu, weight: sub, note: 'danbooru collarbone 35%', src: danbooru, confidence: low}
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 42%（共有 44% のため比重を下げた）', src: danbooru, confidence: low}
     - {id: kurokami, weight: spice, note: 'danbooru black_hair 35%（共有 26% のため比重を下げた）', src: danbooru, confidence: low}
+  patterns: []
+
+- id: kyouyama-anna
+  name: 恐山アンナ
+  kana: おそれざんあんな
+  work: シャーマンキング
+  year: 1998
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b170-sQGhuNQ1g3HG.png'
+    page: 'https://anilist.co/character/170'
+    credit: AniList
+    media: 'SHAMAN KING (2021) / シャーマンキング / Shaman King / SHAMAN KING FLOWERS / SHAMAN KING: FLOWERS / シャーマンキング 完全版 / Shaman King Kanzenban'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-24'
+    作例: 68
+    作画: '1girl 100%'
+  elements:
+    - {id: chairo-no-me, weight: sub, note: 'danbooru brown_eyes 40%', src: danbooru, confidence: low}
+    - {id: kinpatsu, weight: sub, note: 'danbooru blonde_hair 81%（共有 16% のため比重を下げた）', src: danbooru}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 50%（共有 37% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: l-lawliet
@@ -21160,6 +21308,24 @@
     - {id: shirogami, weight: sub, note: 'danbooru white_hair 82%（共有 11% のため比重を下げた）', src: danbooru}
     - {id: aome, weight: spice, note: 'danbooru blue_eyes 45%（共有 23% のため比重を下げた）', src: danbooru}
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 95%（共有 38% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: lucas-pokemon
+  name: コウキ
+  kana: こうき
+  work: ポケットモンスター ダイヤモンド・パール
+  year: 2006
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-24'
+    作例: 57
+    作画: '1boy 89%'
+  elements:
+    - {id: haiiro-no-me, weight: sub, note: 'danbooru grey_eyes 49%', src: danbooru}
+    - {id: mafuraa, weight: sub, note: 'danbooru scarf 54%', src: danbooru}
+    - {id: kurokami, weight: spice, note: 'danbooru black_hair 68%（共有 24% のため比重を下げた）', src: danbooru}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 67%（共有 37% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: lucina
@@ -30190,6 +30356,26 @@
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 50%（作例 4 枚のみ）（共有 38% のため比重を下げた）', src: danbooru, confidence: low}
   patterns: []
 
+- id: rikku-ff10
+  name: リュック
+  kana: りゅっく
+  work: ファイナルファンタジーX
+  year: 2001
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-24'
+    作例: 302
+    作画: '1girl 100%'
+  elements:
+    - {id: mitsuami, weight: core, note: 'danbooru braid 63%', src: danbooru}
+    - {id: hachimaki, weight: sub, note: 'danbooru headband 49%', src: danbooru}
+    - {id: kinpatsu, weight: sub, note: 'danbooru blonde_hair 82%（共有 16% のため比重を下げた）', src: danbooru}
+    - {id: mafuraa, weight: sub, note: 'danbooru scarf 39%', src: danbooru, confidence: low}
+    - {id: midori-no-me, weight: sub, note: 'danbooru green_eyes 69%（共有 9% のため比重を下げた）', src: danbooru}
+    - {id: tebukuro, weight: sub, note: 'danbooru gloves 47%', src: danbooru}
+  patterns: []
+
 - id: riko
   name: リコ
   kana: りこ
@@ -35884,6 +36070,22 @@
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 87%（共有 44% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: tachibana-chiaki
+  name: 橘千晶
+  kana: たちばなちあき
+  work: 真・女神転生III NOCTURNE
+  year: 2003
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-24'
+    作例: 39
+    作画: '1girl 97%'
+  elements:
+    - {id: chapatsu, weight: sub, note: 'danbooru brown_hair 51%', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 85%（共有 45% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: tachibana-hibiki
   name: 立花響
   kana: たちばなひびき
@@ -37189,6 +37391,26 @@
     - {id: soushitsu, weight: sub, note: '資料: 父親であるトールズが殺害されている。', src: gemini}
     - {id: teishinchou, weight: sub, note: '資料: 16-18歳で153cm、19歳でも155cmという体格の記録がある。', src: gemini}
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 41%（共有 38% のため比重を下げた）', src: danbooru, confidence: low}
+  patterns: []
+
+- id: tidus
+  name: ティーダ
+  kana: てぃーだ
+  work: ファイナルファンタジーX
+  year: 2001
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-24'
+    作例: 114
+    作画: '1boy 87%'
+  elements:
+    - {id: kinpatsu, weight: sub, note: 'danbooru blonde_hair 82%（共有 16% のため比重を下げた）', src: danbooru}
+    - {id: oobaaooru, weight: sub, note: 'danbooru overalls 44%', src: danbooru, confidence: low}
+    - {id: paakaa, weight: sub, note: 'danbooru hood 47%', src: danbooru}
+    - {id: tebukuro, weight: sub, note: 'danbooru gloves 53%', src: danbooru}
+    - {id: aome, weight: spice, note: 'danbooru blue_eyes 62%（共有 24% のため比重を下げた）', src: danbooru}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 66%（共有 37% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: tifa-lockhart
@@ -38946,6 +39168,29 @@
     - {id: hitomishiri, weight: spice, note: '通説: 極度の恥ずかしがり屋で、会話の際も常にもじもじと自信なさげに振る舞う。', src: knowledge}
     - {id: kurokami, weight: spice, note: 'danbooru black_hair 81%（共有 26% のため比重を下げた）', src: danbooru}
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 67%（共有 38% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: uryuu-minene
+  name: 雨流みねね
+  kana: うりゅうみねね
+  work: 未来日記
+  year: 2006
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b4966-Bb0hjxjJtidY.jpg'
+    page: 'https://anilist.co/character/4966'
+    credit: AniList
+    media: '未来日記 / Mirai Nikki / 未来日記リダイヤル / Mirai Nikki: Redial / Mirai Nikki OVA / 未来日記・パラドックス / Mirai Nikki: Paradox'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-24'
+    作例: 116
+    作画: '1girl 100%'
+  elements:
+    - {id: gantai, weight: core, note: 'danbooru eyepatch 80%', src: danbooru}
+    - {id: murasaki-gami, weight: core, note: 'danbooru purple_hair 88%', src: danbooru}
+    - {id: murasaki-no-me, weight: core, note: 'danbooru purple_eyes 77%', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 83%（共有 45% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: usada-pekora
