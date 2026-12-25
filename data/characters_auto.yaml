@@ -2084,16 +2084,17 @@
     media: 'スマイルプリキュア / Smile Precure! / HUGっと！プリキュア / HUGtto! Precure / スマイルプリキュア! 絵本の中はみんなチグハグ! / Smile Precure! Ehon no Naka wa Minna Chiguhagu! / ＨＵＧっと！プリキュア♡ふたりはプリキュア オールスターズメモリーズ / HUGtto! Precure ♡ Futari'
   analysis:
     method: danbooru+auto
-    date: '2026-12-22'
-    作例: 885
+    date: '2026-12-25'
+    作例: 886
     作画: '1girl 100%'
   elements:
-    - {id: aogami, weight: sub, note: 'danbooru blue_hair 89%（共有 8% のため比重を下げた）', src: danbooru}
+    - {id: aogami, weight: sub, note: 'danbooru blue_hair 89%（共有 9% のため比重を下げた）', src: danbooru}
     - {id: choker, weight: sub, note: 'danbooru choker 36%', src: danbooru, confidence: low}
     - {id: mahou-shoujo, weight: sub, note: 'danbooru magical_girl 53%', src: danbooru}
-    - {id: oukan, weight: sub, note: 'danbooru tiara 44%', src: danbooru, confidence: low}
+    - {id: oukan, weight: sub, note: 'danbooru tiara 43%', src: danbooru, confidence: low}
+    - {id: supattsu, weight: sub, note: 'danbooru bike_shorts 35%', src: danbooru, confidence: low}
     - {id: tsubasa, weight: sub, note: 'danbooru wings 38%', src: danbooru, confidence: low}
-    - {id: aome, weight: spice, note: 'danbooru blue_eyes 88%（共有 23% のため比重を下げた）', src: danbooru}
+    - {id: aome, weight: spice, note: 'danbooru blue_eyes 88%（共有 24% のため比重を下げた）', src: danbooru}
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 94%（共有 45% のため比重を下げた）', src: danbooru}
   patterns: []
 
@@ -6647,13 +6648,14 @@
   summary: （要記入）
   analysis:
     method: danbooru+auto
-    date: '2026-12-24'
+    date: '2026-12-25'
     作例: 110
     作画: '1girl 99%'
   elements:
     - {id: googuru, weight: core, note: 'danbooru goggles 61%', src: danbooru}
     - {id: kasshoku, weight: core, note: 'danbooru dark_skin 63%', src: danbooru}
     - {id: akagami, weight: sub, note: 'danbooru red_hair 62%（共有 8% のため比重を下げた）', src: danbooru}
+    - {id: supattsu, weight: sub, note: 'danbooru bike_shorts 45%', src: danbooru, confidence: low}
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 66%（共有 37% のため比重を下げた）', src: danbooru}
   patterns: []
 
@@ -23027,13 +23029,14 @@
   summary: （要記入）
   analysis:
     method: danbooru+auto
-    date: '2026-12-07'
-    作例: 2465
+    date: '2026-12-25'
+    作例: 2485
     作画: '1girl 100%'
   elements:
     - {id: chapatsu, weight: sub, note: 'danbooru brown_hair 90%（共有 19% のため比重を下げた）', src: danbooru}
     - {id: hachimaki, weight: sub, note: 'danbooru bandana 42%', src: danbooru, confidence: low}
-    - {id: aome, weight: spice, note: 'danbooru blue_eyes 63%（共有 23% のため比重を下げた）', src: danbooru}
+    - {id: supattsu, weight: sub, note: 'danbooru bike_shorts 38%', src: danbooru, confidence: low}
+    - {id: aome, weight: spice, note: 'danbooru blue_eyes 63%（共有 24% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: mayuzumi-fuyuko
