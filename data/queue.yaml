@@ -14582,3 +14582,147 @@ characters:
     year: 2007
     danbooru: ikamusume
 
+
+  # --- 120期目。137巡目の補充。18 作品から 22 件の母数を測り全件が下限 12 を越えた。
+  - id: takei-hisa
+    name: 竹井久
+    kana: たけいひさ
+    work: 咲-Saki-
+    year: 2006
+    danbooru: takei_hisa
+    anilist: Hisa Takei
+  - id: fukuji-mihoko
+    name: 福路美穂子
+    kana: ふくじみほこ
+    work: 咲-Saki-
+    year: 2006
+    danbooru: fukuji_mihoko
+    anilist: Mihoko Fukuji
+  - id: amae-koromo
+    name: 天江衣
+    kana: あまえころも
+    work: 咲-Saki-
+    year: 2006
+    danbooru: amae_koromo
+    anilist: Koromo Amae
+  - id: shidare-hotaru
+    name: 枝垂ほたる
+    kana: しだれほたる
+    work: だがしかし
+    year: 2014
+    danbooru: shidare_hotaru
+    anilist: Hotaru Shidare
+  - id: endou-saya
+    name: 遠藤サヤ
+    kana: えんどうさや
+    work: だがしかし
+    year: 2014
+    danbooru: endou_saya
+    anilist: Saya Endou
+  - id: hirasawa-ui
+    name: 平沢憂
+    kana: ひらさわうい
+    work: けいおん!
+    year: 2007
+    danbooru: hirasawa_ui
+    anilist: Ui Hirasawa
+  - id: kyon
+    name: キョン
+    kana: きょん
+    work: 涼宮ハルヒの憂鬱
+    year: 2003
+    danbooru: kyon
+  - id: inami-mahiru
+    name: 伊波まひる
+    kana: いなみまひる
+    work: WORKING!!
+    year: 2005
+    danbooru: inami_mahiru
+    anilist: Mahiru Inami
+  - id: yamada-aoi
+    name: 山田葵
+    kana: やまだあおい
+    work: WORKING!!
+    year: 2005
+    danbooru: yamada_aoi
+    anilist: Aoi Yamada
+  - id: todoroki-yachiyo
+    name: 轟八千代
+    kana: とどろきやちよ
+    work: WORKING!!
+    year: 2005
+    danbooru: todoroki_yachiyo
+    anilist: Yachiyo Todoroki
+
+  # --- 121期目
+  - id: hanyuu
+    name: 羽入
+    kana: はにゅう
+    work: ひぐらしのなく頃に
+    year: 2002
+    danbooru: hanyuu
+  - id: ushiromiya-ange
+    name: 右代宮縁寿
+    kana: うしろみやあんじゅ
+    work: うみねこのなく頃に
+    year: 2007
+    danbooru: ushiromiya_ange
+    anilist: Ange Ushiromiya
+  - id: frederica-bernkastel
+    name: フレデリカ・ベルンカステル
+    kana: ふれでりかべるんかすてる
+    work: うみねこのなく頃に
+    year: 2007
+    danbooru: frederica_bernkastel
+  - id: furudo-erika
+    name: 古戸ヱリカ
+    kana: ふるどえりか
+    work: うみねこのなく頃に
+    year: 2007
+    danbooru: furudo_erika
+    anilist: Erika Furudo
+  - id: rin-inuyasha
+    name: りん
+    kana: りん
+    work: 犬夜叉
+    year: 1996
+    danbooru: rin_(inuyasha)
+  - id: botan-yuyu
+    name: ぼたん
+    kana: ぼたん
+    work: 幽☆遊☆白書
+    year: 1990
+    danbooru: botan_(yu_yu_hakusho)
+  # 浦飯幽助は既収録（タグは urameshi_yuusuke、長音の綴り違い）。
+  - id: kuroo-tetsurou
+    name: 黒尾鉄朗
+    kana: くろおてつろう
+    work: ハイキュー!!
+    year: 2012
+    danbooru: kuroo_tetsurou
+    anilist: Tetsurou Kuroo
+  # 及川徹は既にキューにある（タグは oikawa_tooru、括弧の有無で分かれる）。
+  - id: kozume-kenma
+    name: 孤爪研磨
+    kana: こづめけんま
+    work: ハイキュー!!
+    year: 2012
+    danbooru: kozume_kenma
+    anilist: Kenma Kozume
+
+  # --- 122期目
+  - id: bokuto-koutarou
+    name: 木兎光太郎
+    kana: ぼくとこうたろう
+    work: ハイキュー!!
+    year: 2012
+    danbooru: bokuto_koutarou
+    anilist: Koutarou Bokuto
+  - id: saionji-sekai
+    name: 西園寺世界
+    kana: さいおんじせかい
+    work: School Days
+    year: 2005
+    danbooru: saionji_sekai
+    anilist: Sekai Saionji
+

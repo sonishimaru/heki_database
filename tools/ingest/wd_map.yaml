@@ -889,3 +889,8 @@ elements:
     # セレスティア・ルーデンベルク 0.40・黒江雫 0.38 の 2 作品。
     # hat は GENERIC なので帽子の軸がそもそも無い。
     tags: [bonnet]
+
+  # --- 137巡目
+  supattsu:
+    # 青木れいか 0.35・エド 0.45・ハルカ 0.38 の 3 作品。shorts は GENERIC。
+    tags: [bike_shorts]
