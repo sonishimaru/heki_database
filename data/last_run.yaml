@@ -2,21 +2,21 @@
 # 日次の確認でここを読めば、どの件が落ちたか Actions のログを
 # 掘らずに分かる。tools/report.py run で整形して表示できる。
 
-date: '2026-12-24'
-処理した id: kazemaru-ichirouta afuro-terumi anemone-eureka eiko-carol yamada-ayumi misumaru-yurika
-  ibuki-fuuko toono-minagi kannabi-no-mikoto noumi-kudryavka kamikita-komari yui-angel-beats
+date: '2026-12-25'
+処理した id: sakaki-azumanga mihama-chiyo ikamusume takei-hisa fukuji-mihoko amae-koromo
+  shidare-hotaru endou-saya hirasawa-ui kyon inami-mahiru yamada-aoi
 対象: 12
 完了: 12
 失敗: []
 レーン:
-  資料: 0 / 7
+  資料: 0 / 9
   識別: 0 / 12
 レーンの理由:
   資料: Gemini の残高が尽きています。AI Studio（https://ai.studio/projects）で課金を確認してください。
   識別: Gemini の残高が尽きています。AI Studio（https://ai.studio/projects）で課金を確認してください。
 取得元:
   danbooru: 12 / 12
-  anilist: 7 / 7
+  anilist: 9 / 9
 再試行: 0
 取得元の理由: {}
 失敗の理由: {}

@@ -1284,6 +1284,28 @@
     - {id: kurokami, weight: spice, note: 'danbooru black_hair 62%（共有 26% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: amae-koromo
+  name: 天江衣
+  kana: あまえころも
+  work: '咲-Saki-'
+  year: 2006
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/18302.jpg'
+    page: 'https://anilist.co/character/18302'
+    credit: AniList
+    media: '咲-Saki- / Saki / 咲-Saki-全国編 / Saki: Zenkoku-hen / 咲-Saki-阿知賀編 episode of side-A / Saki: Achiga-hen - episode of side-A / 咲-Saki-阿知賀編 episode of side-A スペシャルエピソード 13話～16話 / Saki: Achiga-hen - episode o'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-25'
+    作例: 215
+    作画: '1girl 100%'
+  elements:
+    - {id: kinpatsu, weight: sub, note: 'danbooru blonde_hair 89%（共有 16% のため比重を下げた）', src: danbooru}
+    - {id: aome, weight: spice, note: 'danbooru blue_eyes 84%（共有 24% のため比重を下げた）', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 94%（共有 45% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: amakusa-shino
   name: 天草シノ
   kana: あまくさしの
@@ -7245,6 +7267,29 @@
     - {id: chapatsu, weight: sub, note: 'danbooru brown_hair 79%（共有 19% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: endou-saya
+  name: 遠藤サヤ
+  kana: えんどうさや
+  work: だがしかし
+  year: 2014
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b89170-lW6pJx8PxPu6.png'
+    page: 'https://anilist.co/character/89170'
+    credit: AniList
+    media: だがしかし / Dagashi Kashi / だがしかし 2 / Dagashi Kashi 2
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-25'
+    作例: 309
+    作画: '1girl 100%'
+  elements:
+    - {id: kinpatsu, weight: sub, note: 'danbooru blonde_hair 62%（共有 16% のため比重を下げた）', src: danbooru}
+    - {id: piasu, weight: sub, note: 'danbooru piercing 55%', src: danbooru}
+    - {id: yaeba, weight: sub, note: 'danbooru fang 44%', src: danbooru, confidence: low}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 82%（共有 45% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: enkidu
   name: エルキドゥ
   kana: えるきどぅ
@@ -8535,6 +8580,27 @@
     作画: '1boy 100%'
   elements:
     - {id: chapatsu, weight: sub, note: 'danbooru brown_hair 59%', src: danbooru}
+  patterns: []
+
+- id: fukuji-mihoko
+  name: 福路美穂子
+  kana: ふくじみほこ
+  work: '咲-Saki-'
+  year: 2006
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b18297-r1avp1bXMX4h.jpg'
+    page: 'https://anilist.co/character/18297'
+    credit: AniList
+    media: '咲-Saki- / Saki / 咲-Saki-全国編 / Saki: Zenkoku-hen / 咲-Saki-阿知賀編 episode of side-A / Saki: Achiga-hen - episode of side-A / 咲 -Saki- / 咲日和 Animation / Saki Biyori Animation'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-25'
+    作例: 63
+    作画: '1girl 100%'
+  elements:
+    - {id: kinpatsu, weight: sub, note: 'danbooru blonde_hair 60%（共有 16% のため比重を下げた）', src: danbooru}
+    - {id: seifuku, weight: sub, note: 'danbooru school_uniform 56%', src: danbooru}
   patterns: []
 
 - id: funami-yui
@@ -11726,6 +11792,30 @@
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 93%（共有 45% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: hirasawa-ui
+  name: 平沢憂
+  kana: ひらさわうい
+  work: 'けいおん!'
+  year: 2007
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b19565-7gMiEAm7NGNK.png'
+    page: 'https://anilist.co/character/19565'
+    credit: AniList
+    media: 'けいおん! / K-ON! / けいおん!! / K-ON!! / 映画けいおん！ / K-ON! Movie / けいおん!「ライブハウス！」 / K-ON!: Live House! / けいおん!! 計画! / K-ON!!: Keikaku!'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-25'
+    作例: 458
+    作画: '1girl 100%'
+  elements:
+    - {id: chairo-no-me, weight: sub, note: 'danbooru brown_eyes 86%（共有 12% のため比重を下げた）', src: danbooru}
+    - {id: chapatsu, weight: sub, note: 'danbooru brown_hair 94%（共有 19% のため比重を下げた）', src: danbooru}
+    - {id: ponytail, weight: sub, note: 'danbooru ponytail 78%（共有 9% のため比重を下げた）', src: danbooru}
+    - {id: seifuku, weight: sub, note: 'danbooru school_uniform 38%', src: danbooru, confidence: low}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 69%（共有 37% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: hirasawa-yui
   name: 平沢唯
   kana: ひらさわゆい
@@ -13379,6 +13469,24 @@
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 86%（共有 44% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: ikamusume
+  name: イカ娘
+  kana: いかむすめ
+  work: '侵略!イカ娘'
+  year: 2007
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-25'
+    作例: 1447
+    作画: '1girl 100%'
+  elements:
+    - {id: jingai, weight: core, note: 'danbooru tentacle_hair 81%', src: danbooru}
+    - {id: aogami, weight: sub, note: 'danbooru blue_hair 88%（共有 9% のため比重を下げた）', src: danbooru}
+    - {id: aome, weight: spice, note: 'danbooru blue_eyes 80%（共有 24% のため比重を下げた）', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 79%（共有 45% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: ikari-shinji
   name: 碇シンジ
   kana: いかりしんじ
@@ -13582,6 +13690,28 @@
     - {id: uniform, weight: sub, note: 'danbooru cycling_uniform 50%（作例 4 枚のみ）', src: danbooru, confidence: low}
     - {id: kurokami, weight: spice, note: 'danbooru black_hair 50%（作例 4 枚のみ）（共有 26% のため比重を下げた）', src: danbooru, confidence: low}
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 50%（作例 4 枚のみ）（共有 38% のため比重を下げた）', src: danbooru, confidence: low}
+  patterns: []
+
+- id: inami-mahiru
+  name: 伊波まひる
+  kana: いなみまひる
+  work: 'WORKING!!'
+  year: 2005
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b24419-bw1EMn37MMlf.png'
+    page: 'https://anilist.co/character/24419'
+    credit: AniList
+    media: 'WORKING!! / WORKING''!! / WORKING!!! / WORKING!!! ロード・オブ・ザ・小鳥遊 / WORKING!!!: Lord of the Takanashi'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-25'
+    作例: 333
+    作画: '1girl 100%'
+  elements:
+    - {id: akagami, weight: sub, note: 'danbooru orange_hair 82%（共有 8% のため比重を下げた）', src: danbooru}
+    - {id: kin-no-me, weight: sub, note: 'danbooru orange_eyes 50%', src: danbooru}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 91%（共有 37% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: inazuma-kancolle
@@ -20592,6 +20722,24 @@
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 51%（共有 38% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: kyon
+  name: キョン
+  kana: きょん
+  work: 涼宮ハルヒの憂鬱
+  year: 2003
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-25'
+    作例: 165
+    作画: '1boy 78%'
+  elements:
+    - {id: chairo-no-me, weight: sub, note: 'danbooru brown_eyes 55%', src: danbooru}
+    - {id: chapatsu, weight: sub, note: 'danbooru brown_hair 68%（共有 19% のため比重を下げた）', src: danbooru}
+    - {id: seifuku, weight: sub, note: 'danbooru school_uniform 70%（共有 15% のため比重を下げた）', src: danbooru}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 50%（共有 37% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: kyoraku-shunsui
   name: 京楽春水
   kana: きょうらくしゅんすい
@@ -23365,6 +23513,29 @@
     - {id: nouryokusha, weight: sub, note: '資料: 「ワン・フォー・オール」という個性の所持者である。', src: gemini}
     - {id: shitei, weight: sub, note: '資料: オールマイトの最も親しい弟子である。', src: gemini}
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 71%（共有 38% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: mihama-chiyo
+  name: 美浜ちよ
+  kana: みはまちよ
+  work: あずまんが大王
+  year: 1999
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/n247-p09Bu3D5SclK.png'
+    page: 'https://anilist.co/character/247'
+    credit: AniList
+    media: 'あずまんが大王 THE ANIMATION / Azumanga Daiou THE ANIMATION / あずまんが大王 / Azumanga Daiou / あずまんが大王（劇場短編） / Azumanga Daiou: Gekijou Tanpen / あずまんがWEB大王 / Azumanga WEB Daiou / あずまんが大王・補習編 / Azumanga Daiou: Hoshu'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-25'
+    作例: 122
+    作画: '1girl 99%'
+  elements:
+    - {id: chairo-no-me, weight: sub, note: 'danbooru brown_eyes 44%', src: danbooru, confidence: low}
+    - {id: chapatsu, weight: sub, note: 'danbooru brown_hair 39%', src: danbooru, confidence: low}
+    - {id: seifuku, weight: sub, note: 'danbooru school_uniform 48%', src: danbooru}
+    - {id: twintail, weight: sub, note: 'danbooru twintails 81%（共有 8% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: mihashi-ren
@@ -31825,6 +31996,24 @@
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 85%（共有 44% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: sakaki-azumanga
+  name: 榊
+  kana: さかき
+  work: あずまんが大王
+  year: 1999
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-25'
+    作例: 217
+    作画: '1girl 100%'
+  elements:
+    - {id: kurome, weight: sub, note: 'danbooru black_eyes 37%', src: danbooru, confidence: low}
+    - {id: seifuku, weight: sub, note: 'danbooru school_uniform 37%', src: danbooru, confidence: low}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 82%（共有 45% のため比重を下げた）', src: danbooru}
+    - {id: kurokami, weight: spice, note: 'danbooru black_hair 71%（共有 24% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: sakamata-chloe
   name: 沙花叉クロヱ
   kana: さかまたくろえ
@@ -33569,6 +33758,29 @@
     - {id: koushinchou, weight: sub, note: '資料: 15歳で身長165cmと記載されており、平均的な同年代と比べて長身である。', src: gemini}
     - {id: seifuku, weight: sub, note: 'danbooru school_uniform 37%', src: danbooru, confidence: low}
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 94%（共有 44% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: shidare-hotaru
+  name: 枝垂ほたる
+  kana: しだれほたる
+  work: だがしかし
+  year: 2014
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b89119-t52I5QjBqWpg.png'
+    page: 'https://anilist.co/character/89119'
+    credit: AniList
+    media: 'だがしかし / Dagashi Kashi / だがしかし 2 / Dagashi Kashi 2 / たくのみ。 / Takunomi. / だがしかし もうひとつの夏休み / Dagashi Kashi: Mou Hitotsu no Natsuyasumi'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-25'
+    作例: 935
+    作画: '1girl 100%'
+  elements:
+    - {id: murasaki-gami, weight: core, note: 'danbooru purple_hair 78%', src: danbooru}
+    - {id: kyonyuu, weight: sub, note: 'danbooru large_breasts 63%（共有 8% のため比重を下げた）', src: danbooru}
+    - {id: aome, weight: spice, note: 'danbooru blue_eyes 59%（共有 24% のため比重を下げた）', src: danbooru}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 63%（共有 37% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: shidou-hikaru
@@ -36739,6 +36951,27 @@
     - {id: kin-no-me, weight: sub, note: 'danbooru orange_eyes 53%', src: danbooru}
     - {id: seifuku, weight: sub, note: 'danbooru school_uniform 40%', src: danbooru, confidence: low}
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 88%（共有 44% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: takei-hisa
+  name: 竹井久
+  kana: たけいひさ
+  work: '咲-Saki-'
+  year: 2006
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b17278-3IAnaiYMNvCu.jpg'
+    page: 'https://anilist.co/character/17278'
+    credit: AniList
+    media: '咲-Saki- / Saki / 咲-Saki-全国編 / Saki: Zenkoku-hen / 咲-Saki-阿知賀編 episode of side-A / Saki: Achiga-hen - episode of side-A / 咲 -Saki- / 咲日和 Animation / Saki Biyori Animation'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-25'
+    作例: 122
+    作画: '1girl 100%'
+  elements:
+    - {id: akagami, weight: sub, note: 'danbooru red_hair 50%', src: danbooru}
+    - {id: seifuku, weight: sub, note: 'danbooru school_uniform 68%（共有 15% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: takemi-tae
@@ -40983,6 +41216,29 @@
     - {id: kyonyuu, weight: sub, note: 'danbooru large_breasts 53%', src: danbooru}
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 88%（共有 44% のため比重を下げた）', src: danbooru}
     - {id: kurokami, weight: spice, note: 'danbooru black_hair 82%（共有 26% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: yamada-aoi
+  name: 山田葵
+  kana: やまだあおい
+  work: 'WORKING!!'
+  year: 2005
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b32292-hSQxD35opKu2.jpg'
+    page: 'https://anilist.co/character/32292'
+    credit: AniList
+    media: 'WORKING!! / WORKING''!! / WORKING!!! / WORKING!!! ロード・オブ・ザ・小鳥遊 / WORKING!!!: Lord of the Takanashi / ワーキング!! アナウンス スペシャル / Working''!! Announcement Specials'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-25'
+    作例: 328
+    作画: '1girl 100%'
+  elements:
+    - {id: murasaki-gami, weight: core, note: 'danbooru purple_hair 74%', src: danbooru}
+    - {id: murasaki-no-me, weight: sub, note: 'danbooru purple_eyes 47%', src: danbooru}
+    - {id: tsurime, weight: sub, note: 'danbooru tsurime 38%', src: danbooru, confidence: low}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 88%（共有 45% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: yamada-asaemon-sagiri
