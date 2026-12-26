@@ -414,6 +414,50 @@ def cmd_who(args) -> int:
     return 0
 
 
+def cmd_works(args) -> int:
+    """ある一般タグから、その特徴を持つ作品タグを引く（作品の逆引き）。
+
+    138巡目に足した。キューの補充は 2 段構えで、まず作品を決め、次にその
+    作品の人物タグを who で引いて母数を測る。1 段目をこちらの記憶でやって
+    きたが、収録 1,899 名・538 作品まで来て枯れた（137巡目は候補 22 件の
+    うち 2 件が二重登録で、その前の巡は候補の 6 割が既にキューにあった）。
+
+    related_tag は category=Copyright も返す。1 段目も Danbooru に出させる。
+    返った作品タグを収録済みの作品と突き合わせれば、まだ掘っていない作品が
+    作例の多い順に並ぶ。136巡目に試した「一般タグから人物を引く」方式は
+    もう多い作品の人物を連れてきたが、作品の側を引いて収録と差し引けば、
+    同じ偏りを逆手に取って「多いのにまだ無い作品」が出る。
+    """
+    for tag in args.tags:
+        time.sleep(args.sleep)
+        url = (
+            "https://danbooru.donmai.us/related_tag.json?"
+            + urllib.parse.urlencode(
+                {"query": tag, "category": "Copyright", "limit": args.limit}
+            )
+        )
+        print(f"\n■ {tag}")
+        try:
+            raw = json.loads(http(url))
+        except SystemExit as err:
+            print(f"  引けません: {str(err).splitlines()[0]}")
+            continue
+        rows = []
+        for row in raw.get("related_tags", []):
+            info = row.get("tag") or {}
+            if info.get("name"):
+                rows.append(
+                    (info["name"], info.get("post_count") or 0,
+                     round(float(row.get("frequency") or 0.0), 3))
+                )
+        if not rows:
+            print("  該当する作品タグがありません")
+            continue
+        for name, count, freq in rows:
+            print(f"  {name:48s} 作例 {count:8d}  共起 {freq:.3f}")
+    return 0
+
+
 def cmd_solo(args) -> int:
     """人物タグの solo 作例数（＝取り込み後の母数）を先に数える。
 
@@ -488,6 +532,11 @@ def main() -> int:
     p.add_argument("tags", nargs="+", help="一般タグ（例: miko nurse butler freckles）")
     p.add_argument("--limit", type=int, default=25)
     p.set_defaults(func=cmd_who)
+
+    p = sub.add_parser("works", help="一般タグから、その特徴を持つ作品タグを逆引きする")
+    p.add_argument("tags", nargs="+", help="一般タグ（例: school_uniform sword magic）")
+    p.add_argument("--limit", type=int, default=50)
+    p.set_defaults(func=cmd_works)
 
     p = sub.add_parser("solo", help="人物タグの solo 作例数（母数）を数える")
     p.add_argument("tags", nargs="+", help="人物タグ（例: guzma_(pokemon) napoleon_bonaparte_(fate)）")

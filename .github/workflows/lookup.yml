@@ -17,6 +17,9 @@ on:
       solo:
         description: "人物タグを空白区切り。その solo 作例数（母数）だけを数える"
         required: false
+      works:
+        description: "一般タグを空白区切り。その特徴を持つ作品タグを逆引きする"
+        required: false
       limit:
         description: "タグごとに出す人物の数"
         required: false
@@ -41,6 +44,7 @@ jobs:
         env:
           TAGS: ${{ inputs.tags }}
           SOLO: ${{ inputs.solo }}
+          WORKS: ${{ inputs.works }}
           LIMIT: ${{ inputs.limit }}
         run: |
           # 入力を run の中へ直接展開すると、記号を混ぜられたときにそのまま
@@ -61,13 +65,13 @@ jobs:
           # ] と - の位置に気を遣うので、tr で残りが出るかを見る形にした。
           set -f
           ALLOWED="a-zA-Z0-9_.()':!?;/+&=~#@%-"
-          for t in $TAGS $SOLO; do
+          for t in $TAGS $SOLO $WORKS; do
             if [ -n "$(printf '%s' "$t" | tr -d "$ALLOWED")" ]; then
               echo "::error::タグ名に使えない字が入っています: $t"; exit 1
             fi
           done
-          if [ -z "$TAGS" ] && [ -z "$SOLO" ]; then
-            echo "::error::tags か solo のどちらかは指定してください"; exit 1
+          if [ -z "$TAGS" ] && [ -z "$SOLO" ] && [ -z "$WORKS" ]; then
+            echo "::error::tags か solo か works のどれかは指定してください"; exit 1
           fi
           # shellcheck disable=SC2086  # 空白区切りで複数タグを渡したいので展開する
           if [ -n "$TAGS" ]; then
@@ -80,4 +84,12 @@ jobs:
             echo ""
             echo "■ solo 作例数（母数）"
             python3 tools/ingest/fetch.py --sleep 2.0 solo $SOLO
+          fi
+          # 138巡目。キューの補充の 1 段目（どの作品を掘るか）も Danbooru に
+          # 出させる。返った作品タグを収録済みと差し引けば、作例が多いのに
+          # まだ無い作品が並ぶ。
+          if [ -n "$WORKS" ]; then
+            echo ""
+            echo "■ 作品タグの逆引き"
+            python3 tools/ingest/fetch.py --sleep 2.0 works --limit "$LIMIT" $WORKS
           fi
