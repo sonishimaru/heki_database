@@ -1921,6 +1921,25 @@
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 94%（共有 44% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: anis-nikke
+  name: アニス
+  kana: あにす
+  work: '勝利の女神:NIKKE'
+  year: 2022
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-26'
+    作例: 2167
+    作画: '1girl 100%'
+  elements:
+    - {id: ahoge, weight: core, note: 'danbooru ahoge 62%', src: danbooru}
+    - {id: chairo-no-me, weight: sub, note: 'danbooru brown_eyes 44%', src: danbooru, confidence: low}
+    - {id: chapatsu, weight: sub, note: 'danbooru brown_hair 85%（共有 19% のため比重を下げた）', src: danbooru}
+    - {id: kyonyuu, weight: sub, note: 'danbooru large_breasts 68%（共有 8% のため比重を下げた）', src: danbooru}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 70%（共有 37% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: anjou-naruko
   name: 安城鳴子
   kana: あんじょうなるこ
@@ -2634,6 +2653,29 @@
     - {id: buki, weight: sub, note: 'danbooru weapon 47%', src: danbooru}
     - {id: ponytail, weight: sub, note: 'danbooru side_ponytail 73%（共有 9% のため比重を下げた）', src: danbooru}
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 77%（共有 44% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: asahina-mafuyu
+  name: 朝比奈まふゆ
+  kana: あさひなまふゆ
+  work: プロジェクトセカイ
+  year: 2020
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b262905-XwrjKOjdectr.png'
+    page: 'https://anilist.co/character/262905'
+    credit: AniList
+    media: 'プロジェクトセカイ 壊れたセカイと歌えないミク / Project Sekai: Kowareta SEKAI to Utaenai MIKU / ぷちセカ / Puchi Seka / Journey to Bloom / 群青讃歌 (2022) / Gunjou Sanka (2022) / プロジェクトセカイ カラフルステージ！ feat.初音ミク　コミックアンソロジー / Project'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-26'
+    作例: 1262
+    作画: '1girl 98%'
+  elements:
+    - {id: murasaki-gami, weight: core, note: 'danbooru purple_hair 88%', src: danbooru}
+    - {id: murasaki-no-me, weight: core, note: 'danbooru purple_eyes 75%', src: danbooru}
+    - {id: ponytail, weight: sub, note: 'danbooru ponytail 58%', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 74%（共有 46% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: asahina-mikuru
@@ -5379,6 +5421,26 @@
   elements:
     - {id: aogami, weight: sub, note: 'danbooru aqua_hair 45%', src: danbooru}
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 95%（共有 43% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: cinderella-nikke
+  name: シンデレラ
+  kana: しんでれら
+  work: '勝利の女神:NIKKE'
+  year: 2022
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-26'
+    作例: 2390
+    作画: '1girl 100%'
+  elements:
+    - {id: mekakure, weight: core, note: 'danbooru hair_over_one_eye 81%', src: danbooru}
+    - {id: akame, weight: sub, note: 'danbooru red_eyes 72%（共有 13% のため比重を下げた）', src: danbooru}
+    - {id: kyonyuu, weight: sub, note: 'danbooru large_breasts 71%（共有 8% のため比重を下げた）', src: danbooru}
+    - {id: shirogami, weight: sub, note: 'danbooru white_hair 71%（共有 11% のため比重を下げた）', src: danbooru}
+    - {id: twintail, weight: sub, note: 'danbooru twintails 64%（共有 8% のため比重を下げた）', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 85%（共有 46% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: cinnabar
@@ -8552,6 +8614,30 @@
     - {id: akame, weight: sub, note: 'danbooru red_eyes 66%（共有 14% のため比重を下げた）', src: danbooru}
     - {id: seifuku, weight: sub, note: 'danbooru school_uniform 57%', src: danbooru}
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 89%（共有 43% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: fujita-kotone
+  name: 藤田ことね
+  kana: ふじたことね
+  work: 学園アイドルマスター
+  year: 2024
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b335325-40SnfRcnaRIW.png'
+    page: 'https://anilist.co/character/335325'
+    credit: AniList
+    media: '学園アイドルマスター GOLD RUSH / Gakuen IDOLM@STER: GOLD RUSH / 学園アイドルマスター コミックアンソロジー / Gakuen iDOLM@STER Comic Anthology'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-26'
+    作例: 2427
+    作画: '1girl 100%'
+  elements:
+    - {id: kin-no-me, weight: core, note: 'danbooru yellow_eyes 77%', src: danbooru}
+    - {id: mitsuami, weight: core, note: 'danbooru braid 88%', src: danbooru}
+    - {id: kinpatsu, weight: sub, note: 'danbooru blonde_hair 94%（共有 16% のため比重を下げた）', src: danbooru}
+    - {id: yaeba, weight: sub, note: 'danbooru fang 46%', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 77%（共有 46% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: fujiwara-chika
@@ -11878,6 +11964,30 @@
     - {id: tebukuro, weight: sub, note: 'danbooru gloves 64%（共有 14% のため比重を下げた）', src: danbooru}
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 95%（共有 44% のため比重を下げた）', src: danbooru}
     - {id: kurokami, weight: spice, note: 'danbooru black_hair 75%（共有 26% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: hinoshita-kaho
+  name: 日野下花帆
+  kana: ひのしたかほ
+  work: 'ラブライブ!蓮ノ空女学院スクールアイドルクラブ'
+  year: 2023
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b324126-gf8yLmwk7bDX.png'
+    page: 'https://anilist.co/character/324126'
+    credit: AniList
+    media: 'ラブライブ！蓮ノ空女学院スクールアイドルクラブ Bloom Garden Party / Love Live! Hasunosora Jogakuin School Idol Club: Bloom Garden Party / ラブライブ！flowers* -蓮ノ空女学院スクールアイドルクラブ- / Love Live! flowers*: Hasunosora Jogakuin School'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-26'
+    作例: 2173
+    作画: '1girl 99%'
+  elements:
+    - {id: semi-long, weight: core, note: 'danbooru medium_hair 74%', src: danbooru}
+    - {id: akagami, weight: sub, note: 'danbooru orange_hair 80%（共有 8% のため比重を下げた）', src: danbooru}
+    - {id: seifuku, weight: sub, note: 'danbooru school_uniform 36%', src: danbooru, confidence: low}
+    - {id: twintail, weight: sub, note: 'danbooru two_side_up 58%', src: danbooru}
+    - {id: aome, weight: spice, note: 'danbooru aqua_eyes 52%（共有 24% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: hiradaira-chisaki
@@ -25745,6 +25855,30 @@
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 96%（共有 45% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: murano-sayaka
+  name: 村野さやか
+  kana: むらのさやか
+  work: 'ラブライブ!蓮ノ空女学院スクールアイドルクラブ'
+  year: 2023
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b324125-OSvimcRgSv1Q.png'
+    page: 'https://anilist.co/character/324125'
+    credit: AniList
+    media: 'ラブライブ！蓮ノ空女学院スクールアイドルクラブ Bloom Garden Party / Love Live! Hasunosora Jogakuin School Idol Club: Bloom Garden Party / ラブライブ！flowers* -蓮ノ空女学院スクールアイドルクラブ- / Love Live! flowers*: Hasunosora Jogakuin School'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-26'
+    作例: 1686
+    作画: '1girl 100%'
+  elements:
+    - {id: aogami, weight: sub, note: 'danbooru blue_hair 74%（共有 9% のため比重を下げた）', src: danbooru}
+    - {id: seifuku, weight: sub, note: 'danbooru school_uniform 43%', src: danbooru, confidence: low}
+    - {id: twintail, weight: sub, note: 'danbooru twintails 43%', src: danbooru, confidence: low}
+    - {id: aome, weight: spice, note: 'danbooru blue_eyes 80%（共有 24% のため比重を下げた）', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 78%（共有 46% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: musashi-kancolle
   name: 武蔵
   kana: むさし
@@ -29137,6 +29271,31 @@
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 92%（共有 44% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: otomune-kozue
+  name: 乙宗梢
+  kana: おとむねこずえ
+  work: 'ラブライブ!蓮ノ空女学院スクールアイドルクラブ'
+  year: 2023
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b324123-llk2OTFSKUUX.png'
+    page: 'https://anilist.co/character/324123'
+    credit: AniList
+    media: 'ラブライブ！蓮ノ空女学院スクールアイドルクラブ Bloom Garden Party / Love Live! Hasunosora Jogakuin School Idol Club: Bloom Garden Party / ラブライブ！flowers* -蓮ノ空女学院スクールアイドルクラブ- / Love Live! flowers*: Hasunosora Jogakuin School'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-26'
+    作例: 1517
+    作画: '1girl 99%'
+  elements:
+    - {id: murasaki-gami, weight: core, note: 'danbooru purple_hair 87%', src: danbooru}
+    - {id: midori-no-me, weight: sub, note: 'danbooru green_eyes 78%（共有 9% のため比重を下げた）', src: danbooru}
+    - {id: odango, weight: sub, note: 'danbooru hair_bun 44%', src: danbooru, confidence: low}
+    - {id: ponytail, weight: sub, note: 'danbooru side_ponytail 56%', src: danbooru}
+    - {id: seifuku, weight: sub, note: 'danbooru school_uniform 40%', src: danbooru, confidence: low}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 83%（共有 46% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: otonashi-kyouko
   name: 音無響子
   kana: おとなしきょうこ
@@ -30308,6 +30467,24 @@
     - {id: mitame-sabaku, weight: sub, note: '資料: 年齢は精神的には10歳、生物学的には18歳。', src: gemini}
     - {id: samurai, weight: sub, note: '資料: 異世界の8つの眷属器のうち1つを獲得し、眷属器の所持者および刀の勇者となる。', src: gemini}
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 95%（共有 44% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: rapi-nikke
+  name: ラピ
+  kana: らぴ
+  work: '勝利の女神:NIKKE'
+  year: 2022
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-26'
+    作例: 1301
+    作画: '1girl 100%'
+  elements:
+    - {id: akagami, weight: sub, note: 'danbooru red_hair 61%（共有 8% のため比重を下げた）', src: danbooru}
+    - {id: akame, weight: sub, note: 'danbooru red_eyes 70%（共有 13% のため比重を下げた）', src: danbooru}
+    - {id: kyonyuu, weight: sub, note: 'danbooru large_breasts 69%（共有 8% のため比重を下げた）', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 91%（共有 46% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: ray-yakusoku
@@ -34514,6 +34691,28 @@
     - {id: kurokami, weight: spice, note: 'danbooru black_hair 70%（共有 26% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: shinosawa-hiro
+  name: 篠澤広
+  kana: しのさわひろ
+  work: 学園アイドルマスター
+  year: 2024
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b352370-HS7qwGcLxXSx.png'
+    page: 'https://anilist.co/character/352370'
+    credit: AniList
+    media: '学園アイドルマスター GOLD RUSH / Gakuen IDOLM@STER: GOLD RUSH / 学園アイドルマスター コミックアンソロジー / Gakuen iDOLM@STER Comic Anthology / コンテンポラリのダンス / contemporary no dance'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-26'
+    作例: 5717
+    作画: '1girl 100%'
+  elements:
+    - {id: kin-no-me, weight: core, note: 'danbooru orange_eyes 78%', src: danbooru}
+    - {id: kinpatsu, weight: sub, note: 'danbooru blonde_hair 66%（共有 16% のため比重を下げた）', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 88%（共有 46% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: shiodome-miuna
   name: 潮留美海
   kana: しおどめみうな
@@ -35652,6 +35851,26 @@
     - {id: uchuujin, weight: core, note: '資料: 資料に種族が「サイヤ人（Saiyan）」と記載されている。', src: gemini}
     - {id: soushitsu, weight: sub, note: '資料: 祖父（Grandpa Gohan）が故人であり、彼を偲ぶ形見としてドラゴンボールを所持している。', src: gemini}
     - {id: kurokami, weight: spice, note: 'danbooru black_hair 38%（共有 26% のため比重を下げた）', src: danbooru, confidence: low}
+  patterns: []
+
+- id: sonetto
+  name: ソネット
+  kana: そねっと
+  work: 'リバース:1999'
+  year: 2023
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-26'
+    作例: 725
+    作画: '1girl 100%'
+  elements:
+    - {id: akagami, weight: sub, note: 'danbooru orange_hair 87%（共有 8% のため比重を下げた）', src: danbooru}
+    - {id: midori-no-me, weight: sub, note: 'danbooru green_eyes 74%（共有 9% のため比重を下げた）', src: danbooru}
+    - {id: mitsuami, weight: sub, note: 'danbooru braid 37%', src: danbooru, confidence: low}
+    - {id: tebukuro, weight: sub, note: 'danbooru gloves 51%', src: danbooru}
+    - {id: twintail, weight: sub, note: 'danbooru two_side_up 60%（共有 8% のため比重を下げた）', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 87%（共有 46% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: sonia-pokemon
@@ -39107,6 +39326,28 @@
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 40%（共有 38% のため比重を下げた）', src: danbooru, confidence: low}
   patterns: []
 
+- id: tsukimura-temari
+  name: 月村手毬
+  kana: つきむらてまり
+  work: 学園アイドルマスター
+  year: 2024
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b365741-OrvKChmrlKMu.png'
+    page: 'https://anilist.co/character/365741'
+    credit: AniList
+    media: '一体いつから / Ittai Itsukara / 学園アイドルマスター コミックアンソロジー / Gakuen iDOLM@STER Comic Anthology'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-26'
+    作例: 1070
+    作画: '1girl 100%'
+  elements:
+    - {id: midorigami, weight: core, note: 'danbooru green_hair 71%', src: danbooru}
+    - {id: midori-no-me, weight: sub, note: 'danbooru green_eyes 86%（共有 9% のため比重を下げた）', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 86%（共有 46% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: tsukino-mito
   name: 月ノ美兎
   kana: つきのみと
@@ -40345,6 +40586,25 @@
     - {id: tebukuro, weight: sub, note: 'danbooru gloves 53%', src: danbooru}
     - {id: aome, weight: spice, note: 'danbooru blue_eyes 59%（共有 23% のため比重を下げた）', src: danbooru}
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 35%（共有 37% のため比重を下げた）', src: danbooru, confidence: low}
+  patterns: []
+
+- id: vertin
+  name: ヴェルティン
+  kana: ヴぇるてぃん
+  work: 'リバース:1999'
+  year: 2023
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-26'
+    作例: 825
+    作画: '1girl 100%'
+  elements:
+    - {id: haiiro-no-me, weight: core, note: 'danbooru grey_eyes 67%', src: danbooru}
+    - {id: odango, weight: core, note: 'danbooru hair_bun 77%', src: danbooru}
+    - {id: gaitou, weight: sub, note: 'danbooru coat 59%', src: danbooru}
+    - {id: shirogami, weight: sub, note: 'danbooru grey_hair 80%（共有 11% のため比重を下げた）', src: danbooru}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 61%（共有 37% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: vi-league
