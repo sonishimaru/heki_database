@@ -14726,3 +14726,179 @@ characters:
     danbooru: saionji_sekai
     anilist: Sekai Saionji
 
+
+  # --- 123期目。138巡目の補充。作品タグの逆引き（新しい works）で見つけた、
+  # 作例が多いのに 1 名も入っていなかった作品から引いた。
+  # 勝利の女神:NIKKE・リバース:1999・学園アイドルマスター・蓮ノ空・プロセカ・
+  # 遊戯王・FF14・ドラゴンクエスト・MyGO。どれもこちらの記憶からは出てこなかった。
+  # 23 件すべて下限 12 を越えた（162〜5717 枚）。
+  - id: anis-nikke
+    name: アニス
+    kana: あにす
+    work: 勝利の女神:NIKKE
+    year: 2022
+    danbooru: anis_(nikke)
+  - id: rapi-nikke
+    name: ラピ
+    kana: らぴ
+    work: 勝利の女神:NIKKE
+    year: 2022
+    danbooru: rapi_(nikke)
+  - id: cinderella-nikke
+    name: シンデレラ
+    kana: しんでれら
+    work: 勝利の女神:NIKKE
+    year: 2022
+    danbooru: cinderella_(nikke)
+  - id: vertin
+    name: ヴェルティン
+    kana: ヴぇるてぃん
+    work: リバース:1999
+    year: 2023
+    danbooru: vertin_(reverse:1999)
+  - id: sonetto
+    name: ソネット
+    kana: そねっと
+    work: リバース:1999
+    year: 2023
+    danbooru: sonetto_(reverse:1999)
+  - id: shinosawa-hiro
+    name: 篠澤広
+    kana: しのさわひろ
+    work: 学園アイドルマスター
+    year: 2024
+    danbooru: shinosawa_hiro
+    anilist: Hiro Shinosawa
+  - id: fujita-kotone
+    name: 藤田ことね
+    kana: ふじたことね
+    work: 学園アイドルマスター
+    year: 2024
+    danbooru: fujita_kotone
+    anilist: Kotone Fujita
+  - id: tsukimura-temari
+    name: 月村手毬
+    kana: つきむらてまり
+    work: 学園アイドルマスター
+    year: 2024
+    danbooru: tsukimura_temari
+    anilist: Temari Tsukimura
+  - id: hinoshita-kaho
+    name: 日野下花帆
+    kana: ひのしたかほ
+    work: ラブライブ!蓮ノ空女学院スクールアイドルクラブ
+    year: 2023
+    danbooru: hinoshita_kaho
+    anilist: Kaho Hinoshita
+  - id: otomune-kozue
+    name: 乙宗梢
+    kana: おとむねこずえ
+    work: ラブライブ!蓮ノ空女学院スクールアイドルクラブ
+    year: 2023
+    danbooru: otomune_kozue
+    anilist: Kozue Otomune
+  - id: murano-sayaka
+    name: 村野さやか
+    kana: むらのさやか
+    work: ラブライブ!蓮ノ空女学院スクールアイドルクラブ
+    year: 2023
+    danbooru: murano_sayaka
+    anilist: Sayaka Murano
+
+  # --- 124期目
+  - id: asahina-mafuyu
+    name: 朝比奈まふゆ
+    kana: あさひなまふゆ
+    work: プロジェクトセカイ
+    year: 2020
+    danbooru: asahina_mafuyu
+    anilist: Mafuyu Asahina
+  - id: yoisaki-kanade
+    name: 宵崎奏
+    kana: よいさきかなで
+    work: プロジェクトセカイ
+    year: 2020
+    danbooru: yoisaki_kanade
+    anilist: Kanade Yoisaki
+  - id: ootori-emu
+    name: 鳳えむ
+    kana: おおとりえむ
+    work: プロジェクトセカイ
+    year: 2020
+    danbooru: ootori_emu
+    anilist: Emu Ootori
+  # 武藤遊戯は既収録（タグは mutou_yuugi、長音の綴り違い）。
+  - id: tenjouin-asuka
+    name: 天上院明日香
+    kana: てんじょういんあすか
+    work: 遊☆戯☆王GX
+    year: 2004
+    danbooru: tenjouin_asuka
+    anilist: Asuka Tenjouin
+  - id: dark-magician-girl
+    name: ブラック・マジシャン・ガール
+    kana: ぶらっくまじしゃんがーる
+    work: 遊☆戯☆王
+    year: 1996
+    danbooru: dark_magician_girl
+  - id: yshtola
+    name: ヤ・シュトラ
+    kana: やしゅとら
+    work: ファイナルファンタジーXIV
+    year: 2010
+    danbooru: y'shtola_rhul
+  - id: graha-tia
+    name: グ・ラハ・ティア
+    kana: ぐらはてぃあ
+    work: ファイナルファンタジーXIV
+    year: 2010
+    danbooru: g'raha_tia
+  - id: bianca-dq5
+    name: ビアンカ
+    kana: びあんか
+    work: ドラゴンクエストV
+    year: 1992
+    danbooru: bianca_(dq5)
+  - id: manya-dq4
+    name: マーニャ
+    kana: まーにゃ
+    work: ドラゴンクエストIV
+    year: 1990
+    danbooru: manya_(dq4)
+  - id: moonbrook-princess
+    name: ムーンブルクの王女
+    kana: むーんぶるくのおうじょ
+    work: ドラゴンクエストII
+    year: 1987
+    danbooru: princess_of_moonbrook
+
+  # --- 125期目
+  - id: takamatsu-tomori
+    name: 高松燈
+    kana: たかまつともり
+    work: BanG Dream! It's MyGO!!!!!
+    year: 2023
+    danbooru: takamatsu_tomori
+    anilist: Tomori Takamatsu
+  #
+  # 外した作品: ラグナロクオンライン（返るのは アークビショップ・ハイプリースト など
+  #   職業名で、個人ではない）。FF14 の 光の戦士 と NIKKE の 指揮官 も
+  #   プレイヤーの分身なので外した。ドラゴンクエストの 勇者・賢者・戦士 も同じ。
+
+
+  # --- 138巡目の記録
+  # キュー補充の 1 段目（どの作品を掘るか）を Danbooru に出させるようにした
+  # （fetch.py works、lookup.yml の works 入力）。一般タグ 5 種から作品タグを
+  # 247 種引き、収録と突き合わせたら、作例が多いのに 1 名も入っていない作品が
+  # 出てきた: 勝利の女神:NIKKE・リバース:1999・学園アイドルマスター・蓮ノ空・
+  # プロジェクトセカイ・FF14・ドラゴンクエスト・MyGO。どれもこちらの記憶からは
+  # 出てこなかった作品で、記憶に頼る 1 段目の限界がはっきりした。
+  #
+  # ひとつ自分の手違い: 遊戯王 は「作品名に『遊戯王』を含むか」で調べて
+  # 「なし」と出たが、収録の綴りは 遊☆戯☆王 だった（武藤遊戯は既収録）。
+  # 作品名の有無を部分一致で確かめると ☆ や : の入った題で漏れる。
+  # report_works で使っている loose() と同じ正規化で突き合わせること。
+  #
+  # 人物でないものを外した: ラグナロクオンラインは返るのが アークビショップ・
+  # ハイプリースト などの職業名で個人ではない。FF14 の 光の戦士、NIKKE の
+  # 指揮官、ドラゴンクエストの 勇者・賢者・戦士 もプレイヤーの分身なので外した。
