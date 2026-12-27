@@ -2,21 +2,22 @@
 # 日次の確認でここを読めば、どの件が落ちたか Actions のログを
 # 掘らずに分かる。tools/report.py run で整形して表示できる。
 
-date: '2026-12-26'
-処理した id: yoisaki-kanade ootori-emu tenjouin-asuka dark-magician-girl yshtola graha-tia
-  bianca-dq5 manya-dq4 moonbrook-princess takamatsu-tomori rengoku-kyojuro misaka-mikoto
+date: '2026-12-27'
+処理した id: neptune-neptunia noire-neptunia blanc-neptunia akehoshi-subaru morisawa-chiaki
+  sakuma-ritsu iseri-nina kawaragi-momoka awa-subaru tachibana-hinano ichinose-uruha
+  aizawa-ema
 対象: 12
 完了: 12
 失敗: []
 レーン:
-  資料: 0 / 4
+  資料: 0 / 6
   識別: 0 / 12
 レーンの理由:
   資料: Gemini の残高が尽きています。AI Studio（https://ai.studio/projects）で課金を確認してください。
   識別: Gemini の残高が尽きています。AI Studio（https://ai.studio/projects）で課金を確認してください。
 取得元:
   danbooru: 12 / 12
-  anilist: 4 / 6
+  anilist: 6 / 9
 再試行: 0
 取得元の理由:
   anilist: 'HTTP 404: https://graphql.anilist.co'

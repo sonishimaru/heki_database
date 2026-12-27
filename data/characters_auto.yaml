@@ -522,6 +522,25 @@
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 95%（共有 44% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: aizawa-ema
+  name: 藍沢エマ
+  kana: あいざわえま
+  work: 'ぶいすぽっ!'
+  year: 2019
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-27'
+    作例: 1302
+    作画: '1girl 100%'
+  elements:
+    - {id: messhu, weight: core, note: 'danbooru multicolored_hair 95%', src: danbooru}
+    - {id: aogami, weight: sub, note: 'danbooru aqua_hair 35%', src: danbooru, confidence: low}
+    - {id: kinpatsu, weight: sub, note: 'danbooru blonde_hair 99%（共有 17% のため比重を下げた）', src: danbooru}
+    - {id: aome, weight: spice, note: 'danbooru blue_eyes 88%（共有 24% のため比重を下げた）', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 77%（共有 46% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: aizawa-shouta
   name: 相澤消太
   kana: あいざわしょうた
@@ -796,6 +815,29 @@
     - {id: akagami, weight: sub, note: 'danbooru red_hair 81%（共有 8% のため比重を下げた）', src: danbooru}
     - {id: seifuku, weight: sub, note: 'danbooru school_uniform 57%', src: danbooru}
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 62%（共有 37% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: akehoshi-subaru
+  name: 明星スバル
+  kana: あけほしすばる
+  work: 'あんさんぶるスターズ!'
+  year: 2015
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b133593-TpWpUPSf5epe.jpg'
+    page: 'https://anilist.co/character/133593'
+    credit: AniList
+    media: 'あんさんぶるスターズ！ / Ensemble Stars! / ラストピリオド －終わりなき螺旋の物語－ / Last Period: Owarinaki Rasen no Monogatari / あんさんぶるスターズ！！ 5th Anniversary ANIMATION PV / Ensemble Stars!! 5th Anniversary ANIMATION PV'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-27'
+    作例: 279
+    作画: '1boy 98%'
+  elements:
+    - {id: kusekke, weight: core, note: 'danbooru hair_between_eyes 77%', src: danbooru}
+    - {id: akagami, weight: sub, note: 'danbooru orange_hair 87%（共有 8% のため比重を下げた）', src: danbooru}
+    - {id: aome, weight: spice, note: 'danbooru blue_eyes 78%（共有 24% のため比重を下げた）', src: danbooru}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 87%（共有 36% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: akemi-homura
@@ -3221,6 +3263,29 @@
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 69%（共有 38% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: awa-subaru
+  name: 安和すばる
+  kana: あわすばる
+  work: ガールズバンドクライ
+  year: 2024
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b306618-f1t2mQNAQgdl.jpg'
+    page: 'https://anilist.co/character/306618'
+    credit: AniList
+    media: 'ガールズバンドクライ / GIRLS BAND CRY / ガールズバンドクライ THE MOVIE / GIRLS BAND CRY THE MOVIE / ガールズバンドクライ 青春狂走曲 / GIRLS BAND CRY: Seishun Kyousoukyoku / ガールズバンドクライ なぁ、未来。 / GIRLS BAND CRY: Naa, Mirai.'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-27'
+    作例: 1134
+    作画: '1girl 100%'
+  elements:
+    - {id: ahoge, weight: core, note: 'danbooru ahoge 81%', src: danbooru}
+    - {id: murasaki-no-me, weight: core, note: 'danbooru purple_eyes 80%', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 85%（共有 46% のため比重を下げた）', src: danbooru}
+    - {id: kurokami, weight: spice, note: 'danbooru black_hair 88%（共有 24% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: ayanami-rei
   name: 綾波レイ
   kana: あやなみれい
@@ -4226,6 +4291,23 @@
     - {id: kemomimi, weight: sub, note: 'danbooru animal_ears 48%', src: danbooru}
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 77%（共有 44% のため比重を下げた）', src: danbooru}
     - {id: kurokami, weight: spice, note: 'danbooru black_hair 88%（共有 24% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: blanc-neptunia
+  name: ブラン
+  kana: ぶらん
+  work: 超次元ゲイム ネプテューヌ
+  year: 2010
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-27'
+    作例: 883
+    作画: '1girl 100%'
+  elements:
+    - {id: chapatsu, weight: sub, note: 'danbooru brown_hair 93%（共有 19% のため比重を下げた）', src: danbooru}
+    - {id: aome, weight: spice, note: 'danbooru blue_eyes 92%（共有 24% のため比重を下げた）', src: danbooru}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 82%（共有 36% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: blue-pikmin
@@ -13662,6 +13744,25 @@
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 76%（共有 44% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: ichinose-uruha
+  name: 一ノ瀬うるは
+  kana: いちのせうるは
+  work: 'ぶいすぽっ!'
+  year: 2019
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-27'
+    作例: 1360
+    作画: '1girl 100%'
+  elements:
+    - {id: messhu, weight: core, note: 'danbooru multicolored_hair 74%', src: danbooru}
+    - {id: murasaki-no-me, weight: core, note: 'danbooru purple_eyes 89%', src: danbooru}
+    - {id: kusekke, weight: sub, note: 'danbooru hair_between_eyes 53%', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 61%（共有 46% のため比重を下げた）', src: danbooru}
+    - {id: kurokami, weight: spice, note: 'danbooru black_hair 88%（共有 24% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: iczer-1
   name: イクサー1
   kana: いくさーわん
@@ -14420,6 +14521,29 @@
     - {id: aome, weight: spice, note: 'danbooru blue_eyes 37%（共有 23% のため比重を下げた）', src: danbooru, confidence: low}
     - {id: kurokami, weight: spice, note: 'danbooru black_hair 74%（共有 26% のため比重を下げた）', src: danbooru}
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 70%（共有 37% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: iseri-nina
+  name: 井芹仁菜
+  kana: いせりにな
+  work: ガールズバンドクライ
+  year: 2024
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b306614-2oZw0E9uGQmj.jpg'
+    page: 'https://anilist.co/character/306614'
+    credit: AniList
+    media: 'ガールズバンドクライ / GIRLS BAND CRY / ガールズバンドクライ THE MOVIE / GIRLS BAND CRY THE MOVIE / ガールズバンドクライ 青春狂走曲 / GIRLS BAND CRY: Seishun Kyousoukyoku / ガールズバンドクライ なぁ、未来。 / GIRLS BAND CRY: Naa, Mirai.'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-27'
+    作例: 1368
+    作画: '1girl 100%'
+  elements:
+    - {id: chapatsu, weight: sub, note: 'danbooru brown_hair 66%（共有 19% のため比重を下げた）', src: danbooru}
+    - {id: twintail, weight: sub, note: 'danbooru twintails 81%（共有 8% のため比重を下げた）', src: danbooru}
+    - {id: aome, weight: spice, note: 'danbooru blue_eyes 73%（共有 24% のため比重を下げた）', src: danbooru}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 62%（共有 36% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: ishida-shouya
@@ -17464,6 +17588,30 @@
     - {id: seifuku, weight: sub, note: 'danbooru school_uniform 37%', src: danbooru, confidence: low}
     - {id: twintail, weight: sub, note: 'danbooru twintails 59%', src: danbooru}
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 41%（共有 44% のため比重を下げた）', src: danbooru, confidence: low}
+  patterns: []
+
+- id: kawaragi-momoka
+  name: 河原木桃香
+  kana: かわらぎももか
+  work: ガールズバンドクライ
+  year: 2024
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b306616-nw5AIrGklnrX.jpg'
+    page: 'https://anilist.co/character/306616'
+    credit: AniList
+    media: 'ガールズバンドクライ / GIRLS BAND CRY / ガールズバンドクライ THE MOVIE / GIRLS BAND CRY THE MOVIE / ガールズバンドクライ 青春狂走曲 / GIRLS BAND CRY: Seishun Kyousoukyoku / ガールズバンドクライ なぁ、未来。 / GIRLS BAND CRY: Naa, Mirai.'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-27'
+    作例: 1656
+    作画: '1girl 100%'
+  elements:
+    - {id: haiiro-no-me, weight: core, note: 'danbooru grey_eyes 67%', src: danbooru}
+    - {id: choker, weight: sub, note: 'danbooru choker 47%', src: danbooru}
+    - {id: messhu, weight: sub, note: 'danbooru multicolored_hair 54%', src: danbooru}
+    - {id: shirogami, weight: sub, note: 'danbooru grey_hair 76%（共有 11% のため比重を下げた）', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 86%（共有 46% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: kawasaki-saki
@@ -25718,6 +25866,30 @@
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 67%（共有 37% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: morisawa-chiaki
+  name: 守沢千秋
+  kana: もりさわちあき
+  work: 'あんさんぶるスターズ!'
+  year: 2015
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b89824-qFdlOVFTsTp9.png'
+    page: 'https://anilist.co/character/89824'
+    credit: AniList
+    media: 'あんさんぶるスターズ！ / Ensemble Stars! / あんさんぶるスターズ！！ 5th Anniversary ANIMATION PV / Ensemble Stars!! 5th Anniversary ANIMATION PV / あんさんぶるスターズ！！追憶セレクション「クロスロード」 / Ensemble Stars!!: Tsuioku Selection - Crossro'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-27'
+    作例: 311
+    作画: '1boy 100%'
+  elements:
+    - {id: akame, weight: sub, note: 'danbooru red_eyes 35%', src: danbooru, confidence: low}
+    - {id: chairo-no-me, weight: sub, note: 'danbooru brown_eyes 43%', src: danbooru, confidence: low}
+    - {id: chapatsu, weight: sub, note: 'danbooru brown_hair 88%（共有 19% のため比重を下げた）', src: danbooru}
+    - {id: kusekke, weight: sub, note: 'danbooru hair_between_eyes 50%', src: danbooru}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 92%（共有 36% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: morisawa-yuu
   name: 森沢優
   kana: もりさわゆう
@@ -27489,6 +27661,24 @@
     - {id: yoroi, weight: sub, note: 'danbooru armor 43%', src: danbooru, confidence: low}
   patterns: []
 
+- id: neptune-neptunia
+  name: ネプテューヌ
+  kana: ねぷてゅーぬ
+  work: 超次元ゲイム ネプテューヌ
+  year: 2010
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-27'
+    作例: 1128
+    作画: '1girl 100%'
+  elements:
+    - {id: murasaki-gami, weight: core, note: 'danbooru purple_hair 86%', src: danbooru}
+    - {id: murasaki-no-me, weight: core, note: 'danbooru purple_eyes 81%', src: danbooru}
+    - {id: paakaa, weight: sub, note: 'danbooru hood 37%', src: danbooru, confidence: low}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 65%（共有 36% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: nero-claudius
   name: ネロ・クラウディウス
   kana: ねろくらうでぃうす
@@ -28257,6 +28447,24 @@
     - {id: akame, weight: sub, note: 'danbooru red_eyes 72%（共有 14% のため比重を下げた）', src: danbooru}
     - {id: shirogami, weight: sub, note: 'danbooru white_hair 59%', src: danbooru}
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 79%（共有 43% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: noire-neptunia
+  name: ノワール
+  kana: のわーる
+  work: 超次元ゲイム ネプテューヌ
+  year: 2010
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-27'
+    作例: 913
+    作画: '1girl 100%'
+  elements:
+    - {id: akame, weight: sub, note: 'danbooru red_eyes 88%（共有 13% のため比重を下げた）', src: danbooru}
+    - {id: twintail, weight: sub, note: 'danbooru twintails 92%（共有 8% のため比重を下げた）', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 96%（共有 46% のため比重を下げた）', src: danbooru}
+    - {id: kurokami, weight: spice, note: 'danbooru black_hair 89%（共有 24% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: nomura-kasumi
@@ -32645,6 +32853,28 @@
     - {id: pinku-gami, weight: sub, note: 'danbooru pink_hair 38%', src: danbooru, confidence: low}
     - {id: seifuku, weight: sub, note: 'danbooru school_uniform 38%', src: danbooru, confidence: low}
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 81%（共有 45% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: sakuma-ritsu
+  name: 朔間凛月
+  kana: さくまりつ
+  work: 'あんさんぶるスターズ!'
+  year: 2015
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b89814-TtMuu8rvgnW3.png'
+    page: 'https://anilist.co/character/89814'
+    credit: AniList
+    media: 'あんさんぶるスターズ！ / Ensemble Stars! / あんさんぶるスターズ！！-Road to Show!!- / Ensemble Stars!!: Road to Show!! / あんさんぶるスターズ！！ 5th Anniversary ANIMATION PV / Ensemble Stars!! 5th Anniversary ANIMATION PV / あんさんぶるスターズ'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-27'
+    作例: 199
+    作画: '1boy 90%'
+  elements:
+    - {id: akame, weight: sub, note: 'danbooru red_eyes 83%（共有 13% のため比重を下げた）', src: danbooru}
+    - {id: kurokami, weight: spice, note: 'danbooru black_hair 73%（共有 24% のため比重を下げた）', src: danbooru}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 70%（共有 36% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: sakura-chiyo
@@ -37050,6 +37280,25 @@
     - {id: jinzou, weight: sub, note: 'danbooru mechanical_magical_girl 49%', src: danbooru}
     - {id: mahou-shoujo, weight: sub, note: 'danbooru magical_girl 49%', src: danbooru}
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 73%（共有 38% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: tachibana-hinano
+  name: 橘ひなの
+  kana: たちばなひなの
+  work: 'ぶいすぽっ!'
+  year: 2019
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-27'
+    作例: 1549
+    作画: '1girl 100%'
+  elements:
+    - {id: messhu, weight: core, note: 'danbooru multicolored_hair 95%', src: danbooru}
+    - {id: pinku-gami, weight: core, note: 'danbooru pink_hair 97%', src: danbooru}
+    - {id: chapatsu, weight: sub, note: 'danbooru brown_hair 61%（共有 19% のため比重を下げた）', src: danbooru}
+    - {id: aome, weight: spice, note: 'danbooru blue_eyes 65%（共有 24% のため比重を下げた）', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 76%（共有 46% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: tachibana-kanade
