@@ -6764,6 +6764,28 @@
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 81%（共有 44% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: ebizuka-tomo
+  name: 海老塚智
+  kana: えびづかとも
+  work: ガールズバンドクライ
+  year: 2024
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b306619-sein7Lxcl9eQ.jpg'
+    page: 'https://anilist.co/character/306619'
+    credit: AniList
+    media: 'ガールズバンドクライ / GIRLS BAND CRY / ガールズバンドクライ THE MOVIE / GIRLS BAND CRY THE MOVIE / ガールズバンドクライ 青春狂走曲 / GIRLS BAND CRY: Seishun Kyousoukyoku / ガールズバンドクライ なぁ、未来。 / GIRLS BAND CRY: Naa, Mirai.'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-27'
+    作例: 373
+    作画: '1girl 100%'
+  elements:
+    - {id: akame, weight: sub, note: 'danbooru red_eyes 73%（共有 13% のため比重を下げた）', src: danbooru}
+    - {id: shirogami, weight: sub, note: 'danbooru grey_hair 61%（共有 11% のため比重を下げた）', src: danbooru}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 68%（共有 37% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: echizen-ryoma
   name: 越前リョーマ
   kana: えちぜんりょーま
@@ -14888,6 +14910,24 @@
     - {id: shirogami, weight: sub, note: 'danbooru grey_hair 78%（共有 9% のため比重を下げた）', src: danbooru}
     - {id: aome, weight: spice, note: 'danbooru blue_eyes 79%（共有 23% のため比重を下げた）', src: danbooru}
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 45%（共有 44% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: ivan-alien-stage
+  name: イヴァン
+  kana: いヴぁん
+  work: ALIEN STAGE
+  year: 2022
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-27'
+    作例: 722
+    作画: '1boy 96%'
+  elements:
+    - {id: kurome, weight: core, note: 'danbooru black_eyes 68%', src: danbooru}
+    - {id: yaeba, weight: sub, note: 'danbooru fang 52%', src: danbooru}
+    - {id: kurokami, weight: spice, note: 'danbooru black_hair 76%（共有 24% のため比重を下げた）', src: danbooru}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 72%（共有 37% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: iwakura-lain
@@ -25338,6 +25378,23 @@
     - {id: kurokami, weight: spice, note: 'danbooru black_hair 86%（共有 24% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: mizi-alien-stage
+  name: ミジ
+  kana: みじ
+  work: ALIEN STAGE
+  year: 2022
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-27'
+    作例: 1432
+    作画: '1girl 99%'
+  elements:
+    - {id: pinku-gami, weight: core, note: 'danbooru pink_hair 91%', src: danbooru}
+    - {id: kin-no-me, weight: sub, note: 'danbooru yellow_eyes 45%', src: danbooru, confidence: low}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 77%（共有 46% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: mizuhara-chizuru
   name: 水原千鶴
   kana: みずはらちづる
@@ -27609,6 +27666,29 @@
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 67%（共有 38% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: nekota-tsuna
+  name: 猫汰つな
+  kana: ねこたつな
+  work: 'ぶいすぽっ!'
+  year: 2019
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b373806-YRC2SGYB18fC.png'
+    page: 'https://anilist.co/character/373806'
+    credit: AniList
+    media: Queens
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-27'
+    作例: 1070
+    作画: '1girl 100%'
+  elements:
+    - {id: messhu, weight: core, note: 'danbooru multicolored_hair 63%', src: danbooru}
+    - {id: akagami, weight: sub, note: 'danbooru red_hair 94%（共有 8% のため比重を下げた）', src: danbooru}
+    - {id: kin-no-me, weight: sub, note: 'danbooru orange_eyes 58%', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 78%（共有 46% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: nemona
   name: ネモ
   kana: ねも
@@ -27659,6 +27739,23 @@
     - {id: kishi, weight: sub, note: 'danbooru armor 43%', src: danbooru, confidence: low}
     - {id: midori-no-me, weight: sub, note: 'danbooru green_eyes 43%', src: danbooru, confidence: low}
     - {id: yoroi, weight: sub, note: 'danbooru armor 43%', src: danbooru, confidence: low}
+  patterns: []
+
+- id: nepgear
+  name: ネプギア
+  kana: ねぷぎあ
+  work: 超次元ゲイム ネプテューヌ
+  year: 2011
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-27'
+    作例: 668
+    作画: '1girl 100%'
+  elements:
+    - {id: murasaki-gami, weight: core, note: 'danbooru purple_hair 82%', src: danbooru}
+    - {id: murasaki-no-me, weight: core, note: 'danbooru purple_eyes 72%', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 97%（共有 46% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: neptune-neptunia
@@ -27949,6 +28046,24 @@
     - {id: tebukuro, weight: sub, note: 'danbooru gloves 47%', src: danbooru}
     - {id: tsuno, weight: sub, note: 'danbooru horns 56%', src: danbooru}
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 56%（共有 45% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: nikki-infinity
+  name: ニキ
+  kana: にき
+  work: インフィニティニキ
+  year: 2024
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-27'
+    作例: 3299
+    作画: '1girl 100%'
+  elements:
+    - {id: pinku-gami, weight: core, note: 'danbooru pink_hair 94%', src: danbooru}
+    - {id: chairo-no-me, weight: sub, note: 'danbooru brown_eyes 66%（共有 12% のため比重を下げた）', src: danbooru}
+    - {id: furiru, weight: sub, note: 'danbooru frills 55%', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 80%（共有 46% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: nilou
@@ -31177,7 +31292,7 @@
   summary: （要記入）
   analysis:
     method: danbooru+auto
-    date: '2026-12-26'
+    date: '2026-12-27'
     作例: 773
     作画: '1boy 97%'
   elements:
@@ -31936,6 +32051,25 @@
     - {id: akame, weight: sub, note: 'danbooru red_eyes 77%（共有 14% のため比重を下げた）', src: danbooru}
     - {id: kinpatsu, weight: sub, note: 'danbooru blonde_hair 92%（共有 15% のため比重を下げた）', src: danbooru}
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 68%（共有 38% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: rupa-gbc
+  name: ルパ
+  kana: るぱ
+  work: ガールズバンドクライ
+  year: 2024
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-27'
+    作例: 411
+    作画: '1girl 100%'
+  elements:
+    - {id: kusekke, weight: core, note: 'danbooru hair_between_eyes 60%', src: danbooru}
+    - {id: namida-bokuro, weight: core, note: 'danbooru mole_under_eye 69%', src: danbooru}
+    - {id: chairo-no-me, weight: sub, note: 'danbooru brown_eyes 39%', src: danbooru, confidence: low}
+    - {id: chapatsu, weight: sub, note: 'danbooru brown_hair 53%', src: danbooru}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 66%（共有 37% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: rydia
@@ -36702,6 +36836,24 @@
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 36%（共有 38% のため比重を下げた）', src: danbooru, confidence: low}
   patterns: []
 
+- id: sua-alien-stage
+  name: スア
+  kana: すあ
+  work: ALIEN STAGE
+  year: 2022
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-27'
+    作例: 1917
+    作画: '1girl 99%'
+  elements:
+    - {id: murasaki-no-me, weight: core, note: 'danbooru purple_eyes 60%', src: danbooru}
+    - {id: tebukuro, weight: sub, note: 'danbooru gloves 37%', src: danbooru, confidence: low}
+    - {id: kurokami, weight: spice, note: 'danbooru black_hair 86%（共有 24% のため比重を下げた）', src: danbooru}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 50%（共有 37% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: sucy-manbavaran
   name: スーシィ・マンバヴァラン
   kana: すーしぃまんばばらん
@@ -38718,6 +38870,23 @@
     - {id: tebukuro, weight: sub, note: 'danbooru gloves 54%', src: danbooru}
     - {id: kurokami, weight: spice, note: 'danbooru black_hair 85%（共有 26% のため比重を下げた）', src: danbooru}
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 61%（共有 37% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: till-alien-stage
+  name: ティル
+  kana: てぃる
+  work: ALIEN STAGE
+  year: 2022
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-27'
+    作例: 651
+    作画: '1boy 97%'
+  elements:
+    - {id: midori-no-me, weight: sub, note: 'danbooru green_eyes 51%', src: danbooru}
+    - {id: shirogami, weight: sub, note: 'danbooru grey_hair 69%（共有 11% のため比重を下げた）', src: danbooru}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 73%（共有 37% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: tingyun
@@ -40997,6 +41166,24 @@
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 35%（共有 37% のため比重を下げた）', src: danbooru, confidence: low}
   patterns: []
 
+- id: vert-neptunia
+  name: ベール
+  kana: べーる
+  work: 超次元ゲイム ネプテューヌ
+  year: 2010
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-27'
+    作例: 459
+    作画: '1girl 100%'
+  elements:
+    - {id: kinpatsu, weight: sub, note: 'danbooru blonde_hair 95%（共有 16% のため比重を下げた）', src: danbooru}
+    - {id: kyonyuu, weight: sub, note: 'danbooru large_breasts 80%（共有 8% のため比重を下げた）', src: danbooru}
+    - {id: aome, weight: spice, note: 'danbooru blue_eyes 90%（共有 24% のため比重を下げた）', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 96%（共有 46% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: vertin
   name: ヴェルティン
   kana: ヴぇるてぃん
@@ -42063,6 +42250,30 @@
     - {id: kinpatsu, weight: sub, note: 'danbooru blonde_hair 38%', src: danbooru, confidence: low}
     - {id: shirogami, weight: sub, note: 'danbooru white_hair 46%', src: danbooru}
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 46%（共有 37% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: yakumo-beni
+  name: 八雲べに
+  kana: やくもべに
+  work: 'ぶいすぽっ!'
+  year: 2019
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b373807-FLFrnGczRre6.png'
+    page: 'https://anilist.co/character/373807'
+    credit: AniList
+    media: Queens
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-27'
+    作例: 1064
+    作画: '1girl 100%'
+  elements:
+    - {id: midorigami, weight: core, note: 'danbooru green_hair 96%', src: danbooru}
+    - {id: murasaki-no-me, weight: core, note: 'danbooru purple_eyes 97%', src: danbooru}
+    - {id: kyonyuu, weight: sub, note: 'danbooru large_breasts 72%（共有 8% のため比重を下げた）', src: danbooru}
+    - {id: piasu, weight: sub, note: 'danbooru earrings 57%', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 78%（共有 46% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: yakumo-ran
