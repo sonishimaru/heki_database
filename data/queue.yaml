@@ -14902,3 +14902,169 @@ characters:
   # 人物でないものを外した: ラグナロクオンラインは返るのが アークビショップ・
   # ハイプリースト などの職業名で個人ではない。FF14 の 光の戦士、NIKKE の
   # 指揮官、ドラゴンクエストの 勇者・賢者・戦士 もプレイヤーの分身なので外した。
+
+  # --- 126期目。139巡目の補充。works の逆引きを別の一般タグ（male_focus・
+  # multiple_boys・dress・hoodie・animal_ears）で回し、収録に無い作品を拾った。
+  # 超次元ゲイム ネプテューヌ・あんさんぶるスターズ!・ガールズバンドクライ・
+  # ぶいすぽっ!・ALIEN STAGE・インフィニティニキ。測った 23 件すべてが下限 12 を
+  # 越えた（199〜3299 枚）。
+  - id: neptune-neptunia
+    name: ネプテューヌ
+    kana: ねぷてゅーぬ
+    work: 超次元ゲイム ネプテューヌ
+    year: 2010
+    danbooru: neptune_(neptunia)
+  - id: noire-neptunia
+    name: ノワール
+    kana: のわーる
+    work: 超次元ゲイム ネプテューヌ
+    year: 2010
+    danbooru: noire_(neptunia)
+  - id: blanc-neptunia
+    name: ブラン
+    kana: ぶらん
+    work: 超次元ゲイム ネプテューヌ
+    year: 2010
+    danbooru: blanc_(neptunia)
+  - id: akehoshi-subaru
+    name: 明星スバル
+    kana: あけほしすばる
+    work: あんさんぶるスターズ!
+    year: 2015
+    danbooru: akehoshi_subaru
+    anilist: Subaru Akehoshi
+  - id: morisawa-chiaki
+    name: 守沢千秋
+    kana: もりさわちあき
+    work: あんさんぶるスターズ!
+    year: 2015
+    danbooru: morisawa_chiaki
+    anilist: Chiaki Morisawa
+  - id: sakuma-ritsu
+    name: 朔間凛月
+    kana: さくまりつ
+    work: あんさんぶるスターズ!
+    year: 2015
+    danbooru: sakuma_ritsu
+    anilist: Ritsu Sakuma
+  - id: iseri-nina
+    name: 井芹仁菜
+    kana: いせりにな
+    work: ガールズバンドクライ
+    year: 2024
+    danbooru: iseri_nina
+    anilist: Nina Iseri
+  - id: kawaragi-momoka
+    name: 河原木桃香
+    kana: かわらぎももか
+    work: ガールズバンドクライ
+    year: 2024
+    danbooru: kawaragi_momoka
+    anilist: Momoka Kawaragi
+  - id: awa-subaru
+    name: 安和すばる
+    kana: あわすばる
+    work: ガールズバンドクライ
+    year: 2024
+    danbooru: awa_subaru
+    anilist: Subaru Awa
+  - id: tachibana-hinano
+    name: 橘ひなの
+    kana: たちばなひなの
+    work: ぶいすぽっ!
+    year: 2019
+    danbooru: tachibana_hinano
+    anilist: Hinano Tachibana
+  - id: ichinose-uruha
+    name: 一ノ瀬うるは
+    kana: いちのせうるは
+    work: ぶいすぽっ!
+    year: 2019
+    danbooru: ichinose_uruha
+    anilist: Uruha Ichinose
+  - id: aizawa-ema
+    name: 藍沢エマ
+    kana: あいざわえま
+    work: ぶいすぽっ!
+    year: 2019
+    danbooru: aizawa_ema
+    anilist: Ema Aizawa
+
+  # --- 127期目
+  - id: sua-alien-stage
+    name: スア
+    kana: すあ
+    work: ALIEN STAGE
+    year: 2022
+    danbooru: sua_(alien_stage)
+  - id: mizi-alien-stage
+    name: ミジ
+    kana: みじ
+    work: ALIEN STAGE
+    year: 2022
+    danbooru: mizi_(alien_stage)
+  - id: ivan-alien-stage
+    name: イヴァン
+    kana: いヴぁん
+    work: ALIEN STAGE
+    year: 2022
+    danbooru: ivan_(alien_stage)
+  - id: nikki-infinity
+    name: ニキ
+    kana: にき
+    work: インフィニティニキ
+    year: 2024
+    danbooru: nikki_(nikki)
+  - id: nepgear
+    name: ネプギア
+    kana: ねぷぎあ
+    work: 超次元ゲイム ネプテューヌ
+    year: 2011
+    danbooru: nepgear
+  - id: vert-neptunia
+    name: ベール
+    kana: べーる
+    work: 超次元ゲイム ネプテューヌ
+    year: 2010
+    danbooru: vert_(neptunia)
+  - id: rupa-gbc
+    name: ルパ
+    kana: るぱ
+    work: ガールズバンドクライ
+    year: 2024
+    danbooru: rupa_(girls_band_cry)
+  - id: ebizuka-tomo
+    name: 海老塚智
+    kana: えびづかとも
+    work: ガールズバンドクライ
+    year: 2024
+    danbooru: ebizuka_tomo
+    anilist: Tomo Ebizuka
+
+  # --- 128期目
+  - id: nekota-tsuna
+    name: 猫汰つな
+    kana: ねこたつな
+    work: ぶいすぽっ!
+    year: 2019
+    danbooru: nekota_tsuna
+    anilist: Tsuna Nekota
+  - id: yakumo-beni
+    name: 八雲べに
+    kana: やくもべに
+    work: ぶいすぽっ!
+    year: 2019
+    danbooru: yakumo_beni
+    anilist: Beni Yakumo
+  - id: till-alien-stage
+    name: ティル
+    kana: てぃる
+    work: ALIEN STAGE
+    year: 2022
+    danbooru: till_(alien_stage)
+  #
+  # 日本語名に確信が持てず見送った作品: 東京放課後サモナーズ・超輝夜姫・細胞神曲・
+  #   ポケットモンスター LEGENDS Z-A。どれも母数は十分あるので、名前が
+  #   確かめられたら入れられる。
+  # 変身後の姿（パープルハート・ブラックハート）は同一人物なので外した。
+
