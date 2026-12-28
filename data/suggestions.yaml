@@ -2936,16 +2936,16 @@
   new_tag_proposals: []
 - id: ayanami-rei
   name: 綾波レイ
-  date: '2026-12-09'
+  date: '2026-12-28'
   unmapped_danbooru: []
   near_miss:
   - id: kusekke
     tag: hair_between_eyes
-    frequency: 0.2956
+    frequency: 0.2968
     threshold: 0.5
   - id: seifuku
     tag: school_uniform
-    frequency: 0.2008
+    frequency: 0.2016
     threshold: 0.3
   new_tag_proposals: []
 - id: ayanokouji-kiyotaka
@@ -6554,16 +6554,16 @@
   new_tag_proposals: []
 - id: emilia
   name: エミリア
-  date: '2026-12-09'
+  date: '2026-12-28'
   unmapped_danbooru: []
   near_miss:
   - id: kyonyuu
     tag: large_breasts
-    frequency: 0.2337
+    frequency: 0.2312
     threshold: 0.5
   - id: pattsun
     tag: blunt_bangs
-    frequency: 0.2111
+    frequency: 0.2143
     threshold: 0.4
   new_tag_proposals: []
 - id: emilico
@@ -8230,7 +8230,7 @@
   new_tag_proposals: []
 - id: gasai-yuno
   name: 我妻由乃
-  date: '2026-12-09'
+  date: '2026-12-28'
   unmapped_danbooru: []
   near_miss:
   - id: twintail
@@ -14118,16 +14118,16 @@
   new_tag_proposals: []
 - id: kagura
   name: 神楽
-  date: '2026-12-09'
+  date: '2026-12-28'
   unmapped_danbooru: []
   near_miss:
   - id: chouhatsu
     tag: long_hair
-    frequency: 0.1853
+    frequency: 0.1846
     threshold: 0.35
   - id: kusekke
     tag: hair_between_eyes
-    frequency: 0.1568
+    frequency: 0.1562
     threshold: 0.5
   new_tag_proposals: []
 - id: kagurazaka-asuna
@@ -14550,16 +14550,16 @@
   new_tag_proposals: []
 - id: kaname-madoka
   name: 鹿目まどか
-  date: '2026-12-09'
+  date: '2026-12-28'
   unmapped_danbooru: []
   near_miss:
   - id: furiru
     tag: frills
-    frequency: 0.2726
+    frequency: 0.2738
     threshold: 0.35
   - id: chouhatsu
     tag: long_hair
-    frequency: 0.2672
+    frequency: 0.2648
     threshold: 0.35
   new_tag_proposals: []
 - id: kanbaru-suruga
@@ -21529,12 +21529,12 @@
   new_tag_proposals: []
 - id: misaka-mikoto
   name: 御坂美琴
-  date: '2026-12-26'
+  date: '2026-12-28'
   unmapped_danbooru: []
   near_miss:
   - id: hinnyuu
     tag: small_breasts
-    frequency: 0.2683
+    frequency: 0.2687
     threshold: 0.5
   new_tag_proposals: []
 - id: misaki-mei
@@ -22905,34 +22905,34 @@
   new_tag_proposals: []
 - id: nagato-yuki
   name: 長門有希
-  date: '2026-12-09'
+  date: '2026-12-28'
   unmapped_danbooru: []
   near_miss:
   - id: megane
     tag: glasses
-    frequency: 0.2653
+    frequency: 0.266
     threshold: 0.35
   new_tag_proposals: []
 - id: nagatoro-hayase
   name: 長瀞早瀬
-  date: '2026-12-09'
+  date: '2026-12-28'
   unmapped_danbooru: []
   near_miss:
   - id: yaeba
     tag: fang
-    frequency: 0.3307
+    frequency: 0.33
     threshold: 0.35
   - id: hinnyuu
     tag: small_breasts
-    frequency: 0.3104
+    frequency: 0.3106
     threshold: 0.5
   - id: sakotsu
     tag: collarbone
-    frequency: 0.1736
+    frequency: 0.1731
     threshold: 0.35
   - id: seifuku
     tag: school_uniform
-    frequency: 0.1697
+    frequency: 0.1693
     threshold: 0.3
   new_tag_proposals: []
 - id: nagi-seishirou
@@ -27032,7 +27032,7 @@
   new_tag_proposals: []
 - id: rengoku-kyojuro
   name: 煉獄杏寿郎
-  date: '2026-12-27'
+  date: '2026-12-28'
   unmapped_danbooru: []
   near_miss:
   - id: kin-no-me
@@ -28546,7 +28546,7 @@
   new_tag_proposals: []
 - id: sakura-kyouko
   name: 佐倉杏子
-  date: '2026-12-09'
+  date: '2026-12-28'
   unmapped_danbooru: []
   near_miss:
   - id: buki
@@ -28555,7 +28555,7 @@
     threshold: 0.35
   - id: yaeba
     tag: fang
-    frequency: 0.1949
+    frequency: 0.1951
     threshold: 0.35
   new_tag_proposals: []
 - id: sakura-mami
@@ -30404,12 +30404,12 @@
   new_tag_proposals: []
 - id: shirai-kuroko
   name: 白井黒子
-  date: '2026-12-09'
+  date: '2026-12-28'
   unmapped_danbooru: []
   near_miss:
   - id: hinnyuu
     tag: small_breasts
-    frequency: 0.2457
+    frequency: 0.2459
     threshold: 0.5
   new_tag_proposals: []
 - id: shirakami-fubuki
@@ -33943,20 +33943,20 @@
   new_tag_proposals: []
 - id: tomoe-mami
   name: 巴マミ
-  date: '2026-12-09'
+  date: '2026-12-28'
   unmapped_danbooru: []
   near_miss:
   - id: kyonyuu
     tag: large_breasts
-    frequency: 0.3578
+    frequency: 0.3588
     threshold: 0.5
   - id: chouhatsu
     tag: long_hair
-    frequency: 0.3306
+    frequency: 0.3318
     threshold: 0.35
   - id: buki
     tag: weapon
-    frequency: 0.3046
+    frequency: 0.305
     threshold: 0.35
   new_tag_proposals: []
 - id: tony-tony-chopper
