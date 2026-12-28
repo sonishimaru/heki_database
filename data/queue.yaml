@@ -14968,27 +14968,28 @@ characters:
     year: 2024
     danbooru: awa_subaru
     anilist: Subaru Awa
+  # ぶいすぽっ! の 5 名は anilist を書かない。139巡目に 猫汰つな と 八雲べに へ
+  # 「Queens」という無関係な作品の顔が付いた。ホロライブは AniList に出演作
+  # （ホロのぐらふぃてぃ 等）があるので当たるが、ぶいすぽは載っていないので、
+  # 名前で引くと似た綴りの別人を拾うだけになる。
   - id: tachibana-hinano
     name: 橘ひなの
     kana: たちばなひなの
     work: ぶいすぽっ!
     year: 2019
     danbooru: tachibana_hinano
-    anilist: Hinano Tachibana
   - id: ichinose-uruha
     name: 一ノ瀬うるは
     kana: いちのせうるは
     work: ぶいすぽっ!
     year: 2019
     danbooru: ichinose_uruha
-    anilist: Uruha Ichinose
   - id: aizawa-ema
     name: 藍沢エマ
     kana: あいざわえま
     work: ぶいすぽっ!
     year: 2019
     danbooru: aizawa_ema
-    anilist: Ema Aizawa
 
   # --- 127期目
   - id: sua-alien-stage
@@ -15048,14 +15049,12 @@ characters:
     work: ぶいすぽっ!
     year: 2019
     danbooru: nekota_tsuna
-    anilist: Tsuna Nekota
   - id: yakumo-beni
     name: 八雲べに
     kana: やくもべに
     work: ぶいすぽっ!
     year: 2019
     danbooru: yakumo_beni
-    anilist: Beni Yakumo
   - id: till-alien-stage
     name: ティル
     kana: てぃる

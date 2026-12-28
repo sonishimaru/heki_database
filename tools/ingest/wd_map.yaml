@@ -814,7 +814,9 @@ elements:
     tags: [overalls, overall_shorts]
   sotohane:
     # いろは・七海千秋・王馬小吉・ライスシャワー の 4 作品 4 件、最高 0.65。
-    tags: [flipped_hair]
+    tags: [flipped_hair, hair_flaps]
+    # 140巡目に hair_flaps を足した（4 作品 5 件。側頭部から外へ張り出した
+    # 髪束で、毛先が跳ねる flipped_hair とは厳密には違うが同じ facet と見た）。
   hanekazari:
     # シーザー・カーヴェ・七詩ムメイ の 3 作品 3 件、最高 0.61。
     tags: [feather_hair_ornament, head_feathers]
@@ -894,3 +896,8 @@ elements:
   supattsu:
     # 青木れいか 0.35・エド 0.45・ハルカ 0.38 の 3 作品。shorts は GENERIC。
     tags: [bike_shorts]
+
+  # --- 140巡目
+  purin:
+    # 河原木桃香 0.53・孤爪研磨 0.42・MEMちょ 0.81 の 3 作品。
+    tags: [roots_(hair)]
