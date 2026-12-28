@@ -1603,6 +1603,25 @@
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 78%（共有 38% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: america-hetalia
+  name: アメリカ
+  kana: あめりか
+  work: Axis powers ヘタリア
+  year: 2006
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-28'
+    作例: 408
+    作画: '1boy 81%'
+  elements:
+    - {id: ahoge, weight: sub, note: 'danbooru ahoge 41%', src: danbooru, confidence: low}
+    - {id: kinpatsu, weight: sub, note: 'danbooru blonde_hair 85%（共有 16% のため比重を下げた）', src: danbooru}
+    - {id: megane, weight: sub, note: 'danbooru glasses 58%', src: danbooru}
+    - {id: aome, weight: spice, note: 'danbooru blue_eyes 76%（共有 24% のため比重を下げた）', src: danbooru}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 48%（共有 37% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: amiya
   name: アーミヤ
   kana: あーみや
@@ -3503,6 +3522,29 @@
     - {id: kyonyuu, weight: sub, note: 'danbooru large_breasts 64%（共有 9% のため比重を下げた）', src: danbooru}
     - {id: shirogami, weight: sub, note: 'danbooru white_hair 62%（共有 11% のため比重を下げた）', src: danbooru}
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 49%（共有 45% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: ayatsuji-tsukasa
+  name: 絢辻詞
+  kana: あやつじつかさ
+  work: アマガミ
+  year: 2009
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b32391-VhDLwve1pw9G.png'
+    page: 'https://anilist.co/character/32391'
+    credit: AniList
+    media: 'アマガミSS / Amagami SS / アマガミSS+ plus / Amagami SS+ plus / アマガミSS イモウト / Amagami SS: Imouto / Amagami SS OVA / Amagami SS+ plus Specials'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-28'
+    作例: 665
+    作画: '1girl 100%'
+  elements:
+    - {id: kurome, weight: core, note: 'danbooru black_eyes 67%', src: danbooru}
+    - {id: seifuku, weight: sub, note: 'danbooru school_uniform 52%', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 88%（共有 46% のため比重を下げた）', src: danbooru}
+    - {id: kurokami, weight: spice, note: 'danbooru black_hair 91%（共有 24% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: ayin
@@ -12129,6 +12171,27 @@
     - {id: kurokami, weight: spice, note: 'danbooru black_hair 75%（共有 26% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: hinoa
+  name: ヒノエ
+  kana: ひのえ
+  work: モンスターハンターライズ
+  year: 2021
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-28'
+    作例: 101
+    作画: '1girl 100%'
+  elements:
+    - {id: erufu, weight: core, note: 'danbooru pointy_ears 86%', src: danbooru}
+    - {id: kin-no-me, weight: sub, note: 'danbooru yellow_eyes 59%', src: danbooru}
+    - {id: pattsun, weight: sub, note: 'danbooru blunt_bangs 53%', src: danbooru}
+    - {id: tebukuro, weight: sub, note: 'danbooru gloves 50%', src: danbooru}
+    - {id: wasou, weight: sub, note: 'danbooru japanese_clothes 51%', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 85%（共有 46% のため比重を下げた）', src: danbooru}
+    - {id: kurokami, weight: spice, note: 'danbooru black_hair 87%（共有 24% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: hinoshita-kaho
   name: 日野下花帆
   kana: ひのしたかほ
@@ -15271,6 +15334,22 @@
     - {id: tebukuro, weight: sub, note: 'danbooru gloves 44%', src: danbooru, confidence: low}
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 64%（共有 44% のため比重を下げた）', src: danbooru}
     - {id: kurokami, weight: spice, note: 'danbooru black_hair 75%（共有 26% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: japan-hetalia
+  name: 日本
+  kana: にほん
+  work: Axis powers ヘタリア
+  year: 2006
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-28'
+    作例: 349
+    作画: '1boy 87%'
+  elements:
+    - {id: kurokami, weight: spice, note: 'danbooru black_hair 63%（共有 24% のため比重を下げた）', src: danbooru}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 46%（共有 37% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: jean-pierre-polnareff
@@ -20216,6 +20295,29 @@
     - {id: kurokami, weight: spice, note: 'danbooru black_hair 88%（共有 26% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: kousaka-tamaki
+  name: 向坂環
+  kana: こうさかたまき
+  work: ToHeart2
+  year: 2004
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/2758.jpg'
+    page: 'https://anilist.co/character/2758'
+    credit: AniList
+    media: ToHeart2 / ToHeart2ad / ToHeart2 OVA / ToHeart2 adplus / ToHeart2 adnext
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-28'
+    作例: 1502
+    作画: '1girl 100%'
+  elements:
+    - {id: akagami, weight: sub, note: 'danbooru red_hair 82%（共有 8% のため比重を下げた）', src: danbooru}
+    - {id: chairo-no-me, weight: sub, note: 'danbooru brown_eyes 61%（共有 12% のため比重を下げた）', src: danbooru}
+    - {id: seifuku, weight: sub, note: 'danbooru school_uniform 41%', src: danbooru, confidence: low}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 81%（共有 46% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: kozume-kenma
   name: 孤爪研磨
   kana: こづめけんま
@@ -24614,6 +24716,27 @@
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 49%（共有 38% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: minoto
+  name: ミノト
+  kana: みのと
+  work: モンスターハンターライズ
+  year: 2021
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-28'
+    作例: 114
+    作画: '1girl 100%'
+  elements:
+    - {id: erufu, weight: core, note: 'danbooru pointy_ears 90%', src: danbooru}
+    - {id: kin-no-me, weight: core, note: 'danbooru yellow_eyes 86%', src: danbooru}
+    - {id: wasou, weight: core, note: 'danbooru japanese_clothes 70%', src: danbooru}
+    - {id: pattsun, weight: sub, note: 'danbooru blunt_bangs 54%', src: danbooru}
+    - {id: tebukuro, weight: sub, note: 'danbooru gloves 50%', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 85%（共有 46% のため比重を下げた）', src: danbooru}
+    - {id: kurokami, weight: spice, note: 'danbooru black_hair 91%（共有 24% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: mioda-ibuki
   name: 澪田唯吹
   kana: みおだいぶき
@@ -25969,6 +26092,29 @@
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 80%（共有 38% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: morishima-haruka
+  name: 森島はるか
+  kana: もりしまはるか
+  work: アマガミ
+  year: 2009
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b32396-MNcZuKCER2kU.png'
+    page: 'https://anilist.co/character/32396'
+    credit: AniList
+    media: 'アマガミSS / Amagami SS / アマガミSS+ plus / Amagami SS+ plus / アマガミSS イモウト / Amagami SS: Imouto / Amagami SS OVA / Amagami SS+ plus Specials'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-28'
+    作例: 520
+    作画: '1girl 100%'
+  elements:
+    - {id: seifuku, weight: sub, note: 'danbooru school_uniform 39%', src: danbooru, confidence: low}
+    - {id: aome, weight: spice, note: 'danbooru blue_eyes 61%（共有 24% のため比重を下げた）', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 81%（共有 46% のため比重を下げた）', src: danbooru}
+    - {id: kurokami, weight: spice, note: 'danbooru black_hair 79%（共有 24% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: moroboshi-ataru
   name: 諸星あたる
   kana: もろぼしあたる
@@ -27119,6 +27265,29 @@
     - {id: yoroi, weight: sub, note: 'danbooru armor 44%', src: danbooru, confidence: low}
     - {id: aome, weight: spice, note: 'danbooru blue_eyes 83%（共有 23% のため比重を下げた）', src: danbooru}
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 86%（共有 44% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: nanasaki-ai
+  name: 七咲逢
+  kana: ななさきあい
+  work: アマガミ
+  year: 2009
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b32395-qrLVV0qZA9kS.png'
+    page: 'https://anilist.co/character/32395'
+    credit: AniList
+    media: 'アマガミSS / Amagami SS / アマガミSS+ plus / Amagami SS+ plus / アマガミSS イモウト / Amagami SS: Imouto / Amagami SS OVA / Amagami SS+ plus Specials'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-28'
+    作例: 1804
+    作画: '1girl 100%'
+  elements:
+    - {id: chairo-no-me, weight: sub, note: 'danbooru brown_eyes 39%', src: danbooru, confidence: low}
+    - {id: kurome, weight: sub, note: 'danbooru black_eyes 40%', src: danbooru, confidence: low}
+    - {id: kurokami, weight: spice, note: 'danbooru black_hair 93%（共有 24% のため比重を下げた）', src: danbooru}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 95%（共有 37% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: nanase-haruka
@@ -31147,6 +31316,25 @@
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 50%（共有 38% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: reisalin-stout
+  name: ライザリン・シュタウト
+  kana: らいざりんしゅたうと
+  work: ライザのアトリエ
+  year: 2019
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-28'
+    作例: 2744
+    作画: '1girl 100%'
+  elements:
+    - {id: chairo-no-me, weight: sub, note: 'danbooru brown_eyes 79%（共有 12% のため比重を下げた）', src: danbooru}
+    - {id: chapatsu, weight: sub, note: 'danbooru brown_hair 91%（共有 19% のため比重を下げた）', src: danbooru}
+    - {id: kyonyuu, weight: sub, note: 'danbooru large_breasts 62%（共有 9% のため比重を下げた）', src: danbooru}
+    - {id: tebukuro, weight: sub, note: 'danbooru gloves 47%', src: danbooru}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 64%（共有 37% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: reisen-udongein-inaba
   name: 鈴仙・優曇華院・イナバ
   kana: れいせんうどんげいんいなば
@@ -31763,6 +31951,23 @@
     - {id: chairo-no-me, weight: sub, note: 'danbooru brown_eyes 50%', src: danbooru}
     - {id: tabako, weight: sub, note: 'danbooru cigarette 41%', src: danbooru, confidence: low}
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 36%（共有 43% のため比重を下げた）', src: danbooru, confidence: low}
+  patterns: []
+
+- id: rorolina-frixell
+  name: ロロライナ・フリクセル
+  kana: ろろらいなふりくせる
+  work: ロロナのアトリエ
+  year: 2009
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-28'
+    作例: 239
+    作画: '1girl 100%'
+  elements:
+    - {id: chapatsu, weight: sub, note: 'danbooru brown_hair 49%', src: danbooru}
+    - {id: aome, weight: spice, note: 'danbooru blue_eyes 79%（共有 24% のため比重を下げた）', src: danbooru}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 44%（共有 37% のため比重を下げた）', src: danbooru, confidence: low}
   patterns: []
 
 - id: roronoa-zoro
@@ -36511,6 +36716,24 @@
     - {id: mitame-sabaku, weight: core, note: '資料: 18歳でありながら荒地の魔女の呪いによって90歳の老婆の姿になり、自身の感情状態に応じて若返るなど、実年齢と見た目が一致していないため。', src: gemini}
   patterns: []
 
+- id: sophie-neuenmuller
+  name: ソフィー・ノイエンミュラー
+  kana: そふぃーのいえんみゅらー
+  work: ソフィーのアトリエ
+  year: 2015
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-28'
+    作例: 468
+    作画: '1girl 100%'
+  elements:
+    - {id: akagami, weight: sub, note: 'danbooru red_hair 51%', src: danbooru}
+    - {id: chairo-no-me, weight: sub, note: 'danbooru brown_eyes 64%（共有 12% のため比重を下げた）', src: danbooru}
+    - {id: chapatsu, weight: sub, note: 'danbooru brown_hair 36%', src: danbooru, confidence: low}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 70%（共有 37% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: sora-kh
   name: ソラ
   kana: そら
@@ -40422,6 +40645,23 @@
     - {id: tebukuro, weight: sub, note: 'danbooru gloves 50%（作例 2 枚のみ）', src: danbooru, confidence: low}
     - {id: yaeba, weight: sub, note: 'danbooru fang 50%（作例 2 枚のみ）', src: danbooru, confidence: low}
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 100%（作例 2 枚のみ）（共有 38% のため比重を下げた）', src: danbooru, confidence: low}
+  patterns: []
+
+- id: uk-hetalia
+  name: イギリス
+  kana: いぎりす
+  work: Axis powers ヘタリア
+  year: 2006
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-28'
+    作例: 328
+    作画: '1boy 84%'
+  elements:
+    - {id: kinpatsu, weight: sub, note: 'danbooru blonde_hair 85%（共有 16% のため比重を下げた）', src: danbooru}
+    - {id: midori-no-me, weight: sub, note: 'danbooru green_eyes 77%（共有 9% のため比重を下げた）', src: danbooru}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 49%（共有 37% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: ump45
