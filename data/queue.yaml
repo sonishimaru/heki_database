@@ -15067,3 +15067,205 @@ characters:
   #   確かめられたら入れられる。
   # 変身後の姿（パープルハート・ブラックハート）は同一人物なので外した。
 
+
+  # --- 129期目。140巡目の補充。works の逆引きを limit 200 まで深く引いて、
+  # 上位 150 件の外側（作例 2,774 枚まで）から収録に無い作品を拾った。
+  # モンスターハンターライズ・アトリエシリーズ・Axis powers ヘタリア・アマガミ・
+  # ToHeart2・クイーンズブレイド・モンスター娘のいる日常・僕は友達が少ない・
+  # デッドオアアライブ・パンティ&ストッキング。29 件すべて下限 12 を越えた。
+  - id: hinoa
+    name: ヒノエ
+    kana: ひのえ
+    work: モンスターハンターライズ
+    year: 2021
+    danbooru: hinoa
+  - id: minoto
+    name: ミノト
+    kana: みのと
+    work: モンスターハンターライズ
+    year: 2021
+    danbooru: minoto
+  - id: reisalin-stout
+    name: ライザリン・シュタウト
+    kana: らいざりんしゅたうと
+    work: ライザのアトリエ
+    year: 2019
+    danbooru: reisalin_stout
+  - id: sophie-neuenmuller
+    name: ソフィー・ノイエンミュラー
+    kana: そふぃーのいえんみゅらー
+    work: ソフィーのアトリエ
+    year: 2015
+    danbooru: sophie_neuenmuller
+  - id: rorolina-frixell
+    name: ロロライナ・フリクセル
+    kana: ろろらいなふりくせる
+    work: ロロナのアトリエ
+    year: 2009
+    danbooru: rorolina_frixell
+  - id: america-hetalia
+    name: アメリカ
+    kana: あめりか
+    work: Axis powers ヘタリア
+    year: 2006
+    danbooru: america_(hetalia)
+  - id: uk-hetalia
+    name: イギリス
+    kana: いぎりす
+    work: Axis powers ヘタリア
+    year: 2006
+    danbooru: united_kingdom_(hetalia)
+  - id: japan-hetalia
+    name: 日本
+    kana: にほん
+    work: Axis powers ヘタリア
+    year: 2006
+    danbooru: japan_(hetalia)
+  - id: nanasaki-ai
+    name: 七咲逢
+    kana: ななさきあい
+    work: アマガミ
+    year: 2009
+    danbooru: nanasaki_ai
+    anilist: Ai Nanasaki
+  - id: ayatsuji-tsukasa
+    name: 絢辻詞
+    kana: あやつじつかさ
+    work: アマガミ
+    year: 2009
+    danbooru: ayatsuji_tsukasa
+    anilist: Tsukasa Ayatsuji
+
+  # --- 130期目
+  - id: morishima-haruka
+    name: 森島はるか
+    kana: もりしまはるか
+    work: アマガミ
+    year: 2009
+    danbooru: morishima_haruka
+    anilist: Haruka Morishima
+  - id: kousaka-tamaki
+    name: 向坂環
+    kana: こうさかたまき
+    work: ToHeart2
+    year: 2004
+    danbooru: kousaka_tamaki
+    anilist: Tamaki Kousaka
+  - id: komaki-manaka
+    name: 小牧愛佳
+    kana: こまきまなか
+    work: ToHeart2
+    year: 2004
+    danbooru: komaki_manaka
+    anilist: Manaka Komaki
+  - id: yuzuhara-konomi
+    name: 柚原このみ
+    kana: ゆずはらこのみ
+    work: ToHeart2
+    year: 2004
+    danbooru: yuzuhara_konomi
+    anilist: Konomi Yuzuhara
+  - id: airi-queens-blade
+    name: アイリ
+    kana: あいり
+    work: クイーンズブレイド
+    year: 2005
+    danbooru: airi_(queen's_blade)
+  - id: leina-queens-blade
+    name: レイナ
+    kana: れいな
+    work: クイーンズブレイド
+    year: 2005
+    danbooru: leina_(queen's_blade)
+  - id: cattleya-queens-blade
+    name: カトレア
+    kana: かとれあ
+    work: クイーンズブレイド
+    year: 2005
+    danbooru: cattleya_(queen's_blade)
+  - id: miia
+    name: ミーア
+    kana: みーあ
+    work: モンスター娘のいる日常
+    year: 2012
+    danbooru: miia_(monster_musume)
+  - id: papi
+    name: パピ
+    kana: ぱぴ
+    work: モンスター娘のいる日常
+    year: 2012
+    danbooru: papi_(monster_musume)
+  - id: centorea-shianus
+    name: セントレア・シアヌス
+    kana: せんとれあしあぬす
+    work: モンスター娘のいる日常
+    year: 2012
+    danbooru: centorea_shianus
+
+  # --- 131期目
+  - id: kashiwazaki-sena
+    name: 柏崎星奈
+    kana: かしわざきせな
+    work: 僕は友達が少ない
+    year: 2009
+    danbooru: kashiwazaki_sena
+    anilist: Sena Kashiwazaki
+  - id: hasegawa-kobato
+    name: 羽瀬川小鳩
+    kana: はせがわこばと
+    work: 僕は友達が少ない
+    year: 2009
+    danbooru: hasegawa_kobato
+    anilist: Kobato Hasegawa
+  - id: mikazuki-yozora
+    name: 三日月夜空
+    kana: みかづきよぞら
+    work: 僕は友達が少ない
+    year: 2009
+    danbooru: mikazuki_yozora
+    anilist: Yozora Mikazuki
+  - id: kasumi-doa
+    name: かすみ
+    kana: かすみ
+    work: デッドオアアライブ
+    year: 1996
+    danbooru: kasumi_(doa)
+  - id: ayane-doa
+    name: あやね
+    kana: あやね
+    work: デッドオアアライブ
+    year: 1999
+    danbooru: ayane_(doa)
+  - id: marie-rose
+    name: マリー・ローズ
+    kana: まりーろーず
+    work: デッドオアアライブ
+    year: 2014
+    danbooru: marie_rose
+  - id: stocking-psg
+    name: ストッキング
+    kana: すとっきんぐ
+    work: パンティ&ストッキングwithガーターベルト
+    year: 2010
+    danbooru: stocking_(psg)
+  - id: panty-psg
+    name: パンティ
+    kana: ぱんてぃ
+    work: パンティ&ストッキングwithガーターベルト
+    year: 2010
+    danbooru: panty_(psg)
+  - id: scanty-psg
+    name: スキャンティ
+    kana: すきゃんてぃ
+    work: パンティ&ストッキングwithガーターベルト
+    year: 2010
+    danbooru: scanty_(psg)
+
+
+  # --- 140巡目の記録
+  # works の逆引きは、渡す一般タグを変えても返る作品の顔ぶれがほとんど変わらない
+  # （5 タグで 227 種、別の 5 タグで 247 種、重なりが大半）。Danbooru で絵の多い
+  # 作品の順位は一般タグによらず決まるので、これは作品を無限に出す装置ではなく
+  # 「上位 250 作品の一覧」を一度くれる装置と思ったほうがいい。
+  # 上位はもう掘り尽くしたので、limit を 200 に上げて 150 位より外（作例 2,774 枚
+  # まで）を見た。そこはまだ収録に無い作品が並んでいる。次もここを掘る。
