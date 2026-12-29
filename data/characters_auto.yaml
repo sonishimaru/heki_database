@@ -550,13 +550,14 @@
   summary: （要記入）
   analysis:
     method: danbooru+auto
-    date: '2026-12-27'
-    作例: 1302
+    date: '2026-12-29'
+    作例: 1303
     作画: '1girl 100%'
   elements:
     - {id: messhu, weight: core, note: 'danbooru multicolored_hair 95%', src: danbooru}
     - {id: aogami, weight: sub, note: 'danbooru aqua_hair 35%', src: danbooru, confidence: low}
     - {id: kinpatsu, weight: sub, note: 'danbooru blonde_hair 99%（共有 17% のため比重を下げた）', src: danbooru}
+    - {id: sotohane, weight: sub, note: 'danbooru hair_flaps 36%', src: danbooru, confidence: low}
     - {id: aome, weight: spice, note: 'danbooru blue_eyes 88%（共有 24% のため比重を下げた）', src: danbooru}
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 77%（共有 46% のため比重を下げた）', src: danbooru}
   patterns: []
@@ -17852,13 +17853,14 @@
     media: 'ガールズバンドクライ / GIRLS BAND CRY / ガールズバンドクライ THE MOVIE / GIRLS BAND CRY THE MOVIE / ガールズバンドクライ 青春狂走曲 / GIRLS BAND CRY: Seishun Kyousoukyoku / ガールズバンドクライ なぁ、未来。 / GIRLS BAND CRY: Naa, Mirai.'
   analysis:
     method: danbooru+auto
-    date: '2026-12-27'
+    date: '2026-12-29'
     作例: 1656
     作画: '1girl 100%'
   elements:
     - {id: haiiro-no-me, weight: core, note: 'danbooru grey_eyes 67%', src: danbooru}
     - {id: choker, weight: sub, note: 'danbooru choker 47%', src: danbooru}
     - {id: messhu, weight: sub, note: 'danbooru multicolored_hair 54%', src: danbooru}
+    - {id: purin, weight: sub, note: 'danbooru roots_(hair) 53%', src: danbooru}
     - {id: shirogami, weight: sub, note: 'danbooru grey_hair 76%（共有 11% のため比重を下げた）', src: danbooru}
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 86%（共有 46% のため比重を下げた）', src: danbooru}
   patterns: []
@@ -19102,15 +19104,16 @@
     media: 'スマイルプリキュア / Smile Precure! / HUGっと！プリキュア / HUGtto! Precure / スマイルプリキュア! 絵本の中はみんなチグハグ! / Smile Precure! Ehon no Naka wa Minna Chiguhagu! / ＨＵＧっと！プリキュア♡ふたりはプリキュア オールスターズメモリーズ / HUGtto! Precure ♡ Futari'
   analysis:
     method: danbooru+auto
-    date: '2026-12-22'
-    作例: 1333
+    date: '2026-12-29'
+    作例: 1336
     作画: '1girl 100%'
   elements:
     - {id: kin-no-me, weight: core, note: 'danbooru yellow_eyes 78%', src: danbooru}
     - {id: choker, weight: sub, note: 'danbooru choker 42%', src: danbooru, confidence: low}
-    - {id: kinpatsu, weight: sub, note: 'danbooru blonde_hair 94%（共有 16% のため比重を下げた）', src: danbooru}
+    - {id: kinpatsu, weight: sub, note: 'danbooru blonde_hair 94%（共有 17% のため比重を下げた）', src: danbooru}
     - {id: mahou-shoujo, weight: sub, note: 'danbooru magical_girl 55%', src: danbooru}
-    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 55%（共有 45% のため比重を下げた）', src: danbooru}
+    - {id: sotohane, weight: sub, note: 'danbooru hair_flaps 51%', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 55%（共有 46% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: kishibe
@@ -20484,14 +20487,15 @@
     media: 'ハイキュー!! / Haikyuu!! / ハイキュー!! セカンドシーズン / Haikyuu!! 2nd Season / ハイキュー!! 烏野高校 VS 白鳥沢学園高校 / Haikyuu!!: Karasuno Koukou VS Shiratorizawa Gakuen Koukou / ハイキュー!! TO THE TOP / Haikyuu!! TO THE TOP / ハイキュー!'
   analysis:
     method: danbooru+auto
-    date: '2026-12-25'
-    作例: 319
+    date: '2026-12-29'
+    作例: 320
     作画: '1boy 96%'
   elements:
     - {id: messhu, weight: core, note: 'danbooru multicolored_hair 77%', src: danbooru}
-    - {id: kin-no-me, weight: sub, note: 'danbooru yellow_eyes 43%', src: danbooru, confidence: low}
-    - {id: kinpatsu, weight: sub, note: 'danbooru blonde_hair 78%（共有 16% のため比重を下げた）', src: danbooru}
-    - {id: kurokami, weight: spice, note: 'danbooru black_hair 40%（共有 24% のため比重を下げた）', src: danbooru, confidence: low}
+    - {id: kin-no-me, weight: sub, note: 'danbooru yellow_eyes 42%', src: danbooru, confidence: low}
+    - {id: kinpatsu, weight: sub, note: 'danbooru blonde_hair 78%（共有 17% のため比重を下げた）', src: danbooru}
+    - {id: purin, weight: sub, note: 'danbooru roots_(hair) 42%', src: danbooru, confidence: low}
+    - {id: kurokami, weight: spice, note: 'danbooru black_hair 39%（共有 24% のため比重を下げた）', src: danbooru, confidence: low}
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 50%（共有 37% のため比重を下げた）', src: danbooru}
   patterns: []
 
@@ -24104,18 +24108,19 @@
   summary: （要記入）
   analysis:
     method: danbooru+auto
-    date: '2026-12-14'
-    作例: 232
+    date: '2026-12-29'
+    作例: 233
     作画: '1girl 100%'
   elements:
     - {id: jingai, weight: core, note: 'danbooru horns 85%', src: danbooru}
     - {id: messhu, weight: core, note: 'danbooru multicolored_hair 84%', src: danbooru}
+    - {id: purin, weight: core, note: 'danbooru roots_(hair) 82%', src: danbooru}
     - {id: tsuno, weight: core, note: 'danbooru horns 85%', src: danbooru}
     - {id: akuma, weight: sub, note: 'danbooru demon_horns 57%', src: danbooru}
-    - {id: kinpatsu, weight: sub, note: 'danbooru blonde_hair 90%（共有 16% のため比重を下げた）', src: danbooru}
+    - {id: kinpatsu, weight: sub, note: 'danbooru blonde_hair 90%（共有 17% のため比重を下げた）', src: danbooru}
     - {id: knit, weight: sub, note: 'danbooru sweater 39%', src: danbooru, confidence: low}
     - {id: yaeba, weight: sub, note: 'danbooru fang 41%', src: danbooru, confidence: low}
-    - {id: aome, weight: spice, note: 'danbooru blue_eyes 69%（共有 23% のため比重を下げた）', src: danbooru}
+    - {id: aome, weight: spice, note: 'danbooru blue_eyes 69%（共有 24% のため比重を下げた）', src: danbooru}
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 73%（共有 37% のため比重を下げた）', src: danbooru}
   patterns: []
 
@@ -35116,17 +35121,18 @@
   summary: （要記入）
   analysis:
     method: danbooru+auto
-    date: '2026-12-07'
-    作例: 8616
+    date: '2026-12-29'
+    作例: 8637
     作画: '1girl 100%'
   elements:
     - {id: ahoge, weight: core, note: 'danbooru ahoge 78%', src: danbooru}
     - {id: mitsuami, weight: core, note: 'danbooru braid 89%', src: danbooru}
+    - {id: sotohane, weight: core, note: 'danbooru hair_flaps 72%', src: danbooru}
     - {id: chapatsu, weight: sub, note: 'danbooru brown_hair 47%', src: danbooru}
     - {id: seifuku, weight: sub, note: 'danbooru school_uniform 39%', src: danbooru, confidence: low}
-    - {id: aome, weight: spice, note: 'danbooru blue_eyes 85%（共有 23% のため比重を下げた）', src: danbooru}
-    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 66%（共有 44% のため比重を下げた）', src: danbooru}
-    - {id: kurokami, weight: spice, note: 'danbooru black_hair 42%（共有 26% のため比重を下げた）', src: danbooru, confidence: low}
+    - {id: aome, weight: spice, note: 'danbooru blue_eyes 85%（共有 24% のため比重を下げた）', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 66%（共有 46% のため比重を下げた）', src: danbooru}
+    - {id: kurokami, weight: spice, note: 'danbooru black_hair 42%（共有 24% のため比重を下げた）', src: danbooru, confidence: low}
   patterns: []
 
 - id: shiina-mahiru
@@ -40376,13 +40382,14 @@
     media: '一体いつから / Ittai Itsukara / 学園アイドルマスター コミックアンソロジー / Gakuen iDOLM@STER Comic Anthology'
   analysis:
     method: danbooru+auto
-    date: '2026-12-26'
-    作例: 1070
+    date: '2026-12-29'
+    作例: 1079
     作画: '1girl 100%'
   elements:
-    - {id: midorigami, weight: core, note: 'danbooru green_hair 71%', src: danbooru}
+    - {id: midorigami, weight: core, note: 'danbooru green_hair 70%', src: danbooru}
     - {id: midori-no-me, weight: sub, note: 'danbooru green_eyes 86%（共有 9% のため比重を下げた）', src: danbooru}
-    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 86%（共有 46% のため比重を下げた）', src: danbooru}
+    - {id: sotohane, weight: sub, note: 'danbooru hair_flaps 35%', src: danbooru, confidence: low}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 87%（共有 46% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: tsukino-mito
@@ -44295,15 +44302,16 @@
   summary: （要記入）
   analysis:
     method: danbooru+auto
-    date: '2026-12-07'
-    作例: 4685
+    date: '2026-12-29'
+    作例: 4691
     作画: '1girl 100%'
   elements:
-    - {id: akame, weight: sub, note: 'danbooru red_eyes 70%（共有 14% のため比重を下げた）', src: danbooru}
-    - {id: kinpatsu, weight: sub, note: 'danbooru blonde_hair 84%（共有 15% のため比重を下げた）', src: danbooru}
+    - {id: sotohane, weight: core, note: 'danbooru hair_flaps 79%', src: danbooru}
+    - {id: akame, weight: sub, note: 'danbooru red_eyes 70%（共有 13% のため比重を下げた）', src: danbooru}
+    - {id: kinpatsu, weight: sub, note: 'danbooru blonde_hair 84%（共有 17% のため比重を下げた）', src: danbooru}
     - {id: mafuraa, weight: sub, note: 'danbooru scarf 47%', src: danbooru}
     - {id: seifuku, weight: sub, note: 'danbooru school_uniform 55%', src: danbooru}
-    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 95%（共有 43% のため比重を下げた）', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 95%（共有 46% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: yuuka-blue-archive
