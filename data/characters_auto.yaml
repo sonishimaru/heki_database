@@ -470,6 +470,26 @@
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 79%（共有 38% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: airi-queens-blade
+  name: アイリ
+  kana: あいり
+  work: クイーンズブレイド
+  year: 2005
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-29'
+    作例: 311
+    作画: '1girl 100%'
+  elements:
+    - {id: meido, weight: core, note: 'danbooru maid 75%', src: danbooru}
+    - {id: akagami, weight: sub, note: 'danbooru red_hair 75%（共有 8% のため比重を下げた）', src: danbooru}
+    - {id: buki, weight: sub, note: 'danbooru scythe 48%', src: danbooru}
+    - {id: midori-no-me, weight: sub, note: 'danbooru green_eyes 38%', src: danbooru, confidence: low}
+    - {id: twintail, weight: sub, note: 'danbooru twintails 72%（共有 8% のため比重を下げた）', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 68%（共有 46% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: ais-wallenstein
   name: アイズ・ヴァレンシュタイン
   kana: あいずゔぁれんしゅたいん
@@ -4881,6 +4901,25 @@
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 45%（共有 38% のため比重を下げた）', src: danbooru, confidence: low}
   patterns: []
 
+- id: cattleya-queens-blade
+  name: カトレア
+  kana: かとれあ
+  work: クイーンズブレイド
+  year: 2005
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-29'
+    作例: 222
+    作画: '1girl 100%'
+  elements:
+    - {id: megane, weight: core, note: 'danbooru glasses 93%', src: danbooru}
+    - {id: kyonyuu, weight: sub, note: 'danbooru huge_breasts 73%（共有 9% のため比重を下げた）', src: danbooru}
+    - {id: ponytail, weight: sub, note: 'danbooru ponytail 51%', src: danbooru}
+    - {id: tebukuro, weight: sub, note: 'danbooru gloves 41%', src: danbooru, confidence: low}
+    - {id: kurokami, weight: spice, note: 'danbooru black_hair 67%（共有 24% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: cc
   name: C.C.
   kana: しーつー
@@ -4953,6 +4992,29 @@
     作画: '1girl 98%'
   elements:
     - {id: helmet, weight: core, note: 'danbooru helmet 78%', src: danbooru}
+  patterns: []
+
+- id: centorea-shianus
+  name: セントレア・シアヌス
+  kana: せんとれあしあぬす
+  work: モンスター娘のいる日常
+  year: 2012
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-29'
+    作例: 276
+    作画: '1girl 100%'
+  elements:
+    - {id: jingai, weight: core, note: 'danbooru monster_girl 84%', src: danbooru}
+    - {id: kemomimi, weight: core, note: 'danbooru animal_ears 91%', src: danbooru}
+    - {id: erufu, weight: sub, note: 'danbooru pointy_ears 52%', src: danbooru}
+    - {id: kinpatsu, weight: sub, note: 'danbooru blonde_hair 87%（共有 16% のため比重を下げた）', src: danbooru}
+    - {id: kyonyuu, weight: sub, note: 'danbooru huge_breasts 61%（共有 9% のため比重を下げた）', src: danbooru}
+    - {id: ponytail, weight: sub, note: 'danbooru ponytail 76%（共有 9% のため比重を下げた）', src: danbooru}
+    - {id: shippo, weight: sub, note: 'danbooru tail 46%', src: danbooru}
+    - {id: aome, weight: spice, note: 'danbooru blue_eyes 78%（共有 24% のため比重を下げた）', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 93%（共有 46% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: cham-fau
@@ -10879,6 +10941,32 @@
     - {id: chapatsu, weight: sub, note: 'danbooru brown_hair 100%（作例 1 枚のみ）（共有 19% のため比重を下げた）', src: danbooru, confidence: low}
     - {id: seifuku, weight: sub, note: 'danbooru school_uniform 100%（作例 1 枚のみ）（共有 16% のため比重を下げた）', src: danbooru, confidence: low}
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 100%（作例 1 枚のみ）（共有 44% のため比重を下げた）', src: danbooru, confidence: low}
+  patterns: []
+
+- id: hasegawa-kobato
+  name: 羽瀬川小鳩
+  kana: はせがわこばと
+  work: 僕は友達が少ない
+  year: 2009
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b37698-z26FG8Mag3O4.png'
+    page: 'https://anilist.co/character/37698'
+    credit: AniList
+    media: '僕は友達が少ない / Boku wa Tomodachi ga Sukunai / 僕は友達が少ない NEXT / Boku wa Tomodachi ga Sukunai NEXT / 僕は友達が少ない 第0語 闇鍋は美少女が残念な臭い(;´∀`) / Boku wa Tomodachi ga Sukunai Episode 0: Yaminabe wa Bishoujo ga Zannen n'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-29'
+    作例: 377
+    作画: '1girl 100%'
+  elements:
+    - {id: heterochromia, weight: core, note: 'danbooru heterochromia 88%', src: danbooru}
+    - {id: akame, weight: sub, note: 'danbooru red_eyes 68%（共有 13% のため比重を下げた）', src: danbooru}
+    - {id: furiru, weight: sub, note: 'danbooru lolita_fashion 48%', src: danbooru}
+    - {id: kinpatsu, weight: sub, note: 'danbooru blonde_hair 91%（共有 16% のため比重を下げた）', src: danbooru}
+    - {id: twintail, weight: sub, note: 'danbooru two_side_up 83%（共有 8% のため比重を下げた）', src: danbooru}
+    - {id: aome, weight: spice, note: 'danbooru blue_eyes 69%（共有 24% のため比重を下げた）', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 90%（共有 46% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: hashibira-inosuke
@@ -17365,6 +17453,29 @@
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 46%（共有 44% のため比重を下げた）', src: danbooru}
   patterns: []
 
+- id: kashiwazaki-sena
+  name: 柏崎星奈
+  kana: かしわざきせな
+  work: 僕は友達が少ない
+  year: 2009
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b37514-iqiEE0rvXKYr.png'
+    page: 'https://anilist.co/character/37514'
+    credit: AniList
+    media: '僕は友達が少ない / Boku wa Tomodachi ga Sukunai / 僕は友達が少ない NEXT / Boku wa Tomodachi ga Sukunai NEXT / 僕は友達が少ない 第0語 闇鍋は美少女が残念な臭い(;´∀`) / Boku wa Tomodachi ga Sukunai Episode 0: Yaminabe wa Bishoujo ga Zannen n'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-29'
+    作例: 1698
+    作画: '1girl 100%'
+  elements:
+    - {id: kinpatsu, weight: sub, note: 'danbooru blonde_hair 94%（共有 16% のため比重を下げた）', src: danbooru}
+    - {id: kyonyuu, weight: sub, note: 'danbooru large_breasts 68%（共有 9% のため比重を下げた）', src: danbooru}
+    - {id: aome, weight: spice, note: 'danbooru blue_eyes 59%（共有 24% のため比重を下げた）', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 94%（共有 46% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: kashuu-kiyomitsu
   name: 加州清光
   kana: かしゅうきよみつ
@@ -17438,6 +17549,25 @@
     - {id: seifuku, weight: sub, note: 'danbooru school_uniform 64%（共有 16% のため比重を下げた）', src: danbooru}
     - {id: tebukuro, weight: sub, note: 'danbooru gloves 60%（共有 14% のため比重を下げた）', src: danbooru}
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 82%（共有 38% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: kasumi-doa
+  name: かすみ
+  kana: かすみ
+  work: デッドオアアライブ
+  year: 1996
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-29'
+    作例: 1125
+    作画: '1girl 100%'
+  elements:
+    - {id: chairo-no-me, weight: sub, note: 'danbooru brown_eyes 61%（共有 12% のため比重を下げた）', src: danbooru}
+    - {id: chapatsu, weight: sub, note: 'danbooru brown_hair 72%（共有 19% のため比重を下げた）', src: danbooru}
+    - {id: kyonyuu, weight: sub, note: 'danbooru large_breasts 62%（共有 9% のため比重を下げた）', src: danbooru}
+    - {id: ponytail, weight: sub, note: 'danbooru ponytail 41%', src: danbooru, confidence: low}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 67%（共有 46% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: kasumi-kancolle
@@ -19787,6 +19917,29 @@
     - {id: shirogami, weight: sub, note: 'danbooru grey_hair 42%', src: danbooru, confidence: low}
   patterns: []
 
+- id: komaki-manaka
+  name: 小牧愛佳
+  kana: こまきまなか
+  work: ToHeart2
+  year: 2004
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/2881.jpg'
+    page: 'https://anilist.co/character/2881'
+    credit: AniList
+    media: ToHeart2 / ToHeart2ad / ToHeart2 OVA / ToHeart2 adplus / ToHeart2 adnext
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-29'
+    作例: 658
+    作画: '1girl 100%'
+  elements:
+    - {id: chapatsu, weight: sub, note: 'danbooru brown_hair 61%（共有 19% のため比重を下げた）', src: danbooru}
+    - {id: ponytail, weight: sub, note: 'danbooru folded_ponytail 88%（共有 9% のため比重を下げた）', src: danbooru}
+    - {id: seifuku, weight: sub, note: 'danbooru school_uniform 59%', src: danbooru}
+    - {id: aome, weight: spice, note: 'danbooru blue_eyes 56%（共有 24% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: komatsu-nana
   name: 小松奈々
   kana: こまつなな
@@ -21708,6 +21861,28 @@
   elements:
     - {id: juujin, weight: core, note: 'danbooru furry 84%', src: danbooru}
     - {id: kemomimi, weight: core, note: 'danbooru wolf_boy 70%', src: danbooru}
+  patterns: []
+
+- id: leina-queens-blade
+  name: レイナ
+  kana: れいな
+  work: クイーンズブレイド
+  year: 2005
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-29'
+    作例: 167
+    作画: '1girl 100%'
+  elements:
+    - {id: buki, weight: core, note: 'danbooru weapon 60%', src: danbooru}
+    - {id: kishi, weight: core, note: 'danbooru armor 81%', src: danbooru}
+    - {id: mitsuami, weight: core, note: 'danbooru braid 89%', src: danbooru}
+    - {id: yoroi, weight: core, note: 'danbooru armor 81%', src: danbooru}
+    - {id: bob-cut, weight: sub, note: 'danbooru short_hair_with_long_locks 49%', src: danbooru}
+    - {id: kinpatsu, weight: sub, note: 'danbooru blonde_hair 89%（共有 16% のため比重を下げた）', src: danbooru}
+    - {id: kyonyuu, weight: sub, note: 'danbooru large_breasts 58%', src: danbooru}
+    - {id: aome, weight: spice, note: 'danbooru blue_eyes 73%（共有 24% のため比重を下げた）', src: danbooru}
   patterns: []
 
 - id: lelouch-lamperouge
@@ -24195,6 +24370,26 @@
     - {id: uniform, weight: sub, note: 'danbooru baseball_uniform 38%', src: danbooru, confidence: low}
   patterns: []
 
+- id: miia
+  name: ミーア
+  kana: みーあ
+  work: モンスター娘のいる日常
+  year: 2012
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-29'
+    作例: 621
+    作画: '1girl 100%'
+  elements:
+    - {id: erufu, weight: core, note: 'danbooru pointy_ears 95%', src: danbooru}
+    - {id: jingai, weight: core, note: 'danbooru monster_girl 96%', src: danbooru}
+    - {id: kin-no-me, weight: core, note: 'danbooru yellow_eyes 78%', src: danbooru}
+    - {id: akagami, weight: sub, note: 'danbooru red_hair 79%（共有 8% のため比重を下げた）', src: danbooru}
+    - {id: kyonyuu, weight: sub, note: 'danbooru large_breasts 69%（共有 9% のため比重を下げた）', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 94%（共有 46% のため比重を下げた）', src: danbooru}
+  patterns: []
+
 - id: mika-blue-archive
   name: ミカ
   kana: みか
@@ -24286,6 +24481,30 @@
     - {id: aogami, weight: sub, note: 'danbooru blue_hair 47%', src: danbooru}
     - {id: tebukuro, weight: sub, note: 'danbooru gloves 46%', src: danbooru}
     - {id: aome, weight: spice, note: 'danbooru blue_eyes 55%（共有 23% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: mikazuki-yozora
+  name: 三日月夜空
+  kana: みかづきよぞら
+  work: 僕は友達が少ない
+  year: 2009
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b37513-dUhPmRiXPsrg.png'
+    page: 'https://anilist.co/character/37513'
+    credit: AniList
+    media: '僕は友達が少ない / Boku wa Tomodachi ga Sukunai / 僕は友達が少ない NEXT / Boku wa Tomodachi ga Sukunai NEXT / 僕は友達が少ない 第0語 闇鍋は美少女が残念な臭い(;´∀`) / Boku wa Tomodachi ga Sukunai Episode 0: Yaminabe wa Bishoujo ga Zannen n'
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-29'
+    作例: 240
+    作画: '1girl 100%'
+  elements:
+    - {id: murasaki-no-me, weight: core, note: 'danbooru purple_eyes 68%', src: danbooru}
+    - {id: seifuku, weight: sub, note: 'danbooru school_uniform 50%', src: danbooru}
+    - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 50%（共有 46% のため比重を下げた）', src: danbooru}
+    - {id: kurokami, weight: spice, note: 'danbooru black_hair 81%（共有 24% のため比重を下げた）', src: danbooru}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 41%（共有 37% のため比重を下げた）', src: danbooru, confidence: low}
   patterns: []
 
 - id: mike-haggar
@@ -30121,6 +30340,28 @@
     - {id: tebukuro, weight: sub, note: 'danbooru gloves 63%（共有 15% のため比重を下げた）', src: danbooru}
     - {id: kurokami, weight: spice, note: 'danbooru black_hair 87%（共有 26% のため比重を下げた）', src: danbooru}
     - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 57%（共有 38% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: papi
+  name: パピ
+  kana: ぱぴ
+  work: モンスター娘のいる日常
+  year: 2012
+  summary: （要記入）
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-29'
+    作例: 329
+    作画: '1girl 100%'
+  elements:
+    - {id: ahoge, weight: core, note: 'danbooru ahoge 93%', src: danbooru}
+    - {id: jingai, weight: core, note: 'danbooru monster_girl 99%', src: danbooru}
+    - {id: kin-no-me, weight: core, note: 'danbooru yellow_eyes 67%', src: danbooru}
+    - {id: tsubasa, weight: core, note: 'danbooru wings 99%', src: danbooru}
+    - {id: aogami, weight: sub, note: 'danbooru blue_hair 94%（共有 9% のため比重を下げた）', src: danbooru}
+    - {id: hinnyuu, weight: sub, note: 'danbooru small_breasts 55%', src: danbooru}
+    - {id: kusekke, weight: sub, note: 'danbooru hair_between_eyes 52%', src: danbooru}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 43%（共有 37% のため比重を下げた）', src: danbooru, confidence: low}
   patterns: []
 
 - id: paptimus-scirocco
@@ -44177,6 +44418,29 @@
     - {id: akame, weight: sub, note: 'danbooru red_eyes 84%（共有 14% のため比重を下げた）', src: danbooru}
     - {id: kusekke, weight: sub, note: 'danbooru hair_between_eyes 57%', src: danbooru}
     - {id: chouhatsu, weight: spice, note: 'danbooru long_hair 86%（共有 45% のため比重を下げた）', src: danbooru}
+  patterns: []
+
+- id: yuzuhara-konomi
+  name: 柚原このみ
+  kana: ゆずはらこのみ
+  work: ToHeart2
+  year: 2004
+  summary: （要記入）
+  image:
+    url: 'https://s4.anilist.co/file/anilistcdn/character/large/b2385-Zbtw4moEjDVF.png'
+    page: 'https://anilist.co/character/2385'
+    credit: AniList
+    media: ToHeart2 / ToHeart2ad / ToHeart2 OVA / ToHeart2 adplus / ToHeart2 adnext
+  analysis:
+    method: danbooru+auto
+    date: '2026-12-29'
+    作例: 437
+    作画: '1girl 100%'
+  elements:
+    - {id: chapatsu, weight: sub, note: 'danbooru brown_hair 39%', src: danbooru, confidence: low}
+    - {id: seifuku, weight: sub, note: 'danbooru school_uniform 65%（共有 15% のため比重を下げた）', src: danbooru}
+    - {id: twintail, weight: sub, note: 'danbooru twintails 58%', src: danbooru}
+    - {id: tanpatsu, weight: spice, note: 'danbooru short_hair 39%（共有 37% のため比重を下げた）', src: danbooru, confidence: low}
   patterns: []
 
 - id: yuzuki-choco
