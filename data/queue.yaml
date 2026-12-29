@@ -15269,3 +15269,141 @@ characters:
   # 「上位 250 作品の一覧」を一度くれる装置と思ったほうがいい。
   # 上位はもう掘り尽くしたので、limit を 200 に上げて 150 位より外（作例 2,774 枚
   # まで）を見た。そこはまだ収録に無い作品が並んでいる。次もここを掘る。
+
+  # --- 132期目。141巡目の補充。works の逆引きの 150 位より外から 10 作品を掘った。
+  # 測った 21 件すべてが下限 12 を越えた（69〜854 枚）。
+  # FLOWER KNIGHT GIRL は花の擬人化で、総数の最大が 161 枚と薄いので外した。
+  - id: hitotsuyanagi-riri
+    name: 一柳梨璃
+    kana: ひとつやなぎりり
+    work: アサルトリリィ
+    year: 2016
+    danbooru: hitotsuyanagi_riri
+    anilist: Riri Hitotsuyanagi
+  - id: kaede-johan-nouvel
+    name: 楓・J・ヌーベル
+    kana: かえでじぇいぬーべる
+    work: アサルトリリィ
+    year: 2016
+    danbooru: kaede_johan_nouvel
+  - id: eve-elsword
+    name: イヴ
+    kana: いヴ
+    work: エルソード
+    year: 2007
+    danbooru: eve_(elsword)
+  - id: aisha-landar
+    name: アイシャ
+    kana: あいしゃ
+    work: エルソード
+    year: 2007
+    danbooru: aisha_landar
+  - id: rena-erindel
+    name: レナ
+    kana: れな
+    work: エルソード
+    year: 2007
+    danbooru: rena_erindel
+  - id: naruse-shiroha
+    name: 鳴瀬しろは
+    kana: なるせしろは
+    work: Summer Pockets
+    year: 2018
+    danbooru: naruse_shiroha
+    anilist: Shiroha Naruse
+  - id: sorakado-ao
+    name: 空門蒼
+    kana: そらかどあお
+    work: Summer Pockets
+    year: 2018
+    danbooru: sorakado_ao
+    anilist: Ao Sorakado
+  - id: kushima-kamome
+    name: 久島鴎
+    kana: くしまかもめ
+    work: Summer Pockets
+    year: 2018
+    danbooru: kushima_kamome
+    anilist: Kamome Kushima
+  - id: lucifer-helltaker
+    name: ルシファー
+    kana: るしふぁー
+    work: Helltaker
+    year: 2020
+    danbooru: lucifer_(helltaker)
+  - id: modeus-helltaker
+    name: モデウス
+    kana: もでうす
+    work: Helltaker
+    year: 2020
+    danbooru: modeus_(helltaker)
+  - id: justice-helltaker
+    name: ジャスティス
+    kana: じゃすてぃす
+    work: Helltaker
+    year: 2020
+    danbooru: justice_(helltaker)
+
+  # --- 133期目
+  - id: lucia-pgr
+    name: ルシア
+    kana: るしあ
+    work: パニシング:グレイレイヴン
+    year: 2019
+    danbooru: lucia_(pgr)
+  - id: liv-pgr
+    name: リヴ
+    kana: りヴ
+    work: パニシング:グレイレイヴン
+    year: 2019
+    danbooru: liv_(pgr)
+  - id: alpha-pgr
+    name: アルファ
+    kana: あるふぁ
+    work: パニシング:グレイレイヴン
+    year: 2019
+    danbooru: alpha_(pgr)
+  - id: agnes-claudel
+    name: アニエス・クローデル
+    kana: あにえすくろーでる
+    work: 英雄伝説 黎の軌跡
+    year: 2021
+    danbooru: agnes_claudel
+  - id: van-arkride
+    name: ヴァン・アークライド
+    kana: ヴぁんあーくらいど
+    work: 英雄伝説 黎の軌跡
+    year: 2021
+    danbooru: van_arkride
+  - id: excellen-browning
+    name: エクセレン・ブロウニング
+    kana: えくせれんぶろうにんぐ
+    work: スーパーロボット大戦
+    year: 1999
+    danbooru: excellen_browning
+  - id: kusuha-mizuha
+    name: クスハ・ミズハ
+    kana: くすはみずは
+    work: スーパーロボット大戦
+    year: 1999
+    danbooru: kusuha_mizuha
+  - id: lamia-loveless
+    name: ラミア・ラヴレス
+    kana: らみあらヴれす
+    work: スーパーロボット大戦
+    year: 2001
+    danbooru: lamia_loveless
+  - id: kotegawa-yui
+    name: 古手川唯
+    kana: こてがわゆい
+    work: To LOVEる
+    year: 2006
+    danbooru: kotegawa_yui
+    anilist: Yui Kotegawa
+  - id: momo-velia-deviluke
+    name: モモ・ベリア・デビルーク
+    kana: ももべりあでびるーく
+    work: To LOVEる
+    year: 2006
+    danbooru: momo_velia_deviluke
+
