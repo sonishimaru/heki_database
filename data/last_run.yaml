@@ -3,20 +3,21 @@
 # 掘らずに分かる。tools/report.py run で整形して表示できる。
 
 date: '2026-12-30'
-処理した id: kushima-kamome lucifer-helltaker modeus-helltaker justice-helltaker lucia-pgr
-  liv-pgr alpha-pgr agnes-claudel van-arkride excellen-browning kusuha-mizuha lamia-loveless
+処理した id: kotegawa-yui momo-velia-deviluke rengoku-kyojuro misaka-mikoto gasai-yuno
+  nagato-yuki ayanami-rei emilia nagatoro-hayase kagura kaname-madoka tomoe-mami
 対象: 12
 完了: 12
 失敗: []
 レーン:
-  資料: 0 / 1
+  資料: 0 / 10
   識別: 0 / 12
 レーンの理由:
   資料: Gemini の残高が尽きています。AI Studio（https://ai.studio/projects）で課金を確認してください。
   識別: Gemini の残高が尽きています。AI Studio（https://ai.studio/projects）で課金を確認してください。
 取得元:
   danbooru: 12 / 12
-  anilist: 1 / 1
+  anilist: 10 / 11
 再試行: 0
-取得元の理由: {}
+取得元の理由:
+  anilist: 'HTTP 404: https://graphql.anilist.co'
 失敗の理由: {}
