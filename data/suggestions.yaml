@@ -4564,6 +4564,18 @@
     frequency: 0.2031
     threshold: 0.4
   new_tag_proposals: []
+- id: celine-fe
+  name: セリーヌ
+  date: '2026-12-30'
+  unmapped_danbooru:
+  - tag: wrist_bow
+    frequency: 0.3593
+  near_miss:
+  - id: hinnyuu
+    tag: small_breasts
+    frequency: 0.3204
+    threshold: 0.5
+  new_tag_proposals: []
 - id: celty-sturluson
   name: セルティ・ストゥルルソン
   date: '2026-12-17'
@@ -6430,6 +6442,24 @@
     frequency: 0.1897
     threshold: 0.35
   new_tag_proposals: []
+- id: eila-ilmatar
+  name: エイラ・イルマタル・ユーティライネン
+  date: '2026-12-30'
+  unmapped_danbooru: []
+  near_miss:
+  - id: gunpuku
+    tag: military_uniform
+    frequency: 0.3445
+    threshold: 0.35
+  - id: shirogami
+    tag: grey_hair
+    frequency: 0.2821
+    threshold: 0.35
+  - id: murasaki-no-me
+    tag: purple_eyes
+    frequency: 0.2687
+    threshold: 0.35
+  new_tag_proposals: []
 - id: eishin-flash
   name: エイシンフラッシュ
   date: '2026-12-08'
@@ -8208,6 +8238,24 @@
   - id: kemomimi
     tag: animal_ears
     frequency: 0.1596
+    threshold: 0.35
+  new_tag_proposals: []
+- id: g11-gf
+  name: G11
+  date: '2026-12-30'
+  unmapped_danbooru: []
+  near_miss:
+  - id: kusekke
+    tag: hair_between_eyes
+    frequency: 0.4762
+    threshold: 0.5
+  - id: mafuraa
+    tag: scarf
+    frequency: 0.2709
+    threshold: 0.35
+  - id: buki
+    tag: weapon
+    frequency: 0.2677
     threshold: 0.35
   new_tag_proposals: []
 - id: gaara
@@ -12922,6 +12970,28 @@
     frequency: 0.1841
     threshold: 0.35
   new_tag_proposals: []
+- id: isekaijoucho
+  name: 異世界情緒
+  date: '2026-12-30'
+  unmapped_danbooru: []
+  near_miss:
+  - id: aogami
+    tag: blue_hair
+    frequency: 0.3395
+    threshold: 0.35
+  - id: aome
+    tag: blue_eyes
+    frequency: 0.2981
+    threshold: 0.35
+  - id: muhyoujou
+    tag: expressionless
+    frequency: 0.2101
+    threshold: 0.35
+  - id: akagami
+    tag: red_hair
+    frequency: 0.1829
+    threshold: 0.35
+  new_tag_proposals: []
 - id: iseri-nina
   name: 井芹仁菜
   date: '2026-12-27'
@@ -13239,6 +13309,14 @@
     tag: turtleneck
     frequency: 0.1773
     threshold: 0.35
+  new_tag_proposals: []
+- id: ivy-fe
+  name: アイビー
+  date: '2026-12-30'
+  unmapped_danbooru:
+  - tag: fascinator
+    frequency: 0.4742
+  near_miss: []
   new_tag_proposals: []
 - id: iwakura-lain
   name: 岩倉玲音
@@ -14238,6 +14316,30 @@
   - id: regent
     tag: swept_bangs
     frequency: 0.1718
+    threshold: 0.35
+  new_tag_proposals: []
+- id: kaf
+  name: 花譜
+  date: '2026-12-30'
+  unmapped_danbooru:
+  - tag: yellow_pupils
+    frequency: 0.5979
+  near_miss:
+  - id: akame
+    tag: red_eyes
+    frequency: 0.2722
+    threshold: 0.35
+  - id: twintail
+    tag: twintails
+    frequency: 0.2615
+    threshold: 0.35
+  - id: pattsun
+    tag: blunt_bangs
+    frequency: 0.1908
+    threshold: 0.4
+  - id: muhyoujou
+    tag: expressionless
+    frequency: 0.1571
     threshold: 0.35
   new_tag_proposals: []
 - id: kafka-honkai
@@ -26414,6 +26516,44 @@
     frequency: 0.1702
     threshold: 0.35
   new_tag_proposals: []
+- id: ots-14
+  name: OTs-14
+  date: '2026-12-30'
+  unmapped_danbooru: []
+  near_miss:
+  - id: tebukuro
+    tag: gloves
+    frequency: 0.3278
+    threshold: 0.35
+  - id: buki
+    tag: weapon
+    frequency: 0.2442
+    threshold: 0.35
+  - id: choker
+    tag: choker
+    frequency: 0.2071
+    threshold: 0.35
+  - id: kusekke
+    tag: hair_between_eyes
+    frequency: 0.2058
+    threshold: 0.5
+  - id: mitsuami
+    tag: braid
+    frequency: 0.1893
+    threshold: 0.35
+  - id: kyonyuu
+    tag: large_breasts
+    frequency: 0.1811
+    threshold: 0.5
+  - id: piasu
+    tag: earrings
+    frequency: 0.1742
+    threshold: 0.5
+  - id: sakotsu
+    tag: collarbone
+    frequency: 0.1728
+    threshold: 0.35
+  new_tag_proposals: []
 - id: ouma-kokichi
   name: 王馬小吉
   date: '2026-12-07'
@@ -28053,6 +28193,36 @@
     tag: small_breasts
     frequency: 0.1913
     threshold: 0.5
+  new_tag_proposals: []
+- id: rim-kamitsubaki
+  name: 理芽
+  date: '2026-12-30'
+  unmapped_danbooru:
+  - tag: yellow_pupils
+    frequency: 0.6237
+  - tag: diamond-shaped_earrings
+    frequency: 0.3634
+  near_miss:
+  - id: tanpatsu
+    tag: short_hair
+    frequency: 0.3454
+    threshold: 0.35
+  - id: chouhatsu
+    tag: long_hair
+    frequency: 0.2474
+    threshold: 0.35
+  - id: mitsuami
+    tag: braid
+    frequency: 0.2216
+    threshold: 0.35
+  - id: semi-long
+    tag: medium_hair
+    frequency: 0.1881
+    threshold: 0.35
+  - id: muhyoujou
+    tag: expressionless
+    frequency: 0.1572
+    threshold: 0.35
   new_tag_proposals: []
 - id: rimuru-tempest
   name: リムル＝テンペスト
@@ -29740,6 +29910,16 @@
   - id: aome
     tag: blue_eyes
     frequency: 0.2028
+    threshold: 0.35
+  new_tag_proposals: []
+- id: sanya-litvyak
+  name: サーニャ・V・リトヴャク
+  date: '2026-12-30'
+  unmapped_danbooru: []
+  near_miss:
+  - id: gunpuku
+    tag: military_uniform
+    frequency: 0.2027
     threshold: 0.35
   new_tag_proposals: []
 - id: sanzenin-nagi
@@ -31594,6 +31774,16 @@
     frequency: 0.1529
     threshold: 0.35
   new_tag_proposals: []
+- id: shishio-chris
+  name: 獅子王クリス
+  date: '2026-12-30'
+  unmapped_danbooru: []
+  near_miss:
+  - id: tebukuro
+    tag: gloves
+    frequency: 0.3112
+    threshold: 0.35
+  new_tag_proposals: []
 - id: shishio-makoto
   name: 志々雄真実
   date: '2026-12-05'
@@ -32953,6 +33143,20 @@
   - id: muhyoujou
     tag: expressionless
     frequency: 0.151
+    threshold: 0.35
+  new_tag_proposals: []
+- id: suou-patra
+  name: 周防パトラ
+  date: '2026-12-30'
+  unmapped_danbooru: []
+  near_miss:
+  - id: furiru
+    tag: frills
+    frequency: 0.3081
+    threshold: 0.35
+  - id: akame
+    tag: red_eyes
+    frequency: 0.2942
     threshold: 0.35
   new_tag_proposals: []
 - id: suou-tamaki
@@ -38882,6 +39086,14 @@
     tag: medium_hair
     frequency: 0.2088
     threshold: 0.35
+  new_tag_proposals: []
+- id: yunaka-fe
+  name: ユナカ
+  date: '2026-12-30'
+  unmapped_danbooru:
+  - tag: star_facial_mark
+    frequency: 0.8524
+  near_miss: []
   new_tag_proposals: []
 - id: yuno-hidamari
   name: ゆの
