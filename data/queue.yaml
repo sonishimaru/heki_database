@@ -15416,3 +15416,112 @@ characters:
   # 予測が指しているのは「測った時点の値」で、作品が現役だと数日で数十枚動く。
   # ±5 枚という許容は休眠した作品での話だった。記録される母数は取り込み時点の
   # 実測なのでデータは正しい。外れたのは予測の鮮度のほう。
+
+  # --- 134期目。142巡目の補充（GitHub Actions のキューが詰まって翌日に持ち越した分）。
+  # 測った 16 件すべてが下限 12 を越えた（388〜2318 枚）。
+  # 日本語名に確信が持てず見送った作品: 魔法少女の魔女裁判（母数 5146 枚と大きいが
+  #   2025 年の作品で人物名が分からない）・ステライブ（韓国の VTuber グループで
+  #   日本語表記が不確か）・ドールズフロントライン2 の新しい人物。
+  - id: eila-ilmatar
+    name: エイラ・イルマタル・ユーティライネン
+    kana: えいらいるまたるゆーてぃらいねん
+    work: ストライクウィッチーズ
+    year: 2007
+    danbooru: eila_ilmatar_juutilainen
+    anilist: Eila Ilmatar Juutilainen
+  - id: sanya-litvyak
+    name: サーニャ・V・リトヴャク
+    kana: さーにゃヴりとヴゃく
+    work: ストライクウィッチーズ
+    year: 2007
+    danbooru: sanya_v._litvyak
+    anilist: Sanya V. Litvyak
+  - id: ots-14
+    name: OTs-14
+    kana: おーてぃーえすじゅうよん
+    work: ドールズフロントライン
+    year: 2016
+    danbooru: ots-14_(girls'_frontline)
+  - id: g11-gf
+    name: G11
+    kana: じーじゅういち
+    work: ドールズフロントライン
+    year: 2016
+    danbooru: g11_(girls'_frontline)
+  - id: ivy-fe
+    name: アイビー
+    kana: あいびー
+    work: ファイアーエムブレム エンゲージ
+    year: 2023
+    danbooru: ivy_(fire_emblem)
+  - id: yunaka-fe
+    name: ユナカ
+    kana: ゆなか
+    work: ファイアーエムブレム エンゲージ
+    year: 2023
+    danbooru: yunaka_(fire_emblem)
+  - id: celine-fe
+    name: セリーヌ
+    kana: せりーぬ
+    work: ファイアーエムブレム エンゲージ
+    year: 2023
+    danbooru: celine_(fire_emblem)
+  - id: suou-patra
+    name: 周防パトラ
+    kana: すおうぱとら
+    work: 774inc.
+    year: 2018
+    danbooru: suou_patra
+
+  # --- 135期目
+  - id: shishio-chris
+    name: 獅子王クリス
+    kana: ししおうくりす
+    work: 774inc.
+    year: 2018
+    danbooru: shishio_chris
+  - id: kaf
+    name: 花譜
+    kana: かふ
+    work: 神椿スタジオ
+    year: 2018
+    danbooru: kaf_(kamitsubaki_studio)
+  - id: isekaijoucho
+    name: 異世界情緒
+    kana: いせかいじょうちょ
+    work: 神椿スタジオ
+    year: 2020
+    danbooru: isekaijoucho
+  - id: rim-kamitsubaki
+    name: 理芽
+    kana: りめ
+    work: 神椿スタジオ
+    year: 2019
+    danbooru: rim_(kamitsubaki_studio)
+  - id: noel-vermillion
+    name: ノエル・ヴァーミリオン
+    kana: のえるヴぁーみりおん
+    work: ブレイブルー
+    year: 2008
+    danbooru: noel_vermillion
+    anilist: Noel Vermillion
+  - id: rachel-alucard
+    name: レイチェル・アルカード
+    kana: れいちぇるあるかーど
+    work: ブレイブルー
+    year: 2008
+    danbooru: rachel_alucard
+    anilist: Rachel Alucard
+  - id: taokaka
+    name: タオカカ
+    kana: たおかか
+    work: ブレイブルー
+    year: 2008
+    danbooru: taokaka
+  - id: shinku
+    name: 真紅
+    kana: しんく
+    work: ローゼンメイデン
+    year: 2002
+    danbooru: shinku
+
