@@ -15525,3 +15525,121 @@ characters:
     year: 2002
     danbooru: shinku
 
+
+  # --- 136期目。143巡目の補充。works の逆引きを狭い一般タグ（mecha・tail・food・
+  # sport・instrument）で回すと、広いタグでは出なかった作品が返った。狭いタグは
+  # 共起で順位が付くので、絵の総数が小さくてもその特徴が濃い作品が上がってくる。
+  # アーマード・コアVI・マブラヴ・SHOW BY ROCK!!・八月のシンデレラナイン・
+  # 実況パワフルプロ野球・ふつうの軽音部・ガンダムビルドファイターズ・
+  # ドラゴンクエストビルダーズ2。測った 15 件すべてが下限 12 を越えた（30〜996 枚）。
+  - id: ayre
+    name: エア
+    kana: えあ
+    work: アーマード・コアVI
+    year: 2023
+    danbooru: ayre_(armored_core_vi)
+  - id: allmind
+    name: オールマインド
+    kana: おーるまいんど
+    work: アーマード・コアVI
+    year: 2023
+    danbooru: allmind_(armored_core_vi)
+  - id: rusty-ac6
+    name: ラスティ
+    kana: らすてぃ
+    work: アーマード・コアVI
+    year: 2023
+    danbooru: v.iv_rusty
+  - id: mitsurugi-meiya
+    name: 御剣冥夜
+    kana: みつるぎめいや
+    work: マブラヴ
+    year: 2003
+    danbooru: mitsurugi_meiya
+    anilist: Meiya Mitsurugi
+  - id: kagami-sumika
+    name: 鑑純夏
+    kana: かがみすみか
+    work: マブラヴ
+    year: 2003
+    danbooru: kagami_sumika
+    anilist: Sumika Kagami
+  - id: takamura-yui
+    name: 篁唯依
+    kana: たかむらゆい
+    work: マブラヴ オルタネイティヴ
+    year: 2006
+    danbooru: takamura_yui
+    anilist: Yui Takamura
+  - id: cyan-sbr
+    name: シアン
+    kana: しあん
+    work: SHOW BY ROCK!!
+    year: 2013
+    danbooru: cyan_(show_by_rock!!)
+  - id: retoree
+    name: レトリー
+    kana: れとりー
+    work: SHOW BY ROCK!!
+    year: 2013
+    danbooru: retoree_(show_by_rock!!)
+
+  # --- 137期目
+  - id: moa-sbr
+    name: モア
+    kana: もあ
+    work: SHOW BY ROCK!!
+    year: 2013
+    danbooru: moa_(show_by_rock!!)
+  - id: arihara-tsubasa
+    name: 有原翼
+    kana: ありはらつばさ
+    work: 八月のシンデレラナイン
+    year: 2018
+    danbooru: arihara_tsubasa
+    anilist: Tsubasa Arihara
+  - id: power-pro-kun
+    name: パワプロくん
+    kana: ぱわぷろくん
+    work: 実況パワフルプロ野球
+    year: 1994
+    danbooru: power_pro-kun
+  - id: hatono-chihiro
+    name: 鳩野ちひろ
+    kana: はとのちひろ
+    work: ふつうの軽音部
+    year: 2023
+    danbooru: hatono_chihiro
+    anilist: Chihiro Hatono
+  - id: hoshino-fumina
+    name: 星野フミナ
+    kana: ほしのふみな
+    work: ガンダムビルドファイターズ
+    year: 2013
+    danbooru: hoshino_fumina
+    anilist: Fumina Hoshino
+  - id: iori-rinko
+    name: イオリ・リンコ
+    kana: いおりりんこ
+    work: ガンダムビルドファイターズ
+    year: 2013
+    danbooru: iori_rinko
+    anilist: Rinko Iori
+  - id: sidoh-dqb2
+    name: シドー
+    kana: しどー
+    work: ドラゴンクエストビルダーズ2
+    year: 2018
+    danbooru: sidoh_(dqb2)
+  #
+  # 621（アーマード・コアVI）はプレイヤーの分身なので外した。
+  #
+  # ★作品名で有無を調べる方法の穴がまた出た。スラムダンクを「収録に無い」と
+  # 見たが、キューには SLAM DUNK（英字）で 3 名入っていた。138巡目の
+  # 遊☆戯☆王（☆ で部分一致が外れた）に続いて 2 例目で、今回は片仮名と英字で
+  # 綴りが違う型。loose() は記号を落とすだけで片仮名と英字を行き来しないので
+  # 拾えない。
+  # 作品名での照合は「どの作品を掘るか」を選ぶときの目安にとどめ、確かな照合は
+  # 人物タグと 名前＋作品 で行う（report.py queue が見ているところ）。実際、
+  # 桜木花道・流川楓・宮城リョータはタグの照合で弾かれて二重登録にならなかった。
+
