@@ -3052,7 +3052,7 @@
   new_tag_proposals: []
 - id: ayanami-rei
   name: 綾波レイ
-  date: '2026-12-30'
+  date: '2026-12-31'
   unmapped_danbooru: []
   near_miss:
   - id: kusekke
@@ -6762,7 +6762,7 @@
   new_tag_proposals: []
 - id: emilia
   name: エミリア
-  date: '2026-12-30'
+  date: '2026-12-31'
   unmapped_danbooru: []
   near_miss:
   - id: kyonyuu
@@ -8496,7 +8496,7 @@
   new_tag_proposals: []
 - id: gasai-yuno
   name: 我妻由乃
-  date: '2026-12-30'
+  date: '2026-12-31'
   unmapped_danbooru: []
   near_miss:
   - id: twintail
@@ -14568,7 +14568,7 @@
   new_tag_proposals: []
 - id: kagura
   name: 神楽
-  date: '2026-12-30'
+  date: '2026-12-31'
   unmapped_danbooru: []
   near_miss:
   - id: chouhatsu
@@ -22257,7 +22257,7 @@
   new_tag_proposals: []
 - id: misaka-mikoto
   name: 御坂美琴
-  date: '2026-12-30'
+  date: '2026-12-31'
   unmapped_danbooru: []
   near_miss:
   - id: hinnyuu
@@ -23705,7 +23705,7 @@
   new_tag_proposals: []
 - id: nagato-yuki
   name: 長門有希
-  date: '2026-12-30'
+  date: '2026-12-31'
   unmapped_danbooru: []
   near_miss:
   - id: megane
@@ -23715,7 +23715,7 @@
   new_tag_proposals: []
 - id: nagatoro-hayase
   name: 長瀞早瀬
-  date: '2026-12-30'
+  date: '2026-12-31'
   unmapped_danbooru: []
   near_miss:
   - id: yaeba
@@ -25426,6 +25426,22 @@
     tag: medium_hair
     frequency: 0.1667
     threshold: 0.35
+  new_tag_proposals: []
+- id: noel-vermillion
+  name: ノエル・ヴァーミリオン
+  date: '2026-12-31'
+  unmapped_danbooru:
+  - tag: bolverk
+    frequency: 0.3577
+  near_miss:
+  - id: tanpatsu
+    tag: short_hair
+    frequency: 0.2066
+    threshold: 0.35
+  - id: hinnyuu
+    tag: small_breasts
+    frequency: 0.1606
+    threshold: 0.5
   new_tag_proposals: []
 - id: noelle-genshin
   name: ノエル
@@ -27446,6 +27462,24 @@
     frequency: 0.1961
     threshold: 0.35
   new_tag_proposals: []
+- id: rachel-alucard
+  name: レイチェル・アルカード
+  date: '2026-12-31'
+  unmapped_danbooru: []
+  near_miss:
+  - id: furiru
+    tag: lolita_fashion
+    frequency: 0.3102
+    threshold: 0.35
+  - id: hinnyuu
+    tag: small_breasts
+    frequency: 0.1729
+    threshold: 0.5
+  - id: kasa
+    tag: umbrella
+    frequency: 0.1569
+    threshold: 0.3
+  new_tag_proposals: []
 - id: raiden-shogun
   name: 雷電将軍
   date: '2026-12-05'
@@ -27990,7 +28024,7 @@
   new_tag_proposals: []
 - id: rengoku-kyojuro
   name: 煉獄杏寿郎
-  date: '2026-12-30'
+  date: '2026-12-31'
   unmapped_danbooru: []
   near_miss:
   - id: kin-no-me
@@ -31232,6 +31266,20 @@
     frequency: 0.1787
     threshold: 0.5
   new_tag_proposals: []
+- id: shinku
+  name: 真紅
+  date: '2026-12-31'
+  unmapped_danbooru: []
+  near_miss:
+  - id: furiru
+    tag: lolita_fashion
+    frequency: 0.281
+    threshold: 0.35
+  - id: bara
+    tag: red_rose
+    frequency: 0.1717
+    threshold: 0.35
+  new_tag_proposals: []
 - id: shinohara-natsuki
   name: 篠原夏希
   date: '2026-12-05'
@@ -34137,6 +34185,34 @@
   - id: tebukuro
     tag: gloves
     frequency: 0.2533
+    threshold: 0.35
+  new_tag_proposals: []
+- id: taokaka
+  name: タオカカ
+  date: '2026-12-31'
+  unmapped_danbooru:
+  - tag: gloved_sleeves
+    frequency: 0.8309
+  - tag: void_face
+    frequency: 0.8142
+  - tag: animal_hood
+    frequency: 0.6388
+  - tag: cat_hood
+    frequency: 0.6326
+  - tag: leg_warmers
+    frequency: 0.5365
+  near_miss:
+  - id: gizaba
+    tag: sharp_teeth
+    frequency: 0.2735
+    threshold: 0.35
+  - id: kyonyuu
+    tag: large_breasts
+    frequency: 0.2589
+    threshold: 0.5
+  - id: kagizume
+    tag: claws
+    frequency: 0.1795
     threshold: 0.35
   new_tag_proposals: []
 - id: tartaglia
