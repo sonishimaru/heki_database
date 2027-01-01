@@ -3088,16 +3088,16 @@
   new_tag_proposals: []
 - id: ayanami-rei
   name: 綾波レイ
-  date: '2026-12-31'
+  date: '2027-01-01'
   unmapped_danbooru: []
   near_miss:
   - id: kusekke
     tag: hair_between_eyes
-    frequency: 0.2968
+    frequency: 0.297
     threshold: 0.5
   - id: seifuku
     tag: school_uniform
-    frequency: 0.2016
+    frequency: 0.2014
     threshold: 0.3
   new_tag_proposals: []
 - id: ayane-doa
@@ -6848,16 +6848,16 @@
   new_tag_proposals: []
 - id: emilia
   name: エミリア
-  date: '2026-12-31'
+  date: '2027-01-01'
   unmapped_danbooru: []
   near_miss:
   - id: kyonyuu
     tag: large_breasts
-    frequency: 0.2312
+    frequency: 0.231
     threshold: 0.5
   - id: pattsun
     tag: blunt_bangs
-    frequency: 0.2143
+    frequency: 0.2144
     threshold: 0.4
   new_tag_proposals: []
 - id: emilico
@@ -8582,7 +8582,7 @@
   new_tag_proposals: []
 - id: gasai-yuno
   name: 我妻由乃
-  date: '2026-12-31'
+  date: '2027-01-01'
   unmapped_danbooru: []
   near_miss:
   - id: twintail
@@ -11636,6 +11636,24 @@
     frequency: 0.165
     threshold: 0.35
   new_tag_proposals: []
+- id: hoshino-fumina
+  name: 星野フミナ
+  date: '2027-01-01'
+  unmapped_danbooru:
+  - tag: sports_bra
+    frequency: 0.5753
+  - tag: two-tone_sports_bra
+    frequency: 0.511
+  near_miss:
+  - id: tanpatsu
+    tag: short_hair
+    frequency: 0.3112
+    threshold: 0.35
+  - id: sakotsu
+    tag: collarbone
+    frequency: 0.1627
+    threshold: 0.35
+  new_tag_proposals: []
 - id: hoshino-miyako-wataten
   name: 星野みやこ
   date: '2026-12-19'
@@ -13034,6 +13052,16 @@
   - id: sakotsu
     tag: collarbone
     frequency: 0.1613
+    threshold: 0.35
+  new_tag_proposals: []
+- id: iori-rinko
+  name: イオリ・リンコ
+  date: '2027-01-01'
+  unmapped_danbooru: []
+  near_miss:
+  - id: aome
+    tag: blue_eyes
+    frequency: 0.2653
     threshold: 0.35
   new_tag_proposals: []
 - id: irene-arknights
@@ -14706,7 +14734,7 @@
   new_tag_proposals: []
 - id: kagura
   name: 神楽
-  date: '2026-12-31'
+  date: '2027-01-01'
   unmapped_danbooru: []
   near_miss:
   - id: chouhatsu
@@ -15138,7 +15166,7 @@
   new_tag_proposals: []
 - id: kaname-madoka
   name: 鹿目まどか
-  date: '2026-12-30'
+  date: '2027-01-01'
   unmapped_danbooru: []
   near_miss:
   - id: furiru
@@ -22395,12 +22423,12 @@
   new_tag_proposals: []
 - id: misaka-mikoto
   name: 御坂美琴
-  date: '2026-12-31'
+  date: '2027-01-01'
   unmapped_danbooru: []
   near_miss:
   - id: hinnyuu
     tag: small_breasts
-    frequency: 0.2686
+    frequency: 0.2685
     threshold: 0.5
   new_tag_proposals: []
 - id: misaki-mei
@@ -23887,7 +23915,7 @@
   new_tag_proposals: []
 - id: nagato-yuki
   name: 長門有希
-  date: '2026-12-31'
+  date: '2027-01-01'
   unmapped_danbooru: []
   near_miss:
   - id: megane
@@ -23897,7 +23925,7 @@
   new_tag_proposals: []
 - id: nagatoro-hayase
   name: 長瀞早瀬
-  date: '2026-12-31'
+  date: '2027-01-01'
   unmapped_danbooru: []
   near_miss:
   - id: yaeba
@@ -28236,7 +28264,7 @@
   new_tag_proposals: []
 - id: rengoku-kyojuro
   name: 煉獄杏寿郎
-  date: '2026-12-31'
+  date: '2027-01-01'
   unmapped_danbooru: []
   near_miss:
   - id: kin-no-me
@@ -32286,6 +32314,34 @@
   - id: erufu
     tag: pointy_ears
     frequency: 0.1755
+    threshold: 0.35
+  new_tag_proposals: []
+- id: sidoh-dqb2
+  name: シドー
+  date: '2027-01-01'
+  unmapped_danbooru:
+  - tag: hair_horns
+    frequency: 0.7093
+  - tag: orange_pants
+    frequency: 0.3953
+  - tag: purple_shirt
+    frequency: 0.3837
+  near_miss:
+  - id: buki
+    tag: weapon
+    frequency: 0.2907
+    threshold: 0.35
+  - id: kasshoku
+    tag: dark_skin
+    frequency: 0.2558
+    threshold: 0.35
+  - id: ahoge
+    tag: antenna_hair
+    frequency: 0.2442
+    threshold: 0.35
+  - id: kinniku
+    tag: muscular
+    frequency: 0.2093
     threshold: 0.35
   new_tag_proposals: []
 - id: silence-suzuka
