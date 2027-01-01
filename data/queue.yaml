@@ -15643,3 +15643,95 @@ characters:
   # 人物タグと 名前＋作品 で行う（report.py queue が見ているところ）。実際、
   # 桜木花道・流川楓・宮城リョータはタグの照合で弾かれて二重登録にならなかった。
 
+
+  # --- 138期目。144巡目の補充。works の逆引きを armor・wings・horns・book・flower で
+  # 回した。測った 13 件すべてが下限 12 を越えた（51〜1234 枚）。
+  # 魔界戦記ディスガイア・ダークソウル・ハズビン・ホテル・ヘルヴァ・ボス・ゼノブレイド3。
+  - id: etna-disgaea
+    name: エトナ
+    kana: えとな
+    work: 魔界戦記ディスガイア
+    year: 2003
+    danbooru: etna_(disgaea)
+  - id: flonne
+    name: フロン
+    kana: ふろん
+    work: 魔界戦記ディスガイア
+    year: 2003
+    danbooru: flonne
+  - id: laharl
+    name: ラハール
+    kana: らはーる
+    work: 魔界戦記ディスガイア
+    year: 2003
+    danbooru: laharl
+  - id: gwyndolin
+    name: グウィンドリン
+    kana: ぐうぃんどりん
+    work: ダークソウル
+    year: 2011
+    danbooru: dark_sun_gwyndolin
+  - id: fire-keeper
+    name: 火防女
+    kana: ひぼうめ
+    work: ダークソウル
+    year: 2011
+    danbooru: fire_keeper
+  - id: solaire
+    name: ソラール
+    kana: そらーる
+    work: ダークソウル
+    year: 2011
+    danbooru: solaire_of_astora
+  - id: charlie-morningstar
+    name: チャーリー・モーニングスター
+    kana: ちゃーりーもーにんぐすたー
+    work: ハズビン・ホテル
+    year: 2019
+    danbooru: charlie_morningstar
+
+  # --- 139期目
+  - id: alastor-hazbin
+    name: アラスター
+    kana: あらすたー
+    work: ハズビン・ホテル
+    year: 2019
+    danbooru: alastor_(hazbin_hotel)
+  - id: vaggie
+    name: ヴァギー
+    kana: ヴぁぎー
+    work: ハズビン・ホテル
+    year: 2019
+    danbooru: vaggie
+  - id: loona-helluva
+    name: ルーナ
+    kana: るーな
+    work: ヘルヴァ・ボス
+    year: 2019
+    danbooru: loona_(helluva_boss)
+  - id: mio-xenoblade
+    name: ミオ
+    kana: みお
+    work: ゼノブレイド3
+    year: 2022
+    danbooru: mio_(xenoblade)
+  - id: eunie
+    name: ユーニ
+    kana: ゆーに
+    work: ゼノブレイド3
+    year: 2022
+    danbooru: eunie_(xenoblade)
+  - id: noah-xenoblade
+    name: ノア
+    kana: のあ
+    work: ゼノブレイド3
+    year: 2022
+    danbooru: noah_(xenoblade)
+  #
+  # 人物ではなく職業・勢力の名前しか返らない作品が 2 つあった。世界樹の迷宮
+  #   （メディック・カースメーカー・ソブリン…）と Warhammer 40k（アデプタス・
+  #   アスタルテス…）。138巡目のラグナロクオンラインと同じ形で、職業で絵を描く
+  #   文化の作品は人物の逆引きに乗らない。測る前に見分けられるので覚えておく。
+  # VShojo と 神羅万象 は日本語の表記に確信が持てないので見送った。
+  # プレイヤーの分身（chosen_undead・ashen_one・bearer_of_the_curse）は外した。
+
